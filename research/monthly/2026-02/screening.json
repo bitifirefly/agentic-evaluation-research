@@ -4,8 +4,8 @@
   "checked": "2026-12-17",
   "source_catalog_commit": "f62d9a6bc2044fe8832063b9dfb364eb1c3817d2",
   "source_catalog_blob": "1aeff2471ca67af1d47b3a45dda8034b8053ad3a",
-  "state": "M02-B1-open-discovery-complete-provisional",
-  "note": "存量9条暂归候选（8直接、1外围）及本批13条新增待筛线索（11直接、2外围），另新增1条排除；累计19直接、3外围、3排除、1日期待核。未改变正式目录，未完整检索。",
+  "state": "M02-B2-targeted-discovery-complete-limited",
+  "note": "累计31条：22直接相关候选、4外围候选、4排除（含邻月），1日期未分配；未正式入库、覆盖限定。下一步M02-C逐项质量筛选。",
   "records": [
     {
       "catalog_id": "agentrx",
@@ -501,7 +501,7 @@
       "date_source": null,
       "checked": "2026-12-17",
       "decision": "pending",
-      "reason": "原始正式论文集和项目仓库已定位；OpenReview历史页面人机验证，API不可访问。不可将七月出版日期或仅年精度推断二月。",
+      "reason": "原始正式论文集和项目仓库已定位；OpenReview历史页面人机验证，API不可访问。不可将七月出版日期或仅年精度推断二月。 B2再次访问OpenReview仍遇人机验证；GitHub仓库元数据created_at为2026-07-05，不能证明此前未公开。",
       "topics": [
         "evaluation",
         "testability",
@@ -515,6 +515,11 @@
         {
           "level": "abstract",
           "source": "https://github.com/Agent-Suite/AgentSuite"
+        },
+        {
+          "level": "abstract",
+          "source": "https://api.github.com/repos/Agent-Suite/AgentSuite",
+          "note": "仅仓库创建日期证据，不是论文首次公开"
         }
       ],
       "events": [
@@ -1164,6 +1169,259 @@
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": null,
       "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2602.03053",
+      "arxiv": "2602.03053",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2602.03053",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "比较三类过程验证范式及两级粒度，在六种MAS框架上考察中间轨迹评估；作者观察到过程验证不能稳定改善结果。C须查对照、方差及上下文成本；初版HTML/PDF不可访问。",
+      "topics": [
+        "evaluation",
+        "verification",
+        "oracle",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.03053"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/venkataramani26a.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://wanghao.in/paper/ICML26_MASProVe.pdf#page=1",
+          "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-03",
+          "source": "https://arxiv.org/abs/2602.03053"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-08-31",
+          "source": "https://arxiv.org/abs/2602.03053"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/venkataramani26a.html"
+        }
+      ],
+      "recommendation": "provisional-L1",
+      "date_basis": "暂以可核实的首次公开月份（arXiv公告月编号）归属，提交日另记；更早公开结果待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "Rutgers University、Salesforce AI Research",
+      "discovery_batch": "M02-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2602.13379",
+      "arxiv": "2602.13379",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2602.13379",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "MT-AgentRisk研究多轮工具交互风险，ToolShield研究自动生成工具测试并提取安全经验；C须核查评估独立性、正常任务效用和模型/任务泛化。",
+      "topics": [
+        "security",
+        "generation",
+        "evaluation",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.13379"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/li26is.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.13379v1",
+          "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-13",
+          "source": "https://arxiv.org/abs/2602.13379"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-06-10",
+          "source": "https://arxiv.org/abs/2602.13379"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/li26is.html"
+        }
+      ],
+      "recommendation": "provisional-L1",
+      "date_basis": "暂以可核实的首次公开月份（arXiv公告月编号）归属，提交日另记；更早公开结果待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "Northeastern University、UC Berkeley、UIUC、Virtue AI",
+      "discovery_batch": "M02-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+      "url": "https://arxiv.org/abs/2602.16901",
+      "arxiv": "2602.16901",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2602.16901",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "面向用户、智能体与环境的多轮交互安全评测，初版报告28个环境、644个测试用例；C须核查威胁模型、成功判据、环境代表性与防护对照。",
+      "topics": [
+        "security",
+        "evaluation",
+        "testability",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.16901"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/jiang26as.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.16901v1",
+          "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-18",
+          "source": "https://arxiv.org/abs/2602.16901"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/jiang26as.html"
+        }
+      ],
+      "recommendation": "provisional-L1",
+      "date_basis": "暂以可核实的首次公开月份（arXiv公告月编号）归属，提交日另记；更早公开结果待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "Stony Brook University",
+      "discovery_batch": "M02-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark",
+      "url": "https://arxiv.org/abs/2603.00520",
+      "arxiv": "2603.00520",
+      "doi": null,
+      "first_public_date": "2026-03",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2603.00520",
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "3月编号；2月28日提交不等于公开。项目仓库创建于2月13日但不能证明彼时已公开论文结果；保留M03候选与公开史待查，不计M02。",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "generation",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.00520"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/yu26b.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://github.com/OpenAgentEval/SWE-ABS",
+          "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-28",
+          "source": "https://arxiv.org/abs/2603.00520"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/yu26b.html"
+        }
+      ],
+      "recommendation": "outside-month-provisional",
+      "date_basis": "暂以可核实的首次公开月份（arXiv公告月编号）归属，提交日另记；更早公开结果待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": null,
+      "discovery_batch": "M02-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "EVMbench: Evaluating AI Agents on Smart Contract Security",
+      "url": "https://cdn.openai.com/evmbench/evmbench.pdf",
+      "arxiv": null,
+      "doi": null,
+      "first_public_date": "2026-02-18",
+      "publication_date": null,
+      "date_source": "https://openai.com/index/introducing-evmbench/",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "主要是智能合约审计能力基准而非智能体自身质量；确定性重放、状态判据和评测器审计可供质量工程借鉴，暂列外围。官网117与PDF120漏洞口径不同，C阶段若引用须区分版本。",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://cdn.openai.com/evmbench/evmbench.pdf"
+        },
+        {
+          "level": "abstract",
+          "source": "https://openai.com/index/introducing-evmbench/"
+        }
+      ],
+      "events": [
+        {
+          "type": "official-release",
+          "date": "2026-02-18",
+          "source": "https://openai.com/index/introducing-evmbench/"
+        }
+      ],
+      "recommendation": "provisional-L3",
+      "date_basis": "官方研究发布链接及PDF；未核同行评审。",
+      "team": "OpenAI、Paradigm、OtterSec",
+      "discovery_batch": "M02-B2"
     }
   ],
   "searches": [
@@ -1276,6 +1534,57 @@
       "returned": null,
       "pagination": "not accessible",
       "status": "incomplete; no zero inferred"
+    },
+    {
+      "source": "会议库和团队官网定向检索（ranked search；重点ICML PMLR）",
+      "query": [
+        "site:conf.researchr.org ICSE 2026 \"agent\" testing evaluation verification failure agentic",
+        "site:conf.researchr.org ISSTA 2026 \"agent\" testing diagnosis evaluation",
+        "site:conf.researchr.org FSE 2026 \"agent\" testing reliability agentic",
+        "site:conf.researchr.org ASE 2026 \"agent\" testing evaluation reliability",
+        "site:conf.researchr.org ICST 2026 \"agent\" testing evaluation LLM",
+        "site:openreview.net ICLR 2026 agent benchmark reliability failure verification testing",
+        "site:proceedings.mlr.press/v306 agent evaluation reliability benchmark verification testing",
+        "site:neurips.cc 2026 agent safety testing evaluation failure benchmark",
+        "site:arxiv.org/abs/2602 \"agent\" \"benchmark\" reliability Princeton Berkeley Stanford CMU Microsoft",
+        "site:arxiv.org/abs/2602 \"agent\" \"testing\" Tsinghua UIUC HKUST software",
+        "site:arxiv.org/abs/2602 agent evaluation security Google Anthropic OpenAI Meta Salesforce",
+        "MAS-ProVe SWE-ABS AgentLAB AgentHijack first arxiv 2026",
+        "AgentInspect diagnosing behavioral failures artificial intelligence agents preprint 2026",
+        "site:openreview.net agent evaluation benchmark auditing AgentSuite Suh February 2026",
+        "site:arxiv.org/abs/2602 agent benchmark \"verification\" \"test\" tool",
+        "site:arxiv.org/abs/2602 agent \"evaluation\" \"coverage\" benchmark",
+        "\"MAS-ProVe\" arxiv",
+        "\"SWE-ABS\" arxiv",
+        "\"AgentLAB\" long-horizon attacks arxiv",
+        "\"AgentHijack\" arxiv",
+        "\"Unsafer in Many Turns\" arxiv",
+        "\"Recovering Policy-Induced Errors\" arxiv",
+        "\"AgentSuite\" \"OpenReview\"",
+        "\"UltraHorizon\" arxiv",
+        "\"MAS-ProVe\" Venkataramani Salesforce university February 2026",
+        "\"MAS-ProVe\" before:2026-02-01",
+        "\"Unsafer in Many Turns\" before:2026-02-01",
+        "\"AgentLAB\" Jiang \"Long-Horizon\" before:2026-02-01",
+        "\"SWE-ABS\" \"Adversarial Benchmark Strengthening\" preprint",
+        "\"Recovering Policy-Induced Errors\" GUI agents preprint",
+        "\"UltraHorizon\" benchmark preprint arxiv",
+        "\"AgentSuite\" \"Component-Based\" COBA date preprint",
+        "February 2026 agent benchmark site:salesforce.com/research agent verification MAS-ProVe",
+        "February 2026 agent evaluation site:microsoft.com/en-us/research agent reliability benchmark",
+        "February 2026 agent evaluation site:anthropic.com/research agent evaluation",
+        "February 2026 agent evaluation site:metr.org agent reliability",
+        "February 2026 agent testing evaluation site:research.google agent benchmark",
+        "February 2026 agent evaluation benchmark site:openai.com agent",
+        "February 2026 agent benchmark site:openreview.net/forum agent evaluation tool",
+        "February 2026 agent testing site:conf.researchr.org ICSE ICST FSE ASE",
+        "\"MAS-ProVe\" \"Salesforce\" \"Rutgers\" Venkataramani"
+      ],
+      "window": "2026-02 UTC及邻月、正式发表月份",
+      "checked": "2026-12-17",
+      "returned": null,
+      "pagination": "未分页；搜索排序片段，无完整召回",
+      "status": "partial；新增3直接、1外围、1邻月分流；AgentSuite仍未归月；非全会议或55团队逐站覆盖"
     }
   ],
   "seed_audit": {

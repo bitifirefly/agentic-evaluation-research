@@ -53,3 +53,16 @@ M02-B1开放补检；再M02-B2会议与实验室来源；M02-C核查时间、团
 - SkillsBench配对评测：构造同一任务和环境下的Skill开关/版本差分测试，为持续质量保障提供方法基础；v1和后续版的统计口径不同。
 
 以上均为方法关联和待检验假设，不代表领域新颖性、实验复现或商业可行性结论。
+
+## M02-B2 · 定向补检方法线索（待C）
+
+| 论文 | 初步证据与方向 |
+|---|---|
+| [MAS-ProVe](https://arxiv.org/abs/2602.03053) | Rutgers、Salesforce；ICML 2026；比较过程判据、粒度和上下文管理，负面结果提示单纯加入验证器不必然提高MAS可靠性，需核对原始实验及方差。 |
+| [Unsafer in Many Turns](https://arxiv.org/abs/2602.13379) | Northeastern、Berkeley、UIUC、Virtue AI；ICML 2026；多轮工具安全基准及自动工具测试，为工具接入前安全质量验证提供候选思路；需核实效用和评价独立性。 |
+| [AgentLAB](https://arxiv.org/abs/2602.16901) | Stony Brook；ICML 2026；面向长期交互的安全评估，以独立环境和安全判据检验系统行为，而非仅看最后文本。外部效度待核。 |
+| [EVMbench](https://cdn.openai.com/evmbench/evmbench.pdf) | OpenAI、Paradigm、OtterSec；外围领域能力基准，其可执行状态判据和重放机制值得参考，但不计核心质量工程候选。 |
+
+生产观察背景：[Anthropic 2月18日研究网页](https://www.anthropic.com/research/measuring-agent-autonomy)研究实际使用中的自主性和监督行为，有助于提出部署后的监控指标；非正式纳入论文，也不等于跨产品普遍结论。
+
+值得C阶段重点考察：过程验证器自身的可信度与误判成本；跨多轮工具交互的持续安全测试；同一轨迹在独立判据与模型判据下的差异。与一月的观测相联系，但尚未证明方法领域首次出现或趋势增长。SWE-ABS暂归3月候选待公开史核实；AgentSuite日期仍未核实。覆盖不全，环比NA。

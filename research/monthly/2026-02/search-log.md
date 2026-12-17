@@ -31,3 +31,17 @@
 下一检查点 M02-B2：逐组定向检索会议库和55个研究团队（含开放拓展），优先证据薄弱的测试生成、测试覆盖、回归与可验证环境。补查OpenReview历史时间及未归月目录记录；随后C阶段深化证据、确定正式纳入集。
 
 质量校验：既有7项单元测试、validate.py、26条筛选JSON、14条新增ID及题名与目录/一月交叉去重、主题与证据URL检查均通过；1月19篇冻结纳入集保留。新增候选均无catalog_id，未自动晋升。
+
+## M02-B2 · 会议与机构定向补检（2026-12-17）
+
+基于main `cc0e710438d0c8f039497cecf9d78aa1754059f3`；目录134篇、55团队、一月19篇快照保持不变。实际查询见 screening.searches。
+
+- 会议：对ICSE、ISSTA、FSE、ASE、ICST、ICLR、ICML、NeurIPS以Agent质量关键词定向检索。PMLR 306结果有效，正式论文集确认MAS-ProVe、Unsafer in Many Turns及AgentLAB均为ICML 2026（7月6–11日），三者arXiv公告月份为2月；AgentHijack（2605.25707，目录已有）、GUI-RobustEval（2605.29447）、UltraHorizon（2509.21766）不新增至二月。AgentInspect正式ISSTA 2026记录已定位，但未证实2月公开。其他会议检索未获得充分可核2月新增，不能视为零；未逐页枚举论文集。
+- 团队：对Princeton、Berkeley、Stanford、CMU、Microsoft、Tsinghua、UIUC、HKUST、Google、Anthropic、OpenAI、Meta、Salesforce、METR等以组合关键词或站点限定检索；非55团队逐站全量核查。原始机构来源确认OpenAI的[EVMbench](https://openai.com/index/introducing-evmbench/)（2月18日，外围候选）及Anthropic的[Measuring AI agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy)（2月18日，生产环境观察型研究网页，列背景证据不计论文）。METR二至三月风险报告为后续发布，非二月新增。MSR SkillsBench已B1登记。
+- 月界：SWE-ABS（2603.00520）2月28日提交但3月编号，正式版7月；[项目仓库元数据](https://api.github.com/repos/OpenAgentEval/SWE-ABS)2月13日创建，未证实彼时公开同一研究结果，暂排除二月、留M03复核。AgentSuite仓库创建于7月5日（[元数据](https://api.github.com/repos/Agent-Suite/AgentSuite)），OpenReview仍人机验证，不以仓库日期推断首次公开，保持未分配。
+- 证据：3篇ICML的arXiv摘要、版本史与PMLR匹配；后两篇v1首页/摘要可读，MAS-ProVe初版HTML/PDF不可达，机构据作者论文首页（后续版）核实；三篇均未完整深读、无独立复现。早于2月精确标题查询未发现可核原始成果，但索引日期过滤不可靠，保留待核。EVMbench官网和PDF的漏洞统计不同，暂不引用指标。
+- 累计31条筛选（22直接、4外围、4排除、1日期未分配）；本批3直接、1外围、1邻月排除。未改变正式目录。未完成arXiv全量分页、OpenReview公开史、55个团队逐站及25个无ID未归月记录；低召回主题（覆盖、回归、oracle）仍需后续补录，不将空白视为无研究。
+
+下一检查点 M02-C：按证据和主题价值逐批深读22条直接候选，核查4外围及日期边界，建立正式纳入集合；若有迟到研究补录，标明检索批次，不改历史快照。M02-D仅在完成筛选后发布限定覆盖版。
+
+质量校验：基于本地GitHub重建快照运行既有7项单元测试及validate.py（134篇/55团队/0自动候选），均通过；31条JSON记录、5条新增线索与catalog/一月/此前筛选按ID和题名交叉去重、10主题引用、冻结1月19篇均通过。未执行论文代码。未新增正式catalog ID。
