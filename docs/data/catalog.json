@@ -265,6 +265,65 @@
         "testability",
         "generation"
       ]
+    },
+    {
+      "id": "ecnu-agent-testing",
+      "name": "ECNU · Chengcheng Wan / collaborators",
+      "url": "https://arxiv.org/html/2604.05289v1",
+      "priority": "核心",
+      "note": "多智能体覆盖引导模糊测试；与西电、北大合作",
+      "tags": [
+        "fuzzing",
+        "testability",
+        "oracle"
+      ]
+    },
+    {
+      "id": "cmu-raghunathan",
+      "name": "CMU · Aditi Raghunathan / collaborators",
+      "url": "https://arxiv.org/html/2606.08960v1",
+      "priority": "核心",
+      "note": "Agent 评测基准完整性与验证器强化",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "fuzzing"
+      ]
+    },
+    {
+      "id": "nus-ids-ustc",
+      "name": "NUS IDS / USTC AlphaLab",
+      "url": "https://ids.nus.edu.sg/publications.html",
+      "priority": "专项",
+      "note": "工具调用噪声及智能体鲁棒性评测",
+      "tags": [
+        "reliability",
+        "fuzzing"
+      ]
+    },
+    {
+      "id": "lux-sedan",
+      "name": "University of Luxembourg · SnT SEDAN / CHAOS-MAS",
+      "url": "https://akiannillo.github.io/2026-10-27-CHAOS-MAS-funded/",
+      "priority": "核心",
+      "note": "MCP 故障注入、混沌工程、失效传播；CHAOS-MAS 计划2027启动",
+      "tags": [
+        "fuzzing",
+        "diagnosis",
+        "reliability"
+      ]
+    },
+    {
+      "id": "scale-eval",
+      "name": "Scale AI · Benchmark Integrity",
+      "url": "https://arxiv.org/html/2609.34262v1",
+      "priority": "专项",
+      "note": "基准完整性、轨迹审计及修复验证",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "regression"
+      ]
     }
   ],
   "papers": [
@@ -1111,6 +1170,249 @@
         "source": "https://conf.researchr.org/room/ase-2026/ase-2026-venue1-forum-1",
         "citations": null
       }
+    },
+    {
+      "id": "flare",
+      "title": "FLARE: Agentic Coverage-Guided Fuzzing for LLM-Based Multi-Agent Systems",
+      "date": "2026-04-07",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.05289",
+      "note": "从多智能体源代码提取行为空间及规格，以覆盖引导生成和变异输入并按轨迹判断失败。在16个开源应用中报告发现56个此前未知的失败；未将失败全部视为开发者确认的软件缺陷。",
+      "tags": [
+        "fuzzing",
+        "testability",
+        "oracle"
+      ],
+      "labs": [
+        "ecnu-agent-testing"
+      ],
+      "arxiv": "2604.05289",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "西安电子科技大学、北京大学、华东师范大学、上海创智学院",
+        "source": "https://arxiv.org/html/2604.05289v1",
+        "citations": null
+      }
+    },
+    {
+      "id": "hacker-fixer",
+      "title": "Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops",
+      "date": "2026-06-08",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.08960",
+      "note": "将测试验证器作为被测对象，通过对抗审计、修复及合法解验证的循环增强评测完整性。五个终端任务基准的1968项任务中报告323项存在可利用评分缺陷；修复效果受任务和评测条件限制。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "fuzzing",
+        "regression"
+      ],
+      "labs": [
+        "cmu-raghunathan"
+      ],
+      "arxiv": "2606.08960",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "CMU · Aditi Raghunathan、Fewshot Corp",
+        "source": "https://arxiv.org/html/2606.08960v1",
+        "citations": null
+      }
+    },
+    {
+      "id": "agent-noise-bench",
+      "title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/wang26ab.html",
+      "note": "系统引入用户输入与工具执行噪声，测量工具型智能体在非理想环境中的性能退化。适合建立干净基线与扰动对照；2月首次预印本。",
+      "tags": [
+        "reliability",
+        "fuzzing",
+        "evaluation"
+      ],
+      "labs": [
+        "nus-ids-ustc"
+      ],
+      "arxiv": "2602.11348",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "NUS IDS、USTC AlphaLab 等合作团队",
+        "source": "https://ids.nus.edu.sg/publications.html",
+        "citations": null
+      }
+    },
+    {
+      "id": "agent-robust-bench",
+      "title": "AgentRobustBench: A Sim-to-Real Benchmark and Domain-Randomized RL Recipe for Tool-Use Agents",
+      "date": "2026",
+      "status": "NeurIPS 2026（Evaluations & Datasets）",
+      "url": "https://arxiv.org/abs/2605.11928",
+      "note": "用实际 GitHub 缺陷和已记录工具调用故障构建22类扰动，按观测、动作、奖励相关元数据及转移过程分层测试；模型规模本身不能消除不同扰动造成的性能损失。5月首次预印本，11月修订题名。",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "evaluation"
+      ],
+      "labs": [],
+      "arxiv": "2605.11928",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "ASU、USC、University of Alberta、CMU、Adobe Research 合作",
+        "source": "https://arxiv.org/html/2605.11928v3",
+        "citations": null
+      }
+    },
+    {
+      "id": "toolmaze",
+      "title": "When Tools Fail: Benchmarking Dynamic Replanning and Anomaly Recovery in LLM Agents",
+      "date": "2026-06-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.05806",
+      "note": "ToolMaze 通过任务依赖图和显式/隐式、暂时/持续故障设计测试动态重规划能力，区分系统性恢复与盲目重试；语义错误在论文实验中尤其难以识别。",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2606.05806",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "上海人工智能实验室、华东师范大学、百度、苏州大学、山东大学合作",
+        "source": "https://arxiv.org/html/2606.05806v1",
+        "citations": null
+      }
+    },
+    {
+      "id": "mcp-injector",
+      "title": "The Scaling Paradox of Tool-Calling LLM Agents Under Realistic MCP Faults",
+      "date": "2026",
+      "status": "NeurIPS 2026（作者确认接收）",
+      "url": "https://neurips.cc/virtual/2026/poster/151564",
+      "note": "MCP-Injector 在工具调用边界施加现实故障，依据近1800个开源 MCP 仓库的 issue/PR 记录设计故障模型。作者报告更大模型虽有更高无故障分数，却可能在故障条件下表现较差；不可泛化为所有模型的规模规律。",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [
+        "lux-sedan"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Antonio Ken Iannillo 等，University of Luxembourg SnT SEDAN 合作研究",
+        "source": "https://akiannillo.github.io/2026-10-27-CHAOS-MAS-funded/",
+        "citations": null
+      }
+    },
+    {
+      "id": "maintaining-benchmarks",
+      "title": "Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes",
+      "date": "2026-09-28",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2609.34262",
+      "note": "审查3810条通过轨迹，区分有证据的评分违规与评分器薄弱点，并通过重新执行验证修复后的基准完整性与合法可解性；不同模型代际的描述性结果受配置差异影响。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "regression"
+      ],
+      "labs": [
+        "scale-eval"
+      ],
+      "arxiv": "2609.34262",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Scale AI",
+        "source": "https://arxiv.org/html/2609.34262v1",
+        "citations": null
+      }
+    },
+    {
+      "id": "protocol-validity",
+      "title": "Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI",
+      "date": "2026-07-24",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2607.22368",
+      "note": "提出评测协议有效性与事后审计方法 HackDetect，在15个基准的2385条轨迹中研究非预期成功路径与分数偏差；强调成功必须依赖所声称测量的能力。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2607.22368",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "腾讯混元、香港科技大学、昆山杜克大学",
+        "source": "https://arxiv.org/html/2607.22368v1",
+        "citations": null
+      }
+    },
+    {
+      "id": "reward-hacking-agents",
+      "title": "RewardHackingAgents: Benchmarking Evaluation Integrity for LLM ML-Engineering Agents",
+      "date": "2026-03-11",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2603.11337",
+      "note": "将机器学习工程智能体的评价完整性作为独立测试目标，结合隔离工作空间、可信评分和行为记录比较防护效果；仅三项任务、两个模型，证据属于小规模实验。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2603.11337",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "University of Waterloo · Robin Cohen 团队",
+        "source": "https://arxiv.org/html/2603.11337v1",
+        "citations": null
+      }
+    },
+    {
+      "id": "agentlens",
+      "title": "AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation",
+      "date": "2026",
+      "status": "NeurIPS 2026",
+      "url": "https://arxiv.org/abs/2605.12925",
+      "note": "基于多个成功轨迹构建任务参考行为图，结合执行阶段标签衡量过程质量。作者在1136条通过轨迹中将122条归为 Lucky Pass（10.7%）；低过程分不等价于错误或违规，需容纳新的有效策略。5月首次预印本。",
+      "tags": [
+        "oracle",
+        "evaluation",
+        "diagnosis"
+      ],
+      "labs": [
+        "msr"
+      ],
+      "arxiv": "2605.12925",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UIUC、Microsoft",
+        "source": "https://agentlens-framework.github.io/agentlens/",
+        "citations": null
+      }
     }
   ],
   "resources": [
@@ -1196,6 +1498,25 @@
       "tags": [
         "generation",
         "oracle"
+      ]
+    },
+    {
+      "name": "AgentRobustBench",
+      "url": "https://github.com/WillChow66/AgentRobustBench",
+      "note": "面向真实工具调用故障的扰动测试数据与实现；未实际执行",
+      "tags": [
+        "fuzzing",
+        "reliability"
+      ]
+    },
+    {
+      "name": "AgentLens",
+      "url": "https://agentlens-framework.github.io/agentlens/",
+      "note": "编码智能体过程质量评测及轨迹数据；未独立复现",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
       ]
     }
   ],
