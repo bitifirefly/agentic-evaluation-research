@@ -4,8 +4,8 @@
   "checked": "2026-12-17",
   "source_catalog_commit": "f62d9a6bc2044fe8832063b9dfb364eb1c3817d2",
   "source_catalog_blob": "1aeff2471ca67af1d47b3a45dda8034b8053ad3a",
-  "state": "M02-C3-security-screening-complete",
-  "note": "累计18篇正式纳入（L1=17,L2=1）；本批安全相关6篇均L1、新增目录6篇，SkillsBench会议清单补证据。剩余4直接、4外围、1日期未分配及4排除。",
+  "state": "M02-C4-limited-coverage-screening-frozen",
+  "note": "累计22篇正式纳入（L1=21、L2=1），4 L3、4 excluded、1 pending（日期未分配）；31条记录。C4新增目录1篇、增强3篇既有核心证据；限定覆盖样本冻结，待D发布。",
   "records": [
     {
       "catalog_id": "agentrx",
@@ -259,8 +259,8 @@
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.22769",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：用真实及可扩展合成轨迹对Agent记忆子系统进行测试；需区分QA指标与下游行为正确性。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L1",
+      "reason": "M02-C4 v1：以六类真实交互轨迹的专家问答及两类可控合成环境测量记忆检索、因果、状态更新和抽象；通过最小证据轨迹消融区分记忆构造与检索损失。v1表5在Qwen3-32B下AMA-Agent准确率57.22%，最佳对照46.06%，差11.16个百分点；真人注释交叉复核，模型评判仍有偏差。真实轨迹仅观察日志且主要问答、非下游任务成功；合成域有限。 未独立复现。",
       "topics": [
         "evaluation",
         "reliability",
@@ -274,6 +274,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.22769"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.22769v1",
+          "note": "初版主文方法、实验与限制重点核查（§3–6、表2–3、5–6）；未逐行审附录、未复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/zhao26bs.html",
+          "note": "正式来源；与初版结果区分"
         }
       ],
       "events": [
@@ -286,12 +296,17 @@
           "type": "arxiv-latest-revision",
           "date": "2026-05-27",
           "source": "https://arxiv.org/abs/2602.22769"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/zhao26bs.html"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "UC San Diego · Jishen Zhao 团队、Yuandong Tian"
+      "team": "UC San Diego（Jishen Zhao团队）、Yuandong Tian（独立研究）"
     },
     {
       "catalog_id": "wink-recovery",
@@ -363,8 +378,8 @@
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.14690",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：配置机制与仓库使用的描述性研究，v1样本2926，后续版2853且标题变化；未验证配置对质量的因果影响，建议L3。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L3",
+      "reason": "M02-C4：描述性配置采用研究，AIware 2026 Main Track证实；初版2926仓库、正式摘要2853，8类机制；未验证配置对质量的因果影响。保留既有目录记录而不计核心月样本。",
       "topics": [
         "testability",
         "regression",
@@ -378,6 +393,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.14690"
+        },
+        {
+          "level": "abstract",
+          "source": "https://2026.aiwareconf.org/details/aiware-2026-papers/2/Configuring-Agentic-AI-Coding-Tools-An-Exploratory-Study",
+          "note": "外围原始来源及相关部分核查；非核心全文判级"
         }
       ],
       "events": [
@@ -390,9 +410,14 @@
           "type": "arxiv-latest-revision",
           "date": "2026-06-30",
           "source": "https://arxiv.org/abs/2602.14690"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://2026.aiwareconf.org/details/aiware-2026-papers/2/Configuring-Agentic-AI-Coding-Tools-An-Exploratory-Study"
         }
       ],
-      "recommendation": "provisional-L3",
+      "recommendation": "peripheral-only",
       "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "University of Canterbury、Heidelberg、SMU · Christoph Treude、Bamberg"
@@ -407,8 +432,8 @@
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.16313",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：跨会话相互依赖的记忆与执行回路测试，待查任务可控性与迁移性。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L1",
+      "reason": "M02-C4 v1：多会话相依子任务模拟记忆—行动—环境闭环，区分总任务成功与子任务进展。v1四类环境（形式推理分数学、物理），旅行规划所有方法硬成功及进展为零，另用软约束进展；外部记忆非普遍优于长上下文，在检索及形式推理部分设置有效。v1表1总数766，而表2各类任务150+270+256+40+20=736，保留差异不采用单一总数。作者构造任务与主要GPT-5.1-mini记忆对照限制泛化，混合记忆与推理失败。 未独立复现。",
       "topics": [
         "evaluation",
         "reliability",
@@ -422,6 +447,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.16313"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.16313v1",
+          "note": "初版主文方法、实验与限制重点核查（§3–4、表1–4）；未逐行审附录、未复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/he26am.html",
+          "note": "正式来源；与初版结果区分"
         }
       ],
       "events": [
@@ -434,12 +469,17 @@
           "type": "arxiv-latest-revision",
           "date": "2026-09-17",
           "source": "https://arxiv.org/abs/2602.16313"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/he26am.html"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "Stanford Digital Economy Lab；Julian McAuley、Yejin Choi、Alex Pentland 等合作团队"
+      "team": "Stanford、UCSD、UIUC、Princeton、University of Pittsburgh、2077AI"
     },
     {
       "catalog_id": "loca-bench",
@@ -451,8 +491,8 @@
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.07962",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：固定任务语义、调控环境状态及上下文增长，对模型与Scaffold联合压力测试；待查环境代表性。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L1",
+      "reason": "M02-C4 v1：固定任务语义、调节7种模拟MCP服务环境的干扰与状态规模，采用执行结果二元判据；7个模型，8K–256K环境描述，每任务每长度5种子。表1 Claude-4.5-Opus从96.0%降至14.7%；表2 128K条件下程序化工具调用多模型改善，其他上下文策略有升有降。模拟服务不等生产，描述长度不等实际轨迹长度，且超模型窗口截断会混入损失，不能归因于长度单因素。 未独立复现。",
       "topics": [
         "evaluation",
         "reliability",
@@ -466,6 +506,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.07962"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.07962v1",
+          "note": "初版主文方法、实验与限制重点核查（§2–4、表1–2、§5）；未逐行审附录、未复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/zeng26g.html",
+          "note": "正式来源；与初版结果区分"
         }
       ],
       "events": [
@@ -473,12 +523,17 @@
           "type": "arxiv-v1-submitted",
           "date": "2026-02-08",
           "source": "https://arxiv.org/abs/2602.07962v1"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/zeng26g.html"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "HKUST · Junxian He 团队"
+      "team": "HKUST · Junxian He团队"
     },
     {
       "catalog_id": "agenttrace-observability",
@@ -585,7 +640,7 @@
       "date_source": null,
       "checked": "2026-12-17",
       "decision": "pending",
-      "reason": "原始正式论文集和项目仓库已定位；OpenReview历史页面人机验证，API不可访问。不可将七月出版日期或仅年精度推断二月。 B2再次访问OpenReview仍遇人机验证；GitHub仓库元数据created_at为2026-07-05，不能证明此前未公开。",
+      "reason": "原始正式论文集和项目仓库已定位；OpenReview历史页面人机验证，API不可访问。不可将七月出版日期或仅年精度推断二月。 B2再次访问OpenReview仍遇人机验证；GitHub仓库元数据created_at为2026-07-05，不能证明此前未公开。 C4重试OpenReview论坛与API2仍受限；正式PMLR与项目仓库可核，首次公开月份仍不可定。保留未分配，不计二月N。",
       "topics": [
         "evaluation",
         "testability",
@@ -604,6 +659,11 @@
           "level": "abstract",
           "source": "https://api.github.com/repos/Agent-Suite/AgentSuite",
           "note": "仅仓库创建日期证据，不是论文首次公开"
+        },
+        {
+          "level": "abstract",
+          "source": "https://openreview.net/forum?id=2Exmr1eIKZ",
+          "note": "访问遇验证页面；非日期证据"
         }
       ],
       "events": [
@@ -827,8 +887,8 @@
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
-      "title": "Benchmark Test-Time Scaling of General LLM Agents",
+      "catalog_id": "general-agentbench",
+      "title": "Evaluating Test-Time Scaling of General LLM Agents",
       "url": "https://arxiv.org/abs/2602.18998",
       "arxiv": "2602.18998",
       "doi": null,
@@ -836,8 +896,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.18998",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "统一跨域环境对照串行与并行推理预算扩展，指出上下文限制和验证缺口。直接涉及评测有效性而非单一能力排行；需核查任务分布、预算定义和9月版本变化。",
+      "decision": "L1",
+      "reason": "M02-C4 v1：统一搜索、编码、推理及工具使用环境，抽样7个既有基准共496项（表1），10个模型；比较串行反馈上下文扩张与并行轨迹采样、选择判据。v1最多4样本、196K上下文；pass@K从1到4平均相对改善约50%，但自选正确率并未同步增长，外部GPT-5评判也可能误判。受抽样任务、环境改造、有限预算及评判模型限制；不能推断更多计算总是无效。v2改名，NeurIPS官方清单列名（正式论文集日期未核）。 未独立复现。",
       "topics": [
         "evaluation",
         "reliability",
@@ -849,9 +909,19 @@
           "source": "https://arxiv.org/abs/2602.18998"
         },
         {
-          "level": "abstract",
+          "level": "full-text",
           "source": "https://arxiv.org/html/2602.18998v1",
-          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+          "note": "初版主文方法、实验与限制重点核查（§2–4、表1–2、图5–8）；未逐行审附录、未复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://neurips.cc/Downloads/2026",
+          "note": "正式来源；与初版结果区分"
+        },
+        {
+          "level": "abstract",
+          "source": "https://general-agentbench.github.io/",
+          "note": "初版题名及项目说明"
         }
       ],
       "events": [
@@ -864,13 +934,19 @@
           "type": "arxiv-latest-revision",
           "date": "2026-09-29",
           "source": "https://arxiv.org/abs/2602.18998"
+        },
+        {
+          "type": "conference-listing",
+          "date": "2026",
+          "source": "https://neurips.cc/Downloads/2026"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "卡内基梅隆大学（实验）；Meta（仅顾问）",
-      "discovery_batch": "M02-B1"
+      "team": "CMU（全部实验、数据收集和处理）、Meta（仅顾问）",
+      "discovery_batch": "M02-B1",
+      "status": "NeurIPS 2026（官方材料清单，出版日待核）"
     },
     {
       "catalog_id": "canonical-path-deviation",
@@ -1228,8 +1304,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.18029",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "将智能体评价视为测量与治理流程，讨论Harness、环境、评估错误及回归保障；作者明确未提出新指标或基准，暂作外围方法参考。",
+      "decision": "L3",
+      "reason": "M02-C4：测量流程与治理观点文章，讨论判据和回归但作者没有提出新指标或实证基准；作为概念参考，不计核心实证。",
       "topics": [
         "evaluation",
         "regression",
@@ -1244,6 +1320,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.18029v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.18029v1",
+          "note": "外围原始来源及相关部分核查；非核心全文判级"
         }
       ],
       "events": [
@@ -1253,7 +1334,7 @@
           "source": "https://arxiv.org/abs/2602.18029"
         }
       ],
-      "recommendation": "provisional-L3",
+      "recommendation": "peripheral-only",
       "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "G42、独立研究者",
@@ -1269,8 +1350,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.20867",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "综述技能生命周期、系统设计、安全、治理和确定性评测，重点不限于质量工程，暂列外围，避免将转述SkillsBench实验重复视为独立实验。",
+      "decision": "L3",
+      "reason": "M02-C4：技能生命周期与分类SoK，主要范围超出质量工程；其SkillsBench结果属转述，不能另计独立实验。保留外围方法参考。",
       "topics": [
         "evaluation",
         "security",
@@ -1285,6 +1366,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.20867v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.20867v1",
+          "note": "外围原始来源及相关部分核查；非核心全文判级"
         }
       ],
       "events": [
@@ -1294,7 +1380,7 @@
           "source": "https://arxiv.org/abs/2602.20867"
         }
       ],
-      "recommendation": "provisional-L3",
+      "recommendation": "peripheral-only",
       "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "悉尼科技大学、CSIRO Data61",
@@ -1585,8 +1671,8 @@
       "publication_date": null,
       "date_source": "https://openai.com/index/introducing-evmbench/",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "主要是智能合约审计能力基准而非智能体自身质量；确定性重放、状态判据和评测器审计可供质量工程借鉴，暂列外围。官网117与PDF120漏洞口径不同，C阶段若引用须区分版本。",
+      "decision": "L3",
+      "reason": "M02-C4：主要测量智能体的合约安全审计能力，不是智能体自身安全；确定性重放、评分器防作弊及状态判据可借鉴。官网117与PDF正文120漏洞（均40审计）口径不同，不合并。",
       "topics": [
         "evaluation",
         "oracle",
@@ -1600,6 +1686,11 @@
         {
           "level": "abstract",
           "source": "https://openai.com/index/introducing-evmbench/"
+        },
+        {
+          "level": "abstract",
+          "source": "https://openai.com/index/introducing-evmbench/",
+          "note": "外围原始来源及相关部分核查；非核心全文判级"
         }
       ],
       "events": [
@@ -1609,7 +1700,7 @@
           "source": "https://openai.com/index/introducing-evmbench/"
         }
       ],
-      "recommendation": "provisional-L3",
+      "recommendation": "peripheral-only",
       "date_basis": "官方研究发布链接及PDF；未核同行评审。",
       "team": "OpenAI、Paradigm、OtterSec",
       "discovery_batch": "M02-B2"

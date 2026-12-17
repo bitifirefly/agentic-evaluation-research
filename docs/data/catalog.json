@@ -2428,7 +2428,7 @@
       "date": "2026-07",
       "status": "ICML 2026",
       "url": "https://proceedings.mlr.press/v306/zhao26bs.html",
-      "note": "使用真实智能体轨迹与可控长度的合成轨迹评价记忆，强调客观状态、工具输出及因果关系而非仅测对话回忆。作者提出的 AMA-Agent 在该基准上报告57.22%准确率；问答成绩仍需结合下游任务验证。2月首次预印本。",
+      "note": "以六类真实交互轨迹的专家问答及两类可控合成环境测量记忆检索、因果、状态更新和抽象；通过最小证据轨迹消融区分记忆构造与检索损失。v1表5在Qwen3-32B下AMA-Agent准确率57.22%，最佳对照46.06%，差11.16个百分点；真人注释交叉复核，模型评判仍有偏差。真实轨迹仅观察日志且主要问答、非下游任务成功；合成域有限。",
       "tags": [
         "evaluation",
         "reliability",
@@ -2439,7 +2439,7 @@
       ],
       "arxiv": "2602.22769",
       "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "evidence": "初版主文核心方法、实验、局限及正式论文集核查；未独立复现",
       "selection": {
         "route": "research-team",
         "team": "UC San Diego · Jishen Zhao 团队、Yuandong Tian",
@@ -3053,7 +3053,7 @@
       "date": "2026-07",
       "status": "ICML 2026",
       "url": "https://proceedings.mlr.press/v306/he26am.html",
-      "note": "MemoryArena 使用人工构造的跨会话依赖任务，要求智能体依据早期动作与反馈积累记忆，并在后续执行中使用。相对于单独测试回忆，联合测量记忆和行动的实际效用；2月首次预印本。",
+      "note": "多会话相依子任务模拟记忆—行动—环境闭环，区分总任务成功与子任务进展。v1四类环境（形式推理分数学、物理），旅行规划所有方法硬成功及进展为零，另用软约束进展；外部记忆非普遍优于长上下文，在检索及形式推理部分设置有效。v1表1总数766，而表2各类任务150+270+256+40+20=736，保留差异不采用单一总数。作者构造任务与主要GPT-5.1-mini记忆对照限制泛化，混合记忆与推理失败。",
       "tags": [
         "evaluation",
         "reliability",
@@ -3062,7 +3062,7 @@
       "labs": [],
       "arxiv": "2602.16313",
       "checked": "2026-12-17",
-      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "evidence": "初版主文核心方法、实验、局限及正式论文集核查；未独立复现",
       "selection": {
         "route": "research-team",
         "team": "Stanford Digital Economy Lab；Julian McAuley、Yejin Choi、Alex Pentland 等合作团队",
@@ -3077,7 +3077,7 @@
       "date": "2026-07",
       "status": "ICML 2026",
       "url": "https://proceedings.mlr.press/v306/zeng26g.html",
-      "note": "控制任务执行中上下文增长的程度，评价模型与 scaffold 在极长上下文下的任务表现，为比较上下文管理、压缩与长时执行可靠性提供受控实验平台。2月首次预印本。",
+      "note": "固定任务语义、调节7种模拟MCP服务环境的干扰与状态规模，采用执行结果二元判据；7个模型，8K–256K环境描述，每任务每长度5种子。表1 Claude-4.5-Opus从96.0%降至14.7%；表2 128K条件下程序化工具调用多模型改善，其他上下文策略有升有降。模拟服务不等生产，描述长度不等实际轨迹长度，且超模型窗口截断会混入损失，不能归因于长度单因素。",
       "tags": [
         "evaluation",
         "reliability",
@@ -3088,7 +3088,7 @@
       ],
       "arxiv": "2602.07962",
       "checked": "2026-12-17",
-      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "evidence": "初版主文核心方法、实验、局限及正式论文集核查；未独立复现",
       "selection": {
         "route": "research-team",
         "team": "HKUST · Junxian He 团队",
@@ -4296,6 +4296,29 @@
       "arxiv": "2602.22450",
       "checked": "2026-12-17",
       "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.22450v1）"
+    },
+    {
+      "id": "general-agentbench",
+      "title": "Evaluating Test-Time Scaling of General LLM Agents",
+      "date": "2026-02",
+      "status": "NeurIPS 2026（官方材料清单，出版日待核）",
+      "url": "https://arxiv.org/abs/2602.18998",
+      "note": "统一搜索、编码、推理及工具使用环境，抽样7个既有基准共496项（表1），10个模型；比较串行反馈上下文扩张与并行轨迹采样、选择判据。v1最多4样本、196K上下文；pass@K从1到4平均相对改善约50%，但自选正确率并未同步增长，外部GPT-5评判也可能误判。受抽样任务、环境改造、有限预算及评判模型限制；不能推断更多计算总是无效。v2改名，NeurIPS官方清单列名（正式论文集日期未核）。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2602.18998",
+      "checked": "2026-12-17",
+      "evidence": "初版主文核心方法、实验及局限；后续版更名和NeurIPS官方材料清单；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "CMU（全部实验、数据收集和处理）、Meta（仅顾问）",
+        "source": "https://arxiv.org/html/2602.18998v1",
+        "citations": null
+      }
     }
   ],
   "resources": [
