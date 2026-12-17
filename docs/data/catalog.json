@@ -464,6 +464,74 @@
         "diagnosis",
         "verification"
       ]
+    },
+    {
+      "id": "ucsd-agent-memory",
+      "name": "UC San Diego · Jishen Zhao / AMA-Bench",
+      "url": "https://arxiv.org/html/2602.22769v1",
+      "priority": "核心",
+      "note": "长期智能体记忆、状态与因果信息的测试",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "id": "cmu-cooperation",
+      "name": "CMU · Carlee Joe-Wong / COOP²",
+      "url": "https://happyeureka.github.io/coop2/",
+      "priority": "核心",
+      "note": "多智能体协作过程的度量、故障预测与修复",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "stanford-salt",
+      "name": "Stanford · SALT-NLP / Diyi Yang",
+      "url": "https://sail.stanford.edu/blog/iclr-2026/",
+      "priority": "核心",
+      "note": "人机协作质量、用户反馈与交互评测",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ]
+    },
+    {
+      "id": "uci-cohere",
+      "name": "UC Irvine · Sameer Singh / Cohere",
+      "url": "https://arxiv.org/html/2601.17087v1",
+      "priority": "专项",
+      "note": "模拟用户有效性与真实人机评测偏差",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ]
+    },
+    {
+      "id": "fudan-compaction",
+      "name": "Fudan / Tencent Hunyuan / Tsinghua SIGS · CompAct-Bench",
+      "url": "https://arxiv.org/html/2611.25673v1",
+      "priority": "专项",
+      "note": "上下文压缩边界与执行状态正确性测试",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ]
+    },
+    {
+      "id": "hkustgz-memory",
+      "name": "HKUST (Guangzhou) · Jia Li / EvoMemBench",
+      "url": "https://arxiv.org/html/2605.18421v1",
+      "priority": "专项",
+      "note": "记忆演化、知识更新、跨任务记忆效用",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
     }
   ],
   "papers": [
@@ -2127,6 +2195,307 @@
         "citations": null
       },
       "publication_source": "https://research.google/pubs/causal-armor-efficient-indirect-prompt-injection-guardrails-via-causal-attribution/"
+    },
+    {
+      "id": "ama-bench",
+      "title": "AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/zhao26bs.html",
+      "note": "使用真实智能体轨迹与可控长度的合成轨迹评价记忆，强调客观状态、工具输出及因果关系而非仅测对话回忆。作者提出的 AMA-Agent 在该基准上报告57.22%准确率；问答成绩仍需结合下游任务验证。2月首次预印本。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "labs": [
+        "ucsd-agent-memory"
+      ],
+      "arxiv": "2602.22769",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UC San Diego · Jishen Zhao 团队、Yuandong Tian",
+        "source": "https://arxiv.org/html/2602.22769v1",
+        "citations": null
+      },
+      "publication_source": "https://proceedings.mlr.press/v306/zhao26bs.html"
+    },
+    {
+      "id": "evomembench",
+      "title": "EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective",
+      "date": "2026",
+      "status": "NeurIPS 2026（会议下载索引）",
+      "url": "https://arxiv.org/abs/2605.18421",
+      "note": "从单次任务内与跨任务两个作用域，以及知识和执行两类内容构建记忆评测，比较15种记忆方法与长上下文基线；区分保留、更新与实际执行效用。5月首次公开。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [
+        "hkustgz-memory"
+      ],
+      "arxiv": "2605.18421",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "HKUST (Guangzhou)、北邮、北理工、Createlink",
+        "source": "https://arxiv.org/html/2605.18421v1",
+        "citations": null
+      },
+      "publication_source": "https://neurips.cc/Downloads/2026"
+    },
+    {
+      "id": "compact-bench",
+      "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+      "date": "2026-11-19",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2611.25673",
+      "note": "在原本成功的执行轨迹中插入压缩边界，固定下游执行器及继续执行预算，度量压缩后的任务正确性。作者报告筛选后任务的平均压缩后准确率为56.7%，最佳压缩模型68.5%；主要失败包括状态信息遗漏和状态歪曲。结果限于所选任务与预算。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [
+        "fudan-compaction"
+      ],
+      "arxiv": "2611.25673",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "复旦大学、腾讯混元、清华深圳国际研究生院",
+        "source": "https://arxiv.org/html/2611.25673v1",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2611.25673"
+    },
+    {
+      "id": "coop2",
+      "title": "COOP²: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems",
+      "date": "2026",
+      "status": "NeurIPS 2026 Evaluations and Datasets（作者项目页）",
+      "url": "https://arxiv.org/abs/2603.00349",
+      "note": "建立沟通、计划与环境动作之间的对应关系，以合作约束和环境进展测量过程质量，并对预测到的协作故障实施针对性修复。实验覆盖两种环境及三种通信结构，同时记录修复引入的决策与通信开销。3月首次预印本。",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "evaluation",
+        "regression"
+      ],
+      "labs": [
+        "cmu-cooperation"
+      ],
+      "arxiv": "2603.00349",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "CMU、USC、SUTD、University of Arizona",
+        "source": "https://arxiv.org/html/2603.00349v2",
+        "citations": null
+      },
+      "publication_source": "https://happyeureka.github.io/coop2/"
+    },
+    {
+      "id": "agentworld-collaboration",
+      "title": "AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs",
+      "date": "2026-09-25",
+      "status": "预印本（项目页标注 COLM 2026，正式论文集待核）",
+      "url": "https://arxiv.org/abs/2609.31590",
+      "note": "以共享游戏沙箱中的100个人工标注任务及100个变体测试3至20个角色不同的智能体在50轮以上的协作。提出基于动作依赖图的协作贡献指标 CCE；论文报告最佳被测模型任务成功率52%。模拟环境的结果不可直接外推到企业部署。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2609.31590",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "OpenAgents、Columbia、UPenn、Penn State、SNU",
+        "source": "https://arxiv.org/html/2609.31590v1",
+        "citations": null
+      },
+      "publication_source": "https://agentworld.io/leaderboard"
+    },
+    {
+      "id": "agentcollabbench",
+      "title": "AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators",
+      "date": "2026",
+      "status": "NeurIPS 2026 Evaluations and Datasets（会议索引及作者记录）",
+      "url": "https://arxiv.org/abs/2605.08647",
+      "note": "以900个人工验证任务测试多跳消息传播中约束丢失、共识污染和任务间信息隔离等过程属性；作者观察到通信拓扑与信息传播质量存在显著关联。适合比较协作架构而非只比较模型成功率。5月首次公开。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.08647",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "University of Utah、UMBC、University of Virginia 等专项合作团队",
+        "source": "https://arxiv.org/html/2605.08647v1",
+        "citations": null
+      },
+      "publication_source": "https://www.aritramazumder.com/agentcollabbench/"
+    },
+    {
+      "id": "collaboration-saturation",
+      "title": "Capable language models can outgrow the benefits of collaboration",
+      "date": "2026-07-24",
+      "status": "Nature Machine Intelligence 8, 1157–1172",
+      "url": "https://doi.org/10.1038/s42256-026-01268-y",
+      "note": "在任务、工具和计算预算受控条件下比较六个基准、五种架构与三个模型家族的260种配置，研究协作收益与错误放大。单智能体基线是重要预测因素；论文提出的架构选择阈值是局部验证规则，不是普适扩展定律。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "MIT、Google Research、University of Washington 等合作团队",
+        "source": "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/",
+        "citations": null
+      },
+      "publication_source": "https://www.nature.com/articles/s42256-026-01268-y"
+    },
+    {
+      "id": "lost-in-simulation",
+      "title": "Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations",
+      "date": "2026-07",
+      "status": "ACL 2026 Long Papers",
+      "url": "https://aclanthology.org/2026.acl-long.2192/",
+      "note": "在四个国家的真实用户研究中比较模型模拟用户与人类在 τ-Bench 零售任务中的行为；作者报告更换模拟用户模型可造成最多9个百分点的成功率差异，并发现不同难度与用户群体存在校准偏差。不能将单一模拟器成绩直接解释为真实用户体验。1月首次公开。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [
+        "uci-cohere"
+      ],
+      "arxiv": "2601.17087",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UC Irvine、Cohere",
+        "source": "https://arxiv.org/html/2601.17087v1",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.acl-long.2192/"
+    },
+    {
+      "id": "collaborative-gym",
+      "title": "Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration",
+      "date": "2026",
+      "status": "ICLR 2026（Stanford AI Lab 发表记录）",
+      "url": "https://arxiv.org/abs/2412.15701",
+      "note": "开放人机共享工作空间、真实用户交互与模拟用户条件，在旅行规划、表格分析和相关工作写作等任务中比较协作与全自主架构。评价应同时考虑产物、参与成本与用户控制。2024年首次预印本，按2026正式会议收录。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [
+        "stanford-salt"
+      ],
+      "arxiv": "2412.15701",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Stanford SALT-NLP · Diyi Yang 等",
+        "source": "https://sail.stanford.edu/blog/iclr-2026/",
+        "citations": null
+      },
+      "publication_source": "https://cs.stanford.edu/people/shaoyj/publications/"
+    },
+    {
+      "id": "scaling-collaborative-effort",
+      "title": "Scaling Collaborative Effort with Agents",
+      "date": "2026-07",
+      "status": "ACL 2026 Findings",
+      "url": "https://aclanthology.org/2026.findings-acl.595/",
+      "note": "以用户参与程度变化时的效用曲线补充全自主任务完成指标；研究持续参与、理解支持和多轮合作的质量。其案例与模拟实验不能替代真实用户的长期部署研究。",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "MIT、CMU 合作团队",
+        "source": "https://www.cs.cmu.edu/~sherryw/assets/pubs/2025-collabagent.pdf",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.findings-acl.595/"
+    },
+    {
+      "id": "deskcraft",
+      "title": "DeskCraft: Benchmarking Desktop Agents on Professional Workflows and Human-in-the-Loop Collaboration",
+      "date": "2026-10",
+      "status": "EMNLP 2026 Main",
+      "url": "https://aclanthology.org/2026.emnlp-main.602/",
+      "note": "提供11种专业桌面应用中的538项可执行任务，其中152项涉及用户交互。通过可组合的澄清、打断和完成后反馈机制模拟真实协作，使用程序化状态与产物检查评价结果。6月首次预印本。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2606.03103",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "浙江大学、清华大学、腾讯、香港大学",
+        "source": "https://mrwwk.github.io/DeskCraft/",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.emnlp-main.602/"
+    },
+    {
+      "id": "metr-time-horizon-11",
+      "title": "Time Horizon 1.1",
+      "date": "2026-01-29",
+      "status": "METR 机构研究报告 / 基准更新",
+      "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
+      "note": "扩展长任务评测从170项到228项，更新执行基础设施与时间跨度估计，8小时以上任务从14项增至31项，其中仅5项有直接人类基线。时间跨度是特定成功概率下的人类任务耗时估计，而不是智能体连续运行时间。与已有建模假设研究互补。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [
+        "metr"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "METR",
+        "source": "https://metr.org/research/",
+        "citations": null
+      },
+      "publication_source": "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
     }
   ],
   "resources": [
@@ -2296,6 +2665,51 @@
       "tags": [
         "verification",
         "oracle"
+      ]
+    },
+    {
+      "name": "AMA-Bench",
+      "url": "https://ama-bench.github.io/",
+      "note": "长时智能体记忆评测与研究资源；入口由原论文明确链接，未运行",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "name": "COOP²",
+      "url": "https://happyeureka.github.io/coop2/",
+      "note": "多智能体协作过程度量、修复及项目代码入口；未运行",
+      "tags": [
+        "diagnosis",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "AgentWorld",
+      "url": "https://agentworld.io/leaderboard",
+      "note": "长时多智能体协作评测、结果及研究资源；未运行",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "name": "Collaborative Gym",
+      "url": "https://github.com/SALT-NLP/collaborative-gym",
+      "note": "共享工作空间中的人机协作评测框架；未运行",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ]
+    },
+    {
+      "name": "DeskCraft",
+      "url": "https://mrwwk.github.io/DeskCraft/",
+      "note": "专业桌面工作流及交互式测试资源；未运行",
+      "tags": [
+        "evaluation",
+        "testability"
       ]
     }
   ],
