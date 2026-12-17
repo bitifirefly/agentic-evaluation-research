@@ -1203,7 +1203,7 @@
       "date": "2026-06-11",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2606.13608",
-      "note": "将评价者也实现为 Agent，使用 A2A 与 MCP 等标准接口解耦被测系统和测试实现；通过开放竞赛及代码智能体案例研究可互操作性。",
+      "note": "将评价者也实现为 Agent，使用 A2A 与 MCP 等标准接口解耦被测系统和测试实现；通过开放竞赛及代码智能体案例研究可互操作性。 同一研究线另有四位作者的ICML 2026立场论文，主张相同AAA评测接口；当前条目是29位作者的扩展预印本，包含开放竞赛与编码案例，不将其直接标为ICML主会研究论文。两项关联成果合并展示，避免年度统计重复。",
       "tags": [
         "evaluation",
         "testability"
@@ -1219,7 +1219,15 @@
         "team": "UC Berkeley RDI",
         "source": "https://rdi.berkeley.edu/agentx-agentbeats",
         "citations": null
-      }
+      },
+      "related_publications": [
+        {
+          "title": "Position: Agent Evaluation Should Be Agentified for Openness, Standardization, and Reproducibility",
+          "url": "https://proceedings.mlr.press/v306/liu26gy.html",
+          "status": "ICML 2026 Position Paper",
+          "relationship": "related-position-paper"
+        }
+      ]
     },
     {
       "id": "agentsuite",
@@ -1299,7 +1307,7 @@
       "date": "2026-09-30",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2610.00651",
-      "note": "通过方差分解分析任务、scaffold 与模型比较中的不确定性；单纯增加同类任务未必提高模型排名可靠性。",
+      "note": "通过方差分解分析任务、scaffold 与模型比较中的不确定性；单纯增加同类任务未必提高模型排名可靠性。 原始arXiv确认9月30日首次公开（10月编号），研究基于22个基准区分固定模型-Harness系统排名与基础模型排名的可靠性。",
       "tags": [
         "evaluation",
         "reliability"
@@ -1311,9 +1319,10 @@
       "selection": {
         "route": "research-team",
         "team": "Stanford、UIUC 合作研究；论文作者及机构记录",
-        "source": "https://www.alphaxiv.org/abs/2610.00651",
+        "source": "https://arxiv.org/abs/2610.00651",
         "citations": null
-      }
+      },
+      "first_public_date": "2026-09-30"
     },
     {
       "id": "metr-horizon-assumptions",
@@ -2187,7 +2196,14 @@
         "route": "research-team",
         "team": "OpenAI",
         "source": "https://openai.com/safety-alignment/monitorability-evals/",
-        "citations": null
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 105,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICML%3A2026%3Aguan26h",
+          "access": "secondary-index",
+          "note": "第三方索引页面显示值；数据库快照时间未确认，非直接API查询或同领域分位。"
+        }
       },
       "publication_source": "https://proceedings.mlr.press/v306/guan26h.html"
     },
@@ -2422,7 +2438,14 @@
         "route": "research-team",
         "team": "UC San Diego · Jishen Zhao 团队、Yuandong Tian",
         "source": "https://arxiv.org/html/2602.22769v1",
-        "citations": null
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 81,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICML%3A2026%3Azhao26bs",
+          "access": "secondary-index",
+          "note": "第三方索引页面显示值；数据库快照时间未确认，非直接API查询或同领域分位。"
+        }
       },
       "publication_source": "https://proceedings.mlr.press/v306/zhao26bs.html"
     },
@@ -2625,7 +2648,14 @@
         "route": "research-team",
         "team": "Stanford SALT-NLP · Diyi Yang 等",
         "source": "https://sail.stanford.edu/blog/iclr-2026/",
-        "citations": null
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 119,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICLR%3A2026%3Amain%3A6029",
+          "access": "secondary-index",
+          "note": "第三方索引页面显示值；数据库快照时间未确认，非直接API查询或同领域分位。"
+        }
       },
       "publication_source": "https://cs.stanford.edu/people/shaoyj/publications/"
     },
@@ -2725,7 +2755,9 @@
         "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments",
         "citations": null
       },
-      "publication_source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments"
+      "publication_source": "https://doi.org/10.1145/3744916.3787778",
+      "doi": "10.1145/3744916.3787778",
+      "first_public_date": "2026-03-10"
     },
     {
       "id": "beyond-final-code",
@@ -3524,6 +3556,158 @@
         "citations": null
       },
       "publication_source": "https://www.microsoft.com/en-us/research/publication/dover-intervention-driven-auto-debugging-for-llm-multi-agent-systems/?lang=zh-cn"
+    },
+    {
+      "id": "swe-milestone",
+      "title": "SWE-Milestone: Evaluating AI Agents on Continuous Software Evolution",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/deng26d.html",
+      "note": "通过从真实提交历史重建可验证的里程碑依赖图，评价编码智能体连续完成需求变更、保持系统完整性及控制错误传播的能力。12种模型与4种框架实验中，作者报告单独任务得分超过80%，连续任务最高38%；不同任务设置不可解释为同一任务的简单降幅。arXiv初版题名EvoClaw，合并为同一条目。",
+      "tags": [
+        "evaluation",
+        "regression",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2603.13428",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、正式出版记录及团队来源核查；未独立复现",
+      "selection": {
+        "route": "citation-impact",
+        "team": "Gangda Deng、Le Cong、Mengdi Wang、Viktor Prasanna、Xingyao Wang 等",
+        "source": "https://paperverge.com/paper/ICML%3A2026%3Adeng26d",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 43,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICML%3A2026%3Adeng26d",
+          "access": "secondary-index",
+          "note": "第三方索引页面显示值；数据库快照时间未确认，非直接API查询或同领域分位。"
+        }
+      },
+      "publication_source": "https://proceedings.mlr.press/v306/deng26d.html",
+      "team_source": "https://swe-milestone.com/"
+    },
+    {
+      "id": "mcpmark",
+      "title": "MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use",
+      "date": "2026",
+      "status": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html",
+      "note": "构建127项包含预置环境状态与程序化验证脚本的真实工具工作流任务，覆盖创建、读取、更新和删除等状态操作；可作为MCP工具链功能回归及复杂组合任务测试基线。2025年首次预印本，2026年正式发表；基准不证明全部协议实现正确。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2509.24002",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、正式出版记录及团队来源核查；未独立复现",
+      "selection": {
+        "route": "citation-impact",
+        "team": "北京大学智能科学与技术实验班等合作作者",
+        "source": "https://paperverge.com/paper/ICLR%3A2026%3Amain%3A20592",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 76,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICLR%3A2026%3Amain%3A20592",
+          "access": "secondary-index",
+          "note": "第三方索引页面显示值；数据库快照时间未确认，非直接API查询或同领域分位。"
+        }
+      },
+      "publication_source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html",
+      "team_source": "https://zhi-class.ai/research/2601.mcpmark/"
+    },
+    {
+      "id": "agentic-uq",
+      "title": "Agentic Uncertainty Quantification",
+      "date": "2026-10",
+      "status": "EMNLP 2026 Findings",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1416/",
+      "note": "在长期执行中将不确定性记录到记忆，并以有针对性的反思处理不确定决策，研究轨迹级校准与实际任务表现。与同团队Agentic Confidence Calibration为不同论文。1月首次公开；置信度控制并不保证消除错误。",
+      "tags": [
+        "reliability",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [
+        "salesforce"
+      ],
+      "arxiv": "2601.15703",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、正式出版记录及团队来源核查；未独立复现",
+      "selection": {
+        "route": "citation-impact",
+        "team": "Salesforce AI Research · Jiaxin Zhang 等",
+        "source": "https://paperverge.com/paper/EMNLP%3A2026%3A2026.findings-emnlp.1416",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 34,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/EMNLP%3A2026%3A2026.findings-emnlp.1416",
+          "access": "secondary-index",
+          "note": "第三方索引页面显示值；数据库快照时间未确认，非直接API查询或同领域分位。"
+        }
+      },
+      "publication_source": "https://aclanthology.org/2026.findings-emnlp.1416/",
+      "team_source": "https://jxzhangjhu.github.io/publications/"
+    },
+    {
+      "id": "errorprobe",
+      "title": "Towards Self-Improving Error Diagnosis in Multi-Agent Systems",
+      "date": "2026-07",
+      "status": "ACL 2026 Findings",
+      "url": "https://aclanthology.org/2026.findings-acl.98/",
+      "note": "ErrorProbe 将失败分类、从症状反向追踪及工具证据验证结合，定位责任智能体与关键步骤；仅在证据确认后更新诊断记忆。跨域迁移仍需测试，避免将误诊积累为记忆。4月首次公开。",
+      "tags": [
+        "diagnosis",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [
+        "amazon-agent-eval"
+      ],
+      "arxiv": "2604.17658",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、正式出版记录及团队来源核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Amazon Alexa AI、King’s College London、UCL",
+        "source": "https://arxiv.org/html/2604.17658v1",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.findings-acl.98/",
+      "team_source": "https://arxiv.org/html/2604.17658v1"
+    },
+    {
+      "id": "aj-bench",
+      "title": "AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation",
+      "date": "2026-07",
+      "status": "ACL 2026 Findings",
+      "url": "https://aclanthology.org/2026.findings-acl.1269/",
+      "note": "以检索、数据系统与GUI三类场景中的155项任务及516条人工标注轨迹，独立评估裁判智能体的信息获取、状态验证及过程验证能力；比较主动访问环境与静态语言模型评审。环境可复现性和裁判工具权限仍需控制。4月首次公开。",
+      "tags": [
+        "oracle",
+        "evaluation",
+        "testability"
+      ],
+      "labs": [],
+      "arxiv": "2604.18240",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、正式出版记录及团队来源核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "中国科学技术大学、NUS、美团 · Fuli Feng、Xiangnan He 等",
+        "source": "https://arxiv.org/html/2604.18240v1",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.findings-acl.1269/",
+      "team_source": "https://arxiv.org/html/2604.18240v1"
     }
   ],
   "resources": [
@@ -3812,6 +3996,24 @@
       "tags": [
         "security",
         "evaluation"
+      ]
+    },
+    {
+      "name": "SWE-Milestone",
+      "url": "https://swe-milestone.com/",
+      "note": "连续软件演化任务及代码入口；未独立复现",
+      "tags": [
+        "evaluation",
+        "regression"
+      ]
+    },
+    {
+      "name": "AJ-Bench",
+      "url": "https://aj-bench.github.io/",
+      "note": "环境感知裁判评测及研究数据；未运行",
+      "tags": [
+        "evaluation",
+        "oracle"
       ]
     }
   ],
