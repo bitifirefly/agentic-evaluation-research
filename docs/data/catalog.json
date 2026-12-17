@@ -324,6 +324,75 @@
         "oracle",
         "regression"
       ]
+    },
+    {
+      "id": "iscas-harness",
+      "name": "ISCAS · Qing Wang / Junjie Wang",
+      "url": "https://arxiv.org/html/2604.22708v1",
+      "priority": "核心",
+      "note": "完整轨迹观测、故障归因、Harness 缺陷诊断与修复",
+      "tags": [
+        "diagnosis",
+        "regression",
+        "testability"
+      ]
+    },
+    {
+      "id": "osu-ag2",
+      "name": "Oregon State / Penn State / AG2 · Huazheng Wang / Qingyun Wu",
+      "url": "https://huazhengwang.github.io/",
+      "priority": "核心",
+      "note": "多智能体故障归因与反事实数据构建",
+      "tags": [
+        "diagnosis",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "smu-pang",
+      "name": "SMU · Guansong Pang / collaborators",
+      "url": "https://computing.smu.edu.sg/newsletter/pre-conference-talk-qiao-hezhe-verifymas-hypothesis-verification-failure-attribution-llm",
+      "priority": "专项",
+      "note": "多智能体可靠性、异常检测与故障假设验证",
+      "tags": [
+        "diagnosis",
+        "reliability"
+      ]
+    },
+    {
+      "id": "rutgers-tang",
+      "name": "Rutgers · Ruixiang Tang / collaborators",
+      "url": "https://zbox1005.github.io/agent-foresight/",
+      "priority": "专项",
+      "note": "运行中故障预警与轨迹审计",
+      "tags": [
+        "diagnosis",
+        "verification",
+        "reliability"
+      ]
+    },
+    {
+      "id": "uw-sharon-li",
+      "name": "UW–Madison · Sharon Li",
+      "url": "https://pages.cs.wisc.edu/~sharonli/index.html",
+      "priority": "核心",
+      "note": "可靠智能系统、长轨迹监控、异常检测与不确定性",
+      "tags": [
+        "diagnosis",
+        "reliability"
+      ]
+    },
+    {
+      "id": "columbia-apr",
+      "name": "Columbia · Junfeng Yang / Baishakhi Ray / Gail Kaiser",
+      "url": "https://www.cs.columbia.edu/~junfeng/papers/apr-agents/",
+      "priority": "专项",
+      "note": "编码智能体的行为实证、修复质量及回归测试",
+      "tags": [
+        "diagnosis",
+        "regression",
+        "testability"
+      ]
     }
   ],
   "papers": [
@@ -1413,6 +1482,266 @@
         "source": "https://agentlens-framework.github.io/agentlens/",
         "citations": null
       }
+    },
+    {
+      "id": "whowhen-pro",
+      "title": "Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?",
+      "date": "2026",
+      "status": "NeurIPS 2026（作者发表记录）",
+      "url": "https://arxiv.org/abs/2607.09996",
+      "note": "通过精确重放成功前缀再施加单个受控故障，构建12,326条带责任组件及关键步骤标签的失败轨迹，覆盖26个源基准、15种框架及三种模态。合成标签与自然发生的复杂、多原因故障仍需分别评价。2026-07-10首次公开。",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "fuzzing"
+      ],
+      "labs": [
+        "osu-ag2"
+      ],
+      "arxiv": "2607.09996",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Penn State、Oregon State、AG2、MBZUAI、Mathos AI",
+        "source": "https://whowhenpro.github.io/",
+        "citations": null
+      },
+      "publication_source": "https://huazhengwang.github.io/"
+    },
+    {
+      "id": "traceelephant",
+      "title": "Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems",
+      "date": "2026-07",
+      "status": "ACL 2026 Long Papers",
+      "url": "https://aclanthology.org/2026.acl-long.912/",
+      "note": "TraceElephant 收录完整输入、输出及可复现环境，以不同可观测配置检验故障归因；作者报告完整轨迹相对部分观测最多提高76.5%的归因准确率（非百分点）。2026-04-24首次预印本。",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "testability"
+      ],
+      "labs": [
+        "iscas-harness"
+      ],
+      "arxiv": "2604.22708",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "中国科学院软件研究所、中国科学院大学",
+        "source": "https://arxiv.org/html/2604.22708v1",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.acl-long.912/"
+    },
+    {
+      "id": "verifymas",
+      "title": "VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems",
+      "date": "2026",
+      "status": "NeurIPS 2026（学校报告及会议索引）",
+      "url": "https://arxiv.org/abs/2605.17467",
+      "note": "先从全局轨迹验证候选错误假设，再定位有关智能体，以减少组合搜索并捕获跨步骤、跨角色的错误。实验覆盖 Aegis-Bench 与 Who&When；假设验证不是严格的因果干预证明。2026-05-17首次预印本。",
+      "tags": [
+        "diagnosis",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [
+        "smu-pang"
+      ],
+      "arxiv": "2605.17467",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Singapore Management University、UIUC、UIC",
+        "source": "https://arxiv.org/html/2605.17467v1",
+        "citations": null
+      },
+      "publication_source": "https://computing.smu.edu.sg/newsletter/pre-conference-talk-qiao-hezhe-verifymas-hypothesis-verification-failure-attribution-llm"
+    },
+    {
+      "id": "agentforesight",
+      "title": "AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems",
+      "date": "2026",
+      "status": "NeurIPS 2026（作者项目页）",
+      "url": "https://arxiv.org/abs/2605.08715",
+      "note": "将事后定位改为仅观察当前轨迹前缀的在线告警，在 AFTraj-2K 上训练7B审计模型，作者报告2,272条数据及66.44 Exact-F1。告警效果需要同时考量误报、检测延迟及是否阻碍正常自我纠正。2026-05-09首次预印本。",
+      "tags": [
+        "diagnosis",
+        "verification",
+        "reliability"
+      ],
+      "labs": [
+        "rutgers-tang"
+      ],
+      "arxiv": "2605.08715",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Rutgers、UT Austin、Purdue",
+        "source": "https://arxiv.org/html/2605.08715v1",
+        "citations": null
+      },
+      "publication_source": "https://zbox1005.github.io/agent-foresight/"
+    },
+    {
+      "id": "harnessfix",
+      "title": "From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws",
+      "date": "2026-06-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.06324",
+      "note": "将轨迹与 Harness 代码映射为带来源及控制流关系的中间表示（HTIR），将重复失败聚合为可修复缺陷，按限定规格生成补丁并验证目标缺陷与回归。实验覆盖 SWE-bench Verified、Terminal-Bench 2.0 Verified、GAIA 和 AppWorld；不同预印本版本的效果数字不合并。",
+      "tags": [
+        "diagnosis",
+        "regression",
+        "testability"
+      ],
+      "labs": [
+        "iscas-harness"
+      ],
+      "arxiv": "2606.06324",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "中国科学院软件研究所、复杂系统建模与仿真技术全国重点实验室、国科大等",
+        "source": "https://www.alphaxiv.org/abs/2606.06324v2",
+        "citations": null
+      },
+      "publication_source": "https://github.com/HarnessFix/HarnessFix"
+    },
+    {
+      "id": "probe-recovery",
+      "title": "Debugging the Debuggers: Failure-Anchored Structured Recovery for Software Engineering Agents",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.08717",
+      "note": "PROBE 以遥测证据、结构化诊断与恢复指导门控连接失败分析和再执行。在257个初次未解决案例中，作者报告65.37% Top-1诊断准确率及21.79%恢复率；正确诊断不等于成功恢复。覆盖软件修复、企业工作流与AIOps。",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "regression"
+      ],
+      "labs": [
+        "msr"
+      ],
+      "arxiv": "2605.08717",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Microsoft Research 合作团队",
+        "source": "https://www.microsoft.com/en-us/research/publication/debugging-the-debuggers-failure-anchored-structured-recovery-for-software-engineering-agents/",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2605.08717"
+    },
+    {
+      "id": "oat-attribution",
+      "title": "Tracing Agentic Failure from the Flow of Success",
+      "date": "2026",
+      "status": "NeurIPS 2026（微软研究院发表记录）",
+      "url": "https://arxiv.org/abs/2607.12747",
+      "note": "OAT 仅用成功轨迹学习潜空间动态，以偏离成功过程的程度定位失败步骤。原预印本报告训练使用100条成功轨迹，在所选基线上推理更快且F1提升；异常分数不能独自证明因果关系。2026-07-14首次公开。",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "evaluation"
+      ],
+      "labs": [
+        "uw-sharon-li",
+        "msr"
+      ],
+      "arxiv": "2607.12747",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UW–Madison Sharon Li、Microsoft Research",
+        "source": "https://www.microsoft.com/en-us/research/publication/tracing-agentic-failure-from-the-flow-of-success/",
+        "citations": null
+      },
+      "publication_source": "https://pages.cs.wisc.edu/~sharonli/index.html"
+    },
+    {
+      "id": "cam-causal-analysis",
+      "title": "CAM: A Causality-based Analysis Framework for Multi-Agent Code Generation Systems",
+      "date": "2026-10",
+      "status": "ISSTA 2026 Research Papers",
+      "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/147/CAM-A-Causality-based-Analysis-Framework-for-Multi-Agent-Code-Generation-Systems",
+      "note": "通过模拟中间产物错误估计其对多智能体代码生成正确性的贡献，揭示跨组件特征依赖，并以高重要性特征指导失败修复。官方会议摘要报告针对前三项特征的修复成功率73.3%；该比例限于论文实验。2026-02-02首次预印本。",
+      "tags": [
+        "diagnosis",
+        "fuzzing",
+        "regression"
+      ],
+      "labs": [
+        "hkust-castle"
+      ],
+      "arxiv": "2602.02138",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "HKUST、奈良先端科学技术大学院大学、东京大学",
+        "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/147/CAM-A-Causality-based-Analysis-Framework-for-Multi-Agent-Code-Generation-Systems",
+        "citations": null
+      },
+      "publication_source": "https://home.cse.ust.hk/~shuaiw/"
+    },
+    {
+      "id": "agentdebugx",
+      "title": "AgentDebugX: An Open-Source Toolkit for Failure Observability, Attribution, and Recovery in LLM Agents",
+      "date": "2026-07-21",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2607.18754",
+      "note": "组织检测、归因、恢复与重执行闭环；DeepDebug 通过多轮证据查找、结构化调查和交叉检验进行定位。在论文所选 Who&When 实验中，Qwen3.5-9B 的严格责任组件与步骤联合准确率为28.8%，最佳单次分析基线为21.7%，仍存在明显诊断误差。",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2607.18754",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UIUC Heng Ji / Jiaxuan You、Stanford、University of Toronto、Google 等",
+        "source": "https://arxiv.org/html/2607.18754v1",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2607.18754"
+    },
+    {
+      "id": "apr-agent-traceability",
+      "title": "Understanding Automated Program Repair Agents Through the Lens of Traceability: An Empirical Study",
+      "date": "2026-10",
+      "status": "ISSTA 2026 Research Papers",
+      "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/194/Understanding-Automated-Program-Repair-Agents-Through-the-Lens-of-Traceability-An-Em",
+      "note": "以五种程序修复智能体及500项实际修复任务为对象分析完整决策链，发现逻辑缺陷、表面通过但未解决根因的补丁、缺陷复现测试及回归选择是瓶颈。研究对象是修复智能体自身行为质量，因此符合本站范围。",
+      "tags": [
+        "diagnosis",
+        "testability",
+        "regression"
+      ],
+      "labs": [
+        "ibm",
+        "columbia-apr"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Columbia University、IBM Research",
+        "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/194/Understanding-Automated-Program-Repair-Agents-Through-the-Lens-of-Traceability-An-Em",
+        "citations": null
+      },
+      "publication_source": "https://www.cs.columbia.edu/~junfeng/papers/apr-agents/"
     }
   ],
   "resources": [
@@ -1517,6 +1846,43 @@
         "evaluation",
         "oracle",
         "diagnosis"
+      ]
+    },
+    {
+      "name": "Who&When Pro",
+      "url": "https://whowhenpro.github.io/",
+      "note": "多模态故障归因数据集及作者代码入口；未独立复现",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "fuzzing"
+      ]
+    },
+    {
+      "name": "HarnessFix",
+      "url": "https://github.com/HarnessFix/HarnessFix",
+      "note": "轨迹归因与 Harness 修复代码；仓库说明不包含原始模型轨迹与生成评测结果，未实际执行",
+      "tags": [
+        "diagnosis",
+        "regression"
+      ]
+    },
+    {
+      "name": "AgentForesight",
+      "url": "https://zbox1005.github.io/agent-foresight/",
+      "note": "在线故障预警方法、数据与代码入口；未实际执行",
+      "tags": [
+        "diagnosis",
+        "verification"
+      ]
+    },
+    {
+      "name": "OAT",
+      "url": "https://github.com/deeplearning-wisc/OAT",
+      "note": "仅利用成功轨迹学习异常定位的官方代码；未实际执行",
+      "tags": [
+        "diagnosis",
+        "reliability"
       ]
     }
   ],
