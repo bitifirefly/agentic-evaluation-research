@@ -17,3 +17,17 @@
 质量校验：基于GitHub基线文件的本地重建快照运行既有7项单元测试、validate.py（134篇/55团队/0自动候选）均通过；额外检查月度JSON、134唯一ID分流、12条筛选记录、目录ID/主题/arXiv交叉引用及1月19篇冻结样本通过。未执行论文代码。直接git clone因TLS证书错误失败，快照改由GitHub连接器读取；未关闭证书验证。
 
 同步时main出现并行提交 `8dd986dd70c91f209bb0d939a20f051c8fb20b09`（只修改docs/reports.html及scripts/test_site.py）；保留原审计基线，catalog未变，将本批基于新head重新构建并复验。
+
+## M02-B1 · 开放补检（2026-12-17）
+
+基于main `4e1cbb8ade50a9bbba7b99152511b4cc8664a0cf`，catalog blob保持不变。采用关键词组合、日期限定、arXiv ID前缀、全文索引、精确标题再核查。全部实际查询见 screening.searches；搜索返回为排序片段，无法取得跨查询完整返回数量或证明覆盖率。arXiv export查询及cs.SE/cs.AI月列表访问失败（未分页，覆盖未知）。直接读取14条选定的原始arXiv记录与13条候选初版首页/摘要，交叉检查134篇目录及1月30条筛选的arXiv ID、题名及别名；14条此前均未列入目录/1月筛选。未执行论文代码。
+
+- 新发现14条归月线索：11条直接相关候选、2条外围候选、1条排除（传统DL库fuzzing）。仍全部未正式纳入目录。
+- 重点来源：MAS-FIRE、CHIEF、PCAS、DiLLS、SkillsBench、Canonical Path Deviation、General AgentBench，以及AgentDyn、AgentPI、Skill-Inject、Silent Egress。作者机构来自初版首页；DiLLS通过HKUST出版记录确认CHI；SkillsBench NeurIPS线索来自作者机构页，正式会议目录待B2/C独立核实。其余发表状态保留未知；不认为预印本已同行评审。
+- 版本边界：SkillsBench研究发布于2月10日（[项目官方](https://www.skillsbench.ai/blogs/introducing-skillsbench)）；1月5日是项目征集贡献，尚未证实当时公开同一论文结果，暂归二月并保留事件；PCAS与AgentDyn不同版本改名，按arXiv ID合并；CHIEF、SkillsBench与General AgentBench有后续重要修订，C阶段区分。
+- 再查Gaia2、AgentSuite公开史，Gaia2匿名稿更早的证据进一步支持暂不计2月；AgentSuite仍无可核精确时间。保留25个无ID未归月队列与CAR-bench一月迟到修订待办。
+- 累计26条筛选：19直接相关候选、3外围候选、3排除（版本/范围）、1日期待核。正式目录仍134篇；不能据此推断增长趋势。
+
+下一检查点 M02-B2：逐组定向检索会议库和55个研究团队（含开放拓展），优先证据薄弱的测试生成、测试覆盖、回归与可验证环境。补查OpenReview历史时间及未归月目录记录；随后C阶段深化证据、确定正式纳入集。
+
+质量校验：既有7项单元测试、validate.py、26条筛选JSON、14条新增ID及题名与目录/一月交叉去重、主题与证据URL检查均通过；1月19篇冻结纳入集保留。新增候选均无catalog_id，未自动晋升。

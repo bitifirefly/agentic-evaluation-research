@@ -26,3 +26,30 @@
 
 ## 下一检查点
 M02-B1开放补检；再M02-B2会议与实验室来源；M02-C核查时间、团队、方法、实验和局限，正式对齐catalog；M02-D形成报告和网站。所有机会仅是候选研究问题，尚无实验或市场验证。
+
+## M02-B1 · 新发现的研究（初筛，待C）
+
+| 论文 | 初版机构 | 方法价值与待查限制 |
+|---|---|---|
+| [MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2602.19843) | 中山大学（Zhuangbin Chen、Zibin Zheng等） | 将多智能体内部与协作层语义故障分为15类，对三种架构实施受控注入并区分不同层的容错行为。需核查注入是否真实、任务抽样和可迁移性；作者报告闭环架构对部分故障更稳健，不等于所有架构普遍优越。 |
+| [From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2602.23701) | 中国科学院软件研究所、中国科学院大学、武汉理工大学 | CHIEF以层次因果图组织轨迹、合成中间判据回溯、反事实筛查根因。v1报告Who&When对照8种方法；需核查因果图边及反事实有效性、基准标注、12月修订差异。 |
+| [Policy Compiler for Secure Agentic Systems](https://arxiv.org/abs/2602.16708) | 威斯康星大学麦迪逊分校、Langroid、Google（v1署名机构） | PCAS以事件依赖图和声明式规则实施调用前策略约束，与单纯提示词约束区分；需核查监视器覆盖和依赖追踪可靠性。10月v4更名Formal Policy Enforcement for Agentic Systems且作者变化，同一ID仅计一次。 |
+| [DiLLS: Interactive Diagnosis of LLM-based Multi-agent Systems via Layered Summary of Agent Behaviors](https://arxiv.org/abs/2602.05446) | 香港科技大学、同济大学、东南大学、滑铁卢大学、苏黎世联邦理工学院 | 活动、行动及操作三个层次组织执行信息，并用交互式诊断支持开发者；论文用户研究提供可用性证据，需核查人数、任务、对照以及总结遗漏。CHI 2026会议记录已找到。 |
+| [Benchmark Test-Time Scaling of General LLM Agents](https://arxiv.org/abs/2602.18998) | 卡内基梅隆大学（实验）；Meta（仅顾问） | 统一跨域环境对照串行与并行推理预算扩展，指出上下文限制和验证缺口。直接涉及评测有效性而非单一能力排行；需核查任务分布、预算定义和9月版本变化。 |
+| [Capable but Unreliable: Canonical Path Deviation as a Causal Mechanism of Agent Failure in Long-Horizon Tasks](https://arxiv.org/abs/2602.19008) | 独立研究者 Wilson Y. Lee | 利用Toolathlon同一模型同一任务多次运行中成功和失败轨迹比较路径偏离，提出中途监控；需核查成功轨迹参考是否造成标签泄漏、因果识别以及替代正确路径。不因非名校排除。 |
+| [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) | BenchFlow主导；Ohio State、Stanford、CMU、UC Berkeley等跨机构（v1署名） | 对有无Skills及自生成Skills实施配对测试与确定性判据，支持组件质量评价；1月5日征集贡献为项目启动，2月10日研究结果发布暂归二月。v1摘要86任务/11领域/7配置，84任务结果子集；v4为87任务/8域/18配置，不能合并。 |
+| [AgentDyn: A Dynamic Open-Ended Benchmark for Evaluating Prompt Injection Attacks of Real-World Agent Security System](https://arxiv.org/abs/2602.03117) | 圣路易斯华盛顿大学、约翰斯·霍普金斯大学（v1） | 开放动态环境安全基准，同时考察防护与合法任务完成，60任务、560安全测试用例。需核查模拟环境外部效度及评分规则；5月v3更名并增加作者。 |
+| [The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis](https://arxiv.org/abs/2602.10453) | UCLA、NTU、NVIDIA | 综述之外引入AgentPI情境依赖任务并对代表性防护实证比较，关注安全、效用和延迟的联合测量；需核查情境构造、指标及覆盖。 |
+| [Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks](https://arxiv.org/abs/2602.20156) | 马克斯·普朗克智能系统研究所、ELLIS Tübingen、Tübingen AI Center、Snyk | 以202个技能与任务组合评估Skill供应链安全，同时报告正常任务效用；需核查任务代表性、执行隔离及跨框架效度。 |
+| [Silent Egress: When Implicit Prompt Injection Makes LLM Agents Leak Without a Trace](https://arxiv.org/abs/2602.22450) | eBay | 本地测试床表明只看最后文本可能遗漏运行中网络副作用；把网络层证据作为判据，需核查模型单一、模拟设置及可泛化性。 |
+| [Towards More Standardized AI Evaluation: From Models to Agents](https://arxiv.org/abs/2602.18029) | G42、独立研究者 | 将智能体评价视为测量与治理流程，讨论Harness、环境、评估错误及回归保障；作者明确未提出新指标或基准，暂作外围方法参考。 |
+| [SoK: Agentic Skills -- Beyond Tool Use in LLM Agents](https://arxiv.org/abs/2602.20867) | 悉尼科技大学、CSIRO Data61 | 综述技能生命周期、系统设计、安全、治理和确定性评测，重点不限于质量工程，暂列外围，避免将转述SkillsBench实验重复视为独立实验。 |
+| [LLM-Powered Silent Bug Fuzzing in Deep Learning Libraries via Versatile and Controlled Bug Transfer](https://arxiv.org/abs/2602.23065) | 尚未核查 | TransFuzz使用LLM测试PyTorch、TensorFlow、MindSpore等传统深度学习软件库，不研究Agent系统自身质量。方法可能迁移但不计本月直接研究。 |
+
+### 值得进一步研究的组合
+- MAS-FIRE与AgentNoiseBench：从工具/输入噪声拓展到智能体内部及协作层语义故障注入；需设立明确的故障注入有效性与独立oracle，比较同预算的随机与风险驱动方法。
+- CHIEF与AgentRx、DiLLS：由扁平日志转向有语义的事件图、合成子任务判据、人工可理解的交互诊断；需以独立根因标注核查准确性及误归因。
+- PCAS与Skill-Inject、AgentPI、Silent Egress：由最终文本判定拓展至授权状态、实际副作用和多个组件边界，防止正常任务被过度阻断；不得把有限实验推断为实际生产通用保证。
+- SkillsBench配对评测：构造同一任务和环境下的Skill开关/版本差分测试，为持续质量保障提供方法基础；v1和后续版的统计口径不同。
+
+以上均为方法关联和待检验假设，不代表领域新颖性、实验复现或商业可行性结论。

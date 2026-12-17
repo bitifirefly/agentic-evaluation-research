@@ -4,8 +4,8 @@
   "checked": "2026-12-17",
   "source_catalog_commit": "f62d9a6bc2044fe8832063b9dfb364eb1c3817d2",
   "source_catalog_blob": "1aeff2471ca67af1d47b3a45dda8034b8053ad3a",
-  "state": "M02-A-seed-triage-complete-provisional",
-  "note": "仅存量审计，9条二月暂归候选待C阶段判定（8直接、1外围），2条此前研究事件不计新增，1条AgentSuite时间未定。无新增目录记录；尚非完整检索。",
+  "state": "M02-B1-open-discovery-complete-provisional",
+  "note": "存量9条暂归候选（8直接、1外围）及本批13条新增待筛线索（11直接、2外围），另新增1条排除；累计19直接、3外围、3排除、1日期待核。未改变正式目录，未完整检索。",
   "records": [
     {
       "catalog_id": "agentrx",
@@ -525,6 +525,645 @@
         }
       ],
       "recommendation": "date-unassigned"
+    },
+    {
+      "catalog_id": null,
+      "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2602.19843",
+      "arxiv": "2602.19843",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.19843",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "将多智能体内部与协作层语义故障分为15类，对三种架构实施受控注入并区分不同层的容错行为。需核查注入是否真实、任务抽样和可迁移性；作者报告闭环架构对部分故障更稳健，不等于所有架构普遍优越。",
+      "topics": [
+        "fuzzing",
+        "reliability",
+        "diagnosis",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.19843"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.19843v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-23",
+          "source": "https://arxiv.org/abs/2602.19843"
+        }
+      ],
+      "recommendation": "provisional-L1-priority",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "中山大学（Zhuangbin Chen、Zibin Zheng等）",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2602.23701",
+      "arxiv": "2602.23701",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.23701",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "CHIEF以层次因果图组织轨迹、合成中间判据回溯、反事实筛查根因。v1报告Who&When对照8种方法；需核查因果图边及反事实有效性、基准标注、12月修订差异。",
+      "topics": [
+        "diagnosis",
+        "oracle",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.23701"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.23701v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-27",
+          "source": "https://arxiv.org/abs/2602.23701"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-12-15",
+          "source": "https://arxiv.org/abs/2602.23701"
+        }
+      ],
+      "recommendation": "provisional-L1-priority",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "中国科学院软件研究所、中国科学院大学、武汉理工大学",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Policy Compiler for Secure Agentic Systems",
+      "url": "https://arxiv.org/abs/2602.16708",
+      "arxiv": "2602.16708",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.16708",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "PCAS以事件依赖图和声明式规则实施调用前策略约束，与单纯提示词约束区分；需核查监视器覆盖和依赖追踪可靠性。10月v4更名Formal Policy Enforcement for Agentic Systems且作者变化，同一ID仅计一次。",
+      "topics": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.16708"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.16708v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-18",
+          "source": "https://arxiv.org/abs/2602.16708"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-10-12",
+          "source": "https://arxiv.org/abs/2602.16708"
+        }
+      ],
+      "recommendation": "provisional-L1-priority",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "威斯康星大学麦迪逊分校、Langroid、Google（v1署名机构）",
+      "discovery_batch": "M02-B1",
+      "title_aliases": [
+        "Formal Policy Enforcement for Agentic Systems"
+      ]
+    },
+    {
+      "catalog_id": null,
+      "title": "DiLLS: Interactive Diagnosis of LLM-based Multi-agent Systems via Layered Summary of Agent Behaviors",
+      "url": "https://arxiv.org/abs/2602.05446",
+      "arxiv": "2602.05446",
+      "doi": "10.1145/3772318.3790815",
+      "first_public_date": "2026-02",
+      "publication_date": "2026-04",
+      "date_source": "https://arxiv.org/abs/2602.05446",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "活动、行动及操作三个层次组织执行信息，并用交互式诊断支持开发者；论文用户研究提供可用性证据，需核查人数、任务、对照以及总结遗漏。CHI 2026会议记录已找到。",
+      "topics": [
+        "diagnosis",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.05446"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.05446v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "abstract",
+          "source": "https://researchportal.hkust.edu.hk/en/publications/dills-interactive-diagnosis-of-llm-based-multi-agent-systems-via-/"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-05",
+          "source": "https://arxiv.org/abs/2602.05446"
+        },
+        {
+          "type": "publication",
+          "date": "2026-04",
+          "source": "https://researchportal.hkust.edu.hk/en/publications/dills-interactive-diagnosis-of-llm-based-multi-agent-systems-via-/"
+        }
+      ],
+      "recommendation": "provisional-L1-priority",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "香港科技大学、同济大学、东南大学、滑铁卢大学、苏黎世联邦理工学院",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Benchmark Test-Time Scaling of General LLM Agents",
+      "url": "https://arxiv.org/abs/2602.18998",
+      "arxiv": "2602.18998",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.18998",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "统一跨域环境对照串行与并行推理预算扩展，指出上下文限制和验证缺口。直接涉及评测有效性而非单一能力排行；需核查任务分布、预算定义和9月版本变化。",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.18998"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.18998v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-22",
+          "source": "https://arxiv.org/abs/2602.18998"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-09-29",
+          "source": "https://arxiv.org/abs/2602.18998"
+        }
+      ],
+      "recommendation": "provisional-L2-or-L1",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "卡内基梅隆大学（实验）；Meta（仅顾问）",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Capable but Unreliable: Canonical Path Deviation as a Causal Mechanism of Agent Failure in Long-Horizon Tasks",
+      "url": "https://arxiv.org/abs/2602.19008",
+      "arxiv": "2602.19008",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.19008",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "利用Toolathlon同一模型同一任务多次运行中成功和失败轨迹比较路径偏离，提出中途监控；需核查成功轨迹参考是否造成标签泄漏、因果识别以及替代正确路径。不因非名校排除。",
+      "topics": [
+        "reliability",
+        "diagnosis",
+        "verification"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.19008"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.19008v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-22",
+          "source": "https://arxiv.org/abs/2602.19008"
+        }
+      ],
+      "recommendation": "provisional-L1-priority",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "独立研究者 Wilson Y. Lee",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+      "url": "https://arxiv.org/abs/2602.12670",
+      "arxiv": "2602.12670",
+      "doi": null,
+      "first_public_date": "2026-02-10",
+      "publication_date": null,
+      "date_source": "https://www.skillsbench.ai/blogs/introducing-skillsbench",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "对有无Skills及自生成Skills实施配对测试与确定性判据，支持组件质量评价；1月5日征集贡献为项目启动，2月10日研究结果发布暂归二月。v1摘要86任务/11领域/7配置，84任务结果子集；v4为87任务/8域/18配置，不能合并。",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "regression",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.12670"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.12670v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "abstract",
+          "source": "https://www.skillsbench.ai/blogs/introducing-skillsbench"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-13",
+          "source": "https://arxiv.org/abs/2602.12670"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-06-14",
+          "source": "https://arxiv.org/abs/2602.12670"
+        },
+        {
+          "type": "project-launch-call-for-contributors",
+          "date": "2026-01-05",
+          "source": "https://www.skillsbench.ai/blogs"
+        },
+        {
+          "type": "research-release",
+          "date": "2026-02-10",
+          "source": "https://www.skillsbench.ai/blogs/introducing-skillsbench"
+        }
+      ],
+      "recommendation": "provisional-L1-priority",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "BenchFlow主导；Ohio State、Stanford、CMU、UC Berkeley等跨机构（v1署名）",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "AgentDyn: A Dynamic Open-Ended Benchmark for Evaluating Prompt Injection Attacks of Real-World Agent Security System",
+      "url": "https://arxiv.org/abs/2602.03117",
+      "arxiv": "2602.03117",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.03117",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "开放动态环境安全基准，同时考察防护与合法任务完成，60任务、560安全测试用例。需核查模拟环境外部效度及评分规则；5月v3更名并增加作者。",
+      "topics": [
+        "security",
+        "evaluation",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.03117"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.03117v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-03",
+          "source": "https://arxiv.org/abs/2602.03117"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-05-07",
+          "source": "https://arxiv.org/abs/2602.03117"
+        }
+      ],
+      "recommendation": "provisional-L2-or-L1",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "圣路易斯华盛顿大学、约翰斯·霍普金斯大学（v1）",
+      "discovery_batch": "M02-B1",
+      "title_aliases": [
+        "AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments?"
+      ]
+    },
+    {
+      "catalog_id": null,
+      "title": "The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis",
+      "url": "https://arxiv.org/abs/2602.10453",
+      "arxiv": "2602.10453",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.10453",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "综述之外引入AgentPI情境依赖任务并对代表性防护实证比较，关注安全、效用和延迟的联合测量；需核查情境构造、指标及覆盖。",
+      "topics": [
+        "security",
+        "evaluation",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.10453"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.10453v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-11",
+          "source": "https://arxiv.org/abs/2602.10453"
+        }
+      ],
+      "recommendation": "provisional-L2-or-L1",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "UCLA、NTU、NVIDIA",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+      "url": "https://arxiv.org/abs/2602.20156",
+      "arxiv": "2602.20156",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.20156",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "以202个技能与任务组合评估Skill供应链安全，同时报告正常任务效用；需核查任务代表性、执行隔离及跨框架效度。",
+      "topics": [
+        "security",
+        "evaluation",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.20156"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.20156v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-23",
+          "source": "https://arxiv.org/abs/2602.20156"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-02-25",
+          "source": "https://arxiv.org/abs/2602.20156"
+        }
+      ],
+      "recommendation": "provisional-L2-or-L1",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "马克斯·普朗克智能系统研究所、ELLIS Tübingen、Tübingen AI Center、Snyk",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Silent Egress: When Implicit Prompt Injection Makes LLM Agents Leak Without a Trace",
+      "url": "https://arxiv.org/abs/2602.22450",
+      "arxiv": "2602.22450",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.22450",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "本地测试床表明只看最后文本可能遗漏运行中网络副作用；把网络层证据作为判据，需核查模型单一、模拟设置及可泛化性。",
+      "topics": [
+        "security",
+        "verification",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.22450"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.22450v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-25",
+          "source": "https://arxiv.org/abs/2602.22450"
+        }
+      ],
+      "recommendation": "provisional-L2-or-L1",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "eBay",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Towards More Standardized AI Evaluation: From Models to Agents",
+      "url": "https://arxiv.org/abs/2602.18029",
+      "arxiv": "2602.18029",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.18029",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "将智能体评价视为测量与治理流程，讨论Harness、环境、评估错误及回归保障；作者明确未提出新指标或基准，暂作外围方法参考。",
+      "topics": [
+        "evaluation",
+        "regression",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.18029"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.18029v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-20",
+          "source": "https://arxiv.org/abs/2602.18029"
+        }
+      ],
+      "recommendation": "provisional-L3",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "G42、独立研究者",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "SoK: Agentic Skills -- Beyond Tool Use in LLM Agents",
+      "url": "https://arxiv.org/abs/2602.20867",
+      "arxiv": "2602.20867",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2602.20867",
+      "checked": "2026-12-17",
+      "decision": "pending",
+      "reason": "综述技能生命周期、系统设计、安全、治理和确定性评测，重点不限于质量工程，暂列外围，避免将转述SkillsBench实验重复视为独立实验。",
+      "topics": [
+        "evaluation",
+        "security",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.20867"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.20867v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-24",
+          "source": "https://arxiv.org/abs/2602.20867"
+        }
+      ],
+      "recommendation": "provisional-L3",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": "悉尼科技大学、CSIRO Data61",
+      "discovery_batch": "M02-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "LLM-Powered Silent Bug Fuzzing in Deep Learning Libraries via Versatile and Controlled Bug Transfer",
+      "url": "https://arxiv.org/abs/2602.23065",
+      "arxiv": "2602.23065",
+      "doi": "10.1145/3798258",
+      "first_public_date": "2026-02",
+      "publication_date": "2026-04",
+      "date_source": "https://arxiv.org/abs/2602.23065",
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "TransFuzz使用LLM测试PyTorch、TensorFlow、MindSpore等传统深度学习软件库，不研究Agent系统自身质量。方法可能迁移但不计本月直接研究。",
+      "topics": [
+        "fuzzing",
+        "generation",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.23065"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-26",
+          "source": "https://arxiv.org/abs/2602.23065"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-02-27",
+          "source": "https://arxiv.org/abs/2602.23065"
+        },
+        {
+          "type": "publication",
+          "date": "2026-04",
+          "source": "https://arxiv.org/abs/2602.23065"
+        }
+      ],
+      "recommendation": "out-of-scope",
+      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "team": null,
+      "discovery_batch": "M02-B1"
     }
   ],
   "searches": [
@@ -563,6 +1202,80 @@
       "returned": null,
       "pagination": "search-ranked no exhaustive enumeration",
       "status": "partial"
+    },
+    {
+      "source": "Web ranked arXiv search and literature full-text discovery; exact title and primary-source follow-up",
+      "query": [
+        "site:arxiv.org/abs/2602 agent testing test generation oracle coverage LLM agents",
+        "site:arxiv.org/abs/2602 agent failure diagnosis localization debugging trajectory LLM",
+        "site:arxiv.org/abs/2602 agent fault injection robustness fuzzing tool MCP",
+        "site:arxiv.org/abs/2602 agent runtime verification monitoring guardrail safety",
+        "site:arxiv.org/abs/2602 multi-agent evaluation reliability failure benchmark",
+        "site:arxiv.org/abs/2602 agent prompt injection security benchmark tool use",
+        "site:arxiv.org/abs/2602 agent benchmark evaluation validity judge contamination",
+        "site:arxiv.org/abs/2602 agent regression testing workflow reliability",
+        "LLM agent testing evaluation benchmark failure reliability after:2026-02-01 before:2026-03-01 arxiv",
+        "agentic systems runtime verification safety monitoring after:2026-02-01 before:2026-03-01 arxiv",
+        "LLM agent test generation evaluation scenario after:2026-02-01 before:2026-03-01 arxiv",
+        "agent tool use robustness failure diagnosis benchmark after:2026-02-01 before:2026-03-01 arxiv",
+        "agent prompt injection security benchmark after:2026-02-01 before:2026-03-01 arxiv",
+        "LLM multi agent failure attribution diagnosis collaboration testing after:2026-02-01 before:2026-03-01 arxiv",
+        "agent systems testing benchmark February 2026 test generation scenario evaluation tool agents",
+        "February 2026 agent benchmark evaluation oracle task verification agentic workflow arxiv",
+        "February 2026 LLM agent testing fault injection multi-agent reliability MAS-FIRE",
+        "February 2026 agent benchmark reliability reproducibility environment evaluation agentic",
+        "February 2026 autonomous agent security benchmark runtime policy agent tool use",
+        "February 2026 LLM agent evaluation test case coverage benchmark testing conversational agent",
+        "arxiv February 2026 \"agent\" \"test generation\" benchmark agentic",
+        "arxiv February 2026 \"agent\" \"test cases\" evaluation agentic benchmark",
+        "arxiv February 2026 \"agent\" \"verification\" agentic benchmark safety",
+        "arxiv February 2026 \"agent\" \"failure\" benchmark reliability trajectory",
+        "arxiv February 2026 \"benchmark\" \"agent\" \"skills\" evaluation",
+        "arxiv February 2026 agent \"evaluation\" \"user simulator\" benchmark",
+        "arxiv February 2026 \"agent\" \"test oracle\" evaluation",
+        "arxiv February 2026 agent \"robustness\" benchmark tool",
+        "\"agent\" \"test generation\" \"2602\" arxiv benchmark agents testing",
+        "\"agent\" \"benchmark\" \"2602\" \"test cases\" agent evaluation",
+        "\"agent\" \"testing\" \"2602\" \"coverage\" LLM agent benchmark",
+        "\"agent\" \"benchmark\" \"2602\" \"user simulation\" tool agent",
+        "\"agent\" \"benchmark\" \"2602\" \"ground truth\" environment tool use",
+        "\"agent\" \"evaluation\" \"2602\" \"verifier\" benchmark reliability",
+        "MAS-FIRE Fault Injection Reliability Evaluation Jia Deng 2026",
+        "DiLLS Interactive Diagnosis CHI 2026 publication 10.1145/3772318.3790815",
+        "From Flat Logs to Causal Graphs CHIEF Yawen Wang 2026",
+        "Policy Compiler for Secure Agentic Systems Formal Policy Enforcement 2026 Palumbo",
+        "SkillsBench benchmark launch first public 2025 February 2026",
+        "AgentDyn AgentPI skill-inject first public February 2026",
+        "Capable but Unreliable Canonical Path Deviation Wilson Lee 2026",
+        "\"AgentSuite\" \"Component-Based Benchmark Auditing\" 2026 January February OpenReview COBA first public",
+        "\"AgentSuite\" \"2Exmr1eIKZ\" 2026 date submission public",
+        "\"Gaia2: Benchmarking LLM Agents\" \"September\" 2025 OpenReview ARE",
+        "\"DiLLS\" \"Interactive Diagnosis\" 2025 2026 CHI preprint",
+        "\"SkillsBench\" 2026 January 5 contributors release",
+        "February 2026 agent benchmark evaluation tool use agentic tasks new benchmark February 2026 arxiv agent reliability evaluation",
+        "February 2026 agent testing benchmark \"agent\" evaluation \"scenario\" arxiv",
+        "February 2026 agent evaluation \"benchmark\" task success test agent tool use benchmark environment February 2026 arxiv",
+        "February 2026 agentic software testing agents workflow test generation benchmark arxiv evaluation agent testing of agents",
+        "February 2026 agent benchmark \"safety\" \"agent\" arxiv evaluation autonomous agents"
+      ],
+      "window": "2026-02 UTC plus adjacent months/earlier public records",
+      "checked": "2026-12-17",
+      "returned": null,
+      "pagination": "search-ranked; no exhaustive enumeration; 14 unique previously uncatalogued February IDs selected for screening",
+      "status": "partial; 13 pending (11 direct, 2 peripheral) and 1 excluded; exact primary metadata, v1 abstracts/front matter, aliases crosschecked"
+    },
+    {
+      "source": "arXiv API and monthly listings",
+      "query": [
+        "https://export.arxiv.org/api/query?search_query=all%3Aagent%20AND%20submittedDate%3A%5B202602010000%20TO%202602282359%5D&start=0&max_results=100",
+        "https://arxiv.org/list/cs.SE/2026-02?skip=0&show=2000",
+        "https://arxiv.org/list/cs.AI/2026-02?skip=0&show=2000"
+      ],
+      "window": "2026-02 UTC",
+      "checked": "2026-12-17",
+      "returned": null,
+      "pagination": "not accessible",
+      "status": "incomplete; no zero inferred"
     }
   ],
   "seed_audit": {
