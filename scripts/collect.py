@@ -58,7 +58,7 @@ def main():
         if page:
             time.sleep(4)
         args = urllib.parse.urlencode(dict(search_query=QUERY,start=page*PAGE,max_results=PAGE,sortBy="lastUpdatedDate",sortOrder="descending"))
-        req = urllib.request.Request("https://export.arxiv.org/api/query?"+args,headers={"User-Agent":"AgenticQualityResearch/1.0 (+https://github.com/bitifirefly/agentic-quality-research)"})
+        req = urllib.request.Request("https://export.arxiv.org/api/query?"+args,headers={"User-Agent":"AgenticEvaluationResearch/1.0 (+https://github.com/bitifirefly/agentic-evaluation-research)"})
         with urllib.request.urlopen(req,timeout=60) as response:
             batch = parse_feed(response.read(8_000_000))
         recent = [x for x in batch if dt.datetime.fromisoformat(x["updated"].replace("Z","+00:00")) >= cutoff]
