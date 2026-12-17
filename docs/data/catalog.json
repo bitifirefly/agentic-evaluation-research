@@ -814,16 +814,18 @@
       "date": "2026-10",
       "status": "EMNLP 2026 Findings",
       "url": "https://aclanthology.org/2026.findings-emnlp.598/",
-      "note": "以标注失败轨迹和自动诊断框架定位关键失败步骤及原因。",
+      "note": "v1：115条失败轨迹、三个域、九类失败；由工具schema、业务规则和轨迹前缀合成全局/动态约束，以违例日志辅助模型定位首个不可恢复步骤。 v1三次运行，τ-bench最佳变体步骤准确率32.2%→54.0%，类别25.3%→40.2%；Magentic全轨迹部分配置反而下降，缩短轨迹后才改善；不是所有场景均提高。 局限：失败样本而非成功/失败混合，单域样本小、模型judge误报、长轨迹与多根因仍难，v2/正式版170条不能倒填；未独立复现。",
       "tags": [
-        "diagnosis"
+        "diagnosis",
+        "oracle",
+        "testability"
       ],
       "labs": [
         "msr"
       ],
       "arxiv": "2602.02475",
       "checked": "2026-12-17",
-      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现",
+      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.02475v1）",
       "selection": {
         "route": "research-team",
         "team": "Microsoft Research",
@@ -844,7 +846,7 @@
       "date": "2026-07",
       "status": "ICML 2026",
       "url": "https://proceedings.mlr.press/v306/rabanser26a.html",
-      "note": "用一致性、鲁棒性、可预测性及安全性分析任务准确率之外的质量。",
+      "note": "v1：将可靠性拆为一致性、鲁棒性、可预测性、安全性四维12指标；在GAIA与τ-bench验证子集上比较14个模型配置，五次重复及语义等价改写/环境格式扰动。 作者观察到准确率进步并不对应相同幅度的可靠性改善；动作分布比动作次序更稳定，资源消耗也会波动。 局限：仅两个基准、每基准一种脚手架；安全依赖LLM判据，模型配置含同一模型不同推理预算，不宜称14个独立家族；后续版本15配置，不能倒填。",
       "tags": [
         "evaluation",
         "reliability",
@@ -855,7 +857,7 @@
       ],
       "arxiv": "2602.16666",
       "checked": "2026-12-17",
-      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现",
+      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.16666v1）",
       "selection": {
         "route": "research-team",
         "team": "Princeton SAgE",
@@ -1652,18 +1654,19 @@
       "date": "2026-07",
       "status": "ICML 2026",
       "url": "https://proceedings.mlr.press/v306/wang26ab.html",
-      "note": "系统引入用户输入与工具执行噪声，测量工具型智能体在非理想环境中的性能退化。适合建立干净基线与扰动对照；2月首次预印本。",
+      "note": "v1：以用户、工具噪声类型构建可控扰动，保留任务目标和可解性，冻结经参考模型优化的噪声生成器；同时考察任务结果和轨迹偏离。 VitaBench、τ²-bench、搜索任务，分层抽样（互动场景25%、多跳QA 500例），每任务四次运行，作者报告平均准确率下降20.8%（沿用初版表述，不另解释为百分点）。 局限：参考模型引导的扰动可能有模型偏向；语义不变和可解性的验证误差需独立评估；轨迹熵相关并非因果；语言工具型范围及成本限制。",
       "tags": [
         "reliability",
         "fuzzing",
-        "evaluation"
+        "evaluation",
+        "oracle"
       ],
       "labs": [
         "nus-ids-ustc"
       ],
       "arxiv": "2602.11348",
       "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.11348v1）",
       "selection": {
         "route": "research-team",
         "team": "NUS IDS、USTC AlphaLab 等合作团队",
@@ -4064,6 +4067,61 @@
       "first_public_precision_note": "Workshop官方列表公布日期；较早OpenReview公开时间未核验，允许追溯修订",
       "team": "University of California, Berkeley（具体实验室未核实）",
       "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+    },
+    {
+      "id": "mas-prove",
+      "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/venkataramani26a.html",
+      "note": "三种过程验证范式、两种验证粒度、五个验证器及四种上下文管理方式，覆盖六种MAS框架。 正式论文摘要报告过程验证效果不稳定、存在高方差，训练过的judge在所测配置中通常优于通用模型及reward方案。 局限：初版HTML/PDF不可达；后续发表版作者PDF首页与正式摘要已核实，未将后续实验细节当成二月初版全文，暂L2。",
+      "tags": [
+        "evaluation",
+        "verification",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2602.03053",
+      "checked": "2026-12-17",
+      "evidence": "M02-C1：原始摘要、正式论文集和作者后续版首页；初版全文未核查，未独立复现"
+    },
+    {
+      "id": "mas-fire",
+      "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+      "date": "2026-02",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2602.19843",
+      "note": "15类系统故障和三类注入机制，将系统层配置、指令、内部行为及通信故障置于同一框架；区分故障处理触发、局部恢复与全局任务结果。 MetaGPT/HumanEval 164任务、Table-Critic/WikiTQ 400、Camel/WebShop 251；GPT-5、DeepSeek-V3，Pass@1，语义注入使用GPT-5-mini。作者发现结构规则可抵御限定通信故障，而配置/指令错误可使系统严重退化。 局限：架构和任务域绑定、单次运行无法估计随机波动；部分注入点不适用于各框架，语义注入效度及不同采样描述待额外验证；不可推断一种架构普遍优越。",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "diagnosis",
+        "testability"
+      ],
+      "labs": [],
+      "arxiv": "2602.19843",
+      "checked": "2026-12-17",
+      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.19843v1）"
+    },
+    {
+      "id": "chief-failure-attribution",
+      "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+      "date": "2026-02",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2602.23701",
+      "note": "CHIEF v1把轨迹重构成分层因果图，以虚拟子任务oracle定位候选，再通过模型反事实推理筛选根因，不要求真实环境重放。 Who&When两个子集、八个基线、三次运行；有/无任务真实答案两种设置；多数指标优于对照，但人工构造子集步骤准确率不及FAMAS。消融显示图谱单独使用不总改善。 局限：图边及虚拟判据若错误会传递至诊断；反事实推理不是独立干预实验，单根因假设、单基准限制外部效度，12月v2不混用。",
+      "tags": [
+        "diagnosis",
+        "oracle",
+        "testability"
+      ],
+      "labs": [
+        "iscas-harness"
+      ],
+      "arxiv": "2602.23701",
+      "checked": "2026-12-17",
+      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.23701v1）"
     }
   ],
   "resources": [

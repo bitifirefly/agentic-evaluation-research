@@ -45,3 +45,13 @@
 下一检查点 M02-C：按证据和主题价值逐批深读22条直接候选，核查4外围及日期边界，建立正式纳入集合；若有迟到研究补录，标明检索批次，不改历史快照。M02-D仅在完成筛选后发布限定覆盖版。
 
 质量校验：基于本地GitHub重建快照运行既有7项单元测试及validate.py（134篇/55团队/0自动候选），均通过；31条JSON记录、5条新增线索与catalog/一月/此前筛选按ID和题名交叉去重、10主题引用、冻结1月19篇均通过。未执行论文代码。未新增正式catalog ID。
+
+## M02-C1 · 核心论文筛选（2026-12-17）
+
+基于main `41c3306df2451f3ff253c6334a47fa448358ba25`。本批核查6条：AgentRx、Towards a Science of AI Agent Reliability、AgentNoiseBench、MAS-FIRE、CHIEF、MAS-ProVe。读取各arXiv版本史及初版HTML（5篇主文重点阅读方法、实验、限制；MAS-ProVe初版HTML/PDF不可达），正式出版检索与ACL/PMLR匹配；检索精确题名前于2月的记录未发现可核证据，但搜索时间过滤不可靠。两篇MAS-FIRE及CHIEF未找到已核实正式出版源，按预印本。正式发表时间不作为首次公开时间。核对方法与实验具体口径见analysis。
+
+正式纳入6篇（L1=5，L2=1），其中3条已有目录增强证据，新增MAS-FIRE、CHIEF、MAS-ProVe三篇；目录137篇，55团队不变。新论文机构确认为中山大学、ISCAS/UCAS/武汉理工、Rutgers/Salesforce；除CHIEF有Qing Wang对应既有团队，另两篇不强行映射到不同PI的团队；机构记录留在筛选记录，不以声誉或引用数作为纳入门槛。未新增引用数据，保留原有selection与引用快照。1月19篇、年度快照不变。
+
+下一检查点 M02-C2：16条直接候选继续分批（优先PCAS、DiLLS、SkillsBench、Canonical Path Deviation、CAM、Wink），再处理安全及长上下文/记忆等候选、4条外围与未分配时间。仍为限定覆盖，未发布二月报告。
+
+质量校验：既有7项单元测试、validate.py（137篇/55团队/0自动候选）、31条筛选记录内6条L1/L2的catalog ID/主题/arXiv/月份/证据等级交叉检验及与1月19篇去重均通过；维持原目录顺序与原有selection，新增条目附于末尾。未执行论文代码。目录更新将通过现有Pages工作流触发，尚未验网站部署。

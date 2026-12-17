@@ -4,8 +4,8 @@
   "checked": "2026-12-17",
   "source_catalog_commit": "f62d9a6bc2044fe8832063b9dfb364eb1c3817d2",
   "source_catalog_blob": "1aeff2471ca67af1d47b3a45dda8034b8053ad3a",
-  "state": "M02-B2-targeted-discovery-complete-limited",
-  "note": "累计31条：22直接相关候选、4外围候选、4排除（含邻月），1日期未分配；未正式入库、覆盖限定。下一步M02-C逐项质量筛选。",
+  "state": "M02-C1-core-screening-complete",
+  "note": "C1完成6篇正式纳入（L1五篇、L2一篇），新增目录3篇、已有3篇提升证据；其余16直接候选、4外围及1日期未分配待核，4排除保留。",
   "records": [
     {
       "catalog_id": "agentrx",
@@ -17,10 +17,12 @@
       "publication_date": "2026-10",
       "date_source": "https://arxiv.org/abs/2602.02475",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：轨迹级可执行约束、失败步骤定位及分类。v1摘要为115条失败轨迹，8月v2为170条，不能混用。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L1",
+      "reason": "M02-C1 v1：115条失败轨迹、三个域、九类失败；由工具schema、业务规则和轨迹前缀合成全局/动态约束，以违例日志辅助模型定位首个不可恢复步骤。 v1三次运行，τ-bench最佳变体步骤准确率32.2%→54.0%，类别25.3%→40.2%；Magentic全轨迹部分配置反而下降，缩短轨迹后才改善；不是所有场景均提高。 局限：失败样本而非成功/失败混合，单域样本小、模型judge误报、长轨迹与多根因仍难，v2/正式版170条不能倒填；未独立复现。",
       "topics": [
-        "diagnosis"
+        "diagnosis",
+        "oracle",
+        "testability"
       ],
       "evidence": [
         {
@@ -30,6 +32,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.02475"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.02475v1",
+          "note": "初版全文核心章节、实验表及限制重点核查（§2–4、表1–5及§6）；未逐行审附录、未复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://aclanthology.org/2026.findings-emnlp.598/",
+          "note": "正式出版元数据；与初版研究结果区分"
         }
       ],
       "events": [
@@ -42,12 +54,17 @@
           "type": "arxiv-latest-revision",
           "date": "2026-08-31",
           "source": "https://arxiv.org/abs/2602.02475"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://aclanthology.org/2026.findings-emnlp.598/"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "Microsoft Research"
+      "team": "Microsoft Research、Microsoft、UIUC"
     },
     {
       "catalog_id": "reliability",
@@ -59,8 +76,8 @@
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.16666",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：将可靠性划分四维、12项指标；v1为14种模型，后续版为15种；需深读两基准适用限制。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L1",
+      "reason": "M02-C1 v1：将可靠性拆为一致性、鲁棒性、可预测性、安全性四维12指标；在GAIA与τ-bench验证子集上比较14个模型配置，五次重复及语义等价改写/环境格式扰动。 作者观察到准确率进步并不对应相同幅度的可靠性改善；动作分布比动作次序更稳定，资源消耗也会波动。 局限：仅两个基准、每基准一种脚手架；安全依赖LLM判据，模型配置含同一模型不同推理预算，不宜称14个独立家族；后续版本15配置，不能倒填。",
       "topics": [
         "evaluation",
         "reliability",
@@ -74,6 +91,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.16666"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.16666v1",
+          "note": "初版全文核心章节、实验表及限制重点核查（§3–4、§6–7）；未逐行审附录、未复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/rabanser26a.html",
+          "note": "正式出版元数据；与初版研究结果区分"
         }
       ],
       "events": [
@@ -86,12 +113,22 @@
           "type": "arxiv-latest-revision",
           "date": "2026-06-02",
           "source": "https://arxiv.org/abs/2602.16666"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/rabanser26a.html"
+        },
+        {
+          "type": "arxiv-revision",
+          "date": "2026-02-23",
+          "source": "https://arxiv.org/abs/2602.16666"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "Princeton SAgE"
+      "team": "Princeton University（SAgE）"
     },
     {
       "catalog_id": "agent-noise-bench",
@@ -103,12 +140,13 @@
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.11348",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：注入可控用户及工具噪声并保持任务可解，适合故障驱动测试；需核对噪声效度。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L1",
+      "reason": "M02-C1 v1：以用户、工具噪声类型构建可控扰动，保留任务目标和可解性，冻结经参考模型优化的噪声生成器；同时考察任务结果和轨迹偏离。 VitaBench、τ²-bench、搜索任务，分层抽样（互动场景25%、多跳QA 500例），每任务四次运行，作者报告平均准确率下降20.8%（沿用初版表述，不另解释为百分点）。 局限：参考模型引导的扰动可能有模型偏向；语义不变和可解性的验证误差需独立评估；轨迹熵相关并非因果；语言工具型范围及成本限制。",
       "topics": [
         "reliability",
         "fuzzing",
-        "evaluation"
+        "evaluation",
+        "oracle"
       ],
       "evidence": [
         {
@@ -118,6 +156,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.11348"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.11348v1",
+          "note": "初版全文核心章节、实验表及限制重点核查（§2–3、§5–7）；未逐行审附录、未复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/wang26ab.html",
+          "note": "正式出版元数据；与初版研究结果区分"
         }
       ],
       "events": [
@@ -130,12 +178,17 @@
           "type": "arxiv-latest-revision",
           "date": "2026-02-18",
           "source": "https://arxiv.org/abs/2602.11348"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/wang26ab.html"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "NUS IDS、USTC AlphaLab 等合作团队"
+      "team": "美团、NUS、USTC"
     },
     {
       "catalog_id": "cam-causal-analysis",
@@ -532,7 +585,7 @@
       "recommendation": "date-unassigned"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "mas-fire",
       "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
       "url": "https://arxiv.org/abs/2602.19843",
       "arxiv": "2602.19843",
@@ -541,8 +594,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.19843",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "将多智能体内部与协作层语义故障分为15类，对三种架构实施受控注入并区分不同层的容错行为。需核查注入是否真实、任务抽样和可迁移性；作者报告闭环架构对部分故障更稳健，不等于所有架构普遍优越。",
+      "decision": "L1",
+      "reason": "M02-C1 15类系统故障和三类注入机制，将系统层配置、指令、内部行为及通信故障置于同一框架；区分故障处理触发、局部恢复与全局任务结果。 MetaGPT/HumanEval 164任务、Table-Critic/WikiTQ 400、Camel/WebShop 251；GPT-5、DeepSeek-V3，Pass@1，语义注入使用GPT-5-mini。作者发现结构规则可抵御限定通信故障，而配置/指令错误可使系统严重退化。 局限：架构和任务域绑定、单次运行无法估计随机波动；部分注入点不适用于各框架，语义注入效度及不同采样描述待额外验证；不可推断一种架构普遍优越。",
       "topics": [
         "fuzzing",
         "reliability",
@@ -558,6 +611,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.19843v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.19843v1",
+          "note": "初版全文核心章节、实验表及限制重点核查（§3–5、表1、图4、§8）；未逐行审附录、未复现。"
         }
       ],
       "events": [
@@ -567,14 +625,14 @@
           "source": "https://arxiv.org/abs/2602.19843"
         }
       ],
-      "recommendation": "provisional-L1-priority",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "中山大学（Zhuangbin Chen、Zibin Zheng等）",
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "chief-failure-attribution",
       "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
       "url": "https://arxiv.org/abs/2602.23701",
       "arxiv": "2602.23701",
@@ -583,8 +641,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.23701",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "CHIEF以层次因果图组织轨迹、合成中间判据回溯、反事实筛查根因。v1报告Who&When对照8种方法；需核查因果图边及反事实有效性、基准标注、12月修订差异。",
+      "decision": "L1",
+      "reason": "M02-C1 CHIEF v1把轨迹重构成分层因果图，以虚拟子任务oracle定位候选，再通过模型反事实推理筛选根因，不要求真实环境重放。 Who&When两个子集、八个基线、三次运行；有/无任务真实答案两种设置；多数指标优于对照，但人工构造子集步骤准确率不及FAMAS。消融显示图谱单独使用不总改善。 局限：图边及虚拟判据若错误会传递至诊断；反事实推理不是独立干预实验，单根因假设、单基准限制外部效度，12月v2不混用。",
       "topics": [
         "diagnosis",
         "oracle",
@@ -599,6 +657,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.23701v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.23701v1",
+          "note": "初版全文核心章节、实验表及限制重点核查（§4–6、表1及4、Limitations）；未逐行审附录、未复现。"
         }
       ],
       "events": [
@@ -613,8 +676,8 @@
           "source": "https://arxiv.org/abs/2602.23701"
         }
       ],
-      "recommendation": "provisional-L1-priority",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "中国科学院软件研究所、中国科学院大学、武汉理工大学",
       "discovery_batch": "M02-B1"
@@ -1171,17 +1234,17 @@
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "mas-prove",
       "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2602.03053",
+      "url": "https://proceedings.mlr.press/v306/venkataramani26a.html",
       "arxiv": "2602.03053",
       "doi": null,
       "first_public_date": "2026-02",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.03053",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "比较三类过程验证范式及两级粒度，在六种MAS框架上考察中间轨迹评估；作者观察到过程验证不能稳定改善结果。C须查对照、方差及上下文成本；初版HTML/PDF不可访问。",
+      "decision": "L2",
+      "reason": "M02-C1 三种过程验证范式、两种验证粒度、五个验证器及四种上下文管理方式，覆盖六种MAS框架。 正式论文摘要报告过程验证效果不稳定、存在高方差，训练过的judge在所测配置中通常优于通用模型及reward方案。 局限：初版HTML/PDF不可达；后续发表版作者PDF首页与正式摘要已核实，未将后续实验细节当成二月初版全文，暂L2。",
       "topics": [
         "evaluation",
         "verification",
@@ -1201,6 +1264,11 @@
           "level": "abstract",
           "source": "https://wanghao.in/paper/ICML26_MASProVe.pdf#page=1",
           "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        },
+        {
+          "level": "abstract",
+          "source": "https://wanghao.in/paper/ICML26_MASProVe.pdf",
+          "note": "后续正式版首页；v1全文不可达，保持L2"
         }
       ],
       "events": [
@@ -1220,8 +1288,8 @@
           "source": "https://proceedings.mlr.press/v306/venkataramani26a.html"
         }
       ],
-      "recommendation": "provisional-L1",
-      "date_basis": "暂以可核实的首次公开月份（arXiv公告月编号）归属，提交日另记；更早公开结果待核。",
+      "recommendation": "screened-L2",
+      "date_basis": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "Rutgers University、Salesforce AI Research",
       "discovery_batch": "M02-B2"
