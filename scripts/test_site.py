@@ -56,6 +56,27 @@ class SiteTests(unittest.TestCase):
         for ref in d["reference_ids"]:
             self.assertIn("ref-" + ref, page.ids)
         self.assertIn("reviews/2026-annual.html", Page(ROOT / "index.html").links)
+    def test_january_review(self):
+        screening = json.loads((ROOT.parent / "research/monthly/2026-01/screening.json").read_text(encoding="utf-8"))
+        catalog = json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))
+        by_id = {p["id"]: p for p in catalog["papers"]}
+        admitted = [r for r in screening["records"] if r["decision"] in ("L1", "L2")]
+        self.assertEqual(len({r["catalog_id"] for r in admitted}), len(admitted))
+        page = Page(ROOT / "reviews/2026-01-monthly.html")
+        self.assertTrue({"summary","landscape","papers","methods","resources","emerging","trends","gaps","bibliography","coverage"} <= page.ids)
+        for r in admitted:
+            self.assertIn("ref-" + r["catalog_id"], page.ids)
+            paper = by_id[r["catalog_id"]]
+            self.assertTrue(r["first_public_date"].startswith("2026-01"))
+            self.assertEqual(paper["first_public_date"], r["first_public_date"])
+            self.assertEqual(paper["arxiv"], r["arxiv"] or "")
+            self.assertEqual(set(paper["tags"]), set(r["topics"]))
+        self.assertEqual({i[4:] for i in page.ids if i.startswith("ref-")}, {r["catalog_id"] for r in admitted})
+        for name in ("index.html", "reports.html"):
+            self.assertIn("reviews/2026-01-monthly.html", Page(ROOT / name).links)
+        self.assertTrue((ROOT.parent / "research/reports/2026-01-monthly.md").is_file())
+        self.assertTrue((ROOT.parent / "research/monthly/2026-01/opportunities.md").is_file())
+
     def test_independent_sections(self):
         home = Page(ROOT / "index.html")
         self.assertTrue({"reviews","updated","stats","error"} <= home.ids)
