@@ -4,8 +4,8 @@
   "checked": "2026-12-17",
   "source_catalog_commit": "2e73082402c5c5c5b77452f3e0246607bbd32031",
   "source_catalog_blob": "5beb3cb47735ae71df1ed18a61540b6a807d440b",
-  "state": "limited-coverage-admitted",
-  "note": "21条筛选记录，16篇纳入（1 L1，15 L2）；L1为DFAH的10月v4全文重点核查，不能将修订后结果当1月当时证据。6篇本批新增；2篇2025首次公开研究的1月Workshop发表事件单列。1外围、1基准事件、1时间冲突。覆盖仍有限。",
+  "state": "limited-coverage-sample-frozen",
+  "note": "M01-C3冻结限定覆盖版样本：30条筛选记录，19篇纳入（1 L1、18 L2），2 L3、1 pending、8 excluded。其中6条较早公开的Workshop发表事件，1项基准更新及1篇模型级评测排除。DFAH L1针对10月v4，历史时间与证据严格区分。仍非完整检索；新证据通过修订版补录。",
   "records": [
     {
       "catalog_id": "agentic-confidence",
@@ -958,6 +958,355 @@
         }
       ],
       "date_rule_source": "https://info.arxiv.org/help/availability.html"
+    },
+    {
+      "catalog_id": "trajectory-guard",
+      "title": "Trajectory Guard - A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+      "url": "https://arxiv.org/abs/2601.00516",
+      "arxiv": "2601.00516",
+      "doi": null,
+      "first_public_date": "2026-01",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2601.00516",
+      "checked": "2026-12-17",
+      "decision": "L2",
+      "reason": "学习任务与轨迹的语义匹配及步骤序列结构，用异常检测判别多步执行偏差。作者在合成数据报告F1 0.88–0.94，在RAS-Eval与Who&When外部标注数据上报告召回率0.86–0.92；合成异常可能产生循环偏差，长轨迹性能下降，检出异常不等同于定位根因。",
+      "topics": [
+        "diagnosis",
+        "verification",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2601.00516v1",
+          "note": "数据、实验、局限重点核查；未全文核验"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "type": "arxiv-first-announcement-month",
+          "date": "2026-01",
+          "source": "https://arxiv.org/abs/2601.00516"
+        }
+      ],
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "team": "Laksh Advani（独立研究）",
+      "section_checks": {
+        "source": "https://arxiv.org/html/2601.00516v1",
+        "sections": "数据、实验、局限重点核查"
+      },
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv首次公告年月；更早跨平台公开记录未核验"
+    },
+    {
+      "catalog_id": "intentguard",
+      "title": "IntentGuard: Safeguard LLM Agents via Intent Alignment",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/47.pdf",
+      "arxiv": null,
+      "doi": null,
+      "first_public_date": "2026-01-27",
+      "publication_date": "2026-01-27",
+      "date_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "checked": "2026-12-17",
+      "decision": "L2",
+      "reason": "在计划与工具调用两个层次核验执行是否偏离用户任务意图，以提示注入防护测试比较基线。作者报告防护改善；判断依赖底层模型推理，不能替代权限、业务状态断言或真实生产安全验证。",
+      "topics": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/47.pdf",
+          "note": "摘要、双门机制、实验基线及附录局限；未全文核验"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "team": "RMIT University、University of Melbourne、YepAI",
+      "section_checks": {
+        "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/47.pdf",
+        "sections": "摘要、双门机制、实验基线及附录局限"
+      },
+      "date_basis": "Workshop官方列表公布日期；较早OpenReview公开时间未核验，允许追溯修订"
+    },
+    {
+      "catalog_id": "agenttrace-observability",
+      "title": "AgentTrace: A Structured Logging Framework for Agent System Observability",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf",
+      "arxiv": "2602.10133",
+      "doi": null,
+      "first_public_date": "2026-01-27",
+      "publication_date": "2026-01-27",
+      "date_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "checked": "2026-12-17",
+      "decision": "L2",
+      "reason": "面向Agent运行时的结构化日志，区分操作、认知和上下文事件，借助装饰器及OpenTelemetry关联轨迹。属于可观测性和测试基础设施设计，Workshop正文主要展示架构与实现方式，未见系统化量化对照；不据此声称低开销或诊断准确率已经验证。2月arXiv是后续公开版本。",
+      "topics": [
+        "testability",
+        "diagnosis",
+        "evaluation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf",
+          "note": "摘要、插桩算法、工程考虑和结论；未全文核验"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "type": "arxiv-first-announcement-month",
+          "date": "2026-02",
+          "source": "https://arxiv.org/abs/2602.10133"
+        }
+      ],
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "team": "University of California, Berkeley（具体实验室未核实）",
+      "section_checks": {
+        "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf",
+        "sections": "摘要、插桩算法、工程考虑和结论"
+      },
+      "date_basis": "Workshop官方列表公布日期；较早OpenReview公开时间未核验，允许追溯修订"
+    },
+    {
+      "catalog_id": null,
+      "title": "Agent-SafetyBench: Evaluating the Safety of LLM Agents",
+      "url": "https://arxiv.org/abs/2412.14470",
+      "arxiv": "2412.14470",
+      "doi": null,
+      "first_public_date": "2024-12",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2412.14470",
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "已有2026年以前首次公开记录；仅单列1月Workshop发表事件，不计1月新增。",
+      "topics": [
+        "security",
+        "evaluation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2412.14470"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "date_rule_source": "https://info.arxiv.org/help/availability.html"
+    },
+    {
+      "catalog_id": null,
+      "title": "Reflection-Driven Control for Trustworthy Code Agents",
+      "url": "https://arxiv.org/abs/2512.21354",
+      "arxiv": "2512.21354",
+      "doi": null,
+      "first_public_date": "2025-12",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2512.21354",
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "已有2026年以前首次公开记录；仅单列1月Workshop发表事件，不计1月新增。",
+      "topics": [
+        "verification",
+        "security"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2512.21354"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "date_rule_source": "https://info.arxiv.org/help/availability.html"
+    },
+    {
+      "catalog_id": null,
+      "title": "\"Are We Done Yet?\": A Vision-Based Judge for Autonomous Task Completion of Computer Use Agents",
+      "url": "https://arxiv.org/abs/2511.20067",
+      "arxiv": "2511.20067",
+      "doi": null,
+      "first_public_date": "2025-11",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2511.20067",
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "已有2026年以前首次公开记录；仅单列1月Workshop发表事件，不计1月新增。",
+      "topics": [
+        "oracle",
+        "evaluation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2511.20067"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "date_rule_source": "https://info.arxiv.org/help/availability.html"
+    },
+    {
+      "catalog_id": null,
+      "title": "When Refusals Fail: Unstable Safety Mechanisms in Long-Context LLM Agents",
+      "url": "https://arxiv.org/abs/2512.02445",
+      "arxiv": "2512.02445",
+      "doi": null,
+      "first_public_date": "2025-12",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2512.02445",
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "已有2026年以前首次公开记录；仅单列1月Workshop发表事件，不计1月新增。",
+      "topics": [
+        "security",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2512.02445"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "date_rule_source": "https://info.arxiv.org/help/availability.html"
+    },
+    {
+      "catalog_id": null,
+      "title": "Blue Teaming Function-Calling Agents",
+      "url": "https://arxiv.org/abs/2601.09292",
+      "arxiv": "2601.09292",
+      "doi": null,
+      "first_public_date": "2026-01",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2601.09292",
+      "checked": "2026-12-17",
+      "decision": "L3",
+      "reason": "实验为172个单次函数选择及参数匹配实例，4种小模型、3类攻击、8种防御；直接评价单次工具调用组件，而非完整多步骤Agent执行。作为外围测试参考，不进入月度核心分母。",
+      "topics": [
+        "security",
+        "evaluation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2601.09292v1",
+          "note": "实验设计及结论"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "date_rule_source": "https://info.arxiv.org/help/availability.html"
+    },
+    {
+      "catalog_id": null,
+      "title": "ShieldBench: A Comprehensive Benchmark for Evaluating the Persistence of LLM Safety Interventions",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/25.pdf",
+      "arxiv": null,
+      "doi": null,
+      "first_public_date": null,
+      "publication_date": "2026-01-27",
+      "date_source": null,
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "主要评估模型权重编辑后安全效果的持续性与解码方式，非Agent执行系统；虽含Stanford作者也不纳入。OpenReview另有较早版本，具体公开日期未核实。",
+      "topics": [
+        "security"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/25.pdf"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ]
     }
   ],
   "searches": [
@@ -1010,7 +1359,17 @@
       "source": "IEEE BigData 2025官方录取表",
       "query": "Automated structural testing N264",
       "status": "2025会议归属已证实，公开全文及轨道冲突待核"
+    },
+    {
+      "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "query": "Agent-SafetyBench、ShieldBench、IntentGuard、Reflection-Driven Control、Are We Done Yet、Blue Teaming、AgentTrace、When Refusals Fail、Trajectory Guard，官方目录与PDF 25/47/73、arXiv原始摘要及重点章节",
+      "status": "9条新增筛选；更早OpenReview公开时间验证受阻；仍未全量覆盖Workshop"
+    },
+    {
+      "source": "会议来源定向搜索",
+      "query": "site:conf.researchr.org \"2026\" \"agent\" \"testing\" ICSE ISSTA FSE ASE ICST paper agent evaluation；site:openreview.net/forum \"agent\" \"reliability\" \"2026\" ICLR testing benchmark；site:proceedings.mlr.press/v306 \"agent\" \"evaluation\" testing reliability ICML 2026；site:neurips.cc/virtual/2026 \"agent\" \"evaluation\" reliability testing",
+      "status": "PMLR发现后续会议线索；NeurIPS robots阻断，其他未获得可确认额外1月论文；非完整逐库检索。AgentSuite日期仍未确认；其他线索留后续回溯。"
     }
   ],
-  "tests": "提交前6项单元测试、validate.py通过（131 papers,55 groups,0 candidates）；一次性跨文件校验通过（21记录、16唯一纳入、日期/ID/主题匹配、L1证据来源存在）。未加入CI。"
+  "tests": "6项既有单元测试、validate.py（134篇、55组、0自动候选）、一次性跨文件日期/ID/主题/证据校验均通过；未独立复现论文。"
 }

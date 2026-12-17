@@ -52,3 +52,18 @@ arXiv官方[可用性说明](https://info.arxiv.org/help/availability.html)明�
 
 ### 本批验证
 提交前6项单元测试、validate.py通过（131 papers,55 groups,0 candidates）；一次性跨文件校验通过（21记录、16唯一纳入、日期/ID/主题匹配、L1证据来源存在）。未加入CI。
+
+
+## M01-C3 · 样本冻结（限定覆盖）
+
+本轮新增3篇L2，目录131→134；1月纳入19篇（L1 1、L2 18），共30条筛选记录。如下新增论文均为AAAI专题Workshop，非主会论文：
+
+- [Trajectory Guard - A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI](https://arxiv.org/abs/2601.00516) — Laksh Advani（独立研究）；学习任务与轨迹的语义匹配及步骤序列结构，用异常检测判别多步执行偏差。作者在合成数据报告F1 0.88–0.94，在RAS-Eval与Who&When外部标注数据上报告召回率0.86–0.92；合成异常可能产生循环偏差，长轨迹性能下降，检出异常不等同于定位根因。
+- [IntentGuard: Safeguard LLM Agents via Intent Alignment](https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/47.pdf) — RMIT University、University of Melbourne、YepAI；在计划与工具调用两个层次核验执行是否偏离用户任务意图，以提示注入防护测试比较基线。作者报告防护改善；判断依赖底层模型推理，不能替代权限、业务状态断言或真实生产安全验证。
+- [AgentTrace: A Structured Logging Framework for Agent System Observability](https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf) — University of California, Berkeley（具体实验室未核实）；面向Agent运行时的结构化日志，区分操作、认知和上下文事件，借助装饰器及OpenTelemetry关联轨迹。属于可观测性和测试基础设施设计，Workshop正文主要展示架构与实现方式，未见系统化量化对照；不据此声称低开销或诊断准确率已经验证。2月arXiv是后续公开版本。
+
+Blue Teaming仅评估单次调用，列L3；ShieldBench为模型级安全权重编辑研究，排除。Agent-SafetyBench (2024-12)、Reflection-Driven Control (2025-12)、Are We Done Yet? (2025-11)、When Refusals Fail (2025-12) 均不作为1月新增。AgentTrace最早可确认1月Workshop、2月arXiv。另有MCP可靠性理论、其他Workshop候选及会议检索线索尚未核对完毕；不推断其月份或计为新增。AgentSuite的OpenReview首公开时间仍待核，ICML正式论文不等同于首次公开。
+
+研究启发：将系统执行观测与异常检测分离，利用结构化事件建立独立状态Oracle；检测器应同时校验任务意图和执行次序，但不能取代授权规则或真实业务状态检查。应区分设计性贡献与实证证据强度。尚无独立复现。
+
+冻结仅针对本轮月报：仍缺arXiv完整分页、OpenReview历史公开日期、正式会议库完整检索与55个跟踪团队逐站覆盖。报告应列出覆盖缺口，不能称1月真实发表总量或进行趋势增长判断。允许后续以版本化补录修订；不无限延长第一版。下一步M01-D：九节正式限定覆盖综述及网站更新。

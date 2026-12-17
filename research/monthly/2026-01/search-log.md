@@ -79,3 +79,8 @@ MAESTRO：作者PDF https://vaastavanand.com/assets/pdf/ma2026maestro.pdf 确认
 实际查核AAAI Trustworthy Agentic AI Workshop官方目录局部（125–219、201–289、333–416行）、PDF 17/19/22，精确标题搜索Beyond Success Rate、Certifying LLM Agent Risks、TrustBench、Internal Representations、Stochasticity、Evaluating Control Protocols、Gaming the Judge、Replayable Financial Agents；另查IEEE BigData 2025官方录取表与原始出版线索。搜索日期过滤并非公开日期证明；Workshop仅部分覆盖，OpenReview较早公开时间未全面核查。新增6篇，目录125→131，一月纳入16篇（L1 1、L2 15），两篇先于2026年首次公开的Workshop发表事件单独记录。DFAH全文重点核查为10月v4，初版与后续证据分开。未独立复现。详细见 screening.json、analysis.md。
 
 提交前6项单元测试、validate.py通过（131 papers,55 groups,0 candidates）；一次性跨文件校验通过（21记录、16唯一纳入、日期/ID/主题匹配、L1证据来源存在）。未加入CI。
+
+
+## M01-C3 · 最后一批限定补检（2026-12-17）
+
+查核9个剩余优先标题（详见screening.json）、官方Workshop PDF 25/47/73、arXiv 2601.00516、2601.09292、2602.10133、2412.14470、2512.21354、2511.20067、2512.02445。以精确标题另查IntentGuard、AgentTrace、Trajectory Guard在2026年前的记录，未获得可独立确认的更早公开日期；OpenReview验证阻断，搜索过滤非穷尽。新增3篇正式目录（19篇1月L1/L2）、1篇L3、5项排除。累计30条筛选记录、134条正式目录。定向会议查询及失败见screening.json，其中PMLR AgentSuite等结果不直接作1月归属；NeurIPS robots阻断，ICSE/ISSTA/FSE/ASE/ICST与ICLR未完成逐库扫描。未来需继续补完MCP可靠性理论等其他标题、机构、会议扫描及OpenReview历史日期，但第一版月报冻结上述有限样本；不把未查当零。年度V1.0不变。

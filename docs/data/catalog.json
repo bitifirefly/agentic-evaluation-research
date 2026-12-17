@@ -3998,6 +3998,72 @@
       "first_public_source": "https://arxiv.org/abs/2601.15322",
       "first_public_precision_note": "arXiv首次公告年月；目前最早可验证公开月份",
       "team": "IBM Financial Services Market（v4作者单位）"
+    },
+    {
+      "id": "trajectory-guard",
+      "title": "Trajectory Guard - A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+      "date": "2026-01-27",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "url": "https://arxiv.org/abs/2601.00516",
+      "note": "学习任务与轨迹的语义匹配及步骤序列结构，用异常检测判别多步执行偏差。作者在合成数据报告F1 0.88–0.94，在RAS-Eval与Who&When外部标注数据上报告召回率0.86–0.92；合成异常可能产生循环偏差，长轨迹性能下降，检出异常不等同于定位根因。",
+      "tags": [
+        "diagnosis",
+        "verification",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2601.00516",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要及重点章节核查；未独立复现",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.00516",
+      "first_public_precision_note": "arXiv首次公告年月；更早跨平台公开记录未核验",
+      "team": "Laksh Advani（独立研究）",
+      "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+    },
+    {
+      "id": "intentguard",
+      "title": "IntentGuard: Safeguard LLM Agents via Intent Alignment",
+      "date": "2026-01-27",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/47.pdf",
+      "note": "在计划与工具调用两个层次核验执行是否偏离用户任务意图，以提示注入防护测试比较基线。作者报告防护改善；判断依赖底层模型推理，不能替代权限、业务状态断言或真实生产安全验证。",
+      "tags": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要及重点章节核查；未独立复现",
+      "first_public_date": "2026-01-27",
+      "first_public_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "first_public_precision_note": "Workshop官方列表公布日期；较早OpenReview公开时间未核验，允许追溯修订",
+      "team": "RMIT University、University of Melbourne、YepAI",
+      "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+    },
+    {
+      "id": "agenttrace-observability",
+      "title": "AgentTrace: A Structured Logging Framework for Agent System Observability",
+      "date": "2026-01-27",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf",
+      "note": "面向Agent运行时的结构化日志，区分操作、认知和上下文事件，借助装饰器及OpenTelemetry关联轨迹。属于可观测性和测试基础设施设计，Workshop正文主要展示架构与实现方式，未见系统化量化对照；不据此声称低开销或诊断准确率已经验证。2月arXiv是后续公开版本。",
+      "tags": [
+        "testability",
+        "diagnosis",
+        "evaluation"
+      ],
+      "labs": [],
+      "arxiv": "2602.10133",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要及重点章节核查；未独立复现",
+      "first_public_date": "2026-01-27",
+      "first_public_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "first_public_precision_note": "Workshop官方列表公布日期；较早OpenReview公开时间未核验，允许追溯修订",
+      "team": "University of California, Berkeley（具体实验室未核实）",
+      "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html"
     }
   ],
   "resources": [
