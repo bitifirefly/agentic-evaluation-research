@@ -1299,7 +1299,10 @@
         "team": "Salesforce AI Research",
         "source": "https://jxzhangjhu.github.io/",
         "citations": null
-      }
+      },
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.15778",
+      "first_public_precision_note": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
       "id": "leaderboard-reliability",
@@ -2624,7 +2627,10 @@
         "source": "https://arxiv.org/html/2601.17087v1",
         "citations": null
       },
-      "publication_source": "https://aclanthology.org/2026.acl-long.2192/"
+      "publication_source": "https://aclanthology.org/2026.acl-long.2192/",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.17087",
+      "first_public_precision_note": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
       "id": "collaborative-gym",
@@ -3316,7 +3322,10 @@
         "source": "https://cooperbench.com/",
         "citations": null
       },
-      "publication_source": "https://arxiv.org/abs/2601.13295"
+      "publication_source": "https://arxiv.org/abs/2601.13295",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.13295",
+      "first_public_precision_note": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
       "id": "mobilesafetybench",
@@ -3655,7 +3664,10 @@
         }
       },
       "publication_source": "https://aclanthology.org/2026.findings-emnlp.1416/",
-      "team_source": "https://jxzhangjhu.github.io/publications/"
+      "team_source": "https://jxzhangjhu.github.io/publications/",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.15703",
+      "first_public_precision_note": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
       "id": "errorprobe",
@@ -3708,6 +3720,146 @@
       },
       "publication_source": "https://aclanthology.org/2026.findings-acl.1269/",
       "team_source": "https://arxiv.org/html/2604.18240v1"
+    },
+    {
+      "id": "maestro-mas",
+      "date": "2026-01",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2601.00481",
+      "team_source": "https://sands.kaust.edu.sa/publications/ma2026maestro/",
+      "note": "统一多智能体系统执行观测，基于12种实例比较架构、模型及工具配置下的重复运行、资源与故障。论文在所测实例中发现结构相似不保证执行稳定，部分失效仅在检查结果时可见。可借鉴跨框架轨迹接口与灰色故障定位；受架构样本、输入和裁判限制。",
+      "evidence": "arXiv原始摘要及重点方法、实验、局限章节；KAUST官方实验室成果页；未独立复现",
+      "title": "MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability",
+      "arxiv": "2601.00481",
+      "tags": [
+        "testability",
+        "evaluation",
+        "diagnosis",
+        "reliability"
+      ],
+      "labs": [],
+      "checked": "2026-12-17",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.00481",
+      "first_public_precision_note": "arXiv公告月（官方编号分配规则）；目前最早可证实公开月，非投稿日期，较早公开证据可修订。",
+      "team": "KAUST、MPI-SWS、北航、LUMS",
+      "resource_source": "https://github.com/sands-lab/maestro"
+    },
+    {
+      "id": "wildagteval",
+      "title": "Beyond Perfect APIs: Evaluating LLM Agents Under Realistic API Complexity",
+      "date": "2026-10",
+      "status": "EMNLP 2026 主会",
+      "url": "https://aclanthology.org/2026.emnlp-main.1965/",
+      "publication_source": "https://aclanthology.org/2026.emnlp-main.1965/",
+      "doi": "10.18653/2026.emnlp-main.1965",
+      "labs": [
+        "amazon-agent-eval"
+      ],
+      "note": "WildAGTEval将工具文档约束及运行时复杂度组合用于多轮Agent评测。正式版报告7领域86函数、60种可独立启用的条件、约3.2万配置及300段多轮交互，11个模型的对照暴露累积复杂度下性能下降和错误宣称完成。正式版与1月预印本实验规模不同；3.2万是配置空间，不是已运行次数。",
+      "evidence": "1月预印本重点实验章节、ACL正式论文集摘要及DOI；未独立复现",
+      "arxiv": "2601.00268",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "generation",
+        "diagnosis"
+      ],
+      "checked": "2026-12-17",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.00268",
+      "first_public_precision_note": "arXiv公告月（官方编号分配规则）；目前最早可证实公开月，非投稿日期，较早公开证据可修订。 OpenReview匿名版本搜索命中，论坛验证阻断，公开时间未知；1月为目前可证实的最早公开月份，迟到证据可修订。",
+      "team": "Amazon、KAIST、Pittsburgh、UIUC"
+    },
+    {
+      "id": "reliabilitybench",
+      "date": "2026-01",
+      "status": "预印本（独立研究）",
+      "url": "https://arxiv.org/abs/2601.06112",
+      "note": "以重复运行、语义扰动、工具故障构造可靠性测试维度，并以最终业务状态而非文本一致性为判据。作者报告1280次执行、两模型与两架构、四领域；每领域验证子集仅5项任务，重复次数k=2，合成环境，代码及数据的复现条件尚待核查。",
+      "evidence": "原始论文摘要、状态验证、实验设置及局限章节；未独立复现",
+      "title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+      "arxiv": "2601.06112",
+      "tags": [
+        "reliability",
+        "fuzzing",
+        "oracle",
+        "regression"
+      ],
+      "labs": [],
+      "checked": "2026-12-17",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.06112",
+      "first_public_precision_note": "arXiv公告月（官方编号分配规则）；目前最早可证实公开月，非投稿日期，较早公开证据可修订。 正文题页写January 02, 2025，与arXiv提交日期不一致；内部日期不是公开证据，目前未找到更早可核实的公开版本。",
+      "team": "Aayush Gupta（论文致谢说明独立开展）"
+    },
+    {
+      "id": "when-agents-fail-to-act",
+      "date": "2026-05",
+      "status": "ICAIBD 2026 会议论文",
+      "url": "https://ink.library.smu.edu.sg/sis_research/11347/",
+      "publication_source": "https://ink.library.smu.edu.sg/sis_research/11347/",
+      "doi": "10.1109/ICAIBD69640.2026.11637248",
+      "note": "按工具初始化、参数、执行及结果解释划分12类故障，通过1980个确定性实例测试调用可靠性。适合作为工具层单元测试和错误分类参考，尚未核查任务多样性与复杂多智能体协作的外部有效性。",
+      "evidence": "原始arXiv摘要、SMU机构库会议论文记录；未全文审查或独立复现",
+      "title": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
+      "arxiv": "2601.16280",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "testability"
+      ],
+      "labs": [],
+      "checked": "2026-12-17",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.16280",
+      "first_public_precision_note": "arXiv公告月（官方编号分配规则）；目前最早可证实公开月，非投稿日期，较早公开证据可修订。",
+      "team": "Singapore Management University（Zhaoxia Wang）；其他作者单位未核验"
+    },
+    {
+      "id": "safepro",
+      "date": "2026-01",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2601.06663",
+      "team_source": "https://safeprobench.github.io/safepro/",
+      "note": "面向专业任务环境的安全评测，275项任务覆盖9行业51职业；以OpenHands CodeAct代理实际执行并由LLM裁判判定不安全行为，比较安全提示及守护方案。覆盖主要为美国职业和单用户指令工作流，并非全面多智能体安全或真实损害发生率。",
+      "evidence": "arXiv原始摘要与重点方法、实验、局限章节；作者项目页面；未独立复现",
+      "title": "SafePro: Evaluating the Safety of Professional-Level AI Agents",
+      "arxiv": "2601.06663",
+      "tags": [
+        "security",
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [],
+      "checked": "2026-12-17",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.06663",
+      "first_public_precision_note": "arXiv公告月（官方编号分配规则）；目前最早可证实公开月，非投稿日期，较早公开证据可修订。",
+      "team": "UCSC、UCSB、Cisco Research",
+      "resource_source": "https://github.com/UCSB-AI/SafePro"
+    },
+    {
+      "id": "aema",
+      "date": "2026-01-27",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "url": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "note": "将多智能体业务工作流评估拆成计划、分步骤裁判和可审计汇总，并与单裁判及人工参考对比。固定发票流程重复实验显示一致性潜力；任务范围窄、连续评分仍有波动，不能据此声称普遍有效。",
+      "evidence": "原始摘要、重点实验章节及AAAI workshop正式成果列表；未独立复现",
+      "title": "AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems",
+      "arxiv": "2601.11903",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "verification"
+      ],
+      "labs": [],
+      "checked": "2026-12-17",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.11903",
+      "first_public_precision_note": "arXiv公告月（官方编号分配规则）；目前最早可证实公开月，非投稿日期，较早公开证据可修订。 官方workshop列表确认2026-01-27公开，arXiv编号确认首次公告月2026-01；HTML题页另有8月日期，保留冲突但不影响已证实的1月公开。",
+      "team": "Accenture（工作完成单位）；作者另列UCSD、UCI"
     }
   ],
   "resources": [

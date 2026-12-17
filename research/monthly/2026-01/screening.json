@@ -2,10 +2,10 @@
   "version": 1,
   "month": "2026-01",
   "checked": "2026-12-17",
-  "source_catalog_commit": "25b0219a71b4cef52105e19234a449b9d7199942",
+  "source_catalog_commit": "1ea0dbc02c7df9ed9c394639ec84cf30e7eda498",
   "source_catalog_blob": "5beb3cb47735ae71df1ed18a61540b6a807d440b",
-  "state": "draft-screening",
-  "note": "13条既有线索全部初筛。10条直接研究论文（4存量、6新增）为拟纳入；其中AEMA时间冲突待核；结构化测试另有2025出版线索待核；METR为基准更新事件；Agentic Rubrics外围。未核验公开公告日或较早公开记录，因此不将提交日期填成首次公开日期；本轮不改变119篇正式库或年度快照，不发布月度统计。后续须明确月度L1/L2与目录ID，完成重点全文及日期核验。",
+  "state": "limited-coverage-L2-admission",
+  "note": "初步正式纳入10篇（4存量、6新增），全部L2；不声称全文完成或独立复现。其余：L3 1篇、事件1项、时间冲突待核1篇。检索覆盖仍有限，不将10篇解释为1月所有成果。日期采用arXiv官方首次公告月份规则（非投稿日），更早公开源可修订。",
   "records": [
     {
       "catalog_id": "agentic-confidence",
@@ -13,11 +13,11 @@
       "url": "https://arxiv.org/abs/2601.15778",
       "arxiv": "2601.15778",
       "doi": null,
-      "first_public_date": null,
+      "first_public_date": "2026-01",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2601.15778",
       "checked": "2026-12-17",
-      "decision": "pending",
+      "decision": "L2",
       "reason": "轨迹特征校准与跨域验证，八个基准；仍需复核数据划分和跨框架迁移限制。",
       "topics": [
         "reliability",
@@ -50,7 +50,9 @@
       "recommendation": "核心优先",
       "status": "ICML 2026（正式论文集核验）",
       "team": "Salesforce AI Research",
-      "section_checks": null
+      "section_checks": null,
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
       "catalog_id": "structural-testing-industry",
@@ -73,11 +75,6 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2601.18827"
-        },
-        {
-          "level": "abstract",
-          "source": "https://doi.org/10.1109/BigData66926.2025.11401679",
-          "note": "正式来源或项目页；IEEE链接未访问成功"
         }
       ],
       "events": [
@@ -95,7 +92,8 @@
       "recommendation": "时间冲突",
       "status": "作者新版列IEEE BigData 2025主会论文及DOI；IEEE页面被验证阻断",
       "team": "BMW Group及合作者（存量目录，待新版单位核验）",
-      "section_checks": null
+      "section_checks": null,
+      "date_basis": "arXiv首次公告为2026-01但已有2025会议出版线索；首次公开归属待核，暂不纳入。"
     },
     {
       "catalog_id": "lost-in-simulation",
@@ -103,11 +101,11 @@
       "url": "https://arxiv.org/abs/2601.17087",
       "arxiv": "2601.17087",
       "doi": null,
-      "first_public_date": null,
+      "first_public_date": "2026-01",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2601.17087",
       "checked": "2026-12-17",
-      "decision": "pending",
+      "decision": "L2",
       "reason": "四国真实参与者与模拟用户对照，测试环境代表性；单一零售任务域限制外推。",
       "topics": [
         "evaluation",
@@ -140,7 +138,9 @@
       "recommendation": "核心优先",
       "status": "ACL 2026 Long Papers（正式论文集核验）",
       "team": "UC Irvine、Cohere（存量目录）",
-      "section_checks": null
+      "section_checks": null,
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
       "catalog_id": "metr-time-horizon-11",
@@ -148,7 +148,7 @@
       "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
       "arxiv": null,
       "doi": null,
-      "first_public_date": null,
+      "first_public_date": "2026-01-29",
       "publication_date": "2026-01-29",
       "date_source": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
       "checked": "2026-12-17",
@@ -161,7 +161,8 @@
       "evidence": [
         {
           "level": "abstract",
-          "source": "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
+          "source": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
+          "note": "METR官方完整研究更新说明"
         }
       ],
       "events": [
@@ -174,7 +175,8 @@
       "recommendation": "事件",
       "status": "机构基准更新；非新增独立论文",
       "team": "METR",
-      "section_checks": null
+      "section_checks": null,
+      "date_basis": "基准更新公开日期，不是新增论文。"
     },
     {
       "catalog_id": "cooperbench",
@@ -182,11 +184,11 @@
       "url": "https://arxiv.org/abs/2601.13295",
       "arxiv": "2601.13295",
       "doi": null,
-      "first_public_date": null,
+      "first_public_date": "2026-01",
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2601.13295",
       "checked": "2026-12-17",
-      "decision": "pending",
+      "decision": "L2",
       "reason": "600余协作编码任务，对比协作与单Agent；测试协调质量而非仅代码质量，限制为编码协作。",
       "topics": [
         "evaluation",
@@ -214,7 +216,9 @@
       "recommendation": "核心优先",
       "status": "预印本；存量目录另列ICLR MALGAI Workshop，未复核workshop",
       "team": "Stanford University、SAP Labs US（官方项目页）",
-      "section_checks": null
+      "section_checks": null,
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
       "catalog_id": "agentic-uq",
@@ -222,11 +226,11 @@
       "url": "https://arxiv.org/abs/2601.15703",
       "arxiv": "2601.15703",
       "doi": null,
-      "first_public_date": null,
+      "first_public_date": "2026-01",
       "publication_date": "2026-10",
       "date_source": "https://arxiv.org/abs/2601.15703",
       "checked": "2026-12-17",
-      "decision": "pending",
+      "decision": "L2",
       "reason": "将不确定性作为记忆和选择性反思的控制信号；需检查校准与任务收益是否一致，不与同团队ACC合并。",
       "topics": [
         "reliability",
@@ -259,20 +263,22 @@
       "recommendation": "核心优先",
       "status": "EMNLP Findings 2026（正式论文集核验）",
       "team": "Salesforce AI Research",
-      "section_checks": null
+      "section_checks": null,
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "maestro-mas",
       "title": "MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability",
       "url": "https://arxiv.org/abs/2601.00481",
       "arxiv": "2601.00481",
       "doi": null,
-      "first_public_date": null,
+      "first_public_date": "2026-01",
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2601.00481",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "跨框架遥测、12个MAS实例、受控模型/工具变化；第4节方法使用多种输入来源，部分正确性依赖模型裁判，代表性有限。",
+      "decision": "L2",
+      "reason": "统一多智能体系统执行观测，基于12种实例比较架构、模型及工具配置下的重复运行、资源与故障。论文在所测实例中发现结构相似不保证执行稳定，部分失效仅在检查结果时可见。可借鉴跨框架轨迹接口与灰色故障定位；受架构样本、输入和裁判限制。",
       "topics": [
         "testability",
         "evaluation",
@@ -283,6 +289,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2601.00481"
+        },
+        {
+          "level": "abstract",
+          "source": "https://sands.kaust.edu.sa/publications/ma2026maestro/",
+          "note": "机构或作者项目来源"
         }
       ],
       "events": [
@@ -293,26 +304,28 @@
         }
       ],
       "recommendation": "核心优先",
-      "status": "预印本；未确认正式发表",
+      "status": "预印本",
       "team": "KAUST、MPI-SWS、北航、LUMS",
       "section_checks": {
         "source": "https://arxiv.org/html/2601.00481v1",
         "sections": "4.1–4.2、5.1",
         "scope": "重点章节核查，未完成全文审查或独立复现"
-      }
+      },
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
-      "catalog_id": null,
-      "title": "Beyond Perfect APIs: A Comprehensive Evaluation of LLM Agents Under Real-World API Complexity",
+      "catalog_id": "wildagteval",
+      "title": "Beyond Perfect APIs: Evaluating LLM Agents Under Realistic API Complexity",
       "url": "https://arxiv.org/abs/2601.00268",
       "arxiv": "2601.00268",
-      "doi": null,
-      "first_public_date": null,
-      "publication_date": null,
+      "doi": "10.18653/2026.emnlp-main.1965",
+      "first_public_date": "2026-01",
+      "publication_date": "2026-10",
       "date_source": "https://arxiv.org/abs/2601.00268",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "60类复杂条件可组合约3.2万配置；十个模型、孤立与累积复杂度、工具调用及失败处理评价。合成复杂度不等于真实部署；失败处理用LLM评分。",
+      "decision": "L2",
+      "reason": "WildAGTEval将工具文档约束及运行时复杂度组合用于多轮Agent评测。正式版报告7领域86函数、60种可独立启用的条件、约3.2万配置及300段多轮交互，11个模型的对照暴露累积复杂度下性能下降和错误宣称完成。正式版与1月预印本实验规模不同；3.2万是配置空间，不是已运行次数。",
       "topics": [
         "evaluation",
         "reliability",
@@ -323,6 +336,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2601.00268"
+        },
+        {
+          "level": "abstract",
+          "source": "https://aclanthology.org/2026.emnlp-main.1965/",
+          "note": "正式论文集、机构库或workshop成果目录"
         }
       ],
       "events": [
@@ -330,29 +348,40 @@
           "type": "arxiv-v1-submitted",
           "date": "2026-01-01",
           "source": "https://arxiv.org/abs/2601.00268"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://aclanthology.org/2026.emnlp-main.1965/"
         }
       ],
       "recommendation": "核心优先",
-      "status": "预印本；未确认正式发表",
+      "status": "EMNLP 2026 主会",
       "team": "Amazon、KAIST、Pittsburgh、UIUC",
       "section_checks": {
         "source": "https://arxiv.org/html/2601.00268v1",
         "sections": "5.1–5.2、Limitations",
         "scope": "重点章节核查，未完成全文审查或独立复现"
-      }
+      },
+      "date_note": "OpenReview匿名版本搜索命中，论坛验证阻断，公开时间未知；1月为目前可证实的最早公开月份，迟到证据可修订。",
+      "alias_titles": [
+        "Beyond Perfect APIs: A Comprehensive Evaluation of LLM Agents Under Real-World API Complexity"
+      ],
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "reliabilitybench",
       "title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
       "url": "https://arxiv.org/abs/2601.06112",
       "arxiv": "2601.06112",
       "doi": null,
-      "first_public_date": null,
+      "first_public_date": "2026-01",
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2601.06112",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "重复执行、语义等价扰动、工具故障注入与状态断言；1280次执行但验证子集每领域5任务、两模型两架构、k=2，合成环境。需检查资源可复现性，不以间接引用数代替质量。",
+      "decision": "L2",
+      "reason": "以重复运行、语义扰动、工具故障构造可靠性测试维度，并以最终业务状态而非文本一致性为判据。作者报告1280次执行、两模型与两架构、四领域；每领域验证子集仅5项任务，重复次数k=2，合成环境，代码及数据的复现条件尚待核查。",
       "topics": [
         "reliability",
         "fuzzing",
@@ -373,26 +402,29 @@
         }
       ],
       "recommendation": "核心优先",
-      "status": "独立作者预印本；未确认同行评审",
+      "status": "预印本（独立研究）",
       "team": "Aayush Gupta（论文致谢说明独立开展）",
       "section_checks": {
         "source": "https://arxiv.org/html/2601.06112v1",
         "sections": "5.1、6.2、结论及致谢",
         "scope": "重点章节核查，未完成全文审查或独立复现"
-      }
+      },
+      "date_note": "正文题页写January 02, 2025，与arXiv提交日期不一致；内部日期不是公开证据，目前未找到更早可核实的公开版本。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "when-agents-fail-to-act",
       "title": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
       "url": "https://arxiv.org/abs/2601.16280",
       "arxiv": "2601.16280",
-      "doi": null,
-      "first_public_date": null,
-      "publication_date": null,
+      "doi": "10.1109/ICAIBD69640.2026.11637248",
+      "first_public_date": "2026-01",
+      "publication_date": "2026-05",
       "date_source": "https://arxiv.org/abs/2601.16280",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "12类故障分类、1980个确定性测试实例；需核查任务多样性及是否仅测工具调用，不能外推到整个系统。",
+      "decision": "L2",
+      "reason": "按工具初始化、参数、执行及结果解释划分12类故障，通过1980个确定性实例测试调用可靠性。适合作为工具层单元测试和错误分类参考，尚未核查任务多样性与复杂多智能体协作的外部有效性。",
       "topics": [
         "diagnosis",
         "reliability",
@@ -402,6 +434,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2601.16280"
+        },
+        {
+          "level": "abstract",
+          "source": "https://ink.library.smu.edu.sg/sis_research/11347/",
+          "note": "正式论文集、机构库或workshop成果目录"
         }
       ],
       "events": [
@@ -409,25 +446,32 @@
           "type": "arxiv-v1-submitted",
           "date": "2026-01-22",
           "source": "https://arxiv.org/abs/2601.16280"
+        },
+        {
+          "type": "publication",
+          "date": "2026-05",
+          "source": "https://ink.library.smu.edu.sg/sis_research/11347/"
         }
       ],
       "recommendation": "直接相关",
-      "status": "作者称ICAIBD 2026接收；待正式来源",
-      "team": "未核验",
-      "section_checks": null
+      "status": "ICAIBD 2026 会议论文",
+      "team": "Singapore Management University（Zhaoxia Wang）；其他作者单位未核验",
+      "section_checks": null,
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "safepro",
       "title": "SafePro: Evaluating the Safety of Professional-Level AI Agents",
       "url": "https://arxiv.org/abs/2601.06663",
       "arxiv": "2601.06663",
       "doi": null,
-      "first_public_date": null,
+      "first_public_date": "2026-01",
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2601.06663",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "确认使用OpenHands CodeAct代理、工具操作和最多25轮交互，不只是静态安全提示；多评判模型交叉对照，但重点是指令遵循安全，非完整多Agent协作安全。",
+      "decision": "L2",
+      "reason": "面向专业任务环境的安全评测，275项任务覆盖9行业51职业；以OpenHands CodeAct代理实际执行并由LLM裁判判定不安全行为，比较安全提示及守护方案。覆盖主要为美国职业和单用户指令工作流，并非全面多智能体安全或真实损害发生率。",
       "topics": [
         "security",
         "evaluation",
@@ -437,6 +481,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2601.06663"
+        },
+        {
+          "level": "abstract",
+          "source": "https://safeprobench.github.io/safepro/",
+          "note": "机构或作者项目来源"
         }
       ],
       "events": [
@@ -447,26 +496,28 @@
         }
       ],
       "recommendation": "核心优先",
-      "status": "预印本；未确认正式发表",
+      "status": "预印本",
       "team": "UCSC、UCSB、Cisco Research",
       "section_checks": {
         "source": "https://arxiv.org/html/2601.06663v1",
         "sections": "3.2、4.1、4.3、结论",
         "scope": "重点章节核查，未完成全文审查或独立复现"
-      }
+      },
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "aema",
       "title": "AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems",
       "url": "https://arxiv.org/abs/2601.11903",
       "arxiv": "2601.11903",
       "doi": null,
-      "first_public_date": null,
-      "publication_date": null,
+      "first_public_date": "2026-01",
+      "publication_date": "2026-01-27",
       "date_source": "https://arxiv.org/abs/2601.11903",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "评价计划与分阶段审计，对照单LLM评判和人类参考，重复30次及两种发票输入各20次；业务场景窄。HTML v1标题页另显示2026-08-24，日期不一致需独立核验。",
+      "decision": "L2",
+      "reason": "将多智能体业务工作流评估拆成计划、分步骤裁判和可审计汇总，并与单裁判及人工参考对比。固定发票流程重复实验显示一致性潜力；任务范围窄、连续评分仍有波动，不能据此声称普遍有效。",
       "topics": [
         "evaluation",
         "oracle",
@@ -476,6 +527,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2601.11903"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+          "note": "正式论文集、机构库或workshop成果目录"
         }
       ],
       "events": [
@@ -483,16 +539,24 @@
           "type": "arxiv-v1-submitted",
           "date": "2026-01-17",
           "source": "https://arxiv.org/abs/2601.11903"
+        },
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
         }
       ],
       "recommendation": "直接相关",
-      "status": "作者备注AAAI W51 workshop，未独立核验",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
       "team": "Accenture（工作完成单位）；作者另列UCSD、UCI",
       "section_checks": {
         "source": "https://arxiv.org/html/2601.11903v1",
         "sections": "4.1–4.3、5",
         "scope": "重点章节核查，未完成全文审查或独立复现"
-      }
+      },
+      "date_note": "官方workshop列表确认2026-01-27公开，arXiv编号确认首次公告月2026-01；HTML题页另有8月日期，保留冲突但不影响已证实的1月公开。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv编号2601代表首次公告月份（官方规则），仅月精度；以目前可核实的最早公开来源归属，后续发现更早来源可修订。"
     },
     {
       "catalog_id": null,
@@ -549,7 +613,22 @@
       "source": "IEEE、Crossref",
       "query": "10.1109/BigData66926.2025.11401679",
       "status": "inaccessible"
+    },
+    {
+      "source": "arXiv官方规则",
+      "query": "https://info.arxiv.org/help/availability.html",
+      "status": "首公告月核验；各类别月度列表访问失败"
+    },
+    {
+      "source": "ACL Anthology、SMU、KAUST、SafePro、AAAI Workshop",
+      "query": "按标题及作者检索更新发表记录和团队归属",
+      "status": "核验；OpenReview日期未能访问"
+    },
+    {
+      "source": "网页检索",
+      "query": "四个新候选精确标题加before:2026-01-01（MAESTRO / Beyond Perfect APIs / ReliabilityBench / SafePro）",
+      "status": "未获得可独立验证之较早公开日期；搜索日期过滤不能视为穷尽"
     }
   ],
-  "tests": "现有仓库单元测试6项通过；validate.py通过（119 papers, 55 groups, 0 candidates）。新筛选JSON仅暂存候选；自检记录计数、去重、目录ID和主题，未发布正式统计。"
+  "tests": "提交前：现有6项单元测试通过、validate.py通过（125 papers, 55 groups, 0 candidates）；本批一次性跨文件校验通过（13条、10个唯一L2目录引用、主题与arXiv ID一致）。未将一次性校验加入CI。"
 }
