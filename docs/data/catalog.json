@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "topics": [
+    {
+      "id": "evaluation",
+      "en": "Evaluation Science",
+      "zh": "评测科学",
+      "description": "效度、重复实验、成本、可复现性和评测基础设施"
+    },
+    {
+      "id": "testability",
+      "en": "Testability & Coverage",
+      "zh": "可测试性与覆盖",
+      "description": "Harness 契约、覆盖准则、测试充分性"
+    },
+    {
+      "id": "generation",
+      "en": "Test Generation",
+      "zh": "自动化测试生成",
+      "description": "业务规则、场景、边界与多轮测试"
+    },
+    {
+      "id": "oracle",
+      "en": "Test Oracle",
+      "zh": "测试预言",
+      "description": "行为约束、正确性判定、评审校准"
+    },
+    {
+      "id": "reliability",
+      "en": "Reliability Engineering",
+      "zh": "可靠性工程",
+      "description": "一致性、鲁棒性、可预测性及恢复"
+    },
+    {
+      "id": "fuzzing",
+      "en": "Fault Injection & Fuzzing",
+      "zh": "故障注入与模糊测试",
+      "description": "工具故障、差分测试、扰动、工作流测试"
+    },
+    {
+      "id": "diagnosis",
+      "en": "Fault Diagnosis",
+      "zh": "故障诊断",
+      "description": "轨迹、关键失败步骤、因果归因"
+    },
+    {
+      "id": "verification",
+      "en": "Runtime Verification",
+      "zh": "运行时验证",
+      "description": "状态约束、行为监控、形式化验证"
+    },
+    {
+      "id": "security",
+      "en": "Safety & Security",
+      "zh": "安全与信息安全",
+      "description": "权限、提示注入、工具链安全与风险"
+    },
+    {
+      "id": "regression",
+      "en": "Regression & Continuous QA",
+      "zh": "回归与持续质量保障",
+      "description": "版本差异、修复验证、CI、生产监测"
+    }
+  ],
+  "labs": [
+    {
+      "id": "sage",
+      "name": "Princeton SAgE",
+      "url": "https://sage.cs.princeton.edu/",
+      "priority": "核心",
+      "note": "评测科学、可靠性、HAL 与开放世界评测",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "id": "uiuc",
+      "name": "UIUC · Yiling Lou",
+      "url": "https://yilinglou.github.io/publication.html",
+      "priority": "核心",
+      "note": "Harness 测试、工作流模糊测试与缺陷复现",
+      "tags": [
+        "testability",
+        "fuzzing",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "tsinghua",
+      "name": "Tsinghua · Zhenpeng Chen",
+      "url": "https://chenzhenpeng18.github.io/publication",
+      "priority": "核心",
+      "note": "智能体框架软件缺陷、测试生成、修复研究",
+      "tags": [
+        "testability",
+        "generation",
+        "fuzzing"
+      ]
+    },
+    {
+      "id": "tulane",
+      "name": "Tulane · Hridesh Rajan / collaborators",
+      "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/83/AgentInspect-Diagnosing-Behavioral-Failures-in-Artificial-Intelligence-Agents",
+      "priority": "核心",
+      "note": "AgentInspect、行为故障与轨迹判定",
+      "tags": [
+        "diagnosis",
+        "oracle",
+        "testability"
+      ]
+    },
+    {
+      "id": "msr",
+      "name": "Microsoft Research · Agentic Systems",
+      "url": "https://www.microsoft.com/en-us/research/publication/agentrx-diagnosing-ai-agent-failures-from-execution-trajectories/",
+      "priority": "核心",
+      "note": "执行轨迹诊断、故障归因",
+      "tags": [
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Research · AI for Code",
+      "url": "https://research.ibm.com/publications/tangent-an-empirical-study-of-testing-practices-for-llm-based-agent-applications",
+      "priority": "核心",
+      "note": "Agent 应用的实证测试研究、产业质量实践",
+      "tags": [
+        "testability",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "berkeley",
+      "name": "UC Berkeley · Sky Computing Lab",
+      "url": "https://sky.cs.berkeley.edu/project/mast/",
+      "priority": "专项",
+      "note": "多智能体系统失败分类",
+      "tags": [
+        "diagnosis",
+        "reliability"
+      ]
+    },
+    {
+      "id": "eth",
+      "name": "ETH Zurich · SPY Lab",
+      "url": "https://github.com/ethz-spylab",
+      "priority": "专项",
+      "note": "智能体对抗安全与 AgentDojo",
+      "tags": [
+        "security"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "id": "alpha-smith",
+      "title": "α-Smith: Workflow-Level Fuzzing for Agent Frameworks",
+      "date": "2026-12-13",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2612.20320",
+      "note": "以参考工作流语义为测试预言，使用差分执行检测框架缺陷。",
+      "tags": [
+        "fuzzing",
+        "oracle"
+      ],
+      "labs": [
+        "uiuc",
+        "tsinghua"
+      ],
+      "arxiv": "2612.20320",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "agentest",
+      "title": "AgenTest: Mining Business Rules to Test LLM Agents for Business Logic Bugs",
+      "date": "2026-10-20",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2610.28116",
+      "note": "提取业务规则并测试多轮交互中的逻辑缺陷，重视完整轨迹而非仅最终状态。",
+      "tags": [
+        "generation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2610.28116",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "harnesstester",
+      "title": "Complex Agents, Shallow Tests: Demystifying and Enhancing Test Adequacy of Agent Harness in the Wild",
+      "date": "2026-10-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2610.04921",
+      "note": "研究 LLM 依赖代码的测试覆盖不足，通过组件契约生成 Harness 测试。",
+      "tags": [
+        "testability",
+        "generation"
+      ],
+      "labs": [
+        "uiuc",
+        "tsinghua"
+      ],
+      "arxiv": "2610.04921",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "agentbug-smith",
+      "title": "AgentBug-Smith: Automatically Reproducing Real-World Harness Bugs in Agentic Systems",
+      "date": "2026-09-29",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2609.37864",
+      "note": "自动复现真实智能体 Harness 缺陷，支持故障分析与回归研究。",
+      "tags": [
+        "diagnosis",
+        "regression"
+      ],
+      "labs": [
+        "uiuc",
+        "tsinghua"
+      ],
+      "arxiv": "2609.37864",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "tangent",
+      "title": "Tangent: An Empirical Study of Testing Practices for LLM-Based Agent Applications",
+      "date": "2026-10",
+      "status": "ASE 2026",
+      "url": "https://doi.org/10.1145/3832783.3837414",
+      "note": "研究开源应用及产业中的测试方式、测试层级、验证策略和覆盖缺口。",
+      "tags": [
+        "testability",
+        "evaluation"
+      ],
+      "labs": [
+        "ibm"
+      ],
+      "arxiv": "2608.08413",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "agentinspect",
+      "title": "AgentInspect: Diagnosing Behavioral Failures in Artificial Intelligence Agents",
+      "date": "2026",
+      "status": "ISSTA 2026",
+      "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/83/AgentInspect-Diagnosing-Behavioral-Failures-in-Artificial-Intelligence-Agents",
+      "note": "比较真实及模拟工具响应下的执行轨迹，检测行为故障。",
+      "tags": [
+        "diagnosis",
+        "fuzzing",
+        "oracle"
+      ],
+      "labs": [
+        "tulane"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "agentrx",
+      "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+      "date": "2026-10",
+      "status": "EMNLP 2026 Findings",
+      "url": "https://aclanthology.org/2026.findings-emnlp.598/",
+      "note": "以标注失败轨迹和自动诊断框架定位关键失败步骤及原因。",
+      "tags": [
+        "diagnosis"
+      ],
+      "labs": [
+        "msr"
+      ],
+      "arxiv": "2602.02475",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "reliability",
+      "title": "Towards a Science of AI Agent Reliability",
+      "date": "2026",
+      "status": "论文及官方仪表盘",
+      "url": "https://hal.cs.princeton.edu/reliability/",
+      "note": "用一致性、鲁棒性、可预测性及安全性分析任务准确率之外的质量。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "security"
+      ],
+      "labs": [
+        "sage"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "hal",
+      "title": "HAL: The Holistic Agent Leaderboard",
+      "date": "2026",
+      "status": "官方研究项目",
+      "url": "https://hal.cs.princeton.edu/",
+      "note": "提供标准化、多任务、成本感知的 Agent 评测基础设施。",
+      "tags": [
+        "evaluation"
+      ],
+      "labs": [
+        "sage"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "mast",
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "date": "2025",
+      "status": "NeurIPS 2025 Datasets and Benchmarks",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html",
+      "note": "从真实多智能体执行中建立失败模式分类，支持诊断及测试设计。",
+      "tags": [
+        "diagnosis",
+        "reliability"
+      ],
+      "labs": [
+        "berkeley"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "qa-practices",
+      "title": "A Large-Scale Empirical Study of Quality Assurance Practices and Gaps in AI Agents",
+      "date": "2026-09-15",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2609.17698",
+      "note": "分析开源 LLM Agent 项目的质量保障实践和缺口。",
+      "tags": [
+        "testability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2609.17698",
+      "checked": "2026-12-17",
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    }
+  ],
+  "resources": [
+    {
+      "name": "HAL",
+      "url": "https://hal.cs.princeton.edu/",
+      "note": "统一评测基础设施与排行榜",
+      "tags": [
+        "evaluation"
+      ]
+    },
+    {
+      "name": "HAL Reliability",
+      "url": "https://hal.cs.princeton.edu/reliability/",
+      "note": "多维可靠性仪表盘",
+      "tags": [
+        "reliability"
+      ]
+    },
+    {
+      "name": "AgentRx",
+      "url": "https://github.com/microsoft/AgentRx",
+      "note": "故障诊断框架",
+      "tags": [
+        "diagnosis"
+      ]
+    },
+    {
+      "name": "AgentInspect artifact",
+      "url": "https://zenodo.org/records/21482543",
+      "note": "实验复现包",
+      "tags": [
+        "diagnosis",
+        "fuzzing"
+      ]
+    },
+    {
+      "name": "Tangent artifact",
+      "url": "https://github.com/aster-test-generation/tangent-ase-2026",
+      "note": "测试实践数据与复现资料",
+      "tags": [
+        "testability"
+      ]
+    },
+    {
+      "name": "MAST",
+      "url": "https://sky.cs.berkeley.edu/project/mast/",
+      "note": "多智能体失败分类与数据",
+      "tags": [
+        "diagnosis"
+      ]
+    },
+    {
+      "name": "AgentDojo",
+      "url": "https://github.com/ethz-spylab/agentdojo",
+      "note": "动态攻击与防御评测环境",
+      "tags": [
+        "security"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "url": "https://export.arxiv.org/api/query",
+      "mode": "auto",
+      "note": "每周候选发现；仅元数据，不自动认定发表"
+    },
+    {
+      "id": "issta",
+      "name": "ISSTA",
+      "url": "https://conf.researchr.org/series/issta",
+      "mode": "manual",
+      "note": "会议正式论文、测试与分析"
+    },
+    {
+      "id": "icse",
+      "name": "ICSE",
+      "url": "https://conf.researchr.org/series/icse",
+      "mode": "manual",
+      "note": "软件工程"
+    },
+    {
+      "id": "fse",
+      "name": "FSE",
+      "url": "https://conf.researchr.org/series/fse",
+      "mode": "manual",
+      "note": "软件工程"
+    },
+    {
+      "id": "ase",
+      "name": "ASE",
+      "url": "https://conf.researchr.org/series/ase",
+      "mode": "manual",
+      "note": "自动化软件工程"
+    },
+    {
+      "id": "icst",
+      "name": "ICST",
+      "url": "https://conf.researchr.org/series/icst",
+      "mode": "manual",
+      "note": "测试、验证"
+    },
+    {
+      "id": "openreview",
+      "name": "OpenReview",
+      "url": "https://openreview.net/",
+      "mode": "manual",
+      "note": "核查评审及发表状态"
+    },
+    {
+      "id": "pmlr",
+      "name": "PMLR",
+      "url": "https://proceedings.mlr.press/",
+      "mode": "manual",
+      "note": "机器学习会议正式出版"
+    },
+    {
+      "id": "acl",
+      "name": "ACL Anthology",
+      "url": "https://aclanthology.org/",
+      "mode": "manual",
+      "note": "语言模型与 Agent 诊断"
+    }
+  ]
+}

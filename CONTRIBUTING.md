@@ -1,0 +1,2 @@
+# Contributing
+Open an issue or PR with primary source, exact title, publication status, relevant topic IDs, a concise original Chinese note, evidence level and checked date. State whether evidence is an abstract, full paper, or replicated experiment. See research/DATA.md. Use the candidate list as a discovery queue, not a source of accepted claims. Do not duplicate a preprint and its published version. Run the validation and tests in README. Corrections are welcome; preserve history via commits. Do not upload copyrighted full texts.

@@ -1,5 +1,32 @@
-# Agentic Quality Research
+# Agentic Quality Research · 智能体系统质量工程研究观察站
 
-智能体系统质量工程开放研究观察站 / An open research observatory for agentic systems quality engineering.
+An open research observatory for testing, evaluation, reliability and continuous assurance of agentic systems.
 
-Initialization in progress.
+[网站（启用 Pages 后）](https://bitifirefly.github.io/agentic-quality-research/) · [研究范围](research/SCOPE.md) · [跟踪方法](research/PROTOCOL.md) · [数据规范](research/DATA.md)
+
+## 研究目标
+以 **Testing of Agents** 为核心，研究智能体软件系统自身的质量，而非泛化收集使用 Agent 测试传统软件的论文。覆盖模型与 Harness 交互、业务行为、测试预言、可靠性、安全、诊断、回归及持续保障。以研究证据为基础，不做未经核查的排行榜或宣传。
+
+## 目录
+- `docs/`：静态网站及公开数据；无需 Node 或外部 CDN。
+- `docs/data/catalog.json`：正式收录的研究、团队、分类、工具与来源。
+- `docs/data/candidates.json`：自动发现的待筛选 arXiv 候选（不是已审核研究）。
+- `research/`：范围、跟踪协议、数据规范、报告与专题。
+- `scripts/`：候选采集、数据验证、测试。
+- `.github/workflows/`：自动验证、定期跟踪与 Pages 发布。
+
+## 运行
+Python 3.11+，仅标准库。
+```sh
+python -m unittest discover -s scripts -p 'test_*.py'
+python scripts/validate.py
+python -m http.server 8000 --directory docs
+# 可选：联网收集最近 21 天的 arXiv 候选
+python scripts/collect.py
+```
+
+## GitHub Pages
+首次由仓库管理员进入 Settings → Pages → Build and deployment → Source，选择 **GitHub Actions**。之后运行 Actions → Research & Pages → Run workflow，或提交 main 触发。工作流每周一 03:17 UTC 自动采集，验证后持久化候选并部署网站。手动运行也会采集；push 仅验证并发布。若采集失败，保留已有数据，不发布空结果；检查 Actions 日志。若 Pages 未启用或仓库策略阻止 bot push，需要管理员处理。自动检索仅覆盖 arXiv；实验室官网与会议正式成果需按协议独立核查。
+
+## 贡献
+参见 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [AGENTS.md](AGENTS.md)。初始研究条目只核查公开摘要或官方页面，未做全文审稿或独立实验复现。第三方论文、代码和数据遵循各自许可证；仓库只保存必要书目信息、自撰解读和链接。
