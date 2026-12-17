@@ -152,6 +152,49 @@
       "tags": [
         "security"
       ]
+    },
+    {
+      "id": "berkeley-rdi",
+      "name": "UC Berkeley · RDI / AgentBeats",
+      "url": "https://rdi.berkeley.edu/agentx-agentbeats",
+      "priority": "专项",
+      "note": "开放标准、可复现的 Agent 评测与交互协议",
+      "tags": [
+        "evaluation"
+      ]
+    },
+    {
+      "id": "cmu-neulab",
+      "name": "CMU · NeuLab / Graham Neubig",
+      "url": "https://www.cs.cmu.edu/~neulab/publications.html",
+      "priority": "专项",
+      "note": "人机协作评测、真实软件智能体与交互质量",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "id": "metr",
+      "name": "METR",
+      "url": "https://metr.org/",
+      "priority": "专项",
+      "note": "自主任务时间跨度、评测有效性、真实软件工程效用",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce AI Research · Jiaxin Zhang",
+      "url": "https://jxzhangjhu.github.io/",
+      "priority": "专项",
+      "note": "Agent 轨迹级置信校准、可靠性与不确定性",
+      "tags": [
+        "reliability",
+        "oracle"
+      ]
     }
   ],
   "papers": [
@@ -285,9 +328,9 @@
     {
       "id": "reliability",
       "title": "Towards a Science of AI Agent Reliability",
-      "date": "2026",
-      "status": "论文及官方仪表盘",
-      "url": "https://hal.cs.princeton.edu/reliability/",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/rabanser26a.html",
       "note": "用一致性、鲁棒性、可预测性及安全性分析任务准确率之外的质量。",
       "tags": [
         "evaluation",
@@ -297,16 +340,22 @@
       "labs": [
         "sage"
       ],
-      "arxiv": "",
+      "arxiv": "2602.16666",
       "checked": "2026-12-17",
-      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Princeton SAgE",
+        "source": "https://sage.cs.princeton.edu/",
+        "citations": null
+      }
     },
     {
       "id": "hal",
-      "title": "HAL: The Holistic Agent Leaderboard",
+      "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
       "date": "2026",
-      "status": "官方研究项目",
-      "url": "https://hal.cs.princeton.edu/",
+      "status": "ICLR 2026",
+      "url": "https://arxiv.org/abs/2510.11977",
       "note": "提供标准化、多任务、成本感知的 Agent 评测基础设施。",
       "tags": [
         "evaluation"
@@ -314,9 +363,15 @@
       "labs": [
         "sage"
       ],
-      "arxiv": "",
+      "arxiv": "2510.11977",
       "checked": "2026-12-17",
-      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Princeton SAgE",
+        "source": "https://proceedings.iclr.cc/papers/search?q=Agent+on",
+        "citations": null
+      }
     },
     {
       "id": "mast",
@@ -454,6 +509,318 @@
       "arxiv": "2612.19882",
       "checked": "2026-12-17",
       "evidence": "公开摘要或官方研究页面核查；未独立复现"
+    },
+    {
+      "id": "log-analysis",
+      "title": "Log analysis is necessary for credible evaluation of AI agents",
+      "date": "2026-05-08",
+      "status": "预印本 / ICML 2026 Workshop",
+      "url": "https://arxiv.org/abs/2605.08545",
+      "note": "系统检查输入、执行与输出日志，识别基准漏洞、真实部署效度不足及最终成功掩盖的风险；轨迹裁判仍需独立验证。",
+      "tags": [
+        "evaluation",
+        "diagnosis",
+        "oracle"
+      ],
+      "labs": [
+        "sage"
+      ],
+      "arxiv": "2605.08545",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Princeton SAgE",
+        "source": "https://peterkirgis.github.io/research/log-analysis",
+        "citations": null
+      }
+    },
+    {
+      "id": "life-after-saturation",
+      "title": "Life After Benchmark Saturation: A Case Study of CORE-Bench",
+      "date": "2026-06-23",
+      "status": "预印本 / ICML 2026 Workshop",
+      "url": "https://arxiv.org/abs/2606.26158",
+      "note": "以科研复现为案例，研究准确率趋于饱和后仍有区分力的有效性、分布外泛化、效率、可靠性与人机协作指标。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [
+        "sage"
+      ],
+      "arxiv": "2606.26158",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Princeton SAgE",
+        "source": "https://sage.cs.princeton.edu/",
+        "citations": null
+      }
+    },
+    {
+      "id": "inference-flaws",
+      "title": "Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers",
+      "date": "2026",
+      "status": "ICLR 2026",
+      "url": "https://arxiv.org/abs/2411.17501",
+      "note": "研究验证器误报漏报如何限制多次采样的性能收益；对 Agent 测试预言和重复尝试的可信度具有方法论价值。首次预印本为2024年，按2026正式会议收录。",
+      "tags": [
+        "oracle",
+        "evaluation"
+      ],
+      "labs": [
+        "sage"
+      ],
+      "arxiv": "2411.17501",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Princeton；作者正式发表记录",
+        "source": "https://www.cs.princeton.edu/~arvindn/publications/",
+        "citations": null
+      }
+    },
+    {
+      "id": "crux-shadow",
+      "title": "Can AI agents conduct open-ended AI research? Early evidence from two case studies",
+      "date": "2026-07-29",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2607.27191",
+      "note": "提出影子评测，让 Agent 独立研究尚未公开论文的问题并由原作者评审。两项案例揭示工程执行与科学判断之间的差距；不外推到所有科研任务。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [
+        "sage"
+      ],
+      "arxiv": "2607.27191",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Princeton SAgE / CRUX",
+        "source": "https://cruxevals.com/crux/can-ai-agents-conduct-research/",
+        "citations": null
+      }
+    },
+    {
+      "id": "map-production",
+      "title": "Measuring Agents in Production",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/pan26a.html",
+      "note": "基于产业开发者调查与访谈研究真实部署中的模型、控制流程、人工介入和质量评测实践；为企业 Agent 测试目标提供实证依据。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [
+        "ibm"
+      ],
+      "arxiv": "2512.04123",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UC Berkeley、IBM Research 等合作团队",
+        "source": "https://research.ibm.com/publications/measuring-agents-in-production",
+        "citations": null
+      }
+    },
+    {
+      "id": "yehudai-agent-survey",
+      "title": "A Survey on Evaluation of LLM-based Agents",
+      "date": "2026",
+      "status": "ACL 2026 Findings",
+      "url": "https://aclanthology.org/2026.findings-acl.1330/",
+      "note": "从基础能力、特定领域、通用智能体、评测维度和开发者工具五方面综述评测，指出成本、安全、鲁棒性及细粒度评价的不足。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [
+        "ibm"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "IBM Research、Yale 等合作团队",
+        "source": "https://research.ibm.com/publications/a-survey-on-evaluation-of-llm-based-agents",
+        "citations": null
+      }
+    },
+    {
+      "id": "agentbeats",
+      "title": "AgentBeats: Agentifying Agent Assessment for Openness, Standardization, and Reproducibility",
+      "date": "2026-06-11",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.13608",
+      "note": "将评价者也实现为 Agent，使用 A2A 与 MCP 等标准接口解耦被测系统和测试实现；通过开放竞赛及代码智能体案例研究可互操作性。",
+      "tags": [
+        "evaluation",
+        "testability"
+      ],
+      "labs": [
+        "berkeley-rdi"
+      ],
+      "arxiv": "2606.13608",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UC Berkeley RDI",
+        "source": "https://rdi.berkeley.edu/agentx-agentbeats",
+        "citations": null
+      }
+    },
+    {
+      "id": "agentsuite",
+      "title": "AgentSuite: Toward More Reliable Agent Evaluation with a Component-Based Benchmark Auditing Pipeline",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/suh26a.html",
+      "note": "按用户指令、环境、工具、参考轨迹和评分协议等组件审查评测基准，处理测试基础设施自身的隐藏缺陷。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Zhen Dong 等研究团队；正式 ICML 论文",
+        "source": "https://dong-zhen.com/",
+        "citations": null
+      }
+    },
+    {
+      "id": "pulse-human-agent",
+      "title": "How can we assess human-agent interactions? Case studies in software agent design",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/chen26da.html",
+      "note": "提出 PULSE，将用户反馈、满意度预测及人机交互实验结合，以降低完全人工评价成本；关注协作效用而非只测全自主成功率。",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ],
+      "labs": [
+        "cmu-neulab"
+      ],
+      "arxiv": "2510.09801",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "CMU NeuLab 等合作团队",
+        "source": "https://www.cs.cmu.edu/~neulab/publications.html",
+        "citations": null
+      }
+    },
+    {
+      "id": "agentic-confidence",
+      "title": "Agentic Confidence Calibration",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/zhang26gy.html",
+      "note": "利用完整执行轨迹的过程特征校准 Agent 成功概率，研究多步行为中的可预测性和不确定性；可用于人工接管及风险分层。",
+      "tags": [
+        "reliability",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [
+        "salesforce"
+      ],
+      "arxiv": "2601.15778",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Salesforce AI Research",
+        "source": "https://jxzhangjhu.github.io/",
+        "citations": null
+      }
+    },
+    {
+      "id": "leaderboard-reliability",
+      "title": "Agent Evaluation Reliability: More Tasks Won't (Always) Fix An Agent Leaderboard",
+      "date": "2026-09-30",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2610.00651",
+      "note": "通过方差分解分析任务、scaffold 与模型比较中的不确定性；单纯增加同类任务未必提高模型排名可靠性。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2610.00651",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Stanford、UIUC 合作研究；论文作者及机构记录",
+        "source": "https://www.alphaxiv.org/abs/2610.00651",
+        "citations": null
+      }
+    },
+    {
+      "id": "metr-horizon-assumptions",
+      "title": "Impact of modeling assumptions on time horizon results",
+      "date": "2026-03-20",
+      "status": "METR 研究说明",
+      "url": "https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/",
+      "note": "分析时间跨度估计对任务集合、模型拟合方式等假设的敏感性，说明长期自主执行能力测量需要不确定性分析。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [
+        "metr"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "METR 专项研究机构",
+        "source": "https://metr.org/time-horizons/",
+        "citations": null
+      }
+    },
+    {
+      "id": "metr-swe-prs",
+      "title": "Many SWE-bench-Passing PRs Would Not Be Merged into Main",
+      "date": "2026-03-10",
+      "status": "METR 研究说明",
+      "url": "https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/",
+      "note": "由真实仓库维护者审查通过基准测试的智能体生成 PR，区分测试通过与实际可合并性；适用于 Coding Agent 质量评测效度研究。",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ],
+      "labs": [
+        "metr"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "METR 专项研究机构",
+        "source": "https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/",
+        "citations": null
+      }
     }
   ],
   "resources": [

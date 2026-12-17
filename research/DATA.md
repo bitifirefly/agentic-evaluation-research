@@ -11,3 +11,6 @@ catalog 包含 version、updated（目录内容更新日期）、topics、labs�
 - 所有链接使用 HTTPS；候选数据为非可信输入，前端只作为文本渲染。正式条目和候选通过 arxiv ID 去重显示。编辑正式条目时，应同时检查 DOI/标题别名；候选不代表发表或研究质量。
 
 若无新候选，仍记录成功检索时间。若任何 API 请求失败，不替换原文件。自动扫描是关键词启发式发现，不是系统综述检索，不保证召回率。
+
+## 年度扩充可选字段（兼容 v1）
+论文条目的 `selection` 对象记录 `route`（research-team 或 citation-impact）、`team`（可确认研究团队/机构）、`source`（收录依据 HTTPS URL）、`citations`（未核查为 null；如已核查则为含数据库、计数、查询日及可选同年同主题分位的对象）。历史条目暂可无此字段，逐批补全。不把 null 当作零。
