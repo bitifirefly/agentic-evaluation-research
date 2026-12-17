@@ -195,6 +195,76 @@
         "reliability",
         "oracle"
       ]
+    },
+    {
+      "id": "nanda-lero",
+      "name": "University of Ottawa Nanda Lab / Lero · Lionel Briand",
+      "url": "https://www.nanda-lab.ca/team/director",
+      "priority": "核心",
+      "note": "软件测试、黑盒工作流边界测试；与 Lero 合作研究",
+      "tags": [
+        "generation",
+        "testability",
+        "oracle"
+      ]
+    },
+    {
+      "id": "hkust-castle",
+      "name": "HKUST · CASTLE",
+      "url": "https://cse.hkust.edu.hk/pg/research/projects/scc/castle/",
+      "priority": "核心",
+      "note": "程序分析、测试及 Model–Harness 边界缺陷",
+      "tags": [
+        "testability",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "queens-sail",
+      "name": "Queen’s University · SAIL / MCIS 合作",
+      "url": "https://mcislab.github.io/publications.html",
+      "priority": "专项",
+      "note": "软件仓库挖掘、智能体测试实践及质量演化",
+      "tags": [
+        "testability",
+        "regression"
+      ]
+    },
+    {
+      "id": "uam-miso",
+      "name": "Universidad Autónoma de Madrid · MISO",
+      "url": "https://miso.es/",
+      "priority": "专项",
+      "note": "模型驱动软件工程、对话系统自动测试与蜕变关系",
+      "tags": [
+        "generation",
+        "oracle",
+        "testability"
+      ]
+    },
+    {
+      "id": "hust-haoyu",
+      "name": "Huazhong University of Science and Technology · Haoyu Wang / Yanjie Zhao",
+      "url": "https://conf.researchr.org/track/issta-2026/issta-2026-research-papers",
+      "priority": "专项",
+      "note": "规范感知框架测试与主动测试预言",
+      "tags": [
+        "fuzzing",
+        "oracle",
+        "generation"
+      ]
+    },
+    {
+      "id": "concordia-tan",
+      "name": "Concordia University · Shin Hwei Tan",
+      "url": "https://www.shinhwei.com/",
+      "priority": "专项",
+      "note": "软件自动化测试、智能体框架缺陷触发条件",
+      "tags": [
+        "diagnosis",
+        "testability",
+        "generation"
+      ]
     }
   ],
   "papers": [
@@ -821,6 +891,226 @@
         "source": "https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/",
         "citations": null
       }
+    },
+    {
+      "id": "agent-eval-boundary",
+      "title": "Mining Workflow Graphs for Black-Box Boundary Testing of Conversational LLM Agents",
+      "date": "2026-07-08",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2607.06873",
+      "note": "AgentEval 通过多轮交互学习对话工作流图，以前置条件和状态守卫作为测试目标；重放合法前缀后施加扰动，从对话判定违规。适合仅有外部 API 的企业 Agent；内部状态不可见仍限制判定效度。",
+      "tags": [
+        "generation",
+        "testability",
+        "oracle"
+      ],
+      "labs": [
+        "nanda-lero"
+      ],
+      "arxiv": "2607.06873",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Lionel Briand、Boxi Yu 等；Nanda Lab / Lero 合作研究",
+        "source": "https://boxiyu.github.io/publications/",
+        "citations": null
+      }
+    },
+    {
+      "id": "ata-meta-agent",
+      "title": "Agent-Testing Agent: A Meta-Agent for Automated Testing and Evaluation of Conversational AI Agents",
+      "date": "2026-03",
+      "status": "EACL 2026 长文",
+      "url": "https://aclanthology.org/2026.eacl-long.339/",
+      "note": "ATA 将静态代码分析、开发者访谈式提问、资料检索和角色驱动的对抗测试结合，并根据裁判反馈动态调整测试难度。论文在两个应用上比较专家测试；评审器校准及跨应用泛化仍需进一步验证。",
+      "tags": [
+        "generation",
+        "oracle",
+        "testability"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Grammarly 研究合作；Khalil Mrini 作者主页明确说明",
+        "source": "https://drkhalil.ai/",
+        "citations": null
+      }
+    },
+    {
+      "id": "structural-testing-industry",
+      "title": "Automated structural testing of LLM-based agents: methods, framework, and case studies",
+      "date": "2026-01-25",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2601.18827",
+      "note": "通过 OpenTelemetry 轨迹、模拟模型与工具响应及结构化断言，将单元测试、集成测试和回归测试引入 Agent 工程；展示车载辅助与云故障诊断案例。主要为工业案例与定性观察，并未完成大规模对照验证。",
+      "tags": [
+        "testability",
+        "oracle",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2601.18827",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "BMW Group LLM 工程团队及产业合作者",
+        "source": "https://conference.eurostarsoftwaretesting.com/event/2026/automated-structural-white-box-testing-of-llm-based-agents/",
+        "citations": null
+      }
+    },
+    {
+      "id": "logichunter",
+      "title": "LogicHunter: Testing LLM Agent Frameworks with an Agentic Oracle",
+      "date": "2026-10",
+      "status": "ISSTA 2026",
+      "url": "https://arxiv.org/abs/2607.06195",
+      "note": "以类型契约和真实使用模式生成有效但处于边界的输入；主动裁判检索文档、源码及运行状态，识别无崩溃的语义缺陷。作者报告三个框架中新发现40个缺陷，其中30个确认、26个修复；不把未确认报告计为已确认缺陷。7月首次预印本。",
+      "tags": [
+        "fuzzing",
+        "generation",
+        "oracle"
+      ],
+      "labs": [
+        "hust-haoyu"
+      ],
+      "arxiv": "2607.06195",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "华中科技大学；ISSTA 研究论文及公开复现包",
+        "source": "https://conf.researchr.org/track/issta-2026/issta-2026-research-papers",
+        "citations": null
+      }
+    },
+    {
+      "id": "sensei-e2e",
+      "title": "Automated end-to-end testing for conversational agents",
+      "date": "2026-03",
+      "status": "Journal of Systems and Software 233",
+      "url": "https://doi.org/10.1016/j.jss.2025.112685",
+      "note": "Sensei 使用可配置的用户模拟器生成多轮测试，通过 DSL 定义功能断言和跨会话蜕变关系；在注入缺陷与真实对话系统上验证。适合面向业务对话的黑盒质量测试；规则仍需要显式指定。2025年在线发表，按2026卷期收录。",
+      "tags": [
+        "generation",
+        "oracle",
+        "testability"
+      ],
+      "labs": [
+        "uam-miso"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UAM MISO；模型驱动软件工程与对话测试团队",
+        "source": "https://zenodo.org/records/21300118",
+        "citations": null
+      }
+    },
+    {
+      "id": "sensei-reverse",
+      "title": "Reverse Engineering of Chatbot Behaviour for Automated Testing",
+      "date": "2026",
+      "status": "期刊论文（Springer）",
+      "url": "https://link.springer.com/article/10.1007/s42979-026-05237-5",
+      "note": "自动探索已部署对话系统的功能，抽取行为模型并据此生成针对性测试配置，由 Sensei 用户模拟器执行。与端到端断言框架形成互补；抽取的模型不能自动作为正确性规范。",
+      "tags": [
+        "generation",
+        "testability"
+      ],
+      "labs": [
+        "uam-miso"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "UAM MISO；期刊页面列明研究组",
+        "source": "https://link.springer.com/article/10.1007/s42979-026-05237-5",
+        "citations": null
+      }
+    },
+    {
+      "id": "agent-reactive-bugs",
+      "title": "Understanding Agent-Reactive Bugs at the Model-Harness Boundary: An Empirical Study of LLM Agent Issue Reports",
+      "date": "2026-07-17",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2607.15684",
+      "note": "分析 Codex、Gemini CLI、LangChain、CrewAI 的255条缺陷报告，区分可观察症状与触发异常的模型行为。重点揭示特定模型输出与 Harness 反应共同导致的静默错误，为可重放测试和专用预言提供缺陷分类基础。",
+      "tags": [
+        "testability",
+        "diagnosis",
+        "oracle"
+      ],
+      "labs": [
+        "hkust-castle"
+      ],
+      "arxiv": "2607.15684",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "HKUST Shing-Chi Cheung 等合作团队",
+        "source": "https://cse.hkust.edu.hk/faculty/scc/",
+        "citations": null
+      }
+    },
+    {
+      "id": "sail-testing-practices",
+      "title": "An Empirical Study of Testing Practices in Open Source AI Agent Frameworks and Agentic Applications",
+      "date": "2026",
+      "status": "Empirical Software Engineering 31(5)",
+      "url": "https://arxiv.org/abs/2509.19185",
+      "note": "分析39个开源框架和439个应用中的测试模式及架构组件分布，发现测试主要集中于确定性工具与协调组件，模型规划与提示词回归测试相对不足。2025年首次预印本，2026年期刊发表。",
+      "tags": [
+        "testability",
+        "regression",
+        "evaluation"
+      ],
+      "labs": [
+        "queens-sail"
+      ],
+      "arxiv": "2509.19185",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Ahmed E. Hassan、Bram Adams 等 SAIL / MCIS 合作团队",
+        "source": "https://mcislab.github.io/publications.html",
+        "citations": null
+      }
+    },
+    {
+      "id": "framework-bug-triggers",
+      "title": "Understanding Bugs in Modern Agentic Frameworks: A Study of Symptoms, Root Causes, and Triggering Conditions",
+      "date": "2026-10",
+      "status": "ASE 2026 研究论文",
+      "url": "https://arxiv.org/abs/2604.08906",
+      "note": "实证研究现代 Agent 框架的缺陷症状、根因及触发条件，识别配置、输入和操作间的高风险组合，并考察跨框架迁移。可用于组合测试生成、测试预言及真实缺陷回归。4月初版预印本标题不同，按正式会议题名收录。",
+      "tags": [
+        "testability",
+        "diagnosis",
+        "generation"
+      ],
+      "labs": [
+        "concordia-tan"
+      ],
+      "arxiv": "2604.08906",
+      "checked": "2026-12-17",
+      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Concordia University · Shin Hwei Tan 团队",
+        "source": "https://conf.researchr.org/room/ase-2026/ase-2026-venue1-forum-1",
+        "citations": null
+      }
     }
   ],
   "resources": [
@@ -879,6 +1169,33 @@
       "note": "动态攻击与防御评测环境",
       "tags": [
         "security"
+      ]
+    },
+    {
+      "name": "LogicHunter artifact",
+      "url": "https://zenodo.org/records/21936443",
+      "note": "ISSTA 2026 框架语义缺陷测试复现包；未实际运行",
+      "tags": [
+        "fuzzing",
+        "oracle"
+      ]
+    },
+    {
+      "name": "Agent-Testing Agent (ATA)",
+      "url": "https://github.com/KhalilMrini/Agent-Testing-Agent",
+      "note": "自动生成对抗性对话测试及裁判反馈；未实际运行",
+      "tags": [
+        "generation",
+        "oracle"
+      ]
+    },
+    {
+      "name": "Sensei",
+      "url": "https://github.com/sensei-chat/sensei",
+      "note": "用户模拟、对话测试与正确性断言；未实际运行",
+      "tags": [
+        "generation",
+        "oracle"
       ]
     }
   ],
