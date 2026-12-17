@@ -77,6 +77,40 @@ class SiteTests(unittest.TestCase):
         self.assertTrue((ROOT.parent / "research/reports/2026-01-monthly.md").is_file())
         self.assertTrue((ROOT.parent / "research/monthly/2026-01/opportunities.md").is_file())
 
+
+    def test_february_review(self):
+        screening = json.loads((ROOT.parent / "research/monthly/2026-02/screening.json").read_text(encoding="utf-8"))
+        january = json.loads((ROOT.parent / "research/monthly/2026-01/screening.json").read_text(encoding="utf-8"))
+        catalog = json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))
+        by_id = {p["id"]: p for p in catalog["papers"]}
+        admitted = [r for r in screening["records"] if r["decision"] in ("L1", "L2")]
+        from collections import Counter
+        self.assertEqual(Counter(r["decision"] for r in screening["records"]),
+                         {"L1": 21, "L2": 1, "L3": 4, "excluded": 4, "pending": 1})
+        self.assertEqual(len({r["catalog_id"] for r in admitted}), len(admitted))
+        self.assertTrue({r["catalog_id"] for r in admitted}.isdisjoint(
+            {r["catalog_id"] for r in january["records"] if r["decision"] in ("L1", "L2")}))
+        page = Page(ROOT / "reviews/2026-02-monthly.html")
+        self.assertTrue({"summary","landscape","papers","methods","resources","emerging","trends","gaps","bibliography","coverage"} <= page.ids)
+        self.assertEqual({i[4:] for i in page.ids if i.startswith("ref-")}, {r["catalog_id"] for r in admitted})
+        for r in admitted:
+            p = by_id[r["catalog_id"]]
+            self.assertTrue(r["first_public_date"].startswith("2026-02"))
+            self.assertEqual(p["first_public_date"], r["first_public_date"])
+            self.assertEqual(p["first_public_source"], r["date_source"])
+            self.assertEqual(p["arxiv"], r["arxiv"] or "")
+            self.assertEqual(set(p["tags"]), set(r["topics"]))
+            self.assertEqual(r["decision"] == "L1", any(e["level"] == "full-text" for e in r["evidence"]))
+        for name in ("index.html", "reports.html"):
+            self.assertIn("reviews/2026-02-monthly.html", Page(ROOT / name).links)
+        md = ROOT.parent / "research/reports/2026-02-monthly.md"
+        self.assertTrue(md.is_file())
+        self.assertTrue((ROOT.parent / "research/monthly/2026-02/opportunities.md").is_file())
+        import re
+        abstract = re.search(r'<p class="review-abstract">(.*?)</p>', (ROOT / "reviews/2026-02-monthly.html").read_text(encoding="utf-8")).group(1)
+        self.assertIn(abstract, md.read_text(encoding="utf-8"))
+        self.assertIn('<p class="summary">' + abstract + '</p>', (ROOT / "index.html").read_text(encoding="utf-8"))
+
     def test_independent_sections(self):
         home = Page(ROOT / "index.html")
         self.assertTrue({"reviews","updated","stats","error"} <= home.ids)

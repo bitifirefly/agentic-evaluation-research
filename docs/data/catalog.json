@@ -838,7 +838,10 @@
           "access": "secondary-index",
           "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
         }
-      }
+      },
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.02475",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "reliability",
@@ -870,7 +873,10 @@
           "access": "secondary-index",
           "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
         }
-      }
+      },
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.16666",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "hal",
@@ -1672,7 +1678,10 @@
         "team": "NUS IDS、USTC AlphaLab 等合作团队",
         "source": "https://ids.nus.edu.sg/publications.html",
         "citations": null
-      }
+      },
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.11348",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "agent-robust-bench",
@@ -2048,7 +2057,10 @@
         "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/147/CAM-A-Causality-based-Analysis-Framework-for-Multi-Agent-Code-Generation-Systems",
         "citations": null
       },
-      "publication_source": "https://home.cse.ust.hk/~shuaiw/"
+      "publication_source": "https://home.cse.ust.hk/~shuaiw/",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.02138",
+      "first_public_precision_note": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。"
     },
     {
       "id": "agentdebugx",
@@ -2453,7 +2465,10 @@
           "note": "第三方索引页面显示值；数据库快照时间未确认，非直接API查询或同领域分位。"
         }
       },
-      "publication_source": "https://proceedings.mlr.press/v306/zhao26bs.html"
+      "publication_source": "https://proceedings.mlr.press/v306/zhao26bs.html",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.22769",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "evomembench",
@@ -2997,7 +3012,10 @@
         "source": "https://2026.aiwareconf.org/details/aiware-2026-papers/26/Recovering-from-Misbehaviors-in-Coding-Agents",
         "citations": null
       },
-      "publication_source": "https://2026.aiwareconf.org/details/aiware-2026-papers/26/Recovering-from-Misbehaviors-in-Coding-Agents"
+      "publication_source": "https://2026.aiwareconf.org/details/aiware-2026-papers/26/Recovering-from-Misbehaviors-in-Coding-Agents",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.17037",
+      "first_public_precision_note": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。"
     },
     {
       "id": "agent-config-study",
@@ -3069,7 +3087,10 @@
         "source": "https://digitaleconomy.stanford.edu/publication/memoryarena-benchmarking-agent-memory-in-interdependent-multi-session-agentic-tasks/",
         "citations": null
       },
-      "publication_source": "https://proceedings.mlr.press/v306/he26am.html"
+      "publication_source": "https://proceedings.mlr.press/v306/he26am.html",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.16313",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "loca-bench",
@@ -3095,7 +3116,10 @@
         "source": "https://researchportal.hkust.edu.hk/en/publications/loca-bench-benchmarking-language-agents-under-controllable-and-ex/",
         "citations": null
       },
-      "publication_source": "https://proceedings.mlr.press/v306/zeng26g.html"
+      "publication_source": "https://proceedings.mlr.press/v306/zeng26g.html",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.07962",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "agenthijack",
@@ -4085,7 +4109,10 @@
       "labs": [],
       "arxiv": "2602.03053",
       "checked": "2026-12-17",
-      "evidence": "M02-C1：原始摘要、正式论文集和作者后续版首页；初版全文未核查，未独立复现"
+      "evidence": "M02-C1：原始摘要、正式论文集和作者后续版首页；初版全文未核查，未独立复现",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.03053",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "mas-fire",
@@ -4103,7 +4130,10 @@
       "labs": [],
       "arxiv": "2602.19843",
       "checked": "2026-12-17",
-      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.19843v1）"
+      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.19843v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.19843",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "chief-failure-attribution",
@@ -4122,7 +4152,10 @@
       ],
       "arxiv": "2602.23701",
       "checked": "2026-12-17",
-      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.23701v1）"
+      "evidence": "M02-C1：初版全文核心章节、实验与局限已核查；未独立复现（2602.23701v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.23701",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     },
     {
       "id": "pcas",
@@ -4139,7 +4172,10 @@
       "labs": [],
       "arxiv": "2602.16708",
       "checked": "2026-12-17",
-      "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.16708v1）"
+      "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.16708v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.16708",
+      "first_public_precision_note": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。"
     },
     {
       "id": "dills-diagnosis",
@@ -4155,7 +4191,10 @@
       "labs": [],
       "arxiv": "2602.05446",
       "checked": "2026-12-17",
-      "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.05446v1）"
+      "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.05446v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.05446",
+      "first_public_precision_note": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。"
     },
     {
       "id": "skillsbench",
@@ -4173,7 +4212,10 @@
       "labs": [],
       "arxiv": "2602.12670",
       "checked": "2026-12-17",
-      "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.12670v1）"
+      "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.12670v1）",
+      "first_public_date": "2026-02-10",
+      "first_public_source": "https://www.skillsbench.ai/blogs/introducing-skillsbench",
+      "first_public_precision_note": "官方研究成果发布2026-02-10；1月5日征集贡献不作为同一论文公开证据，保留更早线索待复核。"
     },
     {
       "id": "canonical-path-deviation",
@@ -4190,7 +4232,10 @@
       "labs": [],
       "arxiv": "2602.19008",
       "checked": "2026-12-17",
-      "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.19008v1）"
+      "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.19008v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.19008",
+      "first_public_precision_note": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。"
     },
     {
       "id": "mt-agentrisk-toolshield",
@@ -4208,7 +4253,10 @@
       "labs": [],
       "arxiv": "2602.13379",
       "checked": "2026-12-17",
-      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.13379v1）"
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.13379v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.13379",
+      "first_public_precision_note": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。"
     },
     {
       "id": "agentlab-long-horizon",
@@ -4226,7 +4274,10 @@
       "labs": [],
       "arxiv": "2602.16901",
       "checked": "2026-12-17",
-      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.16901v1）"
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.16901v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.16901",
+      "first_public_precision_note": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。"
     },
     {
       "id": "agentdyn",
@@ -4243,7 +4294,10 @@
       "labs": [],
       "arxiv": "2602.03117",
       "checked": "2026-12-17",
-      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.03117v1）"
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.03117v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.03117",
+      "first_public_precision_note": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。"
     },
     {
       "id": "agentpi-landscape",
@@ -4260,7 +4314,10 @@
       "labs": [],
       "arxiv": "2602.10453",
       "checked": "2026-12-17",
-      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.10453v1）"
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.10453v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.10453",
+      "first_public_precision_note": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。"
     },
     {
       "id": "skill-inject",
@@ -4278,7 +4335,10 @@
       "labs": [],
       "arxiv": "2602.20156",
       "checked": "2026-12-17",
-      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.20156v1）"
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.20156v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.20156",
+      "first_public_precision_note": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。"
     },
     {
       "id": "silent-egress",
@@ -4295,7 +4355,10 @@
       "labs": [],
       "arxiv": "2602.22450",
       "checked": "2026-12-17",
-      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.22450v1）"
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.22450v1）",
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.22450",
+      "first_public_precision_note": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。"
     },
     {
       "id": "general-agentbench",
@@ -4318,7 +4381,10 @@
         "team": "CMU（全部实验、数据收集和处理）、Meta（仅顾问）",
         "source": "https://arxiv.org/html/2602.18998v1",
         "citations": null
-      }
+      },
+      "first_public_date": "2026-02",
+      "first_public_source": "https://arxiv.org/abs/2602.18998",
+      "first_public_precision_note": "按已核实最早公开的arXiv公告月份归属；日期筛选不能保证穷尽更早公开线索。正式发表独立记录。"
     }
   ],
   "resources": [
