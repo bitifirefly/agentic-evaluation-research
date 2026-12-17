@@ -44,3 +44,9 @@ MAESTRO：作者PDF https://vaastavanand.com/assets/pdf/ma2026maestro.pdf 确认
 全文审查优先级P1：MAESTRO、Beyond Perfect APIs、ReliabilityBench；P2：When Agents Fail to Act、SafePro。全部仍为候选，不计入正式目录或趋势分母。
 
 本轮开放查询：`January 2026 arxiv LLM agent evaluation testing reliability benchmark Stanford Princeton Microsoft METR SafePro`；`site:arxiv.org/abs/2601 agent benchmark evaluation failure testing January 2026 agentic APEX agents`。未发现额外可确认的1月候选；搜索结果含非1月论文，不计入。未完成固定机构逐站检查、API分页或会议系统检索，不得声称覆盖完整。
+
+## M01-A5 · 重点机构关键词补充检索
+
+2026-12-17 查询：`January 2026 arxiv agent evaluation testing reliability benchmark Princeton Stanford CMU Microsoft OpenAI Anthropic Google METR after:2025-12-31 before:2026-02-01`。这是通用搜索，不是八家机构逐站完整检查。
+
+新增候选 AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems，https://arxiv.org/abs/2601.11903，提交日2026-01-17。摘要描述多步骤评测、过程审计、人类监督及企业模拟工作流。机构、首次公开日期、正式发表、实验质量待核查。另返回已有MAESTRO和When Agents Fail to Act。累计12条候选线索（6存量、6新增），非正式统计。未执行全文审查或测试。
