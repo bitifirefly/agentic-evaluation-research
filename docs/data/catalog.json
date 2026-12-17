@@ -601,6 +601,76 @@
         "security",
         "evaluation"
       ]
+    },
+    {
+      "id": "hkust-nlp",
+      "name": "HKUST NLP · Junxian He",
+      "url": "https://researchportal.hkust.edu.hk/en/publications/loca-bench-benchmarking-language-agents-under-controllable-and-ex/",
+      "priority": "专项",
+      "note": "长上下文与智能体 Harness 可靠性",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "id": "hkbu-tmlr",
+      "name": "HKBU TMLR · Bo Han / collaborators",
+      "url": "https://agenthijack.github.io/",
+      "priority": "专项",
+      "note": "计算机操作智能体环境扰动与鲁棒性",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "amazon-agent-eval",
+      "name": "Amazon Science · Agent evaluation",
+      "url": "https://www.amazon.science/publications/traject-bench-a-trajectory-aware-benchmark-for-evaluating-agentic-tool-use",
+      "priority": "核心",
+      "note": "工具调用轨迹、模拟用户及评测裁判有效性",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "xlang",
+      "name": "XLANG Lab · Tao Yu / collaborators",
+      "url": "https://xlang.ai/publications",
+      "priority": "核心",
+      "note": "真实用户驱动的计算机操作智能体评测",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "id": "augsburg-bmw",
+      "name": "University of Augsburg / BMW · CAR-bench",
+      "url": "https://car-bench.github.io/car-bench/",
+      "priority": "专项",
+      "note": "多轮业务交互、能力边界及不确定性评测",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ]
+    },
+    {
+      "id": "uiuc-protocol",
+      "name": "Jiaxuan You / Hongyi Du · ProtocolBench",
+      "url": "https://www.hongyidu.ai/papers/protocolbench",
+      "priority": "专项",
+      "note": "多智能体通信协议及协作可靠性",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "fuzzing"
+      ]
     }
   ],
   "papers": [
@@ -2869,6 +2939,335 @@
         "citations": null
       },
       "publication_source": "https://conf.researchr.org/details/ase-2026/ase-2026-tools-and-data-sets/62/RELY-SE-A-Dashboard-for-Measuring-Operational-Reliability-of-AI-Coding-Agents"
+    },
+    {
+      "id": "memoryarena",
+      "title": "Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/he26am.html",
+      "note": "MemoryArena 使用人工构造的跨会话依赖任务，要求智能体依据早期动作与反馈积累记忆，并在后续执行中使用。相对于单独测试回忆，联合测量记忆和行动的实际效用；2月首次预印本。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2602.16313",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Stanford Digital Economy Lab；Julian McAuley、Yejin Choi、Alex Pentland 等合作团队",
+        "source": "https://digitaleconomy.stanford.edu/publication/memoryarena-benchmarking-agent-memory-in-interdependent-multi-session-agentic-tasks/",
+        "citations": null
+      },
+      "publication_source": "https://proceedings.mlr.press/v306/he26am.html"
+    },
+    {
+      "id": "loca-bench",
+      "title": "LOCA-bench: Benchmarking Language Agents Under Controllable and Extreme Context Growth",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/zeng26g.html",
+      "note": "控制任务执行中上下文增长的程度，评价模型与 scaffold 在极长上下文下的任务表现，为比较上下文管理、压缩与长时执行可靠性提供受控实验平台。2月首次预印本。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "testability"
+      ],
+      "labs": [
+        "hkust-nlp"
+      ],
+      "arxiv": "2602.07962",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "HKUST · Junxian He 团队",
+        "source": "https://researchportal.hkust.edu.hk/en/publications/loca-bench-benchmarking-language-agents-under-controllable-and-ex/",
+        "citations": null
+      },
+      "publication_source": "https://proceedings.mlr.press/v306/zeng26g.html"
+    },
+    {
+      "id": "agenthijack",
+      "title": "AgentHijack: Benchmarking Computer Use Agent Robustness to Common Environment Corruptions",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/sun26ba.html",
+      "note": "测试弹窗、分辨率变化、其他应用干扰等非恶意的环境扰动对计算机操作智能体的影响。将动态环境鲁棒性与针对性安全攻击区分，适合建立干净环境及扰动条件的对照测试。5月首次预印本。",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "evaluation"
+      ],
+      "labs": [
+        "hkbu-tmlr"
+      ],
+      "arxiv": "2605.25707",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "HKBU TMLR、UT Austin、University of Sydney、上海人工智能实验室",
+        "source": "https://agenthijack.github.io/",
+        "citations": null
+      },
+      "publication_source": "https://proceedings.mlr.press/v306/sun26ba.html"
+    },
+    {
+      "id": "protocolbench",
+      "title": "ProtocolBench: Which LLM MultiAgent Protocol to Choose?",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/du26l.html",
+      "note": "将通信协议作为独立被测对象，比较任务成功率、端到端延迟、消息或字节开销及故障条件下鲁棒性。不同协议表现依任务与实现而变化；2025年首次预印本，按2026正式发表收录。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "fuzzing"
+      ],
+      "labs": [
+        "uiuc-protocol"
+      ],
+      "arxiv": "2510.17149",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Hongyi Du、Jiaxuan You 等多智能体协议研究团队",
+        "source": "https://www.hongyidu.ai/papers/protocolbench",
+        "citations": null
+      },
+      "publication_source": "https://proceedings.mlr.press/v306/du26l.html"
+    },
+    {
+      "id": "divert",
+      "title": "Efficient Agent Evaluation via Diversity-Guided User Simulation",
+      "date": "2026-07",
+      "status": "ACL 2026 Industry Track",
+      "url": "https://aclanthology.org/2026.acl-industry.112/",
+      "note": "DIVERT 在多轮交互关键位置保存完整智能体及环境状态，从共同前缀分支生成多样化用户响应，以覆盖引导提高罕见交互缺陷发现效率。分支采样适合发现问题，但不应直接用于估计自然用户群的失败概率。4月首次预印本。",
+      "tags": [
+        "generation",
+        "fuzzing",
+        "evaluation",
+        "testability"
+      ],
+      "labs": [
+        "ibm"
+      ],
+      "arxiv": "2604.21480",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "IBM Research Haifa · Itay Nakash 等",
+        "source": "https://research.ibm.com/people/itay-nakash",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.acl-industry.112/"
+    },
+    {
+      "id": "car-bench",
+      "title": "CAR-bench: Evaluating the Consistency and Limit-Awareness of LLM Agents under Real-World Uncertainty",
+      "date": "2026-07",
+      "status": "ACL 2026 Long Papers；Outstanding Paper Award（项目记录）",
+      "url": "https://aclanthology.org/2026.acl-long.1886/",
+      "note": "在具有58个相互关联工具的车载助手环境中测试重复执行一致性、缺失工具或信息时的能力边界，以及不明确指令下的澄清。论文报告前沿推理模型在消歧任务中通过率不足50%；限于该模拟域与判定规则。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "labs": [
+        "augsburg-bmw"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "BMW、University of Augsburg · Elisabeth André 等",
+        "source": "https://car-bench.github.io/car-bench/",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.acl-long.1886/"
+    },
+    {
+      "id": "gauge",
+      "title": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents",
+      "date": "2026-10",
+      "status": "EMNLP 2026 Industry Track",
+      "url": "https://aclanthology.org/2026.emnlp-industry.190/",
+      "note": "比较25种智能体在两个基准上的主观满意度评分与可验证任务奖励，分离构念效度与排名效度。作者报告被盲评为满意的会话中57.5%未完成任务，近似能力模型对的选型分歧率31%；结果限于实验样本。9月首次预印本。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [
+        "amazon-agent-eval"
+      ],
+      "arxiv": "2609.12191",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Amazon · Umesh Bodhwani、Thanh Tran、Kai Wei",
+        "source": "https://www.alphaxiv.org/abs/2609.12191",
+        "citations": null
+      },
+      "publication_source": "https://aclanthology.org/2026.emnlp-industry.190/"
+    },
+    {
+      "id": "traject-bench",
+      "title": "TRAJECT-Bench: A Trajectory-Aware Benchmark for Evaluating Agentic Tool Use",
+      "date": "2026",
+      "status": "ICLR 2026（Amazon Science 发表记录）",
+      "url": "https://arxiv.org/abs/2510.04550",
+      "note": "将工具使用轨迹本身作为评测对象，通过细粒度指标评价工具使用过程与任务结果。可为工具调用行为的测试预言及诊断提供基准；2025年首次预印本，按2026正式发表收录。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [
+        "amazon-agent-eval"
+      ],
+      "arxiv": "2510.04550",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Amazon Science 等合作团队",
+        "source": "https://www.amazon.science/publications/traject-bench-a-trajectory-aware-benchmark-for-evaluating-agentic-tool-use",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2510.04550"
+    },
+    {
+      "id": "computer-agent-arena",
+      "title": "Computer Agent Arena: Toward Human-Centric Evaluation and Analysis of Computer-Use Agents",
+      "date": "2026",
+      "status": "ICLR 2026",
+      "url": "https://openreview.net/forum?id=3x4SDbXbgl",
+      "note": "在匹配的云端环境中开展匿名配对比较，通过2201张高质量人类投票评价12种智能体，观察到与静态基准不同的排名；交互质量、自我纠错及记忆是额外质量信号。偏好仍不能代替客观任务正确性。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "labs": [
+        "xlang"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "XLANG Lab、Vector Institute 等跨机构合作",
+        "source": "https://vectorinstitute.ai/vector-researchers-advance-representation-learning-and-deep-learning-research-at-iclr-2026/",
+        "citations": null
+      },
+      "publication_source": "https://openreview.net/forum?id=3x4SDbXbgl"
+    },
+    {
+      "id": "managerbench",
+      "title": "ManagerBench: Evaluating the Safety-Pragmatism Trade-off in Autonomous LLMs",
+      "date": "2026",
+      "status": "ICLR 2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b8330f5b70b3c53172417deac6f057b1-Abstract-Conference.html",
+      "note": "以2440项人类核查的管理决策场景评价安全与运营效用权衡，并设计对照场景区分恰当安全判断与过度保守。主要评价自主决策而非完整执行系统，作为智能体行为规格的补充方法；2025年首次预印本。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2510.00857",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Technion、Google Research、University of Zagreb、Harvard Kempner Institute",
+        "source": "https://technion-cs-nlp.github.io/ManagerBench-website/",
+        "citations": null
+      },
+      "publication_source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b8330f5b70b3c53172417deac6f057b1-Abstract-Conference.html"
+    },
+    {
+      "id": "cooperbench",
+      "title": "CooperBench: Why Coding Agents Cannot be Your Teammates Yet",
+      "date": "2026-01-19",
+      "status": "预印本 / ICLR 2026 MALGAI Workshop",
+      "url": "https://arxiv.org/abs/2601.13295",
+      "note": "以600余项协作编码任务覆盖12个软件库和4种编程语言，比较个体与协作执行，测量共享代码库中的协调质量及冲突。属于预印本与附属会议成果，不标为ICLR主会。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2601.13295",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Stanford University、SAP Labs US",
+        "source": "https://cooperbench.com/",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2601.13295"
+    },
+    {
+      "id": "mobilesafetybench",
+      "title": "MobileSafetyBench: Evaluating Safety of Autonomous Agents in Mobile Device Control",
+      "date": "2026",
+      "status": "AAAI 2026 AI Alignment Track（作者发表记录）",
+      "url": "https://arxiv.org/abs/2410.17520",
+      "note": "在 Android 模拟环境中评价移动设备操作智能体的任务效用、安全边界与不良副作用；比较受控场景下的防护。2024年首次预印本，2026正式发表；不将模拟风险率当作生产事故率。",
+      "tags": [
+        "security",
+        "evaluation",
+        "verification"
+      ],
+      "labs": [],
+      "arxiv": "2410.17520",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Kimin Lee 等移动智能体安全研究团队",
+        "source": "https://sites.google.com/view/kiminlee",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2410.17520"
+    },
+    {
+      "id": "researchenvbench",
+      "title": "ResearchEnvBench: Benchmarking Agents on Environment Synthesis for Research Code Execution",
+      "date": "2026-08",
+      "status": "IJCAI 2026 Main Track",
+      "url": "https://ijcai.org/proceedings/2026/48",
+      "note": "在未预装研究所需工具链的隔离环境中测试智能体能否重建研究代码运行环境。强调依赖、环境状态和实际代码执行的可验证性；用于研究环境准备这一质量工程子任务，而非仅评价通用科研能力。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "复旦大学 Xipeng Qiu 等合作研究团队",
+        "source": "https://ijcai.org/proceedings/2026/48",
+        "citations": null
+      },
+      "publication_source": "https://ijcai.org/proceedings/2026/48"
     }
   ],
   "resources": [
@@ -3092,6 +3491,52 @@
       "tags": [
         "evaluation",
         "reliability"
+      ]
+    },
+    {
+      "name": "DIVERT",
+      "url": "https://github.com/IBM/DIVERT_Efficient_Agent_Evaluation_via_Diversity_Guided_User_Simulation",
+      "note": "覆盖引导、多轮用户模拟与分支执行复现代码；未运行",
+      "tags": [
+        "generation",
+        "fuzzing",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "MemoryArena",
+      "url": "https://memoryarena.github.io/",
+      "note": "跨会话依赖任务与智能体记忆评测；未运行",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "name": "LOCA-bench",
+      "url": "https://github.com/hkust-nlp/LOCA-bench",
+      "note": "可控上下文增长评测工具；未运行",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "name": "AgentHijack",
+      "url": "https://agenthijack.github.io/",
+      "note": "非恶意环境扰动评测及代码入口；未运行",
+      "tags": [
+        "fuzzing",
+        "reliability"
+      ]
+    },
+    {
+      "name": "Computer Agent Arena",
+      "url": "https://github.com/xlang-ai/computer-agent-arena",
+      "note": "真人配对评测及开放平台；未运行",
+      "tags": [
+        "evaluation",
+        "oracle"
       ]
     }
   ],
