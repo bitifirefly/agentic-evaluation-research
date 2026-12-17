@@ -54,3 +54,14 @@ MAESTRO：作者PDF https://vaastavanand.com/assets/pdf/ma2026maestro.pdf 确认
 ## M01-A6 · 软件工程与测试专项网页检索
 
 2026-12-17 查询：`arxiv January 2026 LLM agent testing software engineering test adequacy fault diagnosis agent evaluation site:arxiv.org/abs/2601`。新增线索 Agentic Rubrics as Contextual Verifiers for SWE Agents，https://arxiv.org/abs/2601.04171，二级索引 https://www.alphaxiv.org/en/abs/2601.04171 显示1月7日提交；上下文验证准则，L2候选，需原始来源及范围核验。若仅为提升代码生成性能则排除。重复发现结构化测试论文、AEMA、MAESTRO、ReliabilityBench。ReliabilityBench 二级索引 https://mlsanity.com/paper/2601.06112 显示51次引用，2026-12-17观察，非直接引文数据库核验。AgentSuite 正式论文集 https://proceedings.mlr.press/v306/suh26a.html 为7月，首次公开日期待核验，不新增1月计数。未完成会议逐站检查或全文审查，未运行测试。
+
+## M01-A7 · 原始来源与会议线索复核
+
+2026-12-17 实际查询：`January 2026 agent evaluation testing benchmark OpenReview ICLR agent reliability arxiv January 2026`；`AgentSuite Suh component based benchmark auditing pipeline arxiv first preprint`。
+
+- Agentic Rubrics https://arxiv.org/abs/2601.04171 原始摘要及v1提交2026-01-07已核验；研究主要验证代码补丁，是否符合Testing of Agents范围待全文判断，不自动纳入。
+- AEMA https://arxiv.org/abs/2601.11903 原始摘要及v1提交2026-01-17已核验；作者备注AAAI 2026 W51 workshop，非主会证据，独立会议核验待完成。
+- AgentSuite https://proceedings.mlr.press/v306/suh26a.html 确认ICML正式论文集7月；作者项目 https://github.com/Agent-Suite/AgentSuite 指向 https://openreview.net/forum?id=2Exmr1eIKZ ，访问遭浏览器验证阻断，首次公开日期未知，不归入1月。
+- ResearchGym 2602.15112、Towards a Science of AI Agent Reliability 2602.16666 的arXiv提交为2月，留作后续月份线索，不计入1月。
+
+本轮无新增1月候选，仍为13条线索（6存量、7新增）。未完成完整会议检索、首次公开日期核验或全文筛选。此前候选记录不等同正式纳入。未运行测试；下一步优先逐条核验并建立筛选表，而非重复泛化搜索。
