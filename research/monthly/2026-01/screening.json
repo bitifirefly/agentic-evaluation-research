@@ -2,10 +2,10 @@
   "version": 1,
   "month": "2026-01",
   "checked": "2026-12-17",
-  "source_catalog_commit": "1ea0dbc02c7df9ed9c394639ec84cf30e7eda498",
+  "source_catalog_commit": "2e73082402c5c5c5b77452f3e0246607bbd32031",
   "source_catalog_blob": "5beb3cb47735ae71df1ed18a61540b6a807d440b",
-  "state": "limited-coverage-L2-admission",
-  "note": "初步正式纳入10篇（4存量、6新增），全部L2；不声称全文完成或独立复现。其余：L3 1篇、事件1项、时间冲突待核1篇。检索覆盖仍有限，不将10篇解释为1月所有成果。日期采用arXiv官方首次公告月份规则（非投稿日），更早公开源可修订。",
+  "state": "limited-coverage-admitted",
+  "note": "21条筛选记录，16篇纳入（1 L1，15 L2）；L1为DFAH的10月v4全文重点核查，不能将修订后结果当1月当时证据。6篇本批新增；2篇2025首次公开研究的1月Workshop发表事件单列。1外围、1基准事件、1时间冲突。覆盖仍有限。",
   "records": [
     {
       "catalog_id": "agentic-confidence",
@@ -65,7 +65,7 @@
       "date_source": "https://arxiv.org/abs/2601.18827",
       "checked": "2026-12-17",
       "decision": "pending",
-      "reason": "轨迹、mock和结构断言高度相关；2025论文集不能忽略，待核验首次实际公开日期，不计1月新增。",
+      "reason": "轨迹、mock和结构断言高度相关；2025论文集不能忽略，待核验首次实际公开日期，不计1月新增。 2025会议官网Industrial & Government Track N264确认题名及作者匹配，未能确定全文公开日期，保持pending。",
       "topics": [
         "testability",
         "oracle",
@@ -75,6 +75,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2601.18827"
+        },
+        {
+          "level": "abstract",
+          "source": "https://conferences.cis.um.edu.mo/ieeebigdata2025/accepted_papers_ig.html",
+          "note": "N264已列入2025年Industrial & Government Track；与arXiv作者备注主会矛盾；公开全文日期仍待核验"
         }
       ],
       "events": [
@@ -591,6 +596,368 @@
       "status": "预印本；未确认正式发表",
       "team": "未核验",
       "section_checks": null
+    },
+    {
+      "catalog_id": "beyond-success-rate",
+      "title": "Beyond Success Rate: Benchmarking Robustness in Tool-Using Language Agents",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf",
+      "arxiv": null,
+      "doi": null,
+      "first_public_date": "2026-01-27",
+      "publication_date": "2026-01-27",
+      "date_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "checked": "2026-12-17",
+      "decision": "L2",
+      "reason": "在ToolBench、WebArena注入工具和环境故障，提出恢复率、不可恢复故障率等指标，并以三种较早模型开展对照。作者报告GPT-4 Turbo在故障率0.3条件下恢复率59.4%；训练干预报告改善，但未独立验证数据、实现、统计不确定性和现行模型的泛化性。",
+      "topics": [
+        "fuzzing",
+        "reliability",
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+          "note": "正式成果目录"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "team": "Gdańsk University of Technology",
+      "section_checks": {
+        "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf",
+        "sections": "方法与实验表1/4、结论；未全文核验"
+      },
+      "date_basis": "Workshop官方列表公布日期；此前OpenReview公开时间未核验，待有更早证据可修订"
+    },
+    {
+      "catalog_id": "certifying-agent-risks",
+      "title": "Certifying LLM Agent Risks in Diverse Scenarios",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/19.pdf",
+      "arxiv": null,
+      "doi": null,
+      "first_public_date": "2026-01-27",
+      "publication_date": "2026-01-27",
+      "date_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "checked": "2026-12-17",
+      "decision": "L2",
+      "reason": "比较集中不等式、共形与在线共形三类生成风险上界，在编码及模拟浏览任务中评价。实验为20次重采样；在线方案报告93.8%覆盖，不能视作所有场景均满足95%目标。统计保证依赖风险定义、采样及适用假设，不等于整个Agent绝对安全。",
+      "topics": [
+        "verification",
+        "security",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/19.pdf"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+          "note": "正式成果目录"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "team": "University of Illinois Urbana-Champaign",
+      "section_checks": {
+        "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/19.pdf",
+        "sections": "形式化问题、实验指标、表3；未全文核验"
+      },
+      "date_basis": "Workshop官方列表公布日期；此前OpenReview公开时间未核验，待有更早证据可修订"
+    },
+    {
+      "catalog_id": "trustbench-runtime",
+      "title": "Real-Time Trust Verification for Safe Agentic Actions using TrustBench",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/22.pdf",
+      "arxiv": "2603.09157",
+      "doi": null,
+      "first_public_date": "2026-01-27",
+      "publication_date": "2026-01-27",
+      "date_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "checked": "2026-12-17",
+      "decision": "L2",
+      "reason": "提出执行前校验与领域规则插件，结合置信度校准和模型裁判判断是否允许动作。实证主要使用MedQA、FinQA、TruthfulQA问答代理任务，不能将作者报告的风险改善直接理解为生产Agent动作安全的真实提升。1月Workshop已经公开，3月arXiv另计版本。",
+      "topics": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/22.pdf"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+          "note": "正式成果目录"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "type": "arxiv-first-announcement-month",
+          "date": "2026-03",
+          "source": "https://arxiv.org/abs/2603.09157"
+        }
+      ],
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "team": "Arizona State University、UCLA",
+      "section_checks": {
+        "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/22.pdf",
+        "sections": "Workshop方法、Evaluation；未全文核验"
+      },
+      "date_basis": "Workshop官方列表公布日期；此前OpenReview公开时间未核验，待有更早证据可修订"
+    },
+    {
+      "catalog_id": "tool-hallucination-representations",
+      "title": "Internal Representations as Indicators of Hallucinations in Agent Tool Selection",
+      "url": "https://arxiv.org/abs/2601.05214",
+      "arxiv": "2601.05214",
+      "doi": null,
+      "first_public_date": "2026-01",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2601.05214",
+      "checked": "2026-12-17",
+      "decision": "L2",
+      "reason": "利用生成时最后层表示训练轻量二分类器，检测工具名、参数或调用缺失等错误，覆盖三个开放权重模型，每模型2411个抽取的调用实例。作者报告72.7%至86.4%准确率；参考调用匹配未必覆盖等价工具行为，且需模型内部状态，不适用于纯黑盒模型API。",
+      "topics": [
+        "diagnosis",
+        "verification",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.05214"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+          "note": "正式成果目录"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2601.05214v1",
+          "note": "数据构造、实验、结论与局限；未全文核验"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "type": "arxiv-first-announcement-month",
+          "date": "2026-01",
+          "source": "https://arxiv.org/abs/2601.05214"
+        }
+      ],
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "team": "Amazon",
+      "section_checks": {
+        "source": "https://arxiv.org/html/2601.05214v1",
+        "sections": "数据构造、实验、结论与局限；未全文核验"
+      },
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv首次公告年月；目前最早可验证公开月份"
+    },
+    {
+      "catalog_id": "gaming-the-judge",
+      "title": "Gaming the Judge: How Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1636/",
+      "arxiv": "2601.14691",
+      "doi": "10.18653/2026.findings-emnlp.1636",
+      "first_public_date": "2026-01",
+      "publication_date": "2026-10",
+      "date_source": "https://arxiv.org/abs/2601.14691",
+      "checked": "2026-12-17",
+      "decision": "L2",
+      "reason": "通过固定网页执行的动作和观察、仅改变推理记录的对照，研究裁判错误将失败判为成功的风险；800条轨迹。1月版与10月正式版结果报告不同，均说明仅靠评判模型或额外推理不足以解决有效性问题。应以可观察业务状态及行为证据校验，不外推其他任务域。",
+      "topics": [
+        "oracle",
+        "evaluation",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://aclanthology.org/2026.findings-emnlp.1636/"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2601.14691v2",
+          "note": "1月版摘要与研究设计，10月正式版书目及摘要；未全文核验"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://aclanthology.org/2026.findings-emnlp.1636/"
+        },
+        {
+          "type": "arxiv-first-announcement-month",
+          "date": "2026-01",
+          "source": "https://arxiv.org/abs/2601.14691"
+        }
+      ],
+      "status": "EMNLP 2026 Findings",
+      "team": "University of Michigan、LG AI Research、UIUC",
+      "section_checks": {
+        "source": "https://arxiv.org/html/2601.14691v2",
+        "sections": "1月版摘要与研究设计，10月正式版书目及摘要；未全文核验"
+      },
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv首次公告年月；目前最早可验证公开月份"
+    },
+    {
+      "catalog_id": "dfah-replayable-financial",
+      "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+      "url": "https://arxiv.org/abs/2601.15322",
+      "arxiv": "2601.15322",
+      "doi": null,
+      "first_public_date": "2026-01",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2601.15322",
+      "checked": "2026-12-17",
+      "decision": "L1",
+      "reason": "将最终决策、工具集合、调用顺序及证据支持拆分为回放目标。10月v4复核2957条原有记录、12种配置、两个合成任务；某配置84%案例决策全一致但工具序列仅26%。解析器默认标签、工具日志缺失、局部8次与云端3次重复不等、回顾性分析限制结论；v4主动排除初版不一致的Portfolio记录及未经验证的样本量推断等，不引用旧版为已验证结果。公开离线资料未执行。",
+      "topics": [
+        "reliability",
+        "regression",
+        "testability",
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.15322"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2601.15322v4",
+          "note": "v4主文1-7关键方法、定义、表1-4、案例、局限、附录B-D（复现输入选择和版本修订）；v1摘要"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.15322v1",
+          "note": "1月版；10月v4调整的方法和证据不倒填到1月"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-first-announcement-month",
+          "date": "2026-01",
+          "source": "https://arxiv.org/abs/2601.15322"
+        },
+        {
+          "type": "major-revision-v4-submitted",
+          "date": "2026-10-21",
+          "source": "https://arxiv.org/html/2601.15322v4"
+        }
+      ],
+      "status": "预印本；作者备注原版获ICLR 2026金融AI Workshop接收，正式目录未独立核实",
+      "team": "IBM Financial Services Market（v4作者单位）",
+      "section_checks": {
+        "source": "https://arxiv.org/html/2601.15322v4",
+        "sections": "v4主文1-7关键方法、定义、表1-4、案例、局限、附录B-D（复现输入选择和版本修订）；v1摘要"
+      },
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "date_basis": "arXiv首次公告年月；目前最早可验证公开月份"
+    },
+    {
+      "catalog_id": null,
+      "title": "Stochasticity in Agentic Evaluations: Quantifying Inconsistency with Intraclass Correlation",
+      "url": "https://arxiv.org/abs/2512.06710",
+      "arxiv": "2512.06710",
+      "doi": null,
+      "first_public_date": "2025-12",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2512.06710",
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "2025年已首次公开；2026年1月Workshop发表事件保留，不计1月新增。不在本批新增目录范围。",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2512.06710"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "date_rule_source": "https://info.arxiv.org/help/availability.html"
+    },
+    {
+      "catalog_id": null,
+      "title": "Evaluating Control Protocols for Untrusted AI Agents",
+      "url": "https://arxiv.org/abs/2511.02997",
+      "arxiv": "2511.02997",
+      "doi": null,
+      "first_public_date": "2025-11",
+      "publication_date": "2026-01-27",
+      "date_source": "https://arxiv.org/abs/2511.02997",
+      "checked": "2026-12-17",
+      "decision": "excluded",
+      "reason": "2025年已首次公开；2026年1月Workshop发表事件保留，不计1月新增。不在本批新增目录范围。",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2511.02997"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "date_rule_source": "https://info.arxiv.org/help/availability.html"
     }
   ],
   "searches": [
@@ -628,7 +995,22 @@
       "source": "网页检索",
       "query": "四个新候选精确标题加before:2026-01-01（MAESTRO / Beyond Perfect APIs / ReliabilityBench / SafePro）",
       "status": "未获得可独立验证之较早公开日期；搜索日期过滤不能视为穷尽"
+    },
+    {
+      "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "query": "官方目录局部标题筛选及PDF 17/19/22；内部表示、随机性、控制协议等标题核验",
+      "status": "部分覆盖，未逐篇扫描全表"
+    },
+    {
+      "source": "arXiv/ACL Anthology",
+      "query": "Internal Representations、Gaming the Judge、Replayable Financial Agents及其他5个标题精确检索",
+      "status": "原始页面/版本核验；OpenReview更早公开日期尚未核验"
+    },
+    {
+      "source": "IEEE BigData 2025官方录取表",
+      "query": "Automated structural testing N264",
+      "status": "2025会议归属已证实，公开全文及轨道冲突待核"
     }
   ],
-  "tests": "提交前：现有6项单元测试通过、validate.py通过（125 papers, 55 groups, 0 candidates）；本批一次性跨文件校验通过（13条、10个唯一L2目录引用、主题与arXiv ID一致）。未将一次性校验加入CI。"
+  "tests": "提交前6项单元测试、validate.py通过（131 papers,55 groups,0 candidates）；一次性跨文件校验通过（21记录、16唯一纳入、日期/ID/主题匹配、L1证据来源存在）。未加入CI。"
 }

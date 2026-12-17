@@ -3860,6 +3860,144 @@
       "first_public_source": "https://arxiv.org/abs/2601.11903",
       "first_public_precision_note": "arXiv公告月（官方编号分配规则）；目前最早可证实公开月，非投稿日期，较早公开证据可修订。 官方workshop列表确认2026-01-27公开，arXiv编号确认首次公告月2026-01；HTML题页另有8月日期，保留冲突但不影响已证实的1月公开。",
       "team": "Accenture（工作完成单位）；作者另列UCSD、UCI"
+    },
+    {
+      "id": "beyond-success-rate",
+      "title": "Beyond Success Rate: Benchmarking Robustness in Tool-Using Language Agents",
+      "date": "2026-01-27",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf",
+      "note": "在ToolBench、WebArena注入工具和环境故障，提出恢复率、不可恢复故障率等指标，并以三种较早模型开展对照。作者报告GPT-4 Turbo在故障率0.3条件下恢复率59.4%；训练干预报告改善，但未独立验证数据、实现、统计不确定性和现行模型的泛化性。",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要及重点方法/实验章节核查；未独立复现",
+      "first_public_date": "2026-01-27",
+      "first_public_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "first_public_precision_note": "Workshop官方列表公布日期；此前OpenReview公开时间未核验，待有更早证据可修订",
+      "team": "Gdańsk University of Technology",
+      "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+    },
+    {
+      "id": "certifying-agent-risks",
+      "title": "Certifying LLM Agent Risks in Diverse Scenarios",
+      "date": "2026-01-27",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/19.pdf",
+      "note": "比较集中不等式、共形与在线共形三类生成风险上界，在编码及模拟浏览任务中评价。实验为20次重采样；在线方案报告93.8%覆盖，不能视作所有场景均满足95%目标。统计保证依赖风险定义、采样及适用假设，不等于整个Agent绝对安全。",
+      "tags": [
+        "verification",
+        "security",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要及重点方法/实验章节核查；未独立复现",
+      "first_public_date": "2026-01-27",
+      "first_public_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "first_public_precision_note": "Workshop官方列表公布日期；此前OpenReview公开时间未核验，待有更早证据可修订",
+      "team": "University of Illinois Urbana-Champaign",
+      "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+    },
+    {
+      "id": "trustbench-runtime",
+      "title": "Real-Time Trust Verification for Safe Agentic Actions using TrustBench",
+      "date": "2026-01-27",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/22.pdf",
+      "note": "提出执行前校验与领域规则插件，结合置信度校准和模型裁判判断是否允许动作。实证主要使用MedQA、FinQA、TruthfulQA问答代理任务，不能将作者报告的风险改善直接理解为生产Agent动作安全的真实提升。1月Workshop已经公开，3月arXiv另计版本。",
+      "tags": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2603.09157",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要及重点方法/实验章节核查；未独立复现",
+      "first_public_date": "2026-01-27",
+      "first_public_source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+      "first_public_precision_note": "Workshop官方列表公布日期；此前OpenReview公开时间未核验，待有更早证据可修订",
+      "team": "Arizona State University、UCLA",
+      "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+    },
+    {
+      "id": "tool-hallucination-representations",
+      "title": "Internal Representations as Indicators of Hallucinations in Agent Tool Selection",
+      "date": "2026-01-27",
+      "status": "AAAI 2026 Trustworthy Agentic AI Workshop",
+      "url": "https://arxiv.org/abs/2601.05214",
+      "note": "利用生成时最后层表示训练轻量二分类器，检测工具名、参数或调用缺失等错误，覆盖三个开放权重模型，每模型2411个抽取的调用实例。作者报告72.7%至86.4%准确率；参考调用匹配未必覆盖等价工具行为，且需模型内部状态，不适用于纯黑盒模型API。",
+      "tags": [
+        "diagnosis",
+        "verification",
+        "reliability"
+      ],
+      "labs": [
+        "amazon-agent-eval"
+      ],
+      "arxiv": "2601.05214",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要及重点方法/实验章节核查；未独立复现",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.05214",
+      "first_public_precision_note": "arXiv首次公告年月；目前最早可验证公开月份",
+      "team": "Amazon",
+      "publication_source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+    },
+    {
+      "id": "gaming-the-judge",
+      "title": "Gaming the Judge: How Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+      "date": "2026-10",
+      "status": "EMNLP 2026 Findings",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1636/",
+      "note": "通过固定网页执行的动作和观察、仅改变推理记录的对照，研究裁判错误将失败判为成功的风险；800条轨迹。1月版与10月正式版结果报告不同，均说明仅靠评判模型或额外推理不足以解决有效性问题。应以可观察业务状态及行为证据校验，不外推其他任务域。",
+      "tags": [
+        "oracle",
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2601.14691",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要及重点方法/实验章节核查；未独立复现",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.14691",
+      "first_public_precision_note": "arXiv首次公告年月；目前最早可验证公开月份",
+      "team": "University of Michigan、LG AI Research、UIUC",
+      "publication_source": "https://aclanthology.org/2026.findings-emnlp.1636/",
+      "doi": "10.18653/2026.findings-emnlp.1636",
+      "alias_titles": [
+        "Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation"
+      ]
+    },
+    {
+      "id": "dfah-replayable-financial",
+      "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+      "date": "2026-01",
+      "status": "预印本；作者备注原版获ICLR 2026金融AI Workshop接收，正式目录未独立核实",
+      "url": "https://arxiv.org/abs/2601.15322",
+      "note": "将最终决策、工具集合、调用顺序及证据支持拆分为回放目标。10月v4复核2957条原有记录、12种配置、两个合成任务；某配置84%案例决策全一致但工具序列仅26%。解析器默认标签、工具日志缺失、局部8次与云端3次重复不等、回顾性分析限制结论；v4主动排除初版不一致的Portfolio记录及未经验证的样本量推断等，不引用旧版为已验证结果。公开离线资料未执行。",
+      "tags": [
+        "reliability",
+        "regression",
+        "testability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2601.15322",
+      "checked": "2026-12-17",
+      "evidence": "全文重点核查（v4，10月修订），未独立复现",
+      "first_public_date": "2026-01",
+      "first_public_source": "https://arxiv.org/abs/2601.15322",
+      "first_public_precision_note": "arXiv首次公告年月；目前最早可验证公开月份",
+      "team": "IBM Financial Services Market（v4作者单位）"
     }
   ],
   "resources": [

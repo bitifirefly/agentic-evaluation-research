@@ -73,3 +73,9 @@ MAESTRO：作者PDF https://vaastavanand.com/assets/pdf/ma2026maestro.pdf 确认
 ## M01-C1 · 日期与正式收录（2026-12-17）
 
 按arXiv官方可用性规则，2601编号证实1月首次公告，月精度，不把提交日当公开日。10篇目前最早可证实1月公开、直接相关且原始来源核验的研究正式纳入L2；其中6篇为新增目录记录、4篇为存量归月。保留更早跨平台公开记录的追溯可能。正式目录119→125，年度V1.0不变。基准更新、外围、2025出版冲突分别单列。具体证据与限制见 screening.json 与 analysis.md。新增6篇的正式版、Workshop、预印本分类已记录。现有6项测试、validate.py及本批跨文件校验通过。下一步：重点全文核查与AAAI Workshop等补检；月报未发布。
+
+## M01-C2 · Workshop与重点版本补检（2026-12-17）
+
+实际查核AAAI Trustworthy Agentic AI Workshop官方目录局部（125–219、201–289、333–416行）、PDF 17/19/22，精确标题搜索Beyond Success Rate、Certifying LLM Agent Risks、TrustBench、Internal Representations、Stochasticity、Evaluating Control Protocols、Gaming the Judge、Replayable Financial Agents；另查IEEE BigData 2025官方录取表与原始出版线索。搜索日期过滤并非公开日期证明；Workshop仅部分覆盖，OpenReview较早公开时间未全面核查。新增6篇，目录125→131，一月纳入16篇（L1 1、L2 15），两篇先于2026年首次公开的Workshop发表事件单独记录。DFAH全文重点核查为10月v4，初版与后续证据分开。未独立复现。详细见 screening.json、analysis.md。
+
+提交前6项单元测试、validate.py通过（131 papers,55 groups,0 candidates）；一次性跨文件校验通过（21记录、16唯一纳入、日期/ID/主题匹配、L1证据来源存在）。未加入CI。
