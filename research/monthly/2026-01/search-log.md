@@ -34,3 +34,13 @@
 ## 限制与下一步
 
 搜索引擎未提供完整命中数和分页覆盖；未完成 arXiv API、OpenReview、会议论文集、机构来源系统检索。上述10条是候选线索而非月度总量。待核查原始来源、去重、分级、建立 screening.json 及校验，再发布综述。未改正式目录、网站或年度综述。
+
+## M01-A4 · S00基线后的原始来源核验（2026-12-17）
+
+直接打开上述四个arXiv页面，确认标题、v1提交日和摘要；另打开 https://arxiv.org/abs/2601.06663 确认 SafePro: Evaluating the Safety of Professional-Level AI Agents，v1提交2026-01-10。累计6条存量线索及5条新增候选。提交日不等同公开公告日，首次公开日期仍待核实。
+
+MAESTRO：作者PDF https://vaastavanand.com/assets/pdf/ma2026maestro.pdf 确认北航、KAUST、MPI-SWS等合作；主分类cs.NI，后续检索应覆盖该分类。Beyond Perfect APIs：arXiv作者单位列出Amazon、KAIST、Pittsburgh、UIUC。ReliabilityBench：单作者，机构与正式发表待核验。When Agents Fail to Act：arXiv作者备注ICAIBD接收，未独立确认。SafePro：专业任务安全，待核验多步骤执行范围。
+
+全文审查优先级P1：MAESTRO、Beyond Perfect APIs、ReliabilityBench；P2：When Agents Fail to Act、SafePro。全部仍为候选，不计入正式目录或趋势分母。
+
+本轮开放查询：`January 2026 arxiv LLM agent evaluation testing reliability benchmark Stanford Princeton Microsoft METR SafePro`；`site:arxiv.org/abs/2601 agent benchmark evaluation failure testing January 2026 agentic APEX agents`。未发现额外可确认的1月候选；搜索结果含非1月论文，不计入。未完成固定机构逐站检查、API分页或会议系统检索，不得声称覆盖完整。
