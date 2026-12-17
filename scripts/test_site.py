@@ -56,11 +56,30 @@ class SiteTests(unittest.TestCase):
         for ref in d["reference_ids"]:
             self.assertIn("ref-" + ref, page.ids)
         self.assertIn("reviews/2026-annual.html", Page(ROOT / "index.html").links)
-    def test_catalog_controls_and_review(self):
-        page = Page(ROOT / "index.html")
-        self.assertTrue({"reviews","updated","stats","query","topic","status","error","count","paper-list","lab-list","topic-list","resource-list","scan","candidate-list","source-list"} <= page.ids)
-        self.assertTrue(any(link.startswith("reviews/") and link.endswith(".html") for link in page.links))
+    def test_independent_sections(self):
+        home = Page(ROOT / "index.html")
+        self.assertTrue({"reviews","updated","stats","error"} <= home.ids)
+        expected = {
+            "papers": {"query","topic","status","paper-list","count","pagination","prev-page","next-page","page-info"},
+            "labs": {"query","topic","lab-list","count"},
+            "topics": {"topic-list","count"},
+            "resources": {"query","topic","resource-list","count"},
+            "reports": {"reports"},
+            "candidates": {"query","scan","candidate-list","count","pagination","prev-page","next-page","page-info"},
+            "sources": {"source-list","count"},
+        }
+        for name, ids in expected.items():
+            self.assertIn(name, home.ids)  # legacy fragment remains a useful homepage link
+            self.assertIn(name + ".html", home.links)
+            p = Page(ROOT / (name + ".html"))
+            self.assertTrue(ids <= p.ids, name)
+            for nav in expected:
+                self.assertIn(nav + ".html", p.links)
+        for list_id in ["paper-list","lab-list","topic-list","resource-list","candidate-list","source-list","query","status"]:
+            self.assertNotIn(list_id, home.ids)
+        self.assertTrue({"reviews/2026-annual.html","reviews/2026-12-17.html"} <= set(Page(ROOT / "reports.html").links))
         self.assertTrue(json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))["papers"])
+
 
 if __name__ == "__main__":
     unittest.main()

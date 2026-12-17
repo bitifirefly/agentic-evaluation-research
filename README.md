@@ -11,6 +11,11 @@ An open research observatory for testing, evaluation, reliability and continuous
 ## 研究目标
 以 **Testing of Agents** 为核心，研究智能体软件系统自身的质量，而非泛化收集使用 Agent 测试传统软件的论文。覆盖模型与 Harness 交互、业务行为、测试预言、可靠性、安全、诊断、回归及持续保障。以研究证据为基础，不做未经核查的排行榜或宣传。
 
+## 网站导航
+[研究综述](https://aer.edustack.org/reports.html) · [研究成果](https://aer.edustack.org/papers.html) · [研究团队](https://aer.edustack.org/labs.html) · [研究分类](https://aer.edustack.org/topics.html) · [工具与资源](https://aer.edustack.org/resources.html) · [待筛选成果](https://aer.edustack.org/candidates.html) · [检索来源](https://aer.edustack.org/sources.html)
+
+首页仅展示最新综述、目录统计及栏目入口。论文和候选每页20项；主题页可直接进入按主题筛选的论文目录。各栏目共享原有JSON数据，历史综述地址保持不变。
+
 ## 目录
 - `docs/`：静态网站及公开数据；无需 Node 或外部 CDN。`docs/reviews/` 为独立研究综述页面。
 - `docs/data/catalog.json`：正式收录的研究、团队、分类、工具与来源。

@@ -58,7 +58,7 @@ def main():
     d=json.loads((ROOT/"data/catalog.json").read_text(encoding="utf-8"))
     c=json.loads((ROOT/"data/candidates.json").read_text(encoding="utf-8"))
     validate(d,c)
-    for name in ["index.html","style.css","app.js",".nojekyll"]:
+    for name in ["index.html","papers.html","labs.html","topics.html","resources.html","reports.html","candidates.html","sources.html","style.css","app.js",".nojekyll"]:
         require((ROOT/name).is_file(),"Missing site asset "+name)
     print("Validated",len(d["papers"]),"papers,",len(d["labs"]),"groups,",len(c["items"]),"candidates")
 
