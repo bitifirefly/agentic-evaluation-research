@@ -50,3 +50,7 @@ MAESTRO：作者PDF https://vaastavanand.com/assets/pdf/ma2026maestro.pdf 确认
 2026-12-17 查询：`January 2026 arxiv agent evaluation testing reliability benchmark Princeton Stanford CMU Microsoft OpenAI Anthropic Google METR after:2025-12-31 before:2026-02-01`。这是通用搜索，不是八家机构逐站完整检查。
 
 新增候选 AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems，https://arxiv.org/abs/2601.11903，提交日2026-01-17。摘要描述多步骤评测、过程审计、人类监督及企业模拟工作流。机构、首次公开日期、正式发表、实验质量待核查。另返回已有MAESTRO和When Agents Fail to Act。累计12条候选线索（6存量、6新增），非正式统计。未执行全文审查或测试。
+
+## M01-A6 · 软件工程与测试专项网页检索
+
+2026-12-17 查询：`arxiv January 2026 LLM agent testing software engineering test adequacy fault diagnosis agent evaluation site:arxiv.org/abs/2601`。新增线索 Agentic Rubrics as Contextual Verifiers for SWE Agents，https://arxiv.org/abs/2601.04171，二级索引 https://www.alphaxiv.org/en/abs/2601.04171 显示1月7日提交；上下文验证准则，L2候选，需原始来源及范围核验。若仅为提升代码生成性能则排除。重复发现结构化测试论文、AEMA、MAESTRO、ReliabilityBench。ReliabilityBench 二级索引 https://mlsanity.com/paper/2601.06112 显示51次引用，2026-12-17观察，非直接引文数据库核验。AgentSuite 正式论文集 https://proceedings.mlr.press/v306/suh26a.html 为7月，首次公开日期待核验，不新增1月计数。未完成会议逐站检查或全文审查，未运行测试。
