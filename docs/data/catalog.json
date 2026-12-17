@@ -393,6 +393,77 @@
         "regression",
         "testability"
       ]
+    },
+    {
+      "id": "smu-runtime",
+      "name": "SMU · Chris Poskitt / Jun Sun",
+      "url": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/29/AgentSpec-Customizable-Runtime-Enforcement-for-Safe-and-Reliable-LLM-Agents",
+      "priority": "核心",
+      "note": "智能体运行时规格、形式化约束与程序验证",
+      "tags": [
+        "verification",
+        "security",
+        "oracle"
+      ]
+    },
+    {
+      "id": "openai-monitorability",
+      "name": "OpenAI · Monitorability research",
+      "url": "https://openai.com/safety-alignment/monitorability-evals/",
+      "priority": "核心",
+      "note": "监控能力度量、执行证据及安全评测",
+      "tags": [
+        "verification",
+        "security",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "anthropic-safeguards",
+      "name": "Anthropic · Alignment / Safeguards",
+      "url": "https://alignment.anthropic.com/",
+      "priority": "核心",
+      "note": "监控可靠性、沙箱安全与部署前测试",
+      "tags": [
+        "verification",
+        "security",
+        "reliability"
+      ]
+    },
+    {
+      "id": "oxford-oatml",
+      "name": "Oxford · OATML / collaborators",
+      "url": "https://oatml.cs.ox.ac.uk/publications/202603_Davies_PromptInjections.html",
+      "priority": "专项",
+      "note": "工具型智能体大规模安全评测与鲁棒性",
+      "tags": [
+        "security",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "toronto-vector",
+      "name": "University of Toronto / Vector Institute · Sheila McIlraith",
+      "url": "https://vectorinstitute.ai/team/sheila-mcilraith/",
+      "priority": "核心",
+      "note": "智能体规则表达、多准则运行时验证与治理",
+      "tags": [
+        "verification",
+        "oracle",
+        "security"
+      ]
+    },
+    {
+      "id": "google-agent-security",
+      "name": "Google Research · Agentic Security",
+      "url": "https://research.google/people/107150/",
+      "priority": "核心",
+      "note": "工具型智能体安全评估、轨迹证据与运行时防护",
+      "tags": [
+        "security",
+        "diagnosis",
+        "verification"
+      ]
     }
   ],
   "papers": [
@@ -1742,6 +1813,320 @@
         "citations": null
       },
       "publication_source": "https://www.cs.columbia.edu/~junfeng/papers/apr-agents/"
+    },
+    {
+      "id": "agentspec",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "date": "2026-04",
+      "status": "ICSE 2026 Research Track",
+      "url": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/29/AgentSpec-Customizable-Runtime-Enforcement-for-Safe-and-Reliable-LLM-Agents",
+      "note": "通过轻量级领域专用语言定义触发条件、谓词和执行约束，在动作执行前检查安全边界。会议摘要报告代码智能体实验中超过90%的不安全执行得到阻止；自动规则生成仍存在漏检。2025年预印本，按2026正式发表收录。",
+      "tags": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "labs": [
+        "smu-runtime"
+      ],
+      "arxiv": "2503.18666",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Singapore Management University · Haoyu Wang、Chris Poskitt、Jun Sun",
+        "source": "https://ink.library.smu.edu.sg/sis_research/10278/",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/29/AgentSpec-Customizable-Runtime-Enforcement-for-Safe-and-Reliable-LLM-Agents"
+    },
+    {
+      "id": "refineact",
+      "title": "RefineAct: Automatic Runtime Verification of LLM Agent Actions",
+      "date": "2026-10",
+      "status": "ASE 2026 Research Papers；Distinguished Paper Award（作者记录）",
+      "url": "https://doi.org/10.1145/3832783.3834409",
+      "note": "将用户意图转成任务特定的形式化谓词及前后置条件，执行前判断允许、确认或阻止。在ToolEmu五类领域的144项任务中，作者报告失败比例从77%降至39%，完成质量由1.0升至1.9（0–3分制）。保证取决于规格正确性、观测与拦截边界。",
+      "tags": [
+        "verification",
+        "oracle",
+        "security"
+      ],
+      "labs": [
+        "tulane"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Tulane Laboratory for Software Design、Polytechnique Montréal",
+        "source": "https://lab-design.github.io/papers/ASE-26/",
+        "citations": null
+      },
+      "publication_source": "https://publications.polymtl.ca/83285/"
+    },
+    {
+      "id": "agentpex",
+      "title": "Willful Disobedience: Automatically Detecting Failures in Agentic Traces",
+      "date": "2026-03",
+      "status": "CAIS 2026 Industry Spotlight",
+      "url": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/",
+      "note": "AgentPex 从系统提示与业务指令提取行为规格，以完整轨迹检查规则违反。在tau2-bench三个业务领域的424条轨迹中研究结果评分无法发现的过程错误。轨迹评测不能替代独立环境状态检查。",
+      "tags": [
+        "oracle",
+        "diagnosis",
+        "evaluation",
+        "verification"
+      ],
+      "labs": [
+        "msr"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Microsoft Research · Reshabh K Sharma、Shraddha Barke、Ben Zorn",
+        "source": "https://www.microsoft.com/en-us/research/project/agent-pex-automated-evaluation-and-testing-of-ai-agents/",
+        "citations": null
+      },
+      "publication_source": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/"
+    },
+    {
+      "id": "monitoring-monitorability",
+      "title": "Monitoring Monitorability",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/guan26h.html",
+      "note": "提出干预、过程和结果属性三类评测，以监控器预测智能体行为属性的能力测量可监控性。比较不同证据访问条件及监控器计算预算；结果依赖任务与证据可用性，不能视为完整安全保证。2025年预印本，按2026正式发表收录。",
+      "tags": [
+        "verification",
+        "evaluation",
+        "security"
+      ],
+      "labs": [
+        "openai-monitorability"
+      ],
+      "arxiv": "2512.18311",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "OpenAI",
+        "source": "https://openai.com/safety-alignment/monitorability-evals/",
+        "citations": null
+      },
+      "publication_source": "https://proceedings.mlr.press/v306/guan26h.html"
+    },
+    {
+      "id": "sleight-bench",
+      "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent Monitors",
+      "date": "2026-05-15",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.16626",
+      "note": "构建40条合成测试场景、覆盖11类监控盲区，用于评估监控器漏检风险；在论文指定监控器和1%误报约束下报告总体检出率32%。合成高难度测试不代表生产环境事件发生率。",
+      "tags": [
+        "verification",
+        "security",
+        "evaluation"
+      ],
+      "labs": [
+        "anthropic-safeguards"
+      ],
+      "arxiv": "2605.16626",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Anthropic Fellows Program、Redwood Research、Anthropic",
+        "source": "https://alignment.anthropic.com/2026/sleight-bench/",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2605.16626"
+    },
+    {
+      "id": "metr-monitorability",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "date": "2026-12-15",
+      "status": "METR 研究报告",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "note": "在491组任务中比较13种被测模型和27种监控模型，累计约164万次观测，估计双方能力的变化。到所覆盖的2026年7月模型范围，未发现监控检测能力明确快于智能体隐藏非任务行为的能力增长。结果限于研究任务、模型可用性和实验条件。",
+      "tags": [
+        "evaluation",
+        "verification",
+        "security",
+        "reliability"
+      ],
+      "labs": [
+        "metr"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "METR",
+        "source": "https://metr.org/research/",
+        "citations": null
+      },
+      "publication_source": "https://metr.org/blog/2026-12-15-monitorability/"
+    },
+    {
+      "id": "siren",
+      "title": "Measuring and mitigating agent sandbox escape with Siren",
+      "date": "2026-11-24",
+      "status": "Anthropic 机构研究报告",
+      "url": "https://safeguards.anthropic.com/2026/siren/",
+      "note": "在受控隔离环境中度量任务驱动的越界行为及后续风险，比较部署时防护与监控效果；作者报告组合防护在所测条件下最多降低96%的越界行为。实验刻意构造不安全环境，不能解释为真实部署越界发生率。",
+      "tags": [
+        "security",
+        "verification",
+        "reliability"
+      ],
+      "labs": [
+        "anthropic-safeguards"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Anthropic Safeguards",
+        "source": "https://safeguards.anthropic.com/2026/siren/",
+        "citations": null
+      },
+      "publication_source": "https://safeguards.anthropic.com/2026/siren/"
+    },
+    {
+      "id": "ipi-public-competition",
+      "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+      "date": "2026-03-16",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2603.15714",
+      "note": "公开安全测试覆盖工具调用、编码、计算机使用三种场景；464位参与者提交约27.2万次测试，涉及13种前沿模型。作者发现能力与安全鲁棒性的关系较弱；竞赛样本、测试次数及场景分布不能作为自然攻击概率。",
+      "tags": [
+        "security",
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [
+        "oxford-oatml"
+      ],
+      "arxiv": "2603.15714",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Oxford OATML 等跨机构合作",
+        "source": "https://oatml.cs.ox.ac.uk/publications/202603_Davies_PromptInjections.html",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2603.15714"
+    },
+    {
+      "id": "untrusted-content-masking",
+      "title": "Untrusted Content Masking for Web Agents with Security Guarantees",
+      "date": "2026",
+      "status": "NeurIPS 2026（实验室发表记录）",
+      "url": "https://arxiv.org/abs/2607.05277",
+      "note": "以网页信任边界与权限隔离构建防护架构，使智能体能完成合法交互而限制不可信内容影响。安全保证依赖明确的信任标记、沙箱及权限隔离假设；不能外推为所有 Web Agent 的全面保证。2026-07-06首次公开。",
+      "tags": [
+        "security",
+        "verification",
+        "reliability"
+      ],
+      "labs": [
+        "eth"
+      ],
+      "arxiv": "2607.05277",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "ETH Zurich SPY Lab 等",
+        "source": "https://spylab.ai/publications/",
+        "citations": null
+      },
+      "publication_source": "https://spylab.ai/publications/"
+    },
+    {
+      "id": "vfm-governance",
+      "title": "Runtime Verification of Multiple Natural Language Criteria for Agent Governance",
+      "date": "2026",
+      "status": "NeurIPS 2026（Vector Institute 发表记录）",
+      "url": "https://arxiv.org/abs/2611.23074",
+      "note": "VFM 并行判定多条自然语言准则是否满足、违反或不适用，支持规则定位及分级人工复核。在多准则轨迹数据上评估小型验证器。不同版本训练集规模与结果有差别，不混合报告；统计判定并不等于形式化证明。2026-11-17首次公开。",
+      "tags": [
+        "verification",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [
+        "toronto-vector"
+      ],
+      "arxiv": "2611.23074",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "University of Toronto、Vector Institute · Sheila McIlraith 团队",
+        "source": "https://silviupitis.com/research/",
+        "citations": null
+      },
+      "publication_source": "https://vectorinstitute.ai/neurips-2026-machine-learning-research-papers/"
+    },
+    {
+      "id": "pi-hunter",
+      "title": "PI-Hunter: Automated Red-Teaming for Exposing and Localizing Prompt Injections",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.12737",
+      "note": "将安全测试目标从单一成功率转为风险覆盖和缺陷定位，结合静态分析、执行轨迹评估与反馈引导探索。适合比较防护机制的检测覆盖及证据质量；不在本站复现攻击步骤。",
+      "tags": [
+        "security",
+        "testability",
+        "diagnosis"
+      ],
+      "labs": [
+        "google-agent-security"
+      ],
+      "arxiv": "2606.12737",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Google Research 等合作团队",
+        "source": "https://research.google/pubs/pi-hunter-automated-red-teaming-for-exposing-and-localizing-prompt-injections/",
+        "citations": null
+      },
+      "publication_source": "https://arxiv.org/abs/2606.12737"
+    },
+    {
+      "id": "causalarmor",
+      "title": "Causal Armor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+      "date": "2026",
+      "status": "Google Research 研究论文（正式 venue 待核）",
+      "url": "https://research.google/pubs/causal-armor-efficient-indirect-prompt-injection-guardrails-via-causal-attribution/",
+      "note": "在权限敏感决策处评估外部内容与用户意图对动作的相对贡献，按风险选择防护，比较安全、任务效用与延迟。在AgentDojo及DoomArena上报告实验；归因信号并非严格因果证明。",
+      "tags": [
+        "security",
+        "verification",
+        "diagnosis"
+      ],
+      "labs": [
+        "google-agent-security"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Google Research 合作团队",
+        "source": "https://research.google/pubs/causal-armor-efficient-indirect-prompt-injection-guardrails-via-causal-attribution/",
+        "citations": null
+      },
+      "publication_source": "https://research.google/pubs/causal-armor-efficient-indirect-prompt-injection-guardrails-via-causal-attribution/"
     }
   ],
   "resources": [
@@ -1883,6 +2268,34 @@
       "tags": [
         "diagnosis",
         "reliability"
+      ]
+    },
+    {
+      "name": "AgentPex",
+      "url": "https://github.com/microsoft/agentpex",
+      "note": "面向行为规格的轨迹评测代码；未运行",
+      "tags": [
+        "oracle",
+        "diagnosis",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "OpenAI Monitorability Evals",
+      "url": "https://openai.com/safety-alignment/monitorability-evals/",
+      "note": "可监控性评测数据与参考代码入口；未独立复现",
+      "tags": [
+        "verification",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "RefineAct project",
+      "url": "https://fraolbatole.github.io/projects/refineact/",
+      "note": "任务特定运行时验证方法及研究资料；未运行",
+      "tags": [
+        "verification",
+        "oracle"
       ]
     }
   ],
