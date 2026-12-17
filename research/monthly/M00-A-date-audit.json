@@ -1,0 +1,1199 @@
+{
+  "version": 1,
+  "checked": "2026-12-17",
+  "source_catalog_blob": "5beb3cb47735ae71df1ed18a61540b6a807d440b",
+  "stage": "identifier-triage-only",
+  "note": "arXiv identifier month is a submission-month hint, not verified earliest public date or formal publication date. All records require primary-source verification. Catalog unchanged.",
+  "records": [
+    {
+      "catalog_id": "alpha-smith",
+      "title": "α-Smith: Workflow-Level Fuzzing for Agent Frameworks",
+      "catalog_date": "2026-12-13",
+      "arxiv": "2612.20320",
+      "source": "https://arxiv.org/abs/2612.20320",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-12",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentest",
+      "title": "AgenTest: Mining Business Rules to Test LLM Agents for Business Logic Bugs",
+      "catalog_date": "2026-10-20",
+      "arxiv": "2610.28116",
+      "source": "https://arxiv.org/abs/2610.28116",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "harnesstester",
+      "title": "Complex Agents, Shallow Tests: Demystifying and Enhancing Test Adequacy of Agent Harness in the Wild",
+      "catalog_date": "2026-10-04",
+      "arxiv": "2610.04921",
+      "source": "https://arxiv.org/abs/2610.04921",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentbug-smith",
+      "title": "AgentBug-Smith: Automatically Reproducing Real-World Harness Bugs in Agentic Systems",
+      "catalog_date": "2026-09-29",
+      "arxiv": "2609.37864",
+      "source": "https://arxiv.org/abs/2609.37864",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "tangent",
+      "title": "Tangent: An Empirical Study of Testing Practices for LLM-Based Agent Applications",
+      "catalog_date": "2026-10-12",
+      "arxiv": "2608.08413",
+      "source": "https://research.ibm.com/publications/tangent-an-empirical-study-of-testing-practices-for-llm-based-agent-applications",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-08",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentinspect",
+      "title": "AgentInspect: Diagnosing Behavioral Failures in Artificial Intelligence Agents",
+      "catalog_date": "2026-10",
+      "arxiv": null,
+      "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/83/AgentInspect-Diagnosing-Behavioral-Failures-in-Artificial-Intelligence-Agents",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentrx",
+      "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+      "catalog_date": "2026-10",
+      "arxiv": "2602.02475",
+      "source": "https://aclanthology.org/2026.findings-emnlp.598/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "reliability",
+      "title": "Towards a Science of AI Agent Reliability",
+      "catalog_date": "2026-07",
+      "arxiv": "2602.16666",
+      "source": "https://proceedings.mlr.press/v306/rabanser26a.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "hal",
+      "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
+      "catalog_date": "2026",
+      "arxiv": "2510.11977",
+      "source": "https://arxiv.org/abs/2510.11977",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "mast",
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "catalog_date": "2025",
+      "arxiv": null,
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "qa-practices",
+      "title": "A Large-Scale Empirical Study of Quality Assurance Practices and Gaps in AI Agents",
+      "catalog_date": "2026-09-15",
+      "arxiv": "2609.17698",
+      "source": "https://arxiv.org/abs/2609.17698",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "trace-trial",
+      "title": "Trial by Trace: Benchmarking AI Agent Harnesses for Reliability and Failure Attribution",
+      "catalog_date": "2026-10-23",
+      "arxiv": "2610.32285",
+      "source": "https://arxiv.org/abs/2610.32285",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "emerging-trends",
+      "title": "Emerging Trends in AI Agent Evaluation",
+      "catalog_date": "2026-10-19",
+      "arxiv": null,
+      "source": "https://sage.cs.princeton.edu/trends/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "crux-followup",
+      "title": "Can frontier AI agents conduct open-ended AI research? Follow-up experiments with GPT-6 Astra and Claude Fable 5.1",
+      "catalog_date": "2026-10-20",
+      "arxiv": null,
+      "source": "https://cruxevals.com/research-notes/crux-2-followup/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "enterprise-eval",
+      "title": "Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents",
+      "catalog_date": "2026-11-10",
+      "arxiv": "2611.14493",
+      "source": "https://arxiv.org/abs/2611.14493",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-11",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "blackbox-selection",
+      "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
+      "catalog_date": "2026-11",
+      "arxiv": "2611.34617",
+      "source": "https://arxiv.org/abs/2611.34617",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-11",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "tap-formal",
+      "title": "AI Agent Governance with Formal Verification",
+      "catalog_date": "2026-12-12",
+      "arxiv": "2612.19882",
+      "source": "https://arxiv.org/abs/2612.19882",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-12",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "log-analysis",
+      "title": "Log analysis is necessary for credible evaluation of AI agents",
+      "catalog_date": "2026-05-08",
+      "arxiv": "2605.08545",
+      "source": "https://arxiv.org/abs/2605.08545",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "life-after-saturation",
+      "title": "Life After Benchmark Saturation: A Case Study of CORE-Bench",
+      "catalog_date": "2026-06-23",
+      "arxiv": "2606.26158",
+      "source": "https://arxiv.org/abs/2606.26158",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-06",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "inference-flaws",
+      "title": "Inference Scaling fLaws: The Limits of LLM Resampling with Imperfect Verifiers",
+      "catalog_date": "2026",
+      "arxiv": "2411.17501",
+      "source": "https://arxiv.org/abs/2411.17501",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2024-11",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "crux-shadow",
+      "title": "Can AI agents conduct open-ended AI research? Early evidence from two case studies",
+      "catalog_date": "2026-07-29",
+      "arxiv": "2607.27191",
+      "source": "https://arxiv.org/abs/2607.27191",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "map-production",
+      "title": "Measuring Agents in Production",
+      "catalog_date": "2026-07",
+      "arxiv": "2512.04123",
+      "source": "https://proceedings.mlr.press/v306/pan26a.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-12",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "yehudai-agent-survey",
+      "title": "A Survey on Evaluation of LLM-based Agents",
+      "catalog_date": "2026",
+      "arxiv": null,
+      "source": "https://aclanthology.org/2026.findings-acl.1330/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentbeats",
+      "title": "AgentBeats: Agentifying Agent Assessment for Openness, Standardization, and Reproducibility",
+      "catalog_date": "2026-06-11",
+      "arxiv": "2606.13608",
+      "source": "https://arxiv.org/abs/2606.13608",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-06",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentsuite",
+      "title": "AgentSuite: Toward More Reliable Agent Evaluation with a Component-Based Benchmark Auditing Pipeline",
+      "catalog_date": "2026-07",
+      "arxiv": null,
+      "source": "https://proceedings.mlr.press/v306/suh26a.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "pulse-human-agent",
+      "title": "How can we assess human-agent interactions? Case studies in software agent design",
+      "catalog_date": "2026-07",
+      "arxiv": "2510.09801",
+      "source": "https://proceedings.mlr.press/v306/chen26da.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentic-confidence",
+      "title": "Agentic Confidence Calibration",
+      "catalog_date": "2026-07",
+      "arxiv": "2601.15778",
+      "source": "https://proceedings.mlr.press/v306/zhang26gy.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-01",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "leaderboard-reliability",
+      "title": "Agent Evaluation Reliability: More Tasks Won't (Always) Fix An Agent Leaderboard",
+      "catalog_date": "2026-09-30",
+      "arxiv": "2610.00651",
+      "source": "https://arxiv.org/abs/2610.00651",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "metr-horizon-assumptions",
+      "title": "Impact of modeling assumptions on time horizon results",
+      "catalog_date": "2026-03-20",
+      "arxiv": null,
+      "source": "https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "metr-swe-prs",
+      "title": "Many SWE-bench-Passing PRs Would Not Be Merged into Main",
+      "catalog_date": "2026-03-10",
+      "arxiv": null,
+      "source": "https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agent-eval-boundary",
+      "title": "Mining Workflow Graphs for Black-Box Boundary Testing of Conversational LLM Agents",
+      "catalog_date": "2026-07-08",
+      "arxiv": "2607.06873",
+      "source": "https://arxiv.org/abs/2607.06873",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "ata-meta-agent",
+      "title": "Agent-Testing Agent: A Meta-Agent for Automated Testing and Evaluation of Conversational AI Agents",
+      "catalog_date": "2026-03",
+      "arxiv": null,
+      "source": "https://aclanthology.org/2026.eacl-long.339/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "structural-testing-industry",
+      "title": "Automated structural testing of LLM-based agents: methods, framework, and case studies",
+      "catalog_date": "2026-01-25",
+      "arxiv": "2601.18827",
+      "source": "https://arxiv.org/abs/2601.18827",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-01",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "logichunter",
+      "title": "LogicHunter: Testing LLM Agent Frameworks with an Agentic Oracle",
+      "catalog_date": "2026-10",
+      "arxiv": "2607.06195",
+      "source": "https://arxiv.org/abs/2607.06195",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "sensei-e2e",
+      "title": "Automated end-to-end testing for conversational agents",
+      "catalog_date": "2026-03",
+      "arxiv": null,
+      "source": "https://doi.org/10.1016/j.jss.2025.112685",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "sensei-reverse",
+      "title": "Reverse Engineering of Chatbot Behaviour for Automated Testing",
+      "catalog_date": "2026",
+      "arxiv": null,
+      "source": "https://link.springer.com/article/10.1007/s42979-026-05237-5",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agent-reactive-bugs",
+      "title": "Understanding Agent-Reactive Bugs at the Model-Harness Boundary: An Empirical Study of LLM Agent Issue Reports",
+      "catalog_date": "2026-07-17",
+      "arxiv": "2607.15684",
+      "source": "https://arxiv.org/abs/2607.15684",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "sail-testing-practices",
+      "title": "An Empirical Study of Testing Practices in Open Source AI Agent Frameworks and Agentic Applications",
+      "catalog_date": "2026",
+      "arxiv": "2509.19185",
+      "source": "https://arxiv.org/abs/2509.19185",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "framework-bug-triggers",
+      "title": "Understanding Bugs in Modern Agentic Frameworks: A Study of Symptoms, Root Causes, and Triggering Conditions",
+      "catalog_date": "2026-10",
+      "arxiv": "2604.08906",
+      "source": "https://arxiv.org/abs/2604.08906",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-04",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "flare",
+      "title": "FLARE: Agentic Coverage-Guided Fuzzing for LLM-Based Multi-Agent Systems",
+      "catalog_date": "2026-04-07",
+      "arxiv": "2604.05289",
+      "source": "https://arxiv.org/abs/2604.05289",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-04",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "hacker-fixer",
+      "title": "Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops",
+      "catalog_date": "2026-06-08",
+      "arxiv": "2606.08960",
+      "source": "https://arxiv.org/abs/2606.08960",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-06",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agent-noise-bench",
+      "title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+      "catalog_date": "2026-07",
+      "arxiv": "2602.11348",
+      "source": "https://proceedings.mlr.press/v306/wang26ab.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agent-robust-bench",
+      "title": "AgentRobustBench: A Sim-to-Real Benchmark and Domain-Randomized RL Recipe for Tool-Use Agents",
+      "catalog_date": "2026",
+      "arxiv": "2605.11928",
+      "source": "https://arxiv.org/abs/2605.11928",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "toolmaze",
+      "title": "When Tools Fail: Benchmarking Dynamic Replanning and Anomaly Recovery in LLM Agents",
+      "catalog_date": "2026-06-04",
+      "arxiv": "2606.05806",
+      "source": "https://arxiv.org/abs/2606.05806",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-06",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "mcp-injector",
+      "title": "The Scaling Paradox of Tool-Calling LLM Agents Under Realistic MCP Faults",
+      "catalog_date": "2026",
+      "arxiv": null,
+      "source": "https://neurips.cc/virtual/2026/poster/151564",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "maintaining-benchmarks",
+      "title": "Maintaining Benchmarks Against Increasingly Capable Agents: Detection and Remediation of Unearned Passes",
+      "catalog_date": "2026-09-28",
+      "arxiv": "2609.34262",
+      "source": "https://arxiv.org/abs/2609.34262",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "protocol-validity",
+      "title": "Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI",
+      "catalog_date": "2026-07-24",
+      "arxiv": "2607.22368",
+      "source": "https://arxiv.org/abs/2607.22368",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "reward-hacking-agents",
+      "title": "RewardHackingAgents: Benchmarking Evaluation Integrity for LLM ML-Engineering Agents",
+      "catalog_date": "2026-03-11",
+      "arxiv": "2603.11337",
+      "source": "https://arxiv.org/abs/2603.11337",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-03",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentlens",
+      "title": "AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation",
+      "catalog_date": "2026",
+      "arxiv": "2605.12925",
+      "source": "https://arxiv.org/abs/2605.12925",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "whowhen-pro",
+      "title": "Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?",
+      "catalog_date": "2026",
+      "arxiv": "2607.09996",
+      "source": "https://arxiv.org/abs/2607.09996",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "traceelephant",
+      "title": "Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems",
+      "catalog_date": "2026-07",
+      "arxiv": "2604.22708",
+      "source": "https://aclanthology.org/2026.acl-long.912/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-04",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "verifymas",
+      "title": "VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems",
+      "catalog_date": "2026",
+      "arxiv": "2605.17467",
+      "source": "https://arxiv.org/abs/2605.17467",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentforesight",
+      "title": "AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems",
+      "catalog_date": "2026",
+      "arxiv": "2605.08715",
+      "source": "https://arxiv.org/abs/2605.08715",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "harnessfix",
+      "title": "From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws",
+      "catalog_date": "2026-06-04",
+      "arxiv": "2606.06324",
+      "source": "https://arxiv.org/abs/2606.06324",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-06",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "probe-recovery",
+      "title": "Debugging the Debuggers: Failure-Anchored Structured Recovery for Software Engineering Agents",
+      "catalog_date": "2026-05",
+      "arxiv": "2605.08717",
+      "source": "https://arxiv.org/abs/2605.08717",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "oat-attribution",
+      "title": "Tracing Agentic Failure from the Flow of Success",
+      "catalog_date": "2026",
+      "arxiv": "2607.12747",
+      "source": "https://arxiv.org/abs/2607.12747",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "cam-causal-analysis",
+      "title": "CAM: A Causality-based Analysis Framework for Multi-Agent Code Generation Systems",
+      "catalog_date": "2026-10",
+      "arxiv": "2602.02138",
+      "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/147/CAM-A-Causality-based-Analysis-Framework-for-Multi-Agent-Code-Generation-Systems",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentdebugx",
+      "title": "AgentDebugX: An Open-Source Toolkit for Failure Observability, Attribution, and Recovery in LLM Agents",
+      "catalog_date": "2026-10",
+      "arxiv": "2607.18754",
+      "source": "https://aclanthology.org/2026.emnlp-demos.52/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "apr-agent-traceability",
+      "title": "Understanding Automated Program Repair Agents Through the Lens of Traceability: An Empirical Study",
+      "catalog_date": "2026-10",
+      "arxiv": null,
+      "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/194/Understanding-Automated-Program-Repair-Agents-Through-the-Lens-of-Traceability-An-Em",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentspec",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "catalog_date": "2026-04",
+      "arxiv": "2503.18666",
+      "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/29/AgentSpec-Customizable-Runtime-Enforcement-for-Safe-and-Reliable-LLM-Agents",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-03",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "refineact",
+      "title": "RefineAct: Automatic Runtime Verification of LLM Agent Actions",
+      "catalog_date": "2026-10",
+      "arxiv": null,
+      "source": "https://doi.org/10.1145/3832783.3834409",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentpex",
+      "title": "Willful Disobedience: Automatically Detecting Failures in Agentic Traces",
+      "catalog_date": "2026-03",
+      "arxiv": null,
+      "source": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "monitoring-monitorability",
+      "title": "Monitoring Monitorability",
+      "catalog_date": "2026-07",
+      "arxiv": "2512.18311",
+      "source": "https://proceedings.mlr.press/v306/guan26h.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-12",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "sleight-bench",
+      "title": "SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent Monitors",
+      "catalog_date": "2026-05-15",
+      "arxiv": "2605.16626",
+      "source": "https://arxiv.org/abs/2605.16626",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "metr-monitorability",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "catalog_date": "2026-12-15",
+      "arxiv": null,
+      "source": "https://metr.org/blog/2026-12-15-monitorability/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "siren",
+      "title": "Measuring and mitigating agent sandbox escape with Siren",
+      "catalog_date": "2026-11-24",
+      "arxiv": null,
+      "source": "https://safeguards.anthropic.com/2026/siren/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "ipi-public-competition",
+      "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+      "catalog_date": "2026-03-16",
+      "arxiv": "2603.15714",
+      "source": "https://arxiv.org/abs/2603.15714",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-03",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "untrusted-content-masking",
+      "title": "Untrusted Content Masking for Web Agents with Security Guarantees",
+      "catalog_date": "2026",
+      "arxiv": "2607.05277",
+      "source": "https://arxiv.org/abs/2607.05277",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "vfm-governance",
+      "title": "Runtime Verification of Multiple Natural Language Criteria for Agent Governance",
+      "catalog_date": "2026",
+      "arxiv": "2611.23074",
+      "source": "https://arxiv.org/abs/2611.23074",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-11",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "pi-hunter",
+      "title": "PI-Hunter: Automated Red-Teaming for Exposing and Localizing Prompt Injections",
+      "catalog_date": "2026-06",
+      "arxiv": "2606.12737",
+      "source": "https://arxiv.org/abs/2606.12737",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-06",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "causalarmor",
+      "title": "Causal Armor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+      "catalog_date": "2026",
+      "arxiv": null,
+      "source": "https://research.google/pubs/causal-armor-efficient-indirect-prompt-injection-guardrails-via-causal-attribution/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "ama-bench",
+      "title": "AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications",
+      "catalog_date": "2026-07",
+      "arxiv": "2602.22769",
+      "source": "https://proceedings.mlr.press/v306/zhao26bs.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "evomembench",
+      "title": "EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective",
+      "catalog_date": "2026",
+      "arxiv": "2605.18421",
+      "source": "https://arxiv.org/abs/2605.18421",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "compact-bench",
+      "title": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+      "catalog_date": "2026-11-19",
+      "arxiv": "2611.25673",
+      "source": "https://arxiv.org/abs/2611.25673",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-11",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "coop2",
+      "title": "COOP²: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems",
+      "catalog_date": "2026",
+      "arxiv": "2603.00349",
+      "source": "https://arxiv.org/abs/2603.00349",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-03",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentworld-collaboration",
+      "title": "AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs",
+      "catalog_date": "2026-09-25",
+      "arxiv": "2609.31590",
+      "source": "https://arxiv.org/abs/2609.31590",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentcollabbench",
+      "title": "AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators",
+      "catalog_date": "2026",
+      "arxiv": "2605.08647",
+      "source": "https://arxiv.org/abs/2605.08647",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "collaboration-saturation",
+      "title": "Capable language models can outgrow the benefits of collaboration",
+      "catalog_date": "2026-07-24",
+      "arxiv": null,
+      "source": "https://doi.org/10.1038/s42256-026-01268-y",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "lost-in-simulation",
+      "title": "Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations",
+      "catalog_date": "2026-07",
+      "arxiv": "2601.17087",
+      "source": "https://aclanthology.org/2026.acl-long.2192/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-01",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "collaborative-gym",
+      "title": "Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration",
+      "catalog_date": "2026",
+      "arxiv": "2412.15701",
+      "source": "https://arxiv.org/abs/2412.15701",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2024-12",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "scaling-collaborative-effort",
+      "title": "Scaling Collaborative Effort with Agents",
+      "catalog_date": "2026-07",
+      "arxiv": null,
+      "source": "https://aclanthology.org/2026.findings-acl.595/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "deskcraft",
+      "title": "DeskCraft: Benchmarking Desktop Agents on Professional Workflows and Human-in-the-Loop Collaboration",
+      "catalog_date": "2026-10",
+      "arxiv": "2606.03103",
+      "source": "https://aclanthology.org/2026.emnlp-main.602/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-06",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "metr-time-horizon-11",
+      "title": "Time Horizon 1.1",
+      "catalog_date": "2026-01-29",
+      "arxiv": null,
+      "source": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "specops",
+      "title": "SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments",
+      "catalog_date": "2026-04",
+      "arxiv": "2603.10268",
+      "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-03",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "beyond-final-code",
+      "title": "Beyond Final Code: A Process-Oriented Error Analysis of Software Development Agents in Real-World GitHub Scenarios",
+      "catalog_date": "2026-04",
+      "arxiv": "2503.12374",
+      "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/98/Beyond-Final-Code-A-Process-Oriented-Error-Analysis-of-Software-Development-Agents-i",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-03",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "llmmas-otel",
+      "title": "Observability and Fault Injection for LLM-Based Multi-Agent Systems in Software Engineering",
+      "catalog_date": "2026-05",
+      "arxiv": "2608.24271",
+      "source": "https://conf.researchr.org/details/icst-2026/icst-2026-testing-tools-and-data-showcase/5/Observability-and-Fault-Injection-for-LLM-Based-Multi-Agent-Systems-in-Software-Engin",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-08",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "ramp-ai-config",
+      "title": "A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption",
+      "catalog_date": "2026-10",
+      "arxiv": null,
+      "source": "https://doi.org/10.1145/3832783.3837546",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentfixer",
+      "title": "AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems",
+      "catalog_date": "2026-04-12",
+      "arxiv": "2603.29848",
+      "source": "https://doi.org/10.1145/3786167.3788427",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-03",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentchaosbench",
+      "title": "AgentChaosBench: Benchmarking External Fault Detection and Localization in Agentic Systems",
+      "catalog_date": "2026-10",
+      "arxiv": "2608.14680",
+      "source": "https://conf.researchr.org/details/ase-2026/trust-2026-papers/12/AgentChaosBench-Benchmarking-External-Fault-Detection-and-Localization-in-Agentic-Sy",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-08",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentbreaker",
+      "title": "AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents",
+      "catalog_date": "2026-10",
+      "arxiv": null,
+      "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/74/AgentBreaker-Evaluating-Context-Aware-Indirect-Prompt-Injection-Risks-in-Modern-Web-",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "coding-tool-security",
+      "title": "Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment",
+      "catalog_date": "2026-10",
+      "arxiv": null,
+      "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/176/Red-Teaming-Coding-Agents-from-a-Tool-Invocation-Perspective-An-Empirical-Security-A",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "skills-credential-risk",
+      "title": "How Your Credentials Are Leaked by LLM Agent Skills: An Empirical Study",
+      "catalog_date": "2026-10",
+      "arxiv": null,
+      "source": "https://doi.org/10.1145/3832783.3834373",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "wink-recovery",
+      "title": "Wink: Recovering from Misbehaviors in Coding Agents",
+      "catalog_date": "2026-07",
+      "arxiv": "2602.17037",
+      "source": "https://doi.org/10.1145/3805760.3814911",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agent-config-study",
+      "title": "Configuring Agentic AI Coding Tools: An Exploratory Study",
+      "catalog_date": "2026-07",
+      "arxiv": "2602.14690",
+      "source": "https://doi.org/10.1145/3805760.3814887",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "rely-se",
+      "title": "RELY-SE: A Dashboard for Measuring Operational Reliability of AI Coding Agents",
+      "catalog_date": "2026-10",
+      "arxiv": null,
+      "source": "https://conf.researchr.org/details/ase-2026/ase-2026-tools-and-data-sets/62/RELY-SE-A-Dashboard-for-Measuring-Operational-Reliability-of-AI-Coding-Agents",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "memoryarena",
+      "title": "Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+      "catalog_date": "2026-07",
+      "arxiv": "2602.16313",
+      "source": "https://proceedings.mlr.press/v306/he26am.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "loca-bench",
+      "title": "LOCA-bench: Benchmarking Language Agents Under Controllable and Extreme Context Growth",
+      "catalog_date": "2026-07",
+      "arxiv": "2602.07962",
+      "source": "https://proceedings.mlr.press/v306/zeng26g.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agenthijack",
+      "title": "AgentHijack: Benchmarking Computer Use Agent Robustness to Common Environment Corruptions",
+      "catalog_date": "2026-07",
+      "arxiv": "2605.25707",
+      "source": "https://proceedings.mlr.press/v306/sun26ba.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-05",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "protocolbench",
+      "title": "ProtocolBench: Which LLM MultiAgent Protocol to Choose?",
+      "catalog_date": "2026-07",
+      "arxiv": "2510.17149",
+      "source": "https://proceedings.mlr.press/v306/du26l.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "divert",
+      "title": "Efficient Agent Evaluation via Diversity-Guided User Simulation",
+      "catalog_date": "2026-07",
+      "arxiv": "2604.21480",
+      "source": "https://aclanthology.org/2026.acl-industry.112/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-04",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "car-bench",
+      "title": "CAR-bench: Evaluating the Consistency and Limit-Awareness of LLM Agents under Real-World Uncertainty",
+      "catalog_date": "2026-07",
+      "arxiv": null,
+      "source": "https://aclanthology.org/2026.acl-long.1886/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "gauge",
+      "title": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents",
+      "catalog_date": "2026-10",
+      "arxiv": "2609.12191",
+      "source": "https://aclanthology.org/2026.emnlp-industry.190/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "traject-bench",
+      "title": "TRAJECT-Bench: A Trajectory-Aware Benchmark for Evaluating Agentic Tool Use",
+      "catalog_date": "2026",
+      "arxiv": "2510.04550",
+      "source": "https://arxiv.org/abs/2510.04550",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "computer-agent-arena",
+      "title": "Computer Agent Arena: Toward Human-Centric Evaluation and Analysis of Computer-Use Agents",
+      "catalog_date": "2026",
+      "arxiv": null,
+      "source": "https://openreview.net/forum?id=3x4SDbXbgl",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "managerbench",
+      "title": "ManagerBench: Evaluating the Safety-Pragmatism Trade-off in Autonomous LLMs",
+      "catalog_date": "2026",
+      "arxiv": "2510.00857",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b8330f5b70b3c53172417deac6f057b1-Abstract-Conference.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "cooperbench",
+      "title": "CooperBench: Why Coding Agents Cannot be Your Teammates Yet",
+      "catalog_date": "2026-01-19",
+      "arxiv": "2601.13295",
+      "source": "https://arxiv.org/abs/2601.13295",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-01",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "mobilesafetybench",
+      "title": "MobileSafetyBench: Evaluating Safety of Autonomous Agents in Mobile Device Control",
+      "catalog_date": "2026",
+      "arxiv": "2410.17520",
+      "source": "https://arxiv.org/abs/2410.17520",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2024-10",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "researchenvbench",
+      "title": "ResearchEnvBench: Benchmarking Agents on Environment Synthesis for Research Code Execution",
+      "catalog_date": "2026-08",
+      "arxiv": null,
+      "source": "https://ijcai.org/proceedings/2026/48",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": null,
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "tau2-bench",
+      "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+      "catalog_date": "2026-07",
+      "arxiv": "2506.07982",
+      "source": "https://proceedings.mlr.press/v306/barres26a.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-06",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "swe-bench-pro",
+      "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+      "catalog_date": "2026-07",
+      "arxiv": "2509.16941",
+      "source": "https://proceedings.mlr.press/v306/deng26f.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentracer",
+      "title": "AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?",
+      "catalog_date": "2026",
+      "arxiv": "2509.03312",
+      "source": "https://arxiv.org/abs/2509.03312",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "openagentsafety",
+      "title": "OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety",
+      "catalog_date": "2026",
+      "arxiv": "2507.06134",
+      "source": "https://arxiv.org/abs/2507.06134",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-07",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "gaia2",
+      "title": "Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments",
+      "catalog_date": "2026",
+      "arxiv": "2602.11964",
+      "source": "https://arxiv.org/abs/2602.11964",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-02",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "dover",
+      "title": "DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems",
+      "catalog_date": "2026",
+      "arxiv": "2512.06749",
+      "source": "https://arxiv.org/abs/2512.06749",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-12",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "swe-milestone",
+      "title": "SWE-Milestone: Evaluating AI Agents on Continuous Software Evolution",
+      "catalog_date": "2026-07",
+      "arxiv": "2603.13428",
+      "source": "https://proceedings.mlr.press/v306/deng26d.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-03",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "mcpmark",
+      "title": "MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use",
+      "catalog_date": "2026",
+      "arxiv": "2509.24002",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2025-09",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "agentic-uq",
+      "title": "Agentic Uncertainty Quantification",
+      "catalog_date": "2026-10",
+      "arxiv": "2601.15703",
+      "source": "https://aclanthology.org/2026.findings-emnlp.1416/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-01",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "errorprobe",
+      "title": "Towards Self-Improving Error Diagnosis in Multi-Agent Systems",
+      "catalog_date": "2026-07",
+      "arxiv": "2604.17658",
+      "source": "https://aclanthology.org/2026.findings-acl.98/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-04",
+      "status": "pending-primary-source-verification"
+    },
+    {
+      "catalog_id": "aj-bench",
+      "title": "AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation",
+      "catalog_date": "2026-07",
+      "arxiv": "2604.18240",
+      "source": "https://aclanthology.org/2026.findings-acl.1269/",
+      "first_public_date": null,
+      "arxiv_identifier_month_hint": "2026-04",
+      "status": "pending-primary-source-verification"
+    }
+  ]
+}
