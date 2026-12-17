@@ -671,6 +671,30 @@
         "reliability",
         "fuzzing"
       ]
+    },
+    {
+      "id": "sierra-tau",
+      "name": "Sierra / Princeton Language & Intelligence / Toronto · τ-bench",
+      "url": "https://taubench.com/",
+      "priority": "核心",
+      "note": "双控制环境、真实业务规则、多轮用户交互及任务生成",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "generation"
+      ]
+    },
+    {
+      "id": "meta-are",
+      "name": "Meta SuperIntelligence Labs · Agents Research Environments",
+      "url": "https://arxiv.org/html/2602.11964v1",
+      "priority": "核心",
+      "note": "动态异步环境、执行动作验证及长时协作评测",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ]
     }
   ],
   "papers": [
@@ -799,7 +823,20 @@
       ],
       "arxiv": "2602.02475",
       "checked": "2026-12-17",
-      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+      "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Microsoft Research",
+        "source": "https://aclanthology.org/2026.findings-emnlp.598/",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 137,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/EMNLP%3A2026%3A2026.findings-emnlp.598",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
+      }
     },
     {
       "id": "reliability",
@@ -823,7 +860,14 @@
         "route": "research-team",
         "team": "Princeton SAgE",
         "source": "https://sage.cs.princeton.edu/",
-        "citations": null
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 153,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICML%3A2026%3Arabanser26a",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
       }
     },
     {
@@ -846,7 +890,14 @@
         "route": "research-team",
         "team": "Princeton SAgE",
         "source": "https://proceedings.iclr.cc/papers/search?q=Agent+on",
-        "citations": null
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 196,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICLR%3A2026%3Amain%3A9583",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
       }
     },
     {
@@ -1105,7 +1156,14 @@
         "route": "research-team",
         "team": "UC Berkeley、IBM Research 等合作团队",
         "source": "https://research.ibm.com/publications/measuring-agents-in-production",
-        "citations": null
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 114,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICML%3A2026%3Apan26a",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
       }
     },
     {
@@ -1129,7 +1187,14 @@
         "route": "research-team",
         "team": "IBM Research、Yale 等合作团队",
         "source": "https://research.ibm.com/publications/a-survey-on-evaluation-of-llm-based-agents",
-        "citations": null
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 425,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ACL%3A2026%3A2026.findings-acl.1330",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
       }
     },
     {
@@ -1973,10 +2038,10 @@
     {
       "id": "agentdebugx",
       "title": "AgentDebugX: An Open-Source Toolkit for Failure Observability, Attribution, and Recovery in LLM Agents",
-      "date": "2026-07-21",
-      "status": "预印本",
-      "url": "https://arxiv.org/abs/2607.18754",
-      "note": "组织检测、归因、恢复与重执行闭环；DeepDebug 通过多轮证据查找、结构化调查和交叉检验进行定位。在论文所选 Who&When 实验中，Qwen3.5-9B 的严格责任组件与步骤联合准确率为28.8%，最佳单次分析基线为21.7%，仍存在明显诊断误差。",
+      "date": "2026-10",
+      "status": "EMNLP 2026 System Demonstrations",
+      "url": "https://aclanthology.org/2026.emnlp-demos.52/",
+      "note": "组织检测、归因、恢复与重执行闭环；DeepDebug 通过多轮证据查找、结构化调查和交叉检验进行定位。在论文所选 Who&When 实验中，Qwen3.5-9B 的严格责任组件与步骤联合准确率为28.8%，最佳单次分析基线为21.7%，仍存在明显诊断误差。 7月首次预印本，10月正式发表于系统演示轨道（非主会研究长文）。",
       "tags": [
         "diagnosis",
         "reliability",
@@ -1992,7 +2057,7 @@
         "source": "https://arxiv.org/html/2607.18754v1",
         "citations": null
       },
-      "publication_source": "https://arxiv.org/abs/2607.18754"
+      "publication_source": "https://aclanthology.org/2026.emnlp-demos.52/"
     },
     {
       "id": "apr-agent-traceability",
@@ -3268,6 +3333,197 @@
         "citations": null
       },
       "publication_source": "https://ijcai.org/proceedings/2026/48"
+    },
+    {
+      "id": "tau2-bench",
+      "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/barres26a.html",
+      "note": "构建用户和智能体均能修改共享状态的通信服务环境，通过组合式任务生成、受状态与工具约束的用户模拟和可验证目标，分离沟通协调错误与推理错误。2025年6月首次预印本；正式发表计入2026年。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "generation",
+        "reliability"
+      ],
+      "labs": [
+        "sierra-tau"
+      ],
+      "arxiv": "2506.07982",
+      "checked": "2026-12-17",
+      "evidence": "正式出版或作者原始资料核查；未独立复现",
+      "selection": {
+        "route": "citation-impact",
+        "team": "Sierra、University of Toronto、Vector Institute、Princeton Language & Intelligence",
+        "source": "https://paperverge.com/paper/ICML%3A2026%3Abarres26a",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 1014,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICML%3A2026%3Abarres26a",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
+      },
+      "publication_source": "https://victorbarres.github.io/assets/html/tau2-bench-icml2026-oral.html"
+    },
+    {
+      "id": "swe-bench-pro",
+      "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/deng26f.html",
+      "note": "以41个实际维护的软件仓库中的1865项复杂任务度量编码智能体长程工程能力，使用公开、保留及商业任务划分控制污染，并分析失败轨迹。私有任务无法由普通研究者完整独立复现；原论文2025年9月公开，2026年正式发表。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [
+        "scale-eval"
+      ],
+      "arxiv": "2509.16941",
+      "checked": "2026-12-17",
+      "evidence": "正式出版或作者原始资料核查；未独立复现",
+      "selection": {
+        "route": "citation-impact",
+        "team": "Scale AI · Xiang Deng 等",
+        "source": "https://paperverge.com/paper/ICML%3A2026%3Adeng26f",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 620,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICML%3A2026%3Adeng26f",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
+      },
+      "publication_source": "https://arxiv.org/abs/2509.16941"
+    },
+    {
+      "id": "agentracer",
+      "title": "AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?",
+      "date": "2026",
+      "status": "ICLR 2026（官方会议目录）",
+      "url": "https://arxiv.org/abs/2509.03312",
+      "note": "通过反事实重放与受控故障生成责任组件和步骤标注，训练8B故障归因器，并研究诊断反馈对多智能体任务成功的影响。合成故障的因果标签与自然故障须分别评估。2025年9月首次预印本。",
+      "tags": [
+        "diagnosis",
+        "fuzzing",
+        "evaluation"
+      ],
+      "labs": [],
+      "arxiv": "2509.03312",
+      "checked": "2026-12-17",
+      "evidence": "正式出版或作者原始资料核查；未独立复现",
+      "selection": {
+        "route": "citation-impact",
+        "team": "Guibin Zhang、Junhao Wang、Junjie Chen、Wangchunshu Zhou、Kun Wang、Shuicheng Yan",
+        "source": "https://paperverge.com/paper/ICLR%3A2026%3Amain%3A3262",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 190,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICLR%3A2026%3Amain%3A3262",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
+      },
+      "publication_source": "https://iclr.cc/Downloads/2026"
+    },
+    {
+      "id": "openagentsafety",
+      "title": "OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety",
+      "date": "2026",
+      "status": "ICLR 2026（作者arXiv记录及会议索引）",
+      "url": "https://arxiv.org/abs/2507.06134",
+      "note": "在隔离环境中使用真实工具接口，覆盖八类安全风险及350余项多轮、多用户任务，结合程序规则和语义评审，评价直接风险与隐蔽的非预期行为。模拟高风险任务比例不能作为生产事故率。2025年7月首次公开。",
+      "tags": [
+        "security",
+        "evaluation",
+        "oracle",
+        "verification"
+      ],
+      "labs": [
+        "cmu-neulab"
+      ],
+      "arxiv": "2507.06134",
+      "checked": "2026-12-17",
+      "evidence": "正式出版或作者原始资料核查；未独立复现",
+      "selection": {
+        "route": "citation-impact",
+        "team": "CMU LTI、Allen Institute for AI",
+        "source": "https://paperverge.com/paper/ICLR%3A2026%3Amain%3A21288",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 130,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/paper/ICLR%3A2026%3Amain%3A21288",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
+      },
+      "publication_source": "https://arxiv.org/abs/2507.06134"
+    },
+    {
+      "id": "gaia2",
+      "title": "Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments",
+      "date": "2026",
+      "status": "ICLR 2026（会议索引）",
+      "url": "https://arxiv.org/abs/2602.11964",
+      "note": "构建独立于智能体动作而演化的异步环境，测试时间约束、动态事件、信息歧义及协作；通过写操作验证器评价动作层质量。环境真实性与验证器效度仍是限制。2026年2月首次预印本。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "labs": [
+        "meta-are"
+      ],
+      "arxiv": "2602.11964",
+      "checked": "2026-12-17",
+      "evidence": "正式出版或作者原始资料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Meta SuperIntelligence Labs",
+        "source": "https://arxiv.org/html/2602.11964v1",
+        "citations": {
+          "database": "OpenAlex（PaperVerge 转引）",
+          "count": 81,
+          "checked": "2026-12-17",
+          "source": "https://paperverge.com/conferences/iclr/2026/2",
+          "access": "secondary-index",
+          "note": "网页显示的历史索引快照，数据库更新时间未知；未直接查询OpenAlex API，非实时计数或同领域分位。"
+        }
+      },
+      "publication_source": "https://arxiv.org/html/2602.11964v1"
+    },
+    {
+      "id": "dover",
+      "title": "DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems",
+      "date": "2026",
+      "status": "ICLR 2026（Microsoft Research 发表记录）",
+      "url": "https://arxiv.org/abs/2512.06749",
+      "note": "在日志假设生成后实施限定干预并重放执行，以确认或否定故障解释，采用任务恢复和里程碑进展评价调试，而非只比较责任标签。作者报告 Magnetic-One 上18–28%的失败试验转为成功。多种干预均可能修复同一失败，因此不预设唯一根因。2025年12月首次公开。",
+      "tags": [
+        "diagnosis",
+        "regression",
+        "reliability"
+      ],
+      "labs": [
+        "msr"
+      ],
+      "arxiv": "2512.06749",
+      "checked": "2026-12-17",
+      "evidence": "正式出版或作者原始资料核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Microsoft Research、中国科学院脑科学与智能技术卓越创新中心、国科大",
+        "source": "https://www.microsoft.com/en-us/research/publication/dover-intervention-driven-auto-debugging-for-llm-multi-agent-systems/?lang=zh-cn",
+        "citations": null
+      },
+      "publication_source": "https://www.microsoft.com/en-us/research/publication/dover-intervention-driven-auto-debugging-for-llm-multi-agent-systems/?lang=zh-cn"
     }
   ],
   "resources": [
@@ -3537,6 +3793,25 @@
       "tags": [
         "evaluation",
         "oracle"
+      ]
+    },
+    {
+      "name": "τ²-Bench",
+      "url": "https://taubench.com/",
+      "note": "双控制业务环境、测试数据及榜单；未独立复现",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "generation"
+      ]
+    },
+    {
+      "name": "OpenAgentSafety",
+      "url": "https://github.com/Open-Agent-Safety/OpenAgentSafety",
+      "note": "隔离环境安全质量测试框架；未运行",
+      "tags": [
+        "security",
+        "evaluation"
       ]
     }
   ],

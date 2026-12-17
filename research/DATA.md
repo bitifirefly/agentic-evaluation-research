@@ -14,3 +14,6 @@ catalog 包含 version、updated（目录内容更新日期）、topics、labs�
 
 ## 年度扩充可选字段（兼容 v1）
 论文条目的 `selection` 对象记录 `route`（research-team 或 citation-impact）、`team`（可确认研究团队/机构）、`source`（收录依据 HTTPS URL）、`citations`（未核查为 null；如已核查则为含数据库、计数、查询日及可选同年同主题分位的对象）。历史条目暂可无此字段，逐批补全。不把 null 当作零。
+
+### 引用快照补充规范
+`selection.citations` 非空时保存 `database`、非负整数 `count`、查询日 `checked`、来源 `source`（HTTPS）、访问方式 `access`、限制 `note`。`secondary-index` 表示间接学术索引快照，不能当作实时或直接数据库数据；页面显示来源及查询日。未知保持 null 或省略，不能作为零。未经验证不得计算领域分位。
