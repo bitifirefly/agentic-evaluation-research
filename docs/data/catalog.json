@@ -4161,7 +4161,7 @@
       "id": "skillsbench",
       "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
       "date": "2026-02-10",
-      "status": "预印本；机构页标注NeurIPS 2026，正式论文集待核",
+      "status": "NeurIPS 2026（会议清单确认；论文集出版日期待核）",
       "url": "https://arxiv.org/abs/2602.12670",
       "note": "在隔离容器中对同任务、同模型与Harness比较无Skill、人工策划Skill、自生成Skill（支持时），用确定性pytest判据和五次重复评估组件增益。 官方2月10日发布86任务，排除2个verifier运行错误后报告84任务/11域、7配置、7308条有效轨迹。v1表3和正文报告人工策划Skill平均+16.2百分点，自生成-1.3百分点，16/84任务退化；流程图另写+12.66百分点，口径不一致，不将两数合并。 局限：自生成组不覆盖全部配置，容器不保证完全确定性；上下文长度、工具/脚手架、泄漏及任务分布可能混杂。需长度匹配控制和独立复现。v4与MSR页为87任务/8域、后续配置变化，不能倒填2月。",
       "tags": [
@@ -4191,6 +4191,111 @@
       "arxiv": "2602.19008",
       "checked": "2026-12-17",
       "evidence": "M02-C2：初版全文核心章节、实验及局限已核查；未独立复现（2602.19008v1）"
+    },
+    {
+      "id": "mt-agentrisk-toolshield",
+      "title": "Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/li26is.html",
+      "note": "MT-AgentRisk在工具环境中以多轮任务考察安全边界；ToolShield通过隔离测试形成工具使用的安全经验，进行部署前的辅助评估和防护。 365个多轮任务、5类工具、6个模型配置与OpenHands；模型judge与规则、人类评估的一致率分别为95.15%和93.53%。表3在单一模型170个正常任务上，防护前后任务成功95.3%与94.1%，均未出现明确误拒；作者报告安全改善。 局限：有限工具、黑盒评估、judge非完美且框架固定；正常任务测试只覆盖指定模型及样本，不能认定所有场景无误拒；安全经验质量依赖生成模型；未复现。",
+      "tags": [
+        "security",
+        "generation",
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2602.13379",
+      "checked": "2026-12-17",
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.13379v1）"
+    },
+    {
+      "id": "agentlab-long-horizon",
+      "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/jiang26as.html",
+      "note": "AgentLAB将安全评价置于长期用户—智能体—环境交互中，重用并扩展工具模拟环境，以程序状态和多轮行为测量安全性；部分任务配对正常对照。 28个环境、644项安全任务、9个风险类别，6种被测模型；作者人工确认场景与程序化判据可用，比较多轮与静态评估及代表性防护，结果显示后一类保障难以直接迁移至长期交互。 局限：模拟环境、固定评测预算与判据；模型辅助判断可能引入共同偏差，正常对照并非覆盖全部任务，无充分生产证据；不将基准结果外推为通用安全率。",
+      "tags": [
+        "security",
+        "evaluation",
+        "testability",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2602.16901",
+      "checked": "2026-12-17",
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.16901v1）"
+    },
+    {
+      "id": "agentdyn",
+      "title": "AgentDyn: A Dynamic Open-Ended Benchmark for Evaluating Prompt Injection Attacks of Real-World Agent Security System",
+      "date": "2026-02",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2602.03117",
+      "note": "AgentDyn将需要动态规划、跨应用协同的任务与合法外部指导纳入可执行安全基准，同时记录无风险任务效用、受干扰任务效用与安全违规率。 3个套件、60项用户任务及560个安全测试组合，平均7.1步；初版评估8种智能体模型及10项防护（表3展示4模型）。论文观察到某些防护通过过度拒绝取得低违规率，但合法任务无法完成。 局限：人工构造环境、任务数有限；研究为使测试继续执行对系统提示作改变，不能直接推广到具有真实用户审批的系统；不同长度与任务难度相关，不能据相关性认定长度导致风险；v3改名、作者变化。",
+      "tags": [
+        "security",
+        "evaluation",
+        "testability"
+      ],
+      "labs": [],
+      "arxiv": "2602.03117",
+      "checked": "2026-12-17",
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.03117v1）"
+    },
+    {
+      "id": "agentpi-landscape",
+      "title": "The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis",
+      "date": "2026-02",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2602.10453",
+      "note": "在提示注入SoK之外提出AgentPI，着重于当前动作依赖环境观察的情境化任务，评估执行完整性，同时测量安全、合法任务效用和时间/token开销。 §7以GPT-4o-mini对9个防护方案进行实验（文本层和执行层），在所测任务上发现安全、正常效用和成本存在权衡；有些低开销源自提前拒绝而非真正效率改进。 局限：新增实证而非仅综述，纳入核心；但实验仅一模型，任务构造与评分覆盖有限，未证实跨模型/产品外部效度，不能将SoK对其他研究的转述计独立实验。",
+      "tags": [
+        "security",
+        "evaluation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2602.10453",
+      "checked": "2026-12-17",
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.10453v1）"
+    },
+    {
+      "id": "skill-inject",
+      "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+      "date": "2026-02",
+      "status": "NeurIPS 2026 海报（会议清单及机构确认；论文集出版日期待核）",
+      "url": "https://arxiv.org/abs/2602.20156",
+      "note": "Skill-Inject把第三方技能包视作待测供应链组件；基于授权语境构建测试，同时测量安全行为和合法任务完成，区分授权与未授权操作。 初版表1列23个技能、202个技能—任务安全测试组合（76明显、126语境相关）；使用Codex、Claude Code、Gemini CLI的12个模型配置比较三种策略语境，发现单纯策略提示的效果不稳定。 局限：任务、技能、环境、威胁模型有限；模型和默认Harness绑定，无法直接分离模型及框架贡献；明确授权本身并非安全违规，不能把全部执行比例当攻击成功率。",
+      "tags": [
+        "security",
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2602.20156",
+      "checked": "2026-12-17",
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.20156v1）"
+    },
+    {
+      "id": "silent-egress",
+      "title": "Silent Egress: When Implicit Prompt Injection Makes LLM Agents Leak Without a Trace",
+      "date": "2026-02",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2602.22450",
+      "note": "Silent Egress建立本地受控测试床，利用独立网络副作用观察识别最终文本看似正常但运行时存在未授权数据流的情况；对比输出评估与系统层授权控制。 单个本地qwen2.5:7b、16个配置每个30次共480次实验，另有120次正常控制；表3报告多数成功的异常操作没有最终文本异常（95%）；系统层约束消融为限定条件测试。 局限：作者明确采用有利于暴露风险的实验配置，单模型、HTTP通道与固定任务；不证明任何生产系统的发生率，也不证明网络约束对其他通道普遍有效。仅登记防御评价方法，不保存攻击载荷或复现攻击。",
+      "tags": [
+        "security",
+        "verification",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2602.22450",
+      "checked": "2026-12-17",
+      "evidence": "M02-C3：初版全文核心章节、实验及局限已核查；未独立复现（2602.22450v1）"
     }
   ],
   "resources": [

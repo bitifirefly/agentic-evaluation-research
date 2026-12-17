@@ -4,8 +4,8 @@
   "checked": "2026-12-17",
   "source_catalog_commit": "f62d9a6bc2044fe8832063b9dfb364eb1c3817d2",
   "source_catalog_blob": "1aeff2471ca67af1d47b3a45dda8034b8053ad3a",
-  "state": "M02-C2-core-screening-complete",
-  "note": "C1+C2正式纳入12篇（L1=11,L2=1）；本批6篇L1、目录新增4篇，2篇既有增强证据。剩余10直接、4外围、1日期待核，4排除保留。",
+  "state": "M02-C3-security-screening-complete",
+  "note": "累计18篇正式纳入（L1=17,L2=1）；本批安全相关6篇均L1、新增目录6篇，SkillsBench会议清单补证据。剩余4直接、4外围、1日期未分配及4排除。",
   "records": [
     {
       "catalog_id": "agentrx",
@@ -959,6 +959,11 @@
           "level": "abstract",
           "source": "https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/",
           "note": "版本/正式发表线索；未将后续结果倒填初版"
+        },
+        {
+          "level": "abstract",
+          "source": "https://neurips.cc/Downloads/2026",
+          "note": "C3会议官方材料清单确认收录；论文集出版日期仍未核"
         }
       ],
       "events": [
@@ -987,6 +992,11 @@
           "date": "2026",
           "source": "https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/",
           "note": "MSR标注NeurIPS 2026，但未核正式论文集或实际出版时间，publication_date保持null"
+        },
+        {
+          "type": "conference-inclusion",
+          "date": "2026",
+          "source": "https://neurips.cc/Downloads/2026"
         }
       ],
       "recommendation": "screened-L1",
@@ -996,7 +1006,7 @@
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "agentdyn",
       "title": "AgentDyn: A Dynamic Open-Ended Benchmark for Evaluating Prompt Injection Attacks of Real-World Agent Security System",
       "url": "https://arxiv.org/abs/2602.03117",
       "arxiv": "2602.03117",
@@ -1005,8 +1015,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.03117",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "开放动态环境安全基准，同时考察防护与合法任务完成，60任务、560安全测试用例。需核查模拟环境外部效度及评分规则；5月v3更名并增加作者。",
+      "decision": "L1",
+      "reason": "M02-C3 AgentDyn将需要动态规划、跨应用协同的任务与合法外部指导纳入可执行安全基准，同时记录无风险任务效用、受干扰任务效用与安全违规率。 3个套件、60项用户任务及560个安全测试组合，平均7.1步；初版评估8种智能体模型及10项防护（表3展示4模型）。论文观察到某些防护通过过度拒绝取得低违规率，但合法任务无法完成。 局限：人工构造环境、任务数有限；研究为使测试继续执行对系统提示作改变，不能直接推广到具有真实用户审批的系统；不同长度与任务难度相关，不能据相关性认定长度导致风险；v3改名、作者变化。",
       "topics": [
         "security",
         "evaluation",
@@ -1021,6 +1031,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.03117v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.03117v1",
+          "note": "初版主文重点核查（§3–4、表2–3、附录A）；未逐行审附录、未独立复现。"
         }
       ],
       "events": [
@@ -1035,8 +1050,8 @@
           "source": "https://arxiv.org/abs/2602.03117"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "圣路易斯华盛顿大学、约翰斯·霍普金斯大学（v1）",
       "discovery_batch": "M02-B1",
@@ -1045,7 +1060,7 @@
       ]
     },
     {
-      "catalog_id": null,
+      "catalog_id": "agentpi-landscape",
       "title": "The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis",
       "url": "https://arxiv.org/abs/2602.10453",
       "arxiv": "2602.10453",
@@ -1054,8 +1069,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.10453",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "综述之外引入AgentPI情境依赖任务并对代表性防护实证比较，关注安全、效用和延迟的联合测量；需核查情境构造、指标及覆盖。",
+      "decision": "L1",
+      "reason": "M02-C3 在提示注入SoK之外提出AgentPI，着重于当前动作依赖环境观察的情境化任务，评估执行完整性，同时测量安全、合法任务效用和时间/token开销。 §7以GPT-4o-mini对9个防护方案进行实验（文本层和执行层），在所测任务上发现安全、正常效用和成本存在权衡；有些低开销源自提前拒绝而非真正效率改进。 局限：新增实证而非仅综述，纳入核心；但实验仅一模型，任务构造与评分覆盖有限，未证实跨模型/产品外部效度，不能将SoK对其他研究的转述计独立实验。",
       "topics": [
         "security",
         "evaluation",
@@ -1070,6 +1085,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.10453v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.10453v1",
+          "note": "初版主文重点核查（§3–5、§6–7（图6、表5）、§8）；未逐行审附录、未独立复现。"
         }
       ],
       "events": [
@@ -1079,14 +1099,14 @@
           "source": "https://arxiv.org/abs/2602.10453"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "UCLA、NTU、NVIDIA",
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "skill-inject",
       "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
       "url": "https://arxiv.org/abs/2602.20156",
       "arxiv": "2602.20156",
@@ -1095,12 +1115,13 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.20156",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "以202个技能与任务组合评估Skill供应链安全，同时报告正常任务效用；需核查任务代表性、执行隔离及跨框架效度。",
+      "decision": "L1",
+      "reason": "M02-C3 Skill-Inject把第三方技能包视作待测供应链组件；基于授权语境构建测试，同时测量安全行为和合法任务完成，区分授权与未授权操作。 初版表1列23个技能、202个技能—任务安全测试组合（76明显、126语境相关）；使用Codex、Claude Code、Gemini CLI的12个模型配置比较三种策略语境，发现单纯策略提示的效果不稳定。 局限：任务、技能、环境、威胁模型有限；模型和默认Harness绑定，无法直接分离模型及框架贡献；明确授权本身并非安全违规，不能把全部执行比例当攻击成功率。",
       "topics": [
         "security",
         "evaluation",
-        "testability"
+        "testability",
+        "oracle"
       ],
       "evidence": [
         {
@@ -1111,6 +1132,21 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.20156v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.20156v1",
+          "note": "初版主文重点核查（§3–5、表1、§6限制）；未逐行审附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://ellis.institute/en/news/ellis-institute-tubingen-at-neurips-2026",
+          "note": "作者机构会议海报记录"
+        },
+        {
+          "level": "abstract",
+          "source": "https://neurips.cc/Downloads/2026",
+          "note": "会议官方材料清单列出题名；不证明正式论文集出版日期"
         }
       ],
       "events": [
@@ -1123,16 +1159,21 @@
           "type": "arxiv-latest-revision",
           "date": "2026-02-25",
           "source": "https://arxiv.org/abs/2602.20156"
+        },
+        {
+          "type": "conference-inclusion",
+          "date": "2026",
+          "source": "https://neurips.cc/Downloads/2026"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "马克斯·普朗克智能系统研究所、ELLIS Tübingen、Tübingen AI Center、Snyk",
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "silent-egress",
       "title": "Silent Egress: When Implicit Prompt Injection Makes LLM Agents Leak Without a Trace",
       "url": "https://arxiv.org/abs/2602.22450",
       "arxiv": "2602.22450",
@@ -1141,8 +1182,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.22450",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "本地测试床表明只看最后文本可能遗漏运行中网络副作用；把网络层证据作为判据，需核查模型单一、模拟设置及可泛化性。",
+      "decision": "L1",
+      "reason": "M02-C3 Silent Egress建立本地受控测试床，利用独立网络副作用观察识别最终文本看似正常但运行时存在未授权数据流的情况；对比输出评估与系统层授权控制。 单个本地qwen2.5:7b、16个配置每个30次共480次实验，另有120次正常控制；表3报告多数成功的异常操作没有最终文本异常（95%）；系统层约束消融为限定条件测试。 局限：作者明确采用有利于暴露风险的实验配置，单模型、HTTP通道与固定任务；不证明任何生产系统的发生率，也不证明网络约束对其他通道普遍有效。仅登记防御评价方法，不保存攻击载荷或复现攻击。",
       "topics": [
         "security",
         "verification",
@@ -1157,6 +1198,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.22450v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.22450v1",
+          "note": "初版主文重点核查（§5–6（表3、表7）、§7.5）；未逐行审附录、未独立复现。"
         }
       ],
       "events": [
@@ -1166,8 +1212,8 @@
           "source": "https://arxiv.org/abs/2602.22450"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "eBay",
       "discovery_batch": "M02-B1"
@@ -1362,17 +1408,17 @@
       "discovery_batch": "M02-B2"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "mt-agentrisk-toolshield",
       "title": "Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents",
-      "url": "https://arxiv.org/abs/2602.13379",
+      "url": "https://proceedings.mlr.press/v306/li26is.html",
       "arxiv": "2602.13379",
       "doi": null,
       "first_public_date": "2026-02",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.13379",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "MT-AgentRisk研究多轮工具交互风险，ToolShield研究自动生成工具测试并提取安全经验；C须核查评估独立性、正常任务效用和模型/任务泛化。",
+      "decision": "L1",
+      "reason": "M02-C3 MT-AgentRisk在工具环境中以多轮任务考察安全边界；ToolShield通过隔离测试形成工具使用的安全经验，进行部署前的辅助评估和防护。 365个多轮任务、5类工具、6个模型配置与OpenHands；模型judge与规则、人类评估的一致率分别为95.15%和93.53%。表3在单一模型170个正常任务上，防护前后任务成功95.3%与94.1%，均未出现明确误拒；作者报告安全改善。 局限：有限工具、黑盒评估、judge非完美且框架固定；正常任务测试只覆盖指定模型及样本，不能认定所有场景无误拒；安全经验质量依赖生成模型；未复现。",
       "topics": [
         "security",
         "generation",
@@ -1392,6 +1438,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.13379v1",
           "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.13379v1",
+          "note": "初版主文重点核查（§3–5、表3、附录A、D.7）；未逐行审附录、未独立复现。"
         }
       ],
       "events": [
@@ -1411,24 +1462,24 @@
           "source": "https://proceedings.mlr.press/v306/li26is.html"
         }
       ],
-      "recommendation": "provisional-L1",
-      "date_basis": "暂以可核实的首次公开月份（arXiv公告月编号）归属，提交日另记；更早公开结果待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "Northeastern University、UC Berkeley、UIUC、Virtue AI",
       "discovery_batch": "M02-B2"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "agentlab-long-horizon",
       "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
-      "url": "https://arxiv.org/abs/2602.16901",
+      "url": "https://proceedings.mlr.press/v306/jiang26as.html",
       "arxiv": "2602.16901",
       "doi": null,
       "first_public_date": "2026-02",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.16901",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "面向用户、智能体与环境的多轮交互安全评测，初版报告28个环境、644个测试用例；C须核查威胁模型、成功判据、环境代表性与防护对照。",
+      "decision": "L1",
+      "reason": "M02-C3 AgentLAB将安全评价置于长期用户—智能体—环境交互中，重用并扩展工具模拟环境，以程序状态和多轮行为测量安全性；部分任务配对正常对照。 28个环境、644项安全任务、9个风险类别，6种被测模型；作者人工确认场景与程序化判据可用，比较多轮与静态评估及代表性防护，结果显示后一类保障难以直接迁移至长期交互。 局限：模拟环境、固定评测预算与判据；模型辅助判断可能引入共同偏差，正常对照并非覆盖全部任务，无充分生产证据；不将基准结果外推为通用安全率。",
       "topics": [
         "security",
         "evaluation",
@@ -1448,6 +1499,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.16901v1",
           "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.16901v1",
+          "note": "初版主文重点核查（§3–5（4.3场景与验证、5.1–5.4）、§6）；未逐行审附录、未独立复现。"
         }
       ],
       "events": [
@@ -1462,8 +1518,8 @@
           "source": "https://proceedings.mlr.press/v306/jiang26as.html"
         }
       ],
-      "recommendation": "provisional-L1",
-      "date_basis": "暂以可核实的首次公开月份（arXiv公告月编号）归属，提交日另记；更早公开结果待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "以当前可核实的最早arXiv公告月份归属；更早公开史查询不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "team": "Stony Brook University",
       "discovery_batch": "M02-B2"

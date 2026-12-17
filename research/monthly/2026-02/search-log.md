@@ -63,3 +63,11 @@
 本批6篇L1（初版主文重点阅读，未逐行审附录、未独立复现），新增4条正式目录（PCAS、DiLLS、SkillsBench、Canonical Path Deviation），CAM及Wink既有记录增强证据。目录141篇、55团队；不强行按学校名分配不同PI的团队，不新增未经核查的引用计数。累计12篇正式纳入：11 L1、1 L2；剩10直接、4外围、1日期待核，4排除。一月及年度冻结快照不变。下一 M02-C3：优先剩余安全与多轮交互（Unsafer in Many Turns、AgentLAB、AgentDyn、AgentPI、Skill-Inject、Silent Egress），再C4记忆/上下文与评测规模、外围及未归月边界；D为限定覆盖报告。环比NA。
 
 质量校验：既有7项单元测试、validate.py（141篇/55团队/0自动候选）、31条筛选记录中12个L1/L2的catalog ID/主题/arXiv/月份/证据等级交叉核对、与1月19篇纳入集去重均通过。未执行论文代码；未核网站部署。
+
+## M02-C3 · 六篇安全与多轮交互核心研究筛选（2026-12-17）
+
+基于main `16e7917c649dcba03c90c91f05e117aba878e1f5`。精确核查六条arXiv v1主文核心章节及版本历史，检索早于二月精确题名未获可核同一研究成果；日期过滤不可靠，仍不保证穷尽。Unsafer in Many Turns和AgentLAB匹配ICML 2026 PMLR正式记录（7月）；AgentDyn v3更名，保持同一ID；AgentPI和Silent Egress未核正式发表，保留预印本。Skill-Inject获ELLIS海报记录，并在NeurIPS官方材料清单找到题名（单独海报页访问受限），非出版日期证据。同期在该官方清单发现SkillsBench，补记前批会议状态，publication_date仍为null。无论文代码执行、无实际攻防实验；仅安全测量与防御证据，未记录攻击载荷。
+
+本批6篇L1均新入目录；累计18篇（L1=17、L2=1），正式目录147篇、55团队。六篇新机构未勉强映射既有PI团队；机构留于筛选记录，不新增引用数据。剩余4直接相关（AMA-Bench、MemoryArena、LOCA-bench、General AgentBench）、4外围、1日期未分配；4条既有排除保留。保留一月19篇与年度快照。下一M02-C4处理剩余候选及边界，再D报告与网站。覆盖不全，环比NA。
+
+质量校验：既有7项单元测试、validate.py（147篇/55团队/0自动候选）、31条记录中18条正式纳入的catalog ID、arXiv、主题、首次公开月份与目录出版日期口径、证据等级及1月19篇去重均通过。未独立复现；网站部署尚未核验。
