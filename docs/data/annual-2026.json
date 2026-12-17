@@ -1,0 +1,1521 @@
+{
+  "version": 1,
+  "as_of": "2026-12-17",
+  "window_start": "2026-01-01",
+  "window_end": "2026-12-17",
+  "source_commit": "4c629fbb895c552c4ed466ad138b6f76e0ac9666",
+  "source_url": "https://github.com/bitifirefly/agentic-evaluation-research/blob/4c629fbb895c552c4ed466ad138b6f76e0ac9666/docs/data/catalog.json",
+  "counts": {
+    "catalog": 119,
+    "annual": 118,
+    "historical": 1,
+    "teams": 55,
+    "resources": 34,
+    "topics": 10,
+    "citations": 16,
+    "missing_citations": 102,
+    "year_only": 28
+  },
+  "selection_routes": {
+    "research_team": 98,
+    "citation_impact": 7,
+    "legacy": 13
+  },
+  "topic_counts": [
+    {
+      "id": "evaluation",
+      "zh": "评测科学",
+      "en": "Evaluation Science",
+      "count": 74
+    },
+    {
+      "id": "reliability",
+      "zh": "可靠性工程",
+      "en": "Reliability Engineering",
+      "count": 54
+    },
+    {
+      "id": "oracle",
+      "zh": "测试预言",
+      "en": "Test Oracle",
+      "count": 48
+    },
+    {
+      "id": "diagnosis",
+      "zh": "故障诊断",
+      "en": "Fault Diagnosis",
+      "count": 43
+    },
+    {
+      "id": "testability",
+      "zh": "可测试性与覆盖",
+      "en": "Testability & Coverage",
+      "count": 29
+    },
+    {
+      "id": "regression",
+      "zh": "回归与持续质量保障",
+      "en": "Regression & Continuous QA",
+      "count": 25
+    },
+    {
+      "id": "security",
+      "zh": "安全与信息安全",
+      "en": "Safety & Security",
+      "count": 20
+    },
+    {
+      "id": "fuzzing",
+      "zh": "故障注入与模糊测试",
+      "en": "Fault Injection & Fuzzing",
+      "count": 17
+    },
+    {
+      "id": "verification",
+      "zh": "运行时验证",
+      "en": "Runtime Verification",
+      "count": 17
+    },
+    {
+      "id": "generation",
+      "zh": "自动化测试生成",
+      "en": "Test Generation",
+      "count": 11
+    }
+  ],
+  "annual_records": [
+    {
+      "id": "alpha-smith",
+      "date": "2026-12-13",
+      "tags": [
+        "fuzzing",
+        "oracle"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentest",
+      "date": "2026-10-20",
+      "tags": [
+        "generation",
+        "oracle"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "harnesstester",
+      "date": "2026-10-04",
+      "tags": [
+        "testability",
+        "generation"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentbug-smith",
+      "date": "2026-09-29",
+      "tags": [
+        "diagnosis",
+        "regression"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "tangent",
+      "date": "2026-10-12",
+      "tags": [
+        "testability",
+        "evaluation"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentinspect",
+      "date": "2026-10",
+      "tags": [
+        "diagnosis",
+        "fuzzing",
+        "oracle"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentrx",
+      "date": "2026-10",
+      "tags": [
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "reliability",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "security"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "hal",
+      "date": "2026",
+      "tags": [
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "qa-practices",
+      "date": "2026-09-15",
+      "tags": [
+        "testability",
+        "regression"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "trace-trial",
+      "date": "2026-10-23",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "emerging-trends",
+      "date": "2026-10-19",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "crux-followup",
+      "date": "2026-10-20",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "enterprise-eval",
+      "date": "2026-11-10",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "blackbox-selection",
+      "date": "2026-11",
+      "tags": [
+        "evaluation",
+        "regression"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "tap-formal",
+      "date": "2026-12-12",
+      "tags": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "selection_route": null,
+      "citation_snapshot": false
+    },
+    {
+      "id": "log-analysis",
+      "date": "2026-05-08",
+      "tags": [
+        "evaluation",
+        "diagnosis",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "life-after-saturation",
+      "date": "2026-06-23",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "inference-flaws",
+      "date": "2026",
+      "tags": [
+        "oracle",
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "crux-shadow",
+      "date": "2026-07-29",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "map-production",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "yehudai-agent-survey",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "agentbeats",
+      "date": "2026-06-11",
+      "tags": [
+        "evaluation",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentsuite",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "pulse-human-agent",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentic-confidence",
+      "date": "2026-07",
+      "tags": [
+        "reliability",
+        "oracle",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "leaderboard-reliability",
+      "date": "2026-09-30",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "metr-horizon-assumptions",
+      "date": "2026-03-20",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "metr-swe-prs",
+      "date": "2026-03-10",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agent-eval-boundary",
+      "date": "2026-07-08",
+      "tags": [
+        "generation",
+        "testability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "ata-meta-agent",
+      "date": "2026-03",
+      "tags": [
+        "generation",
+        "oracle",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "structural-testing-industry",
+      "date": "2026-01-25",
+      "tags": [
+        "testability",
+        "oracle",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "logichunter",
+      "date": "2026-10",
+      "tags": [
+        "fuzzing",
+        "generation",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "sensei-e2e",
+      "date": "2026-03",
+      "tags": [
+        "generation",
+        "oracle",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "sensei-reverse",
+      "date": "2026",
+      "tags": [
+        "generation",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agent-reactive-bugs",
+      "date": "2026-07-17",
+      "tags": [
+        "testability",
+        "diagnosis",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "sail-testing-practices",
+      "date": "2026",
+      "tags": [
+        "testability",
+        "regression",
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "framework-bug-triggers",
+      "date": "2026-10",
+      "tags": [
+        "testability",
+        "diagnosis",
+        "generation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "flare",
+      "date": "2026-04-07",
+      "tags": [
+        "fuzzing",
+        "testability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "hacker-fixer",
+      "date": "2026-06-08",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "fuzzing",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agent-noise-bench",
+      "date": "2026-07",
+      "tags": [
+        "reliability",
+        "fuzzing",
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agent-robust-bench",
+      "date": "2026",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "toolmaze",
+      "date": "2026-06-04",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "mcp-injector",
+      "date": "2026",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "maintaining-benchmarks",
+      "date": "2026-09-28",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "protocol-validity",
+      "date": "2026-07-24",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "reward-hacking-agents",
+      "date": "2026-03-11",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentlens",
+      "date": "2026",
+      "tags": [
+        "oracle",
+        "evaluation",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "whowhen-pro",
+      "date": "2026",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "fuzzing"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "traceelephant",
+      "date": "2026-07",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "verifymas",
+      "date": "2026",
+      "tags": [
+        "diagnosis",
+        "oracle",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentforesight",
+      "date": "2026",
+      "tags": [
+        "diagnosis",
+        "verification",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "harnessfix",
+      "date": "2026-06-04",
+      "tags": [
+        "diagnosis",
+        "regression",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "probe-recovery",
+      "date": "2026-05",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "oat-attribution",
+      "date": "2026",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "cam-causal-analysis",
+      "date": "2026-10",
+      "tags": [
+        "diagnosis",
+        "fuzzing",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentdebugx",
+      "date": "2026-10",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "apr-agent-traceability",
+      "date": "2026-10",
+      "tags": [
+        "diagnosis",
+        "testability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentspec",
+      "date": "2026-04",
+      "tags": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "refineact",
+      "date": "2026-10",
+      "tags": [
+        "verification",
+        "oracle",
+        "security"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentpex",
+      "date": "2026-03",
+      "tags": [
+        "oracle",
+        "diagnosis",
+        "evaluation",
+        "verification"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "monitoring-monitorability",
+      "date": "2026-07",
+      "tags": [
+        "verification",
+        "evaluation",
+        "security"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "sleight-bench",
+      "date": "2026-05-15",
+      "tags": [
+        "verification",
+        "security",
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "metr-monitorability",
+      "date": "2026-12-15",
+      "tags": [
+        "evaluation",
+        "verification",
+        "security",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "siren",
+      "date": "2026-11-24",
+      "tags": [
+        "security",
+        "verification",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "ipi-public-competition",
+      "date": "2026-03-16",
+      "tags": [
+        "security",
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "untrusted-content-masking",
+      "date": "2026",
+      "tags": [
+        "security",
+        "verification",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "vfm-governance",
+      "date": "2026",
+      "tags": [
+        "verification",
+        "oracle",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "pi-hunter",
+      "date": "2026-06",
+      "tags": [
+        "security",
+        "testability",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "causalarmor",
+      "date": "2026",
+      "tags": [
+        "security",
+        "verification",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "ama-bench",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "evomembench",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "compact-bench",
+      "date": "2026-11-19",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "coop2",
+      "date": "2026",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "evaluation",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentworld-collaboration",
+      "date": "2026-09-25",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentcollabbench",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "collaboration-saturation",
+      "date": "2026-07-24",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "lost-in-simulation",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "collaborative-gym",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "scaling-collaborative-effort",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "deskcraft",
+      "date": "2026-10",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "metr-time-horizon-11",
+      "date": "2026-01-29",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "specops",
+      "date": "2026-04",
+      "tags": [
+        "generation",
+        "testability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "beyond-final-code",
+      "date": "2026-04",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "llmmas-otel",
+      "date": "2026-05",
+      "tags": [
+        "fuzzing",
+        "diagnosis",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "ramp-ai-config",
+      "date": "2026-10",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentfixer",
+      "date": "2026-04-12",
+      "tags": [
+        "diagnosis",
+        "oracle",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentchaosbench",
+      "date": "2026-10",
+      "tags": [
+        "fuzzing",
+        "diagnosis",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agentbreaker",
+      "date": "2026-10",
+      "tags": [
+        "security",
+        "evaluation",
+        "verification"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "coding-tool-security",
+      "date": "2026-10",
+      "tags": [
+        "security",
+        "verification",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "skills-credential-risk",
+      "date": "2026-10",
+      "tags": [
+        "security",
+        "testability",
+        "verification"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "wink-recovery",
+      "date": "2026-07",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agent-config-study",
+      "date": "2026-07",
+      "tags": [
+        "testability",
+        "regression",
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "rely-se",
+      "date": "2026-10",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "memoryarena",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "loca-bench",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "agenthijack",
+      "date": "2026-07",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "evaluation"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "protocolbench",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "fuzzing"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "divert",
+      "date": "2026-07",
+      "tags": [
+        "generation",
+        "fuzzing",
+        "evaluation",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "car-bench",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "gauge",
+      "date": "2026-10",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "traject-bench",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "computer-agent-arena",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "managerbench",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "cooperbench",
+      "date": "2026-01-19",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "mobilesafetybench",
+      "date": "2026",
+      "tags": [
+        "security",
+        "evaluation",
+        "verification"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "researchenvbench",
+      "date": "2026-08",
+      "tags": [
+        "evaluation",
+        "testability",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "tau2-bench",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "generation",
+        "reliability"
+      ],
+      "selection_route": "citation-impact",
+      "citation_snapshot": true
+    },
+    {
+      "id": "swe-bench-pro",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": "citation-impact",
+      "citation_snapshot": true
+    },
+    {
+      "id": "agentracer",
+      "date": "2026",
+      "tags": [
+        "diagnosis",
+        "fuzzing",
+        "evaluation"
+      ],
+      "selection_route": "citation-impact",
+      "citation_snapshot": true
+    },
+    {
+      "id": "openagentsafety",
+      "date": "2026",
+      "tags": [
+        "security",
+        "evaluation",
+        "oracle",
+        "verification"
+      ],
+      "selection_route": "citation-impact",
+      "citation_snapshot": true
+    },
+    {
+      "id": "gaia2",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": true
+    },
+    {
+      "id": "dover",
+      "date": "2026",
+      "tags": [
+        "diagnosis",
+        "regression",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "swe-milestone",
+      "date": "2026-07",
+      "tags": [
+        "evaluation",
+        "regression",
+        "reliability",
+        "diagnosis"
+      ],
+      "selection_route": "citation-impact",
+      "citation_snapshot": true
+    },
+    {
+      "id": "mcpmark",
+      "date": "2026",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "regression"
+      ],
+      "selection_route": "citation-impact",
+      "citation_snapshot": true
+    },
+    {
+      "id": "agentic-uq",
+      "date": "2026-10",
+      "tags": [
+        "reliability",
+        "oracle",
+        "diagnosis"
+      ],
+      "selection_route": "citation-impact",
+      "citation_snapshot": true
+    },
+    {
+      "id": "errorprobe",
+      "date": "2026-07",
+      "tags": [
+        "diagnosis",
+        "oracle",
+        "reliability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    },
+    {
+      "id": "aj-bench",
+      "date": "2026-07",
+      "tags": [
+        "oracle",
+        "evaluation",
+        "testability"
+      ],
+      "selection_route": "research-team",
+      "citation_snapshot": false
+    }
+  ],
+  "historical_ids": [
+    "mast"
+  ],
+  "team_ids": [
+    "sage",
+    "uiuc",
+    "tsinghua",
+    "tulane",
+    "msr",
+    "ibm",
+    "berkeley",
+    "eth",
+    "berkeley-rdi",
+    "cmu-neulab",
+    "metr",
+    "salesforce",
+    "nanda-lero",
+    "hkust-castle",
+    "queens-sail",
+    "uam-miso",
+    "hust-haoyu",
+    "concordia-tan",
+    "ecnu-agent-testing",
+    "cmu-raghunathan",
+    "nus-ids-ustc",
+    "lux-sedan",
+    "scale-eval",
+    "iscas-harness",
+    "osu-ag2",
+    "smu-pang",
+    "rutgers-tang",
+    "uw-sharon-li",
+    "columbia-apr",
+    "smu-runtime",
+    "openai-monitorability",
+    "anthropic-safeguards",
+    "oxford-oatml",
+    "toronto-vector",
+    "google-agent-security",
+    "ucsd-agent-memory",
+    "cmu-cooperation",
+    "stanford-salt",
+    "uci-cohere",
+    "fudan-compaction",
+    "hkustgz-memory",
+    "purdue-specops",
+    "delft-jetbrains",
+    "smu-process",
+    "meta-wink",
+    "toronto-chaos",
+    "kaist-agent-security",
+    "hkust-nlp",
+    "hkbu-tmlr",
+    "amazon-agent-eval",
+    "xlang",
+    "augsburg-bmw",
+    "uiuc-protocol",
+    "sierra-tau",
+    "meta-are"
+  ],
+  "resource_urls": [
+    "https://hal.cs.princeton.edu/",
+    "https://hal.cs.princeton.edu/reliability/",
+    "https://github.com/microsoft/AgentRx",
+    "https://zenodo.org/records/21482543",
+    "https://github.com/aster-test-generation/tangent-ase-2026",
+    "https://sky.cs.berkeley.edu/project/mast/",
+    "https://github.com/ethz-spylab/agentdojo",
+    "https://zenodo.org/records/21936443",
+    "https://github.com/KhalilMrini/Agent-Testing-Agent",
+    "https://github.com/sensei-chat/sensei",
+    "https://github.com/WillChow66/AgentRobustBench",
+    "https://agentlens-framework.github.io/agentlens/",
+    "https://whowhenpro.github.io/",
+    "https://github.com/HarnessFix/HarnessFix",
+    "https://zbox1005.github.io/agent-foresight/",
+    "https://github.com/deeplearning-wisc/OAT",
+    "https://github.com/microsoft/agentpex",
+    "https://openai.com/safety-alignment/monitorability-evals/",
+    "https://fraolbatole.github.io/projects/refineact/",
+    "https://ama-bench.github.io/",
+    "https://happyeureka.github.io/coop2/",
+    "https://agentworld.io/leaderboard",
+    "https://github.com/SALT-NLP/collaborative-gym",
+    "https://mrwwk.github.io/DeskCraft/",
+    "https://github.com/rishalab/Rely-SE.git",
+    "https://github.com/IBM/DIVERT_Efficient_Agent_Evaluation_via_Diversity_Guided_User_Simulation",
+    "https://memoryarena.github.io/",
+    "https://github.com/hkust-nlp/LOCA-bench",
+    "https://agenthijack.github.io/",
+    "https://github.com/xlang-ai/computer-agent-arena",
+    "https://taubench.com/",
+    "https://github.com/Open-Agent-Safety/OpenAgentSafety",
+    "https://swe-milestone.com/",
+    "https://aj-bench.github.io/"
+  ],
+  "reference_ids": [
+    "reliability",
+    "hal",
+    "log-analysis",
+    "map-production",
+    "agentsuite",
+    "hacker-fixer",
+    "gauge",
+    "lost-in-simulation",
+    "harnesstester",
+    "tangent",
+    "agent-reactive-bugs",
+    "agentbug-smith",
+    "alpha-smith",
+    "specops",
+    "agent-eval-boundary",
+    "agentest",
+    "divert",
+    "flare",
+    "logichunter",
+    "agent-robust-bench",
+    "llmmas-otel",
+    "mcp-injector",
+    "tau2-bench",
+    "agentpex",
+    "aj-bench",
+    "traceelephant",
+    "whowhen-pro",
+    "agentracer",
+    "agentrx",
+    "oat-attribution",
+    "errorprobe",
+    "agentforesight",
+    "dover",
+    "harnessfix",
+    "probe-recovery",
+    "agentspec",
+    "refineact",
+    "tap-formal",
+    "vfm-governance",
+    "monitoring-monitorability",
+    "sleight-bench",
+    "metr-monitorability",
+    "ama-bench",
+    "memoryarena",
+    "compact-bench",
+    "loca-bench",
+    "coop2",
+    "protocolbench",
+    "collaboration-saturation",
+    "computer-agent-arena",
+    "car-bench",
+    "swe-milestone"
+  ],
+  "method": "Calendar year as recorded in catalog date; multi-label counts; team/resource totals are catalog totals; unknown citations are not zero. Fixed snapshot."
+}

@@ -37,6 +37,25 @@ class SiteTests(unittest.TestCase):
                 self.assertTrue(target.is_file(), f"{path.name}: missing {link}")
                 if parsed.fragment and target.suffix == ".html":
                     self.assertIn(parsed.fragment, Page(target).ids, f"{path.name}: missing {link}")
+    def test_annual_snapshot(self):
+        d = json.loads((ROOT / "data/annual-2026.json").read_text(encoding="utf-8"))
+        rows = d["annual_records"]
+        c = d["counts"]
+        self.assertEqual(len(rows), c["annual"])
+        self.assertEqual(len({r["id"] for r in rows}), len(rows))
+        self.assertTrue(all(r["date"].startswith("2026") for r in rows))
+        self.assertEqual(c["catalog"], c["annual"] + len(d["historical_ids"]))
+        self.assertEqual(c["teams"], len(d["team_ids"]))
+        self.assertEqual(c["resources"], len(d["resource_urls"]))
+        self.assertEqual(c["citations"], sum(r["citation_snapshot"] for r in rows))
+        self.assertEqual(c["missing_citations"], c["annual"] - c["citations"])
+        for t in d["topic_counts"]:
+            self.assertEqual(t["count"], sum(t["id"] in r["tags"] for r in rows))
+        self.assertEqual(sum(d["selection_routes"].values()), len(rows))
+        page = Page(ROOT / "reviews/2026-annual.html")
+        for ref in d["reference_ids"]:
+            self.assertIn("ref-" + ref, page.ids)
+        self.assertIn("reviews/2026-annual.html", Page(ROOT / "index.html").links)
     def test_catalog_controls_and_review(self):
         page = Page(ROOT / "index.html")
         self.assertTrue({"reviews","updated","stats","query","topic","status","error","count","paper-list","lab-list","topic-list","resource-list","scan","candidate-list","source-list"} <= page.ids)
