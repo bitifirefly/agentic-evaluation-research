@@ -98,7 +98,11 @@ class SiteTests(unittest.TestCase):
                 self.assertIn(nav + ".html", p.links)
         for list_id in ["paper-list","lab-list","topic-list","resource-list","candidate-list","source-list","query","status"]:
             self.assertNotIn(list_id, home.ids)
-        self.assertTrue({"reviews/2026-annual.html","reviews/2026-12-17.html"} <= set(Page(ROOT / "reports.html").links))
+        report_links = set(Page(ROOT / "reports.html").links)
+        self.assertIn("reviews/2026-annual.html", report_links)
+        self.assertNotIn("reviews/2026-12-17.html", report_links)
+        self.assertFalse(any(link.endswith("/2026-12-baseline.md") for link in report_links))
+        self.assertTrue((ROOT / "reviews/2026-12-17.html").is_file())  # keep legacy URL
         self.assertTrue(json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))["papers"])
 
 
