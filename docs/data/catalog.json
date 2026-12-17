@@ -231,9 +231,9 @@
     {
       "id": "tangent",
       "title": "Tangent: An Empirical Study of Testing Practices for LLM-Based Agent Applications",
-      "date": "2026-10",
+      "date": "2026-10-12",
       "status": "ASE 2026",
-      "url": "https://doi.org/10.1145/3832783.3837414",
+      "url": "https://research.ibm.com/publications/tangent-an-empirical-study-of-testing-practices-for-llm-based-agent-applications",
       "note": "研究开源应用及产业中的测试方式、测试层级、验证策略和覆盖缺口。",
       "tags": [
         "testability",
@@ -249,7 +249,7 @@
     {
       "id": "agentinspect",
       "title": "AgentInspect: Diagnosing Behavioral Failures in Artificial Intelligence Agents",
-      "date": "2026",
+      "date": "2026-10",
       "status": "ISSTA 2026",
       "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/83/AgentInspect-Diagnosing-Behavioral-Failures-in-Artificial-Intelligence-Agents",
       "note": "比较真实及模拟工具响应下的执行轨迹，检测行为故障。",
@@ -351,6 +351,109 @@
       "arxiv": "2609.17698",
       "checked": "2026-12-17",
       "evidence": "已核查公开摘要或官方项目页；未声称全文复核或独立复现"
+    },
+    {
+      "id": "trace-trial",
+      "title": "Trial by Trace: Benchmarking AI Agent Harnesses for Reliability and Failure Attribution",
+      "date": "2026-10-23",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2610.32285",
+      "note": "分别度量任务成功与 Harness 可靠性，基于机制任务与多源轨迹支持故障归因。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2610.32285",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要或官方研究页面核查；未独立复现"
+    },
+    {
+      "id": "emerging-trends",
+      "title": "Emerging Trends in AI Agent Evaluation",
+      "date": "2026-10-19",
+      "status": "研究综述 / 预印本",
+      "url": "https://sage.cs.princeton.edu/trends/",
+      "note": "从方法、研究议程及评测生态三个方面整理智能体评测趋势。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [
+        "sage"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要或官方研究页面核查；未独立复现"
+    },
+    {
+      "id": "crux-followup",
+      "title": "Can frontier AI agents conduct open-ended AI research? Follow-up experiments with GPT-6 Astra and Claude Fable 5.1",
+      "date": "2026-10-20",
+      "status": "项目研究说明",
+      "url": "https://cruxevals.com/research-notes/crux-2-followup/",
+      "note": "开放式科研任务的影子评测；专家评审揭示研究判断与纠偏仍有局限。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [
+        "sage"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要或官方研究页面核查；未独立复现"
+    },
+    {
+      "id": "enterprise-eval",
+      "title": "Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents",
+      "date": "2026-11-10",
+      "status": "预印本（文内注明 KDD Workshop）",
+      "url": "https://arxiv.org/abs/2611.14493",
+      "note": "对企业分析 Agent 的冻结轨迹比较多种评测范式；功能与安全发现互补。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2611.14493",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要或官方研究页面核查；未独立复现"
+    },
+    {
+      "id": "blackbox-selection",
+      "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
+      "date": "2026-11",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2611.34617",
+      "note": "跨十个 Agent benchmark 比较黑盒测试选择策略，为低成本回归与早期故障发现提供研究基础。",
+      "tags": [
+        "evaluation",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2611.34617",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要或官方研究页面核查；未独立复现"
+    },
+    {
+      "id": "tap-formal",
+      "title": "AI Agent Governance with Formal Verification",
+      "date": "2026-12-12",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2612.19882",
+      "note": "将 SOP 形式化并在工具调用前强制约束；保证依赖契约、实现与拦截边界。",
+      "tags": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2612.19882",
+      "checked": "2026-12-17",
+      "evidence": "公开摘要或官方研究页面核查；未独立复现"
     }
   ],
   "resources": [

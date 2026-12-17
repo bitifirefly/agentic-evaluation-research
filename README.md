@@ -2,13 +2,15 @@
 
 An open research observatory for testing, evaluation, reliability and continuous assurance of agentic systems.
 
-[网站（启用 Pages 后）](https://bitifirefly.github.io/agentic-evaluation-research/) · [研究范围](research/SCOPE.md) · [跟踪方法](research/PROTOCOL.md) · [数据规范](research/DATA.md)
+[研究网站](https://aer.edustack.org/) · [研究范围](research/SCOPE.md) · [跟踪方法](research/PROTOCOL.md) · [数据规范](research/DATA.md)
+
+[最新三个月综述](https://aer.edustack.org/reviews/2026-12-17.html) · [Markdown 原文](research/reports/2026-12-17-quarterly.md)
 
 ## 研究目标
 以 **Testing of Agents** 为核心，研究智能体软件系统自身的质量，而非泛化收集使用 Agent 测试传统软件的论文。覆盖模型与 Harness 交互、业务行为、测试预言、可靠性、安全、诊断、回归及持续保障。以研究证据为基础，不做未经核查的排行榜或宣传。
 
 ## 目录
-- `docs/`：静态网站及公开数据；无需 Node 或外部 CDN。
+- `docs/`：静态网站及公开数据；无需 Node 或外部 CDN。`docs/reviews/` 为独立研究综述页面。
 - `docs/data/catalog.json`：正式收录的研究、团队、分类、工具与来源。
 - `docs/data/candidates.json`：自动发现的待筛选 arXiv 候选（不是已审核研究）。
 - `research/`：范围、跟踪协议、数据规范、报告与专题。
