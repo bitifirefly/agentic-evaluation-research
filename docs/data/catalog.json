@@ -532,6 +532,75 @@
         "evaluation",
         "reliability"
       ]
+    },
+    {
+      "id": "purdue-specops",
+      "name": "Purdue · Xiangyu Zhang / SpecOps",
+      "url": "https://conf.researchr.org/profile/icse-2026/xiangyuzhang",
+      "priority": "核心",
+      "note": "真实环境智能体自动测试与程序分析",
+      "tags": [
+        "generation",
+        "testability",
+        "oracle"
+      ]
+    },
+    {
+      "id": "delft-jetbrains",
+      "name": "TU Delft / JetBrains Research · Software Engineering",
+      "url": "https://research.tudelft.nl/en/organisations/software-engineering/publications/",
+      "priority": "核心",
+      "note": "多智能体可观测性、故障注入与软件质量工程",
+      "tags": [
+        "fuzzing",
+        "diagnosis",
+        "testability"
+      ]
+    },
+    {
+      "id": "smu-process",
+      "name": "SMU · Wei Ma / Lingxiao Jiang",
+      "url": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/98/Beyond-Final-Code-A-Process-Oriented-Error-Analysis-of-Software-Development-Agents-i",
+      "priority": "专项",
+      "note": "编码智能体过程质量、错误分析与评测有效性",
+      "tags": [
+        "diagnosis",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "meta-wink",
+      "name": "Meta · Satish Chandra / University of Stuttgart",
+      "url": "https://2026.aiwareconf.org/details/aiware-2026-papers/26/Recovering-from-Misbehaviors-in-Coding-Agents",
+      "priority": "专项",
+      "note": "生产智能体行为失效与恢复",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "regression"
+      ]
+    },
+    {
+      "id": "toronto-chaos",
+      "name": "University of Toronto · Hans-Arno Jacobsen / AgentChaosBench",
+      "url": "https://conf.researchr.org/details/ase-2026/trust-2026-papers/12/AgentChaosBench-Benchmarking-External-Fault-Detection-and-Localization-in-Agentic-Sy",
+      "priority": "专项",
+      "note": "分布式智能体故障注入、遥测与定位",
+      "tags": [
+        "fuzzing",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "kaist-agent-security",
+      "name": "KAIST · Sooel Son / collaborators",
+      "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/74/AgentBreaker-Evaluating-Context-Aware-Indirect-Prompt-Injection-Risks-in-Modern-Web-",
+      "priority": "专项",
+      "note": "Web Agent 安全评测与防护验证",
+      "tags": [
+        "security",
+        "evaluation"
+      ]
     }
   ],
   "papers": [
@@ -2496,6 +2565,310 @@
         "citations": null
       },
       "publication_source": "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
+    },
+    {
+      "id": "specops",
+      "title": "SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments",
+      "date": "2026-04",
+      "status": "ICSE 2026 Research Track",
+      "url": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments",
+      "note": "将真实环境测试拆分为用例生成、环境准备、执行和独立验证四阶段，适用于命令行、网页与浏览器扩展。五个真实 Agent 上报告164个真实缺陷、F1=0.89，单次测试平均成本和耗时较低；仍需在更多领域验证测试预言与环境隔离。",
+      "tags": [
+        "generation",
+        "testability",
+        "oracle"
+      ],
+      "labs": [
+        "purdue-specops"
+      ],
+      "arxiv": "2603.10268",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Purdue Xiangyu Zhang 团队、UT San Antonio",
+        "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments"
+    },
+    {
+      "id": "beyond-final-code",
+      "title": "Beyond Final Code: A Process-Oriented Error Analysis of Software Development Agents in Real-World GitHub Scenarios",
+      "date": "2026-04",
+      "status": "ICSE 2026 Research Track",
+      "url": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/98/Beyond-Final-Code-A-Process-Oriented-Error-Analysis-of-Software-Development-Agents-i",
+      "note": "针对500个 GitHub issue，研究8种编码 Agent 的3977条求解轨迹与3931条测试日志，分析执行错误与任务完成、调试成本的相关性，并报告3个获维护者确认的评测平台缺陷。相关性不能直接解释因果；2025年首次预印本。",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "oracle"
+      ],
+      "labs": [
+        "smu-process"
+      ],
+      "arxiv": "2503.12374",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "SMU · Zhi Chen、Wei Ma、Lingxiao Jiang",
+        "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/98/Beyond-Final-Code-A-Process-Oriented-Error-Analysis-of-Software-Development-Agents-i",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/98/Beyond-Final-Code-A-Process-Oriented-Error-Analysis-of-Software-Development-Agents-i"
+    },
+    {
+      "id": "llmmas-otel",
+      "title": "Observability and Fault Injection for LLM-Based Multi-Agent Systems in Software Engineering",
+      "date": "2026-05",
+      "status": "ICST 2026 Testing Tools and Data Showcase",
+      "url": "https://conf.researchr.org/details/icst-2026/icst-2026-testing-tools-and-data-showcase/5/Observability-and-Fault-Injection-for-LLM-Based-Multi-Agent-Systems-in-Software-Engin",
+      "note": "llmmas-otel 使用框架无关的结构化遥测，将工作流、模型、工具与智能体间消息对齐到轨迹，支持定点故障注入及正常/故障运行对照。验证为最小工作流与一个真实软件开发多智能体系统的初步案例，不等于大规模实证。",
+      "tags": [
+        "fuzzing",
+        "diagnosis",
+        "testability"
+      ],
+      "labs": [
+        "delft-jetbrains"
+      ],
+      "arxiv": "2608.24271",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "TU Delft · Arie van Deursen、Annibale Panichella、Burcu Kulahcioglu Ozkan；JetBrains Research",
+        "source": "https://repository.tudelft.nl/record/uuid%3A7ee3d0af-2cb4-43b1-8cec-decf7302a145",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/icst-2026/icst-2026-testing-tools-and-data-showcase/5/Observability-and-Fault-Injection-for-LLM-Based-Multi-Agent-Systems-in-Software-Engin"
+    },
+    {
+      "id": "ramp-ai-config",
+      "title": "A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption",
+      "date": "2026-10",
+      "status": "ASE 2026 Research Papers",
+      "url": "https://doi.org/10.1145/3832783.3837546",
+      "note": "RAMP 将版本化智能体配置分为四个累积成熟度层次，分析441个仓库。在论文可识别的 Agent-first 子样本中，无提交配置的仓库复杂度增幅约53%，有配置者约27%；为观察性关联，可能受工程纪律或模型选择等混杂因素影响。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Stanford · Sanmi Koyejo、CMU · Bogdan Vasilescu 等",
+        "source": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/250/A-Few-Pages-of-Markdown-Committed-AI-Configuration-and-Lower-Quality-Cost-after-Codi",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/250/A-Few-Pages-of-Markdown-Committed-AI-Configuration-and-Lower-Quality-Cost-after-Codi"
+    },
+    {
+      "id": "agentfixer",
+      "title": "AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems",
+      "date": "2026-04-12",
+      "status": "ICSE 2026 附属 AGENT Workshop",
+      "url": "https://doi.org/10.1145/3786167.3788427",
+      "note": "在 IBM CUGA 上结合15种故障检测工具与2类根因分析模块，融合规则和模型裁判，生成结构化诊断与修复建议，并在 AppWorld 和 WebArena 上检验部分针对性改进。属于工业系统案例，不代表跨框架通用效果。",
+      "tags": [
+        "diagnosis",
+        "oracle",
+        "regression"
+      ],
+      "labs": [
+        "ibm"
+      ],
+      "arxiv": "2603.29848",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "IBM Research",
+        "source": "https://research.ibm.com/publications/agentfixer-from-failure-detection-to-fix-recommendations-in-agentic-systems",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/icse-2026/agent-2026-papers/10/AgentFixer-From-Failure-Detection-to-Fix-Recommendations-in-Agentic-Systems"
+    },
+    {
+      "id": "agentchaosbench",
+      "title": "AgentChaosBench: Benchmarking External Fault Detection and Localization in Agentic Systems",
+      "date": "2026-10",
+      "status": "ASE 2026 附属 TRUST Workshop",
+      "url": "https://conf.researchr.org/details/ase-2026/trust-2026-papers/12/AgentChaosBench-Benchmarking-External-Fault-Detection-and-Localization-in-Agentic-Sy",
+      "note": "在5个使用 A2A 与 MCP 的异构应用上构建275条脱敏轨迹（250条故障、25条对照），保留正常运行参照并隐藏故障标签。单轨迹条件下，最佳报告的故障类型与位置联合准确率仅22%，显示外部故障诊断仍困难；实验限于该基准。",
+      "tags": [
+        "fuzzing",
+        "diagnosis",
+        "reliability"
+      ],
+      "labs": [
+        "toronto-chaos"
+      ],
+      "arxiv": "2608.14680",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "University of Toronto · Hans-Arno Jacobsen 团队、Bell Canada",
+        "source": "https://conf.researchr.org/details/ase-2026/trust-2026-papers/12/AgentChaosBench-Benchmarking-External-Fault-Detection-and-Localization-in-Agentic-Sy",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/ase-2026/trust-2026-papers/12/AgentChaosBench-Benchmarking-External-Fault-Detection-and-Localization-in-Agentic-Sy"
+    },
+    {
+      "id": "agentbreaker",
+      "title": "AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents",
+      "date": "2026-10",
+      "status": "ISSTA 2026 Research Papers",
+      "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/74/AgentBreaker-Evaluating-Context-Aware-Indirect-Prompt-Injection-Risks-in-Modern-Web-",
+      "note": "在5个网页智能体和60个受控测试网页上评价上下文相关的不可信内容风险，并验证防护方案；强调工具、页面上下文与多模型组件共同构成信任边界。报告的受控防护结果不能外推为真实网站的安全保证。",
+      "tags": [
+        "security",
+        "evaluation",
+        "verification"
+      ],
+      "labs": [
+        "kaist-agent-security"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "KAIST、Seoul National University、Oregon State University",
+        "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/74/AgentBreaker-Evaluating-Context-Aware-Indirect-Prompt-Injection-Risks-in-Modern-Web-",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/74/AgentBreaker-Evaluating-Context-Aware-Indirect-Prompt-Injection-Risks-in-Modern-Web-"
+    },
+    {
+      "id": "coding-tool-security",
+      "title": "Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment",
+      "date": "2026-10",
+      "status": "ISSTA 2026 Research Papers",
+      "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/176/Red-Teaming-Coding-Agents-from-a-Tool-Invocation-Perspective-An-Empirical-Security-A",
+      "note": "从工具调用边界评价编码智能体的权限隔离与敏感信息保护，比较模拟与真实智能体的风险，强调应在授权隔离环境验证工具来源、权限和数据流约束。仅收录质量测量与防护研究，不提供攻击实现。",
+      "tags": [
+        "security",
+        "verification",
+        "testability"
+      ],
+      "labs": [
+        "hkust-castle"
+      ],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "HKUST · Shuai Wang / Dongdong She、复旦大学",
+        "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/176/Red-Teaming-Coding-Agents-from-a-Tool-Invocation-Perspective-An-Empirical-Security-A",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/176/Red-Teaming-Coding-Agents-from-a-Tool-Invocation-Perspective-An-Empirical-Security-A"
+    },
+    {
+      "id": "skills-credential-risk",
+      "title": "How Your Credentials Are Leaked by LLM Agent Skills: An Empirical Study",
+      "date": "2026-10",
+      "status": "ASE 2026 Research Papers",
+      "url": "https://doi.org/10.1145/3832783.3834373",
+      "note": "分层抽样17022个公开 Skill，结合静态检查、使用模拟凭据的隔离测试与行为核对，报告520个受影响 Skill、1708个安全问题。提示自然语言指令、脚本与运行输出需要联合审核；抽样结果不应直接视为全部 Skill 的风险率。",
+      "tags": [
+        "security",
+        "testability",
+        "verification"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Griffith University、NTU、UNSW、Wake Forest University 等软件安全合作团队",
+        "source": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/43/How-Your-Credentials-Are-Leaked-by-LLM-Agent-Skills-An-Empirical-Study",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/43/How-Your-Credentials-Are-Leaked-by-LLM-Agent-Skills-An-Empirical-Study"
+    },
+    {
+      "id": "wink-recovery",
+      "title": "Wink: Recovering from Misbehaviors in Coding Agents",
+      "date": "2026-07",
+      "status": "AIware 2026 Main Track（与 FSE 同期）",
+      "url": "https://doi.org/10.1145/3805760.3814911",
+      "note": "根据生产轨迹归纳规格漂移、推理问题和工具调用失败三类异常，研究检测及恢复机制；作者报告所分析流量约30%的轨迹出现上述异常。特定系统流量的比例不是通用智能体失败率。",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "regression"
+      ],
+      "labs": [
+        "meta-wink"
+      ],
+      "arxiv": "2602.17037",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "Meta、University of Stuttgart",
+        "source": "https://2026.aiwareconf.org/details/aiware-2026-papers/26/Recovering-from-Misbehaviors-in-Coding-Agents",
+        "citations": null
+      },
+      "publication_source": "https://2026.aiwareconf.org/details/aiware-2026-papers/26/Recovering-from-Misbehaviors-in-Coding-Agents"
+    },
+    {
+      "id": "agent-config-study",
+      "title": "Configuring Agentic AI Coding Tools: An Exploratory Study",
+      "date": "2026-07",
+      "status": "AIware 2026 Main Track（与 FSE 同期）",
+      "url": "https://doi.org/10.1145/3805760.3814887",
+      "note": "对2853个 GitHub 仓库及5种编码智能体工具的配置机制开展实证分析，识别8类机制，发现上下文文件占主导、AGENTS.md 具有跨工具互操作价值。提供配置测试与演化研究基线，尚不证明配置本身改善质量。",
+      "tags": [
+        "testability",
+        "regression",
+        "evaluation"
+      ],
+      "labs": [],
+      "arxiv": "2602.14690",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "University of Canterbury、Heidelberg、SMU · Christoph Treude、Bamberg",
+        "source": "https://2026.aiwareconf.org/details/aiware-2026-papers/2/Configuring-Agentic-AI-Coding-Tools-An-Exploratory-Study",
+        "citations": null
+      },
+      "publication_source": "https://2026.aiwareconf.org/details/aiware-2026-papers/2/Configuring-Agentic-AI-Coding-Tools-An-Exploratory-Study"
+    },
+    {
+      "id": "rely-se",
+      "title": "RELY-SE: A Dashboard for Measuring Operational Reliability of AI Coding Agents",
+      "date": "2026-10",
+      "status": "ASE 2026 Tools and Datasets",
+      "url": "https://conf.researchr.org/details/ase-2026/ase-2026-tools-and-data-sets/62/RELY-SE-A-Dashboard-for-Measuring-Operational-Reliability-of-AI-Coding-Agents",
+      "note": "从轨迹计算人工干预比例、提交失败比例、任务成功率、目标实现可靠性和决策稳定性五项指标；演示覆盖3种编码智能体、15项 SWE-bench Lite 任务及135次运行。工具研究样本有限，需要验证指标定义与部署效度。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "",
+      "checked": "2026-12-17",
+      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "selection": {
+        "route": "research-team",
+        "team": "IIT Tirupati · Sridhar Chimalakonda、Accenture Labs",
+        "source": "https://conf.researchr.org/details/ase-2026/ase-2026-tools-and-data-sets/62/RELY-SE-A-Dashboard-for-Measuring-Operational-Reliability-of-AI-Coding-Agents",
+        "citations": null
+      },
+      "publication_source": "https://conf.researchr.org/details/ase-2026/ase-2026-tools-and-data-sets/62/RELY-SE-A-Dashboard-for-Measuring-Operational-Reliability-of-AI-Coding-Agents"
     }
   ],
   "resources": [
@@ -2710,6 +3083,15 @@
       "tags": [
         "evaluation",
         "testability"
+      ]
+    },
+    {
+      "name": "RELY-SE",
+      "url": "https://github.com/rishalab/Rely-SE.git",
+      "note": "编码智能体运行可靠性指标仪表盘；官方会议摘要提供链接，未实际运行",
+      "tags": [
+        "evaluation",
+        "reliability"
       ]
     }
   ],
