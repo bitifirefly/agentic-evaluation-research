@@ -55,3 +55,11 @@
 下一检查点 M02-C2：16条直接候选继续分批（优先PCAS、DiLLS、SkillsBench、Canonical Path Deviation、CAM、Wink），再处理安全及长上下文/记忆等候选、4条外围与未分配时间。仍为限定覆盖，未发布二月报告。
 
 质量校验：既有7项单元测试、validate.py（137篇/55团队/0自动候选）、31条筛选记录内6条L1/L2的catalog ID/主题/arXiv/月份/证据等级交叉检验及与1月19篇去重均通过；维持原目录顺序与原有selection，新增条目附于末尾。未执行论文代码。目录更新将通过现有Pages工作流触发，尚未验网站部署。
+
+## M02-C2 · 六篇核心全文筛选（2026-12-17）
+
+基于main `944e734cbbef8490675b598ff60a38abf5ca29cb`。核查PCAS、DiLLS、SkillsBench、Canonical Path Deviation、CAM、Wink的arXiv v1主文核心方法、实验和限制、版本史及原始机构/出版来源；精确题名前于2月查询未取得更早同一研究结果的可核证据（排名/日期过滤不穷尽）。DiLLS HKUST正式出版13 Apr 2026，CAM ISSTA 2026正式会议记录及arXiv关联DOI，Wink AIware Main Track、正式DOI索引（DOI直接打开受限），均保留初版与正式发表区分。SkillsBench 2月10日官方成果页，MSR标NeurIPS 2026但未找到正式论文集/精确出版时间，保持预印本及待核状态。PCAS和Canonical Path未核正式发表。CAM v1署名HKUST/东京大学、v3新增机构；Wink初版署名Meta，既有正式团队记录保留，早期模板DOI不作正式标识。SkillsBench正文+16.2pp而流程图+12.66pp，保留冲突；Canonical Path +8.8pp为估计而非实施。
+
+本批6篇L1（初版主文重点阅读，未逐行审附录、未独立复现），新增4条正式目录（PCAS、DiLLS、SkillsBench、Canonical Path Deviation），CAM及Wink既有记录增强证据。目录141篇、55团队；不强行按学校名分配不同PI的团队，不新增未经核查的引用计数。累计12篇正式纳入：11 L1、1 L2；剩10直接、4外围、1日期待核，4排除。一月及年度冻结快照不变。下一 M02-C3：优先剩余安全与多轮交互（Unsafer in Many Turns、AgentLAB、AgentDyn、AgentPI、Skill-Inject、Silent Egress），再C4记忆/上下文与评测规模、外围及未归月边界；D为限定覆盖报告。环比NA。
+
+质量校验：既有7项单元测试、validate.py（141篇/55团队/0自动候选）、31条筛选记录中12个L1/L2的catalog ID/主题/arXiv/月份/证据等级交叉核对、与1月19篇纳入集去重均通过。未执行论文代码；未核网站部署。

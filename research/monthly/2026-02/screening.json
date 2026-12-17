@@ -4,8 +4,8 @@
   "checked": "2026-12-17",
   "source_catalog_commit": "f62d9a6bc2044fe8832063b9dfb364eb1c3817d2",
   "source_catalog_blob": "1aeff2471ca67af1d47b3a45dda8034b8053ad3a",
-  "state": "M02-C1-core-screening-complete",
-  "note": "C1完成6篇正式纳入（L1五篇、L2一篇），新增目录3篇、已有3篇提升证据；其余16直接候选、4外围及1日期未分配待核，4排除保留。",
+  "state": "M02-C2-core-screening-complete",
+  "note": "C1+C2正式纳入12篇（L1=11,L2=1）；本批6篇L1、目录新增4篇，2篇既有增强证据。剩余10直接、4外围、1日期待核，4排除保留。",
   "records": [
     {
       "catalog_id": "agentrx",
@@ -195,13 +195,13 @@
       "title": "CAM: A Causality-based Analysis Framework for Multi-Agent Code Generation Systems",
       "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/147/CAM-A-Causality-based-Analysis-Framework-for-Multi-Agent-Code-Generation-Systems",
       "arxiv": "2602.02138",
-      "doi": null,
+      "doi": "10.1145/3832238",
       "first_public_date": "2026-02",
       "publication_date": "2026-10",
       "date_source": "https://arxiv.org/abs/2602.02138",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：通过干预中间产物评估多智能体编码系统内部组件贡献，属于Testing of Agents；后续版指标变化，需版本化比较。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L1",
+      "reason": "M02-C2 将编码智能体的中间产物分解为特征并建立因果结构，以实际运行的错误注入和组合干预估计特征责任，使用贪心搜索及剪枝找出关键组合。 四个代码基准、三个模型形成12设置；15%样本专家标注，针对每设置15个失败案例人工改进top-3特征，v1表9记录修复率73.3%，随机/时间/长度基线27.2%–41.1%；组合特征的贡献表明孤立模块验证不足。 局限：语义变异效度、温度0不保证确定性、贪心剪枝与组合上限可能漏因；手工修复非自动生产修复，编码系统外推广未验证。初版机构与v3不同，不倒填后者。",
       "topics": [
         "diagnosis",
         "fuzzing",
@@ -215,6 +215,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.02138"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.02138v1",
+          "note": "初版主文重点核查（§4–8（算法1、表4–9）、§9.1–9.3），未逐行审附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.02138v3",
+          "note": "版本/正式发表线索；未将后续结果倒填初版"
         }
       ],
       "events": [
@@ -227,12 +237,17 @@
           "type": "arxiv-latest-revision",
           "date": "2026-07-20",
           "source": "https://arxiv.org/abs/2602.02138"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/147/CAM-A-Causality-based-Analysis-Framework-for-Multi-Agent-Code-Generation-Systems"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
+      "recommendation": "screened-L1",
+      "date_basis": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "HKUST、奈良先端科学技术大学院大学、东京大学"
+      "team": "v1：HKUST、东京大学；v3：另含NAIST及广州霍英东研究院"
     },
     {
       "catalog_id": "ama-bench",
@@ -283,17 +298,18 @@
       "title": "Wink: Recovering from Misbehaviors in Coding Agents",
       "url": "https://doi.org/10.1145/3805760.3814911",
       "arxiv": "2602.17037",
-      "doi": null,
+      "doi": "10.1145/3805760.3814911",
       "first_public_date": "2026-02",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2602.17037",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "M02-A 初筛：来自生产轨迹的失常分类及异步纠偏，作者报告超万条轨迹和在线A/B；单次干预子集不代表全部失败。 机构归属、正式版及更早公开线索待C阶段复核。",
+      "decision": "L1",
+      "reason": "M02-C2 从生产负反馈轨迹归纳规格漂移、推理、工具调用异常；异步观察器定期检测并向执行中的智能体提供纠偏指导，不阻塞每一步。 Meta生产15天50:50 A/B；处理组触发干预的10554条轨迹由LLM judge评估，单次干预恢复90.93%、多次79.07%，非全部失败/任务成功率；总体工具调用失败率5.29%→5.07%，每会话人工干预相对下降4.2%（p=0.014）。 局限：单企业IDE、有限失常分类、检测及恢复判据依赖LLM，小量人工抽查；同期试验或选择偏差可能影响结果，恢复表示后续局部进展而非任务最终正确。初版模板DOI与正式出版DOI不一致，以会议及出版记录为准。",
       "topics": [
         "diagnosis",
         "reliability",
-        "regression"
+        "regression",
+        "verification"
       ],
       "evidence": [
         {
@@ -303,6 +319,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2602.17037"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.17037v1",
+          "note": "初版主文重点核查（§2–4（表3–5）、§5），未逐行审附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://2026.aiwareconf.org/details/aiware-2026-papers/26/Recovering-from-Misbehaviors-in-Coding-Agents",
+          "note": "版本/正式发表线索；未将后续结果倒填初版"
         }
       ],
       "events": [
@@ -315,12 +341,17 @@
           "type": "arxiv-latest-revision",
           "date": "2026-02-20",
           "source": "https://arxiv.org/abs/2602.17037"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://doi.org/10.1145/3805760.3814911"
         }
       ],
-      "recommendation": "provisional-L2-or-L1",
-      "date_basis": "已核实 arXiv 公告月份；按最早目前所见来源暂归月，待核更早公开版本。正式发表时间为目录记录，待复核。",
+      "recommendation": "screened-L1",
+      "date_basis": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "Meta、University of Stuttgart"
+      "team": "v1/v2署名Meta；既有正式记录另列University of Stuttgart，区分版本"
     },
     {
       "catalog_id": "agent-config-study",
@@ -683,7 +714,7 @@
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "pcas",
       "title": "Policy Compiler for Secure Agentic Systems",
       "url": "https://arxiv.org/abs/2602.16708",
       "arxiv": "2602.16708",
@@ -692,8 +723,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.16708",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "PCAS以事件依赖图和声明式规则实施调用前策略约束，与单纯提示词约束区分；需核查监视器覆盖和依赖追踪可靠性。10月v4更名Formal Policy Enforcement for Agentic Systems且作者变化，同一ID仅计一次。",
+      "decision": "L1",
+      "reason": "M02-C2 将智能体行为及跨组件依赖建模为动态事件图，以Datalog派生规则和独立参考监视器在动作执行前实施形式化授权；区分策略违规和任务推理失败。 三个案例（信息流、τ²-bench、MALADE）对照提示词策略与运行时强制执行。τ²-bench仪表化条件90次试验84次任务成功，作者汇总通过率由48%至93%；其余6次失败非策略违规。 局限：案例和策略子集有限；监视器覆盖之外的文件、网络、共享内存等信息流不能保证，策略翻译和自定义控制流需要人工验证；阻断后的重试会增加延迟。v4改名Formal Policy Enforcement for Agentic Systems并改变署名，不混用。",
       "topics": [
         "verification",
         "security",
@@ -708,6 +739,16 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.16708v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.16708v1",
+          "note": "初版主文重点核查（§3–5（表4–7）、§6.1–6.3），未逐行审附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.16708v4",
+          "note": "版本/正式发表线索；未将后续结果倒填初版"
         }
       ],
       "events": [
@@ -722,27 +763,27 @@
           "source": "https://arxiv.org/abs/2602.16708"
         }
       ],
-      "recommendation": "provisional-L1-priority",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "威斯康星大学麦迪逊分校、Langroid、Google（v1署名机构）",
+      "team": "威斯康星大学麦迪逊分校、Langroid、Google（v1）",
       "discovery_batch": "M02-B1",
       "title_aliases": [
         "Formal Policy Enforcement for Agentic Systems"
       ]
     },
     {
-      "catalog_id": null,
+      "catalog_id": "dills-diagnosis",
       "title": "DiLLS: Interactive Diagnosis of LLM-based Multi-agent Systems via Layered Summary of Agent Behaviors",
-      "url": "https://arxiv.org/abs/2602.05446",
+      "url": "https://doi.org/10.1145/3772318.3790815",
       "arxiv": "2602.05446",
       "doi": "10.1145/3772318.3790815",
       "first_public_date": "2026-02",
-      "publication_date": "2026-04",
+      "publication_date": "2026-04-13",
       "date_source": "https://arxiv.org/abs/2602.05446",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "活动、行动及操作三个层次组织执行信息，并用交互式诊断支持开发者；论文用户研究提供可用性证据，需核查人数、任务、对照以及总结遗漏。CHI 2026会议记录已找到。",
+      "decision": "L1",
+      "reason": "M02-C2 将执行日志整理为活动、行动及操作三层，显示进展、上下文与失败线索，支持人类开发者查询和逐层诊断。 12名参与者，Magentic-One的4个错误案例，随机分配完整平衡的两条件配对任务，每项20分钟；DiLLS平均报告3.67处失败，基线2.25处，Wilcoxon p<0.05。 局限：没有独立客观诊断真值，也未让参与者实际修复并验证假设；报告的失败数不是诊断准确率，LLM摘要可能遗漏或误述，有限样本不能外推。",
       "topics": [
         "diagnosis",
         "testability"
@@ -760,6 +801,11 @@
         {
           "level": "abstract",
           "source": "https://researchportal.hkust.edu.hk/en/publications/dills-interactive-diagnosis-of-llm-based-multi-agent-systems-via-/"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.05446v1",
+          "note": "初版主文重点核查（§4–5、§6–7（表1）、§7.5及8.3），未逐行审附录、未独立复现。"
         }
       ],
       "events": [
@@ -770,14 +816,14 @@
         },
         {
           "type": "publication",
-          "date": "2026-04",
-          "source": "https://researchportal.hkust.edu.hk/en/publications/dills-interactive-diagnosis-of-llm-based-multi-agent-systems-via-/"
+          "date": "2026-04-13",
+          "source": "https://doi.org/10.1145/3772318.3790815"
         }
       ],
-      "recommendation": "provisional-L1-priority",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "香港科技大学、同济大学、东南大学、滑铁卢大学、苏黎世联邦理工学院",
+      "team": "香港科技大学、同济大学、东南大学、滑铁卢大学、ETH Zürich",
       "discovery_batch": "M02-B1"
     },
     {
@@ -827,7 +873,7 @@
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "canonical-path-deviation",
       "title": "Capable but Unreliable: Canonical Path Deviation as a Causal Mechanism of Agent Failure in Long-Horizon Tasks",
       "url": "https://arxiv.org/abs/2602.19008",
       "arxiv": "2602.19008",
@@ -836,8 +882,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2602.19008",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "利用Toolathlon同一模型同一任务多次运行中成功和失败轨迹比较路径偏离，提出中途监控；需核查成功轨迹参考是否造成标签泄漏、因果识别以及替代正确路径。不因非名校排除。",
+      "decision": "L1",
+      "reason": "M02-C2 从重复执行的Toolathlon轨迹提取成功轨迹常用的工具集合，跨模型家族留一法构造参考，比较同模型同任务的成功/失败运行中Jaccard相似度。 22模型、108任务、每单元3运行；515个混合结果单元中488个满足参考路径定义，平均相似度差+0.060（95% CI 0.043–0.077），后期偏离更明显。作者估算被干预运行成功率+8.8百分点，但未实施该干预。 局限：观察性设计仍依赖外生性假设，潜在运行级混杂无法排除；无序工具集合不等于完整路径，正确替代策略可能被误判；三次运行、仅混合结果子集及75%归一化进度不一定适合实时部署。不能称因果机制已实验验证。",
       "topics": [
         "reliability",
         "diagnosis",
@@ -852,6 +898,11 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2602.19008v1",
           "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.19008v1",
+          "note": "初版主文重点核查（§3–5（表1–2）、§7.1–7.3），未逐行审附录、未独立复现。"
         }
       ],
       "events": [
@@ -861,14 +912,14 @@
           "source": "https://arxiv.org/abs/2602.19008"
         }
       ],
-      "recommendation": "provisional-L1-priority",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "已核实最早可见arXiv公告月份；更早公开史检索不穷尽；正式发表另记。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "独立研究者 Wilson Y. Lee",
+      "team": "Wilson Y. Lee（独立研究者）",
       "discovery_batch": "M02-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "skillsbench",
       "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
       "url": "https://arxiv.org/abs/2602.12670",
       "arxiv": "2602.12670",
@@ -877,8 +928,8 @@
       "publication_date": null,
       "date_source": "https://www.skillsbench.ai/blogs/introducing-skillsbench",
       "checked": "2026-12-17",
-      "decision": "pending",
-      "reason": "对有无Skills及自生成Skills实施配对测试与确定性判据，支持组件质量评价；1月5日征集贡献为项目启动，2月10日研究结果发布暂归二月。v1摘要86任务/11领域/7配置，84任务结果子集；v4为87任务/8域/18配置，不能合并。",
+      "decision": "L1",
+      "reason": "M02-C2 在隔离容器中对同任务、同模型与Harness比较无Skill、人工策划Skill、自生成Skill（支持时），用确定性pytest判据和五次重复评估组件增益。 官方2月10日发布86任务，排除2个verifier运行错误后报告84任务/11域、7配置、7308条有效轨迹。v1表3和正文报告人工策划Skill平均+16.2百分点，自生成-1.3百分点，16/84任务退化；流程图另写+12.66百分点，口径不一致，不将两数合并。 局限：自生成组不覆盖全部配置，容器不保证完全确定性；上下文长度、工具/脚手架、泄漏及任务分布可能混杂。需长度匹配控制和独立复现。v4与MSR页为87任务/8域、后续配置变化，不能倒填2月。",
       "topics": [
         "evaluation",
         "oracle",
@@ -898,6 +949,16 @@
         {
           "level": "abstract",
           "source": "https://www.skillsbench.ai/blogs/introducing-skillsbench"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.12670v1",
+          "note": "初版主文重点核查（§2–4（表3、图2、4.1.4）、§5.1及§7），未逐行审附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/",
+          "note": "版本/正式发表线索；未将后续结果倒填初版"
         }
       ],
       "events": [
@@ -920,12 +981,18 @@
           "type": "research-release",
           "date": "2026-02-10",
           "source": "https://www.skillsbench.ai/blogs/introducing-skillsbench"
+        },
+        {
+          "type": "publication-venue-indication",
+          "date": "2026",
+          "source": "https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/",
+          "note": "MSR标注NeurIPS 2026，但未核正式论文集或实际出版时间，publication_date保持null"
         }
       ],
-      "recommendation": "provisional-L1-priority",
-      "date_basis": "暂以已核实最早研究成果公开月份归属；arXiv公告月份留月精度，提交日另记；更早版本待核。",
+      "recommendation": "screened-L1",
+      "date_basis": "官方研究成果发布2026-02-10；1月5日征集贡献不作为同一论文公开证据，保留更早线索待复核。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": "BenchFlow主导；Ohio State、Stanford、CMU、UC Berkeley等跨机构（v1署名）",
+      "team": "BenchFlow主导；Amazon、Ohio State、Stanford、CMU、UC Berkeley等（v1多机构）",
       "discovery_batch": "M02-B1"
     },
     {
