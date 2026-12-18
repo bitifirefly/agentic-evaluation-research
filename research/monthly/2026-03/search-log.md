@@ -195,3 +195,31 @@
 累计56条：23 L1、6 L2、10 L3、7直接/边界待核、1 AgentSuite日期未分配、9排除；目录170篇/55团队。历史快照不变，3月N未冻结。下一M03-C5：剩余环境/评测科学及范围边界、AgentSuite日期复核，必要时补检非安全故障注入和记忆行动一致性，再进入D。
 
 质量校验：8项仓库单元测试、validate.py（170篇/55团队/0自动候选）通过；29正式样本目录ID、arXiv对应、L1全文来源、3月归属及与1/2月ID、DOI、规范化题名去重通过；48未选筛选记录与148冻结种子审计不变，历史19/22计数不变，仅五文件更新。
+
+
+## M03-C5 · 评测环境、记忆—行动一致性、非安全恢复及范围边界（2026-12-18）
+
+基线 `4ea79d507b24bbf53d6b141bbf7eb26891c940cc`。7项既有直接/边界候选，新增定向检索3项，AgentSuite日期复核1项。7+2篇初版HTML及1篇初版PDF重点核查；5 L1、1 L2、4 L3，另1日期未分配。正式库新增5，ResearchEnvBench既有记录补arXiv、DOI及全文证据。
+
+| arXiv | 核查范围 | 判决 |
+|---|---|---|
+| [2603.06739](https://arxiv.org/html/2603.06739v1) | §3–5 | L1 |
+| [2603.13724](https://arxiv.org/html/2603.13724v1) | §2–3、5 | L3 |
+| [2603.00468](https://arxiv.org/html/2603.00468v1) | §3–5 | L1 |
+| [2603.13594](https://arxiv.org/html/2603.13594v1) | §3–5及附录A | L1 |
+| [2603.29199](https://arxiv.org/html/2603.29199v1) | §1–4 | L3 |
+| [2603.29357](https://arxiv.org/html/2603.29357v1) | §2–8、10 | L3 |
+| [2603.15888](https://arxiv.org/html/2603.15888v1) | §3–6 | L3 |
+| [2603.18429](https://arxiv.org/html/2603.18429v1) | §3–6、附录C.2 | L1 |
+| [2603.01357](https://arxiv.org/html/2603.01357v1) | §3–6、附录C.3 | L1 |
+| [2603.01548](https://arxiv.org/pdf/2603.01548v1) | PDF §3–5（表4及限制） | L2 |
+
+定向查询（Web排名结果，非穷尽；执行日2026-12-18）：`site:arxiv.org/abs/2603 agent memory action consistency benchmark stale memory tool state evaluation`、`site:arxiv.org/abs/2603 LLM agent fault injection tool failure recovery benchmark reliability non security`；另 `agent memory benchmark action tool use state updates March 2026 after:2026-03-01 before:2026-04-01 arxiv`、`agent tool failure fault injection resilience March 2026 after:2026-03-01 before:2026-04-01 arxiv`（排名搜索请求上限分别24、25，混合题名/出版查询；实际返回非全量且含非三月结果，不作为命中率）。补获AndroTMem、ASTRA-bench、Graph-Based Self-Healing Tool Routing三项；前两者是直接测试记忆/行动关联的证据，后者为mock结构实验，L2。检索还出现2月已收MemoryArena（不重复计）及后续月ToolMisuseBench（2604.01508）、STALE（2605.06527）、When Tools Fail（2606.05806）、Self-Healing Agentic Orchestrators（2606.01416）等线索，不作三月纳入或三月零结果证据。此前对arXiv/OpenReview/学会与团队覆盖限制继续有效。
+
+版本与出版核查：ResearchEnvBench [IJCAI正式集](https://ijcai.org/proceedings/2026/48)主会，DOI 10.24963/ijcai.2026/48，三月v1及3/11 v2；保留既有8月出版日期。Testing with AI Agents [MSR Mining Challenge计划](https://2026.msrconf.org/details/msr-2026-mining-challenge/60/Testing-with-AI-Agents-An-Empirical-Study-of-Test-Generation-Frequency-Quality-and)4/13报告、[Groningen机构书目](https://research.rug.nl/nl/publications/testing-with-ai-agents-an-empirical-study-of-test-generation-freq/)索引线索及检索摘要列7/31出版（详见screening中原始链接），不因正式发表而放宽范围。EnterpriseOps-Gym [ICML PMLR](https://proceedings.mlr.press/v306/malay26a.html)7月正式集，作者列表及成绩与三月v1不同，不混用。Cloud-OpsBench [arXiv](https://arxiv.org/abs/2603.00468) v1 2/28提交、三月编号公告，8/22 v2、11/6 v3增加故障及证据图，月度只用v1 452例/40类，非后续754例/57类。AEC-Bench [Nomic发布](https://www.nomic.ai/news/aec-bench-a-multimodal-benchmark-for-agentic-systems-in-architecture-engineering-and-construction)4/2，三月编号、3/31提交；精确公告日未核，L3不计N。BenchScope同为3/31提交且L3。AsgardBench微软研究机构页列3月arXiv；AndroTMem未核后续正式发表；ASTRA-bench 11/5修订、12月机构索引不等于12月首发。Graph工作稿题面2月不是公开证据，3月arXiv唯一v1；初版HTML不可达，PDF可达。AgentSuite [OpenReview](https://openreview.net/forum?id=2Exmr1eIKZ)再遇人机验证，[PMLR](https://proceedings.mlr.press/v306/suh26a.html)7月正式出版，首次公开仍不确定，保持未分配。
+
+严格范围：传统软件测试生成、AEC领域能力、具身规划能力、通用测量冗余四项作为外围参考；并非质量差。ResearchEnvBench隐藏执行探针与自报一致性、Cloud-OpsBench快照重放并分离结果/过程、EnterpriseOps-Gym独立SQL业务预言、AndroTMem依赖状态锚点、ASTRA-bench业务轨迹里程碑与禁止事件有直接QA价值。Graph只有确定性mock工具与LLM，虽读全文不作L1真实运行证据。均未运行论文代码或独立复现。
+
+累计59候选：28 L1、7 L2、14 L3、1日期未分配、9排除。目录175篇/55团队；候选限定覆盖正式样本35，尚待D核验冻结。历史M01 19、M02 22、年度快照不变。下一M03-D：正式月报、限定样本季度主题结构、科研机会登记、网站及归档同步。仍有迟到索引和月界不确定性，不据篇数推断增长。
+
+质量校验：8项单元测试通过，validate.py（175篇/55团队/0自动候选）通过；本地测试脚本与main回读一致。35正式样本逐项校验目录ID/arXiv、三月归属、L1全文证据，与1/2月及三月内部ID/arXiv/DOI/规范化题名去重；48既有已判决记录不变，148冻结种子审计不变，历史19/22不变；原目录仅ResearchEnvBench一项升级，新增5项。本批仅五文件更新。

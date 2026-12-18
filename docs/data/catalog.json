@@ -3403,23 +3403,28 @@
       "date": "2026-08",
       "status": "IJCAI 2026 Main Track",
       "url": "https://ijcai.org/proceedings/2026/48",
-      "note": "在未预装研究所需工具链的隔离环境中测试智能体能否重建研究代码运行环境。强调依赖、环境状态和实际代码执行的可验证性；用于研究环境准备这一质量工程子任务，而非仅评价通用科研能力。",
+      "note": "44个研究代码库，冻结Agent生成的环境后注入隐藏运行探针，逐层检查导入、CPU、硬件对齐、单卡及适用的分布式执行；将自报成功与实际能力分开，具有直接QA价值。四种Agent设置，作者报告最高多GPU验证成功率37.5%（仅适用子集）；不等同于完整科研实验复现，依赖硬件、选取热门且预验证的仓库。",
       "tags": [
         "evaluation",
         "testability",
+        "oracle",
         "reliability"
       ],
       "labs": [],
-      "arxiv": "",
-      "checked": "2026-12-17",
-      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "arxiv": "2603.06739",
+      "checked": "2026-12-18",
+      "evidence": "M03-C5：§3–5；重点核查，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "复旦大学 Xipeng Qiu 等合作研究团队",
         "source": "https://ijcai.org/proceedings/2026/48",
         "citations": null
       },
-      "publication_source": "https://ijcai.org/proceedings/2026/48"
+      "publication_source": "https://ijcai.org/proceedings/2026/48",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.06739",
+      "first_public_precision_note": "按可核arXiv公告月份暂归，提交日另记；更早公开史未穷尽。",
+      "doi": "10.24963/ijcai.2026/48"
     },
     {
       "id": "tau2-bench",
@@ -4874,6 +4879,113 @@
       "first_public_source": "https://arxiv.org/abs/2603.20449",
       "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
       "evidence": "M03-C4：§2–5、§7；核心方法与实验重点核查；未独立复现。"
+    },
+    {
+      "id": "cloud-opsbench",
+      "title": "Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.00468",
+      "note": "三月v1以452个云故障、40类根因为对象，真实沙箱注入后冻结观测快照，用确定性模拟工具重放，结合根因结果、专家轨迹匹配与无效/重复调用等过程指标，避免只评最终答案。测试诊断Agent而非将云故障等同于Agent内部故障；模拟只读快照不能覆盖实时演化，单专家路径可能误罚合理替代路径；后续v2/v3扩大样本并修改证据图，三月仅用初版。",
+      "tags": [
+        "evaluation",
+        "diagnosis",
+        "oracle",
+        "fuzzing",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2603.00468",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.00468",
+      "first_public_precision_note": "按可核arXiv公告月份暂归，提交日另记；更早公开史未穷尽。",
+      "evidence": "M03-C5：§3–5；重点核查，未独立复现。"
+    },
+    {
+      "id": "enterpriseops-gym",
+      "title": "EnterpriseOps-Gym: Environments and Evaluations for Stateful Agentic Planning and Tool Use in Enterprise Settings",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/malay26a.html",
+      "note": "容器化可复位企业业务环境，1150个任务、164张表、512工具；人工执行参考轨迹后编写独立SQL终态验证，检查目标、完整性、权限与副作用，容许多条合法路径；30个不可行任务测试拒绝。v1作者报告14模型中最高37.4%，人类规划对照提升14–35个百分点（限定模型与领域），正式版最高34.1%且作者列表变化，不混用。合成环境、人工验证覆盖及不可行子集规模限制外推；终态不必然捕获瞬时违规。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "testability",
+        "reliability",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2603.13594",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.13594",
+      "first_public_precision_note": "按可核arXiv公告月份暂归，提交日另记；更早公开史未穷尽。",
+      "evidence": "M03-C5：§3–5及附录A；重点核查，未独立复现。",
+      "publication_source": "https://proceedings.mlr.press/v306/malay26a.html"
+    },
+    {
+      "id": "androtmem",
+      "title": "AndroTMem: From Interaction Trajectories to Anchored Memory in Long-Horizon GUI Agents",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.18429",
+      "note": "1069项跨App任务、34473个交互步骤；以状态锚点和依赖满足定义任务成功，并分开动作匹配得分。12个GUI Agent，作者比较原始历史、摘要、锚定状态记忆，分析状态丢失/错绑、未核进度和中断；仅为任务内记忆和相对稳定的标注轨迹，判据依赖参考锚点，不能泛化到跨会话记忆或完全动态环境，未因果证明所有失败均源自记忆。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2603.18429",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.18429",
+      "first_public_precision_note": "按可核arXiv公告月份暂归，提交日另记；更早公开史未穷尽。",
+      "evidence": "M03-C5：§3–6、附录C.2；重点核查，未独立复现。"
+    },
+    {
+      "id": "astra-bench",
+      "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.01357",
+      "note": "2413情境、4个合成人物、时序事件生成的个人数据；工具轨迹和系统状态快照为可执行里程碑/禁止事件依赖图提供预言，禁止事件使规则分数归零，另用LLM裁判衡量语义。测试信息不足及错误信息条件，连接上下文、信息获取和真实操作；合成人物、固定情境、人工修正生成规则，以及裁判和相似度的局限，非直接长期记忆写入/撤回验证。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "generation",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2603.01357",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.01357",
+      "first_public_precision_note": "按可核arXiv公告月份暂归，提交日另记；更早公开史未穷尽。",
+      "evidence": "M03-C5：§3–6、附录C.3；重点核查，未独立复现。"
+    },
+    {
+      "id": "graph-self-healing-tool-routing",
+      "title": "Graph-Based Self-Healing Tool Routing for Cost-Efficient LLM Agents",
+      "date": "2026-03",
+      "status": "arXiv working paper",
+      "url": "https://arxiv.org/abs/2603.01548",
+      "note": "工具健康监测、带成本的工具图、故障时确定性重路由，路径不可行时显式升级；19个构造场景、三种图拓扑，作者报告控制面调用9对123。所有工具和LLM均为确定性mock，人工定义图且假设模块准确；只验证控制流性质，不验证真实LLM、API、隐性语义故障或生产风险，虽已核全文仍保留L2。题面写2月但公开记录为3月。",
+      "tags": [
+        "reliability",
+        "fuzzing",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2603.01548",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.01548",
+      "first_public_precision_note": "按可核arXiv公告月份暂归，提交日另记；更早公开史未穷尽。",
+      "evidence": "M03-C5：PDF §3–5（表4及限制）；重点核查，未独立复现。"
     }
   ],
   "resources": [
