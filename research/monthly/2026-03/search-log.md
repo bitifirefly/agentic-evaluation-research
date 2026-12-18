@@ -146,3 +146,28 @@
 累计56条：12 L1、2 L2、8 L3、24待核直接/边界、1 AgentSuite日期未分配、9排除。目录160篇、55团队；本月未冻结。B2及C1覆盖限制、19条无ID线索、SWE-ABS/AgentFixer月界、CAR-bench迟到一月修订保留。下一M03-C3：故障归因、行为异常、协作一致性与故障管理，其后运行时/安全及剩余边界。
 
 质量校验：仓库8项单元测试及validate.py通过（160篇/55团队/0自动候选）；14个正式样本目录ID、arXiv、初版来源、3月归属、与1/2月ID及规范化题名去重均通过；42个非本批筛选记录及148条冻结种子审计保持不变，历史19/22计数不变。仅本批五文件变更。
+
+
+## M03-C3 · 故障诊断、归因与多智能体协作（2026-12-18）
+
+基线 `fb2a4eb52949bfd504730c80b83df5bf8fada0d3`。核查9条直接/范围候选：7个初版HTML、两个初版摘要及其可达最新版PDF，其中Can AI Agents Agree?为3/12同月v2（PDF首页标记），TRAJEVAL为5/26跨月v2，仅核后续版本线索，不能用v2补初版L1。两篇v1 HTML/PDF含显式版本、替代URL重试均受限。未执行论文代码、未逐行审查全部附录、无独立复现。5 L1、3 L2、1 L3；新增5目录条目、3既有升级（COOP²、AgentFixer、AgentPex）。
+
+| arXiv | 核查范围 | 分级 |
+|---|---|---|
+| [2603.00349](https://arxiv.org/html/2603.00349v1) | §3–7（初版EmCoop） | L1 |
+| [2603.29848](https://arxiv.org/html/2603.29848v1) | §3–8（表1–4） | L1 |
+| [2603.23806](https://arxiv.org/html/2603.23806v1) | §3–6（§4.1–4.5） | L1 |
+| [2603.25001](https://arxiv.org/html/2603.25001v1) | §3–6、§8（表2–5） | L1 |
+| [2603.14688](https://arxiv.org/html/2603.14688v1) | §3–6、附录A/B | L2 |
+| [2603.24631](https://arxiv.org/abs/2603.24631v1) | v1摘要；v2 PDF标题/摘要与方法线索 | L2 |
+| [2603.21522](https://arxiv.org/html/2603.21522v1) | §2–4（表1–4） | L2 |
+| [2603.01213](https://arxiv.org/pdf/2603.01213) | v1摘要与3月12日v2 PDF §3–5 | L1 |
+| [2603.28990](https://arxiv.org/html/2603.28990v1) | §III–V（含IV-H、V-F） | L3 |
+
+版本/出版核验：精确题名与venue开放检索（上述9篇、COOP² NeurIPS、AgentTrace AIWILD、AgentPex CAIS DOI、AgentFixer早期公开史、ETH共识及TRAJEVAL版本）。[EmCoop v1](https://arxiv.org/abs/2603.00349v1) 2/27提交，5/27 v2、12/12 v3；[作者项目页](https://happyeureka.github.io/coop2/)及[NeurIPS 2026清单](https://neurips.cc/Downloads/2026)列名，精确出版日/DOI未核，后续Repair新增实验不计3月。AgentFixer 2/18提交，3月编号；[第三方paper_notes](https://github.com/AkihikoWatanabe/paper_notes/issues/5119)实际4/5创建、papers.cool日期与v1提交同值，皆非2月公开证明；暂归3月，保留边界；[IBM](https://research.ibm.com/publications/agentfixer-from-failure-detection-to-fix-recommendations-in-agentic-systems)证实4/12 ICSE附属Workshop。AgentPex [MSR](https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/)列CAIS Industry Spotlight与3月及ACM DOI，ACM原页直开受限，正式出版日留空；补全现有目录arXiv ID。AgentTrace [作者页](https://www.geoffreywtech.me/publications/agenttrace-causal-graph-tracing/)BibTeX列4月AIWILD@ICLR Workshop，与OpenReview索引页眉匹配，论坛及直开PDF被验证页阻断；非主会。AgentTrace 2603.14688与既有2602.10133同名不同研究。其余新增以预印本登记，未核实正式会议；检索排名片段不等于穷尽。TRAJEVAL/Coherence Collapse合并单ID，3月初版摘要与5月修订分开。
+
+证据分级：MP-Bench的多标注视角衡量合理归因而不是反事实因果真值；AgentTrace附录的注入位置设置偏早，位置特征单独87.3%而全模型94.9%，L2；EAGER样本/阈值/隔离说明有限，L2。Can AI Agents Agree?同月v2全文核查，配置数、每项25次与正文600次的关系不清，避免引用总次数或聚合率，主要证据为受控一致性/活性测试方法。自组织架构论文侧重能力优化，仅外围L3；不能以作者的恢复分数断言真实系统韧性。保留此前覆盖限制及日期核验事项。
+
+累计56条：17 L1、5 L2、9 L3、15待核直接/边界、1 AgentSuite日期未分配、9排除。165篇/55团队；M01 19、M02 22及年度快照不变。未冻结月度N。下一M03-C4：运行时验证、非安全故障注入/模糊测试、安全及完整性；随后剩余评测科学与范围边界M03-C5。
+
+质量校验：8项仓库单元测试、validate.py（165篇/55团队/0自动候选）通过；22个正式样本目录ID/arXiv对应、L1全文证据、三月归属及与1/2月ID/规范化题名去重通过；47条未选筛选记录及148条冻结种子审计未变，历史19/22计数不变。本批仅五文件更新。

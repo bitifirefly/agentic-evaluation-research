@@ -2171,7 +2171,7 @@
       "date": "2026-03",
       "status": "CAIS 2026 Industry Spotlight",
       "url": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/",
-      "note": "AgentPex 从系统提示与业务指令提取行为规格，以完整轨迹检查规则违反。在tau2-bench三个业务领域的424条轨迹中研究结果评分无法发现的过程错误。轨迹评测不能替代独立环境状态检查。",
+      "note": "AgentPex 从系统提示与业务指令提取行为规格，以完整轨迹检查规则违反。在tau2-bench三个业务领域的424条轨迹中研究结果评分无法发现的过程错误。轨迹评测不能替代独立环境状态检查。 初版核查：从提示/工具规格抽取过程规则与七类评判器，以关键指标门控聚合；450条选样轨迹中424条完整（三模型、三客服领域），作者报告58条Claude完美终态样本中48条被判有过程违规。输出规格预测终态失败ROC-AUC=0.680；非独立真值的LLM判违规、选择平衡样本和过滤不完整评判、单任务基准、计算成本均限制泛化。不能替代独立数据库状态；不提供自动修复。",
       "tags": [
         "oracle",
         "diagnosis",
@@ -2181,16 +2181,19 @@
       "labs": [
         "msr"
       ],
-      "arxiv": "",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "arxiv": "2603.23806",
+      "checked": "2026-12-18",
+      "evidence": "M03-C3 §3–6（§4.1–4.5）；核心方法与实验重点核查；未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "Microsoft Research · Reshabh K Sharma、Shraddha Barke、Ben Zorn",
         "source": "https://www.microsoft.com/en-us/research/project/agent-pex-automated-evaluation-and-testing-of-ai-agents/",
         "citations": null
       },
-      "publication_source": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/"
+      "publication_source": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.23806",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。"
     },
     {
       "id": "monitoring-monitorability",
@@ -2526,9 +2529,9 @@
       "id": "coop2",
       "title": "COOP²: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems",
       "date": "2026",
-      "status": "NeurIPS 2026 Evaluations and Datasets（作者项目页）",
+      "status": "NeurIPS 2026 Evaluations and Datasets（会议清单、作者项目页）",
       "url": "https://arxiv.org/abs/2603.00349",
-      "note": "建立沟通、计划与环境动作之间的对应关系，以合作约束和环境进展测量过程质量，并对预测到的协作故障实施针对性修复。实验覆盖两种环境及三种通信结构，同时记录修复引入的决策与通信开销。3月首次预印本。",
+      "note": "建立沟通、计划与环境动作之间的对应关系，以合作约束和环境进展测量过程质量，并对预测到的协作故障实施针对性修复。实验覆盖两种环境及三种通信结构，同时记录修复引入的决策与通信开销。3月首次预印本。 初版核查：以认知过程与独立环境时钟分层，观测通信、等待、计划中断/恢复及合作约束（位置、时间、依赖、参与）。两种模拟环境MA-Crafter/CUBE、2/3成员、四类拓扑、两模型；初版约束反馈案例仅在MA-Crafter特定三成员配置展示，不等同普适修复。后续COOP²及Repair新增实验不得回填。",
       "tags": [
         "diagnosis",
         "reliability",
@@ -2539,15 +2542,18 @@
         "cmu-cooperation"
       ],
       "arxiv": "2603.00349",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "checked": "2026-12-18",
+      "evidence": "M03-C3 §3–7（初版EmCoop）；核心方法与实验重点核查；未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "CMU、USC、SUTD、University of Arizona",
         "source": "https://arxiv.org/html/2603.00349v2",
         "citations": null
       },
-      "publication_source": "https://happyeureka.github.io/coop2/"
+      "publication_source": "https://neurips.cc/Downloads/2026",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.00349",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。"
     },
     {
       "id": "agentworld-collaboration",
@@ -2867,7 +2873,7 @@
       "date": "2026-04-12",
       "status": "ICSE 2026 附属 AGENT Workshop",
       "url": "https://doi.org/10.1145/3786167.3788427",
-      "note": "在 IBM CUGA 上结合15种故障检测工具与2类根因分析模块，融合规则和模型裁判，生成结构化诊断与修复建议，并在 AppWorld 和 WebArena 上检验部分针对性改进。属于工业系统案例，不代表跨框架通用效果。",
+      "note": "在 IBM CUGA 上结合15种故障检测工具与2类根因分析模块，融合规则和模型裁判，生成结构化诊断与修复建议，并在 AppWorld 和 WebArena 上检验部分针对性改进。属于工业系统案例，不代表跨框架通用效果。 初版核查：以15类检测工具与2种归因模块结合结构规则、语义评判、成功/失败轨迹对比与修复建议。AppWorld 24任务、3模型，26对成功/失败轨迹中12对人工判断对比法更好，14对相近；WebArena GitLab 204样本中提示改进后表2给出性能变化，表4仍有回归。排除1条异常Mistral轨迹；检测告警率非真阳性率，配对跨模型混杂、人工评价未报告盲法、修复组合不能因果归于单个诊断，单系统案例。",
       "tags": [
         "diagnosis",
         "oracle",
@@ -2877,15 +2883,18 @@
         "ibm"
       ],
       "arxiv": "2603.29848",
-      "checked": "2026-12-17",
-      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "checked": "2026-12-18",
+      "evidence": "M03-C3 §3–8（表1–4）；核心方法与实验重点核查；未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "IBM Research",
         "source": "https://research.ibm.com/publications/agentfixer-from-failure-detection-to-fix-recommendations-in-agentic-systems",
         "citations": null
       },
-      "publication_source": "https://conf.researchr.org/details/icse-2026/agent-2026-papers/10/AgentFixer-From-Failure-Detection-to-Fix-Recommendations-in-Agentic-Systems"
+      "publication_source": "https://conf.researchr.org/details/icse-2026/agent-2026-papers/10/AgentFixer-From-Failure-Detection-to-Fix-Recommendations-in-Agentic-Systems",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.29848",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。 2/18提交，3月编号；二级线索未证实较早公开。"
     },
     {
       "id": "agentchaosbench",
@@ -4649,6 +4658,110 @@
       "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。 Zenodo二级索引时间字段有歧义，待原始记录核验。",
       "checked": "2026-12-18",
       "evidence": "M03-C2：§3–10（含表5及E7）初版原始全文核查（2603.02601v1）；直接相关方法，实验依据不足；未独立复现。"
+    },
+    {
+      "id": "mp-bench",
+      "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.25001",
+      "note": "MP-Bench在289条失败日志、121配置、两种多Agent框架及GAIA/AssistantBench上用3名专家逐步独立标注，保留分歧并按一致率排名。被至少一人标记的失败步骤中仅16.2%三人一致，56.1%单人标记；以nDCG和理由评判衡量多视角归因。分歧可能源于多合法路径也可能源于标注误差；LLM汇总和评判、有限领域/框架，相关错误/合理解释不等于经干预证实的根因。",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2603.25001",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.25001",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "evidence": "M03-C3 §3–6、§8（表2–5）；核心方法与实验重点核查；未独立复现。"
+    },
+    {
+      "id": "agenttrace-causal-graph",
+      "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+      "date": "2026-04",
+      "status": "ICLR 2026 AIWILD Workshop",
+      "url": "https://arxiv.org/abs/2603.14688",
+      "note": "由日志依赖图反向回溯、位置/结构等特征排序；550个合成单根因场景、10领域，作者表2 Hit@1 94.9%；但附录A人为设置60%早、30%中、10%晚注入，位置单独87.3%，且位置组权重0.70。另50场景调权不消除生成分布偏差；不能据合成证据声称部署真实系统的因果正确率。方法直接相关但证据外部有效性弱，L2。与2602.10133同名不同研究。",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "testability"
+      ],
+      "labs": [],
+      "arxiv": "2603.14688",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.14688",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "evidence": "M03-C3 §3–6、附录A/B；直接相关、原始证据有限；未独立复现。",
+      "publication_source": "https://www.geoffreywtech.me/publications/agenttrace-causal-graph-tracing/"
+    },
+    {
+      "id": "trajeval-coherence-collapse",
+      "title": "Coherence Collapse: Diagnosing Why Code Agents Fail After Reaching the Right Code",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.24631",
+      "note": "初版TRAJEVAL按搜索、读取、编辑阶段与参考补丁比较精确率/召回率，通过轨迹诊断不同失效模式；初版摘要称16758轨迹、3框架、7模型。v1 HTML/PDF均不可访问，5月v2 PDF可达且改题Coherence Collapse；参考补丁依赖、替代正确实现以及后续checkpoint实验不得作为三月初版全文证据。L2。",
+      "tags": [
+        "diagnosis",
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [
+        "amazon-agent-eval"
+      ],
+      "arxiv": "2603.24631",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.24631",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "evidence": "M03-C3 v1摘要；v2 PDF标题/摘要与方法线索；直接相关、原始证据有限；未独立复现。"
+    },
+    {
+      "id": "eager-failure-management",
+      "title": "Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.21522",
+      "note": "EAGER用细粒度/整条轨迹双层表征、匹配历史故障、触发反思/协作缓解及专家复核；3个开源系统的初步F1检测73.57%–86.18%、诊断63.23%–78.76%，RCLAgent MRR 46.13%至48.65%。仅45条同题轨迹做现有嵌入初步试验，本文主实验样本、阈值、基线、训练/测试隔离说明不足，未证实一般故障缓解；L2。",
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "verification"
+      ],
+      "labs": [],
+      "arxiv": "2603.21522",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.21522",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "evidence": "M03-C3 §2–4（表1–4）；直接相关、原始证据有限；未独立复现。"
+    },
+    {
+      "id": "can-ai-agents-agree",
+      "title": "Can AI Agents Agree?",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.01213",
+      "note": "在同步全连接数值一致性游戏中控制组规模、异常成员比例和提示，分别判断有效一致、无效一致、超时。v2在Qwen3-8B/14B两尺寸报告良性情境一致性不足且失败主要表现为活性损失；限制于50轮、标量、同一模型家族、受限异常行为。§3每配置25次与§4.1无异常情形600次、列示配置数的关系不清，不采用总次数或聚合比例作核心结论。初版全文不可达，采用同月v2原始全文而非跨月倒填。",
+      "tags": [
+        "reliability",
+        "evaluation",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2603.01213",
+      "checked": "2026-12-18",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.01213",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "evidence": "M03-C3 v1摘要与3月12日v2 PDF §3–5；核心方法与实验重点核查；未独立复现。"
     }
   ],
   "resources": [
