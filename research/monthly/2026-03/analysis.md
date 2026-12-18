@@ -13,3 +13,17 @@
 [METR维护者审查说明](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/) 可作为SWE-ABS的互补研究背景，前者观察人工可合并性，后者增强自动判据；两者样本并不相同，不能直接比较比例。
 
 目前不据数量推断真实学界增长；暂不登记正式科研机会或判断学术空白，待补检及全文核查后基于限定样本形成可证伪假设。下一检查点M03-B1。
+
+
+## M03-B1 · 方法线索（摘要初筛，待C核验）
+
+| 主线 | 代表新增研究 | 研究问题（待验证） |
+|---|---|---|
+| 测试覆盖及生成 | [SafeAudit](https://arxiv.org/abs/2603.18245)、[AgentAssay](https://arxiv.org/abs/2603.02601) | 是否能把工作流覆盖、业务约束覆盖与确认缺陷发现率关联，按相同预算检验组合覆盖增益？安全任务不能直接推广至一般业务故障。 |
+| 测试预言及判据效度 | [PAE](https://arxiv.org/abs/2603.03116)、[AgentProcessBench](https://arxiv.org/abs/2603.14465)、[Cloud-OpsBench](https://arxiv.org/abs/2603.00468) | 独立状态、过程约束和步骤标注联合判据能否发现结果评分漏报，同时避免误拒合法替代路径？ |
+| Skill组件保障 | [SWE-Skills-Bench](https://arxiv.org/abs/2603.15401v1)、[SkillTester](https://arxiv.org/abs/2603.28815) | 同任务、同环境配对与版本回归的实际效度，功能和安全判据、成本应分开。 |
+| 故障诊断及回归 | [MP-Bench](https://arxiv.org/abs/2603.25001)、[EAGER](https://arxiv.org/abs/2603.21522)、[AgentTrace](https://arxiv.org/abs/2603.14688)、[TRAJEVAL](https://arxiv.org/abs/2603.24631) | 多解根因真值、轨迹表征与真实修复复测之间的关系；诊断准确并不自动等于修复有效。 |
+| 长时可靠性与回归 | [Beyond pass@1](https://arxiv.org/abs/2603.29231)、[Efficient Benchmarking](https://arxiv.org/abs/2603.23749)、[AgentAssay](https://arxiv.org/abs/2603.02601) | 按任务时长、脚手架、运行次数区分可靠性与排名保真；低成本筛查不能替代完整发布门禁。 |
+| 运行时条件与安全 | [Solver-Aided Verification](https://arxiv.org/abs/2603.20449)、[Trace-Based Assurance](https://arxiv.org/abs/2603.18096)、[Tool Affordance](https://arxiv.org/abs/2603.20320) | 可执行约束与实际副作用的联合观察，以及策略翻译、误阻断、覆盖外行为问题。 |
+
+本批优先级按方法与Testing of Agents的直接性排序，不以论文作者单位、摘要报告的增益或检索排名代替质量筛选。记忆候选主要集中于会话／个性化及架构改进，跨会话实际行动的独立测试证据仍需定向补检。所有科研问题仅为初步假设，未核新颖性、实验可行性、商务需求或产品差异化。无独立复现。
