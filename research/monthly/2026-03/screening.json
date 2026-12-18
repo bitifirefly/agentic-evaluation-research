@@ -4,8 +4,8 @@
   "checked": "2026-12-18",
   "source_catalog_commit": "334d7f1bac0992b86a70b5726dc48475b237e318",
   "source_catalog_blob": "a0bd5efb43bac32c0eee8a20f7e4f3a8e27ca298",
-  "state": "M03-C1 screening completed; partial monthly sample not frozen",
-  "note": "C1 8 L1（7新增正式目录、1既有升级）；38条直接/范围候选继续pending，月度N未冻结，禁止趋势推断。",
+  "state": "M03-C2 screening completed; partial monthly sample not frozen",
+  "note": "C1–C2：12 L1、2 L2、8 L3、24条直接/范围候选待核、1日期未分配、9排除；月度N未冻结，禁止趋势推断。",
   "records": [
     {
       "catalog_id": "reward-hacking-agents",
@@ -245,8 +245,8 @@
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2603.13428",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "从真实提交历史重建连续演进任务，考察Agent错误累积与持续维护；初版EvoClaw、后续SWE-Milestone同ID，不将后续实验结果倒填。",
+      "decision": "L1",
+      "reason": "M03-C2：初版EvoClaw从真实历史构造98个可验证里程碑、7仓库、5语言、124依赖；连续状态与独立标准状态对照，F2P/P2P验证并分析错误传播。评审模型辅助归因不构成独立因果证据；仓库规模、标准补丁基线与可替代实现限制推广。ICML正式版本按原目录保留其独立报告数据，不与初版混合。",
       "topics": [
         "evaluation",
         "regression",
@@ -261,6 +261,15 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.13428v1"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/deng26d.html"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.13428v1",
+          "note": "初版§3–5、局限核查；非全部附录审查，无独立复现。"
         },
         {
           "level": "abstract",
@@ -284,13 +293,14 @@
           "source": "https://arxiv.org/abs/2603.13428"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月；提交日期另记，不声称已穷尽此前公开史。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "discovery_batch": "M03-A",
       "aliases": [
         "EvoClaw: Evaluating AI Agents on Continuous Software Evolution"
-      ]
+      ],
+      "team": "USC、UC Riverside、UC San Diego、ARO、Stanford、Princeton、Haven、OpenHands（初版署名）"
     },
     {
       "catalog_id": "agentpex",
@@ -697,7 +707,7 @@
       "discovery_batch": "M03-A"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "swe-skills-bench",
       "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
       "url": "https://arxiv.org/abs/2603.15401",
       "arxiv": "2603.15401",
@@ -706,8 +716,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.15401",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "SWE技能有/无配对、按需求验收条件执行验证，直接测试单个Skill增量效用；v1与v2的任务和技能规模有变化，C按初版核查。",
+      "decision": "L1",
+      "reason": "M03-C2：49个公开Skill配真实仓库固定提交和需求级可执行测试，进行有/无Skill配对对照；初版单一Claude Code/Haiku 4.5组合中39项不变、7项提升、3项下降；平均通过率89.8%至91.0%，平均token开销增加10.5%。样本与模型单一，自动生成测试的正确性、基线天花板及Skill位置描述不一致限制推断；后续版本规模变化不倒填。",
       "topics": [
         "evaluation",
         "testability",
@@ -722,6 +732,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.15401v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.15401v1",
+          "note": "初版§3–5核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -736,10 +751,11 @@
           "source": "https://arxiv.org/abs/2603.15401"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "南京大学、MBZUAI、华南理工大学、UNSW（初版）"
     },
     {
       "catalog_id": null,
@@ -751,8 +767,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.02176",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "AgentSkillOS主要是技能检索/编排方法；有任务基准及质量对比，待区分组件质量测试与优化。",
+      "decision": "L3",
+      "reason": "M03-C2：AgentSkillOS以检索和DAG编排Skill、30任务5类别及成品对比为主；评测目标偏生态组织/能力，不是单个组件增量质量、安全或独立状态测试。",
       "topics": [
         "evaluation",
         "testability"
@@ -765,6 +781,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.02176v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.02176v1",
+          "note": "初版方法、实验核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -774,13 +795,14 @@
           "source": "https://arxiv.org/abs/2603.02176"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "上海人工智能实验室等"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "beyond-pass1-reliability",
       "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
       "url": "https://arxiv.org/abs/2603.29231",
       "arxiv": "2603.29231",
@@ -789,8 +811,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.29231",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "长任务重复运行、按时长分层的可靠性度量；需核查任务独立性、时长定义、统计与数据可复用性。",
+      "decision": "L1",
+      "reason": "M03-C2：按人工预估工时划分四档、三领域396任务，10种开源模型、2 scaffolds、每组合3次，计划23760、去重后完成23392轮；测量重复成功、方差放大、部分进展及行为崩溃起点。作者报告软件工程与数据处理的部分完成度随时长变化明显不同；人工时间代理与任务复杂度混杂、k=3、基础设施选择和缺失、单一时间截面限制外推。",
       "topics": [
         "evaluation",
         "reliability",
@@ -804,6 +826,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.29231v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.29231v1",
+          "note": "初版§3–7（含§7.3）核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -813,10 +840,11 @@
           "source": "https://arxiv.org/abs/2603.29231"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Northern Kentucky University"
     },
     {
       "catalog_id": null,
@@ -828,8 +856,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.00718",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "SkillCraft评估工具组合抽象和跨任务复用，属于组件能力/质量边界；2月28日提交、三月公告编号，初版摘要入口受限，暂归三月。",
+      "decision": "L3",
+      "reason": "M03-C2：评测智能体组合原子工具、跨任务形成和复用Skill的能力；与组件质量保障有关但非既有Skill自身的验证。本轮v1 HTML未取到，核初版摘要，不以摘要实验数字入核心。",
       "topics": [
         "evaluation",
         "testability",
@@ -839,6 +867,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.00718"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.00718v1",
+          "note": "初版初版摘要核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -853,10 +886,11 @@
           "source": "https://arxiv.org/abs/2603.00718"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Shiqi Chen等（机构未充分核定）"
     },
     {
       "catalog_id": "safeaudit",
@@ -990,7 +1024,7 @@
       "discovery_batch": "M03-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "skilltester",
       "title": "SkillTester: Benchmarking Utility and Security of Agent Skills",
       "url": "https://arxiv.org/abs/2603.28815",
       "arxiv": "2603.28815",
@@ -999,8 +1033,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.28815",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "SkillTester技术报告，Skill有/无的效用配对与独立安全测试；评分校准、重复性和实验充分性待核。",
+      "decision": "L2",
+      "reason": "M03-C2：技术报告将有/无Skill匹配执行、调用门控、功能收益与token/时间成本、独立安全探针分开；表9为假设性示例而非实测，单次执行、预设探针及简单平均分不能认证安全，缺少系统对照实验证据。直接相关而保留L2；不把框架设计当验证效果。",
       "topics": [
         "evaluation",
         "security",
@@ -1011,6 +1045,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.28815"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.28815v1",
+          "note": "初版§2–7（表9）核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -1020,10 +1059,11 @@
           "source": "https://arxiv.org/abs/2603.28815"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L2",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "北京大学（Leye Wang团队）、西北工业大学"
     },
     {
       "catalog_id": null,
@@ -1124,8 +1164,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.07670",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "记忆机制与评测综述，可能提供方法背景；不把综述转述算作新的实证。",
+      "decision": "L3",
+      "reason": "M03-C2：记忆机制及评价综述，作为背景，非独立实证测试；不能作为记忆—行动一致性增量实验证据。",
       "topics": [
         "evaluation",
         "reliability"
@@ -1138,6 +1178,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.07670v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.07670v1",
+          "note": "初版§5–6核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -1147,10 +1192,11 @@
           "source": "https://arxiv.org/abs/2603.07670"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Hong Kong Research Institute of Technology（作者自报）"
     },
     {
       "catalog_id": null,
@@ -1351,8 +1397,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.04549",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "记忆准入控制架构在LoCoMo上评估，具有组件可解释性参考，待核是否测试行动质量而非一般问答。",
+      "decision": "L3",
+      "reason": "M03-C2：A-MAC研究记忆接纳策略、LoCoMo会话候选标签及分类性能，属于记忆机制优化和接纳判别；没有独立业务状态或实际工具动作验证。",
       "topics": [
         "reliability",
         "evaluation"
@@ -1361,6 +1407,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.04549"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.04549v1",
+          "note": "初版方法、实验核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -1370,10 +1421,11 @@
           "source": "https://arxiv.org/abs/2603.04549"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Workday AI"
     },
     {
       "catalog_id": null,
@@ -1385,8 +1437,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.29194",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "多层记忆架构和跨会话保留率评估，偏改进记忆机制，行动闭环证据待核。",
+      "decision": "L3",
+      "reason": "M03-C2：多层记忆架构的长时上下文保留和对话召回评价，属于架构优化，缺少实际行动与独立环境状态的一致性判据。",
       "topics": [
         "reliability",
         "evaluation"
@@ -1395,6 +1447,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.29194"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.29194v1",
+          "note": "初版方法、实验核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -1404,10 +1461,11 @@
           "source": "https://arxiv.org/abs/2603.29194"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Fulloop（初版署名）"
     },
     {
       "catalog_id": null,
@@ -1419,8 +1477,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.23848",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "BeliefShift纵向信念更新、一致性与矛盾处理；偏长期会话，待核是否含外部行动与独立状态判据。",
+      "decision": "L3",
+      "reason": "M03-C2：BeliefShift用跨会话信念变化轨迹及一致性指标评价意见演变；2400轨迹中60%合成，信念状态主要为文本，不能证明外部动作与记忆一致；可作行动Oracle设计背景。",
       "topics": [
         "reliability",
         "evaluation",
@@ -1430,6 +1488,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.23848"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.23848v1",
+          "note": "初版方法、实验、局限核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -1439,23 +1502,24 @@
           "source": "https://arxiv.org/abs/2603.23848"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "独立作者、UNC Charlotte（初版署名）"
     },
     {
       "catalog_id": null,
       "title": "MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization",
       "url": "https://arxiv.org/abs/2603.25973",
       "arxiv": "2603.25973",
-      "doi": null,
+      "doi": "10.18653/2026.findings-emnlp.1804",
       "first_public_date": "2026-03",
-      "publication_date": null,
+      "publication_date": "2026-10",
       "date_source": "https://arxiv.org/abs/2603.25973",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "MemoryCD跨域长期个性化记忆评测，需区分用户行为预测与可执行记忆行动一致性；Workshop身份待独立核实。",
+      "decision": "L3",
+      "reason": "M03-C2：MemoryCD以Amazon历史行为构造跨领域长期个性化测试，12领域、评分/排序/摘要/生成；历史偏好质量而非运行时实际工具动作或业务状态，外围保留。",
       "topics": [
         "evaluation",
         "reliability"
@@ -1464,6 +1528,15 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.25973"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.25973v1",
+          "note": "初版方法、实验核查；非全部附录审查，无独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://aclanthology.org/2026.findings-emnlp.1804/"
         }
       ],
       "events": [
@@ -1471,12 +1544,18 @@
           "type": "arxiv-v1-submitted",
           "date": "2026-03-26",
           "source": "https://arxiv.org/abs/2603.25973"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://aclanthology.org/2026.findings-emnlp.1804/"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Roblox、University of Illinois Chicago、Cambridge（初版署名）"
     },
     {
       "catalog_id": null,
@@ -1516,7 +1595,7 @@
       "discovery_batch": "M03-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "efficient-agent-benchmarking",
       "title": "Efficient Benchmarking of AI Agents",
       "url": "https://arxiv.org/abs/2603.23749",
       "arxiv": "2603.23749",
@@ -1525,8 +1604,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.23749",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "从脚手架分布变化评估少量任务选择与排名效度，需区分排名保真和绝对质量估计。",
+      "decision": "L1",
+      "reason": "M03-C2：8套基准的逐任务成绩用时间与scaffold分布偏移交叉验证；作者报告历史通过率30%–70%的任务子集可减少44%–70%任务数，同时排名较绝对得分预测稳定。TerminalBench与HAL重复次数不同，HAL方差证据弱，SciCode中间难度题不足而方法失效；冷启动、模型迭代和分布漂移需全量重测，排名保真不等于缺陷检出或风险覆盖。",
       "topics": [
         "evaluation",
         "testability"
@@ -1539,6 +1618,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.23749v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.23749v1",
+          "note": "初版§3–6核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -1548,13 +1632,14 @@
           "source": "https://arxiv.org/abs/2603.23749"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Franck Ndzomga（初版未列机构）"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "agentassay",
       "title": "AgentAssay: Token-Efficient Regression Testing for Non-Deterministic AI Agent Workflows",
       "url": "https://arxiv.org/abs/2603.02601",
       "arxiv": "2603.02601",
@@ -1563,8 +1648,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.02601",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "AgentAssay针对非确定性工作流回归提出统计判定、覆盖、变异、蜕变及部署门禁；技术报告，成本节省与统计保证须重点核实。",
+      "decision": "L2",
+      "reason": "M03-C2：提出序贯统计三值判决、五维覆盖、变异/蜕变、CI/CD统计门控与行为指纹。作者报告5模型3场景7605试验；E7表5中行为检测率0.86而图示0.79，全文汇总另有0.94/0.98口径不一致；基线任务通过率均100%，未证明真实注入功能回归的检测效果。独立同分布假设、现有轨迹采集和新版本在线运行成本需验证。方法直接相关但实验可靠性有限，L2。",
       "topics": [
         "regression",
         "testability",
@@ -1580,6 +1665,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.02601v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.02601v1",
+          "note": "初版§3–10（含表5及E7）核查；非全部附录审查，无独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://explore.openaire.eu/search/publication?pid=10.5281%2Fzenodo.18842011",
+          "note": "二级索引仅作日期线索；Zenodo原记录未取得。"
         }
       ],
       "events": [
@@ -1589,10 +1684,11 @@
           "source": "https://arxiv.org/abs/2603.02601"
         }
       ],
-      "recommendation": "direct-candidate",
-      "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
+      "recommendation": "screened-L2",
+      "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。 OpenAIRE转引Zenodo记录给出年初日期及3月1日解禁，字段一致性未核，Zenodo原记录不可访问；暂依arXiv公告月，保留日期复核。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Varun Pratap Bhardwaj（独立研究者）"
     },
     {
       "catalog_id": null,
@@ -1901,8 +1997,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.00188",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "GUI Agent上下文压缩效率与长时性能，主要是模型推理优化；可能为长上下文压力测试提供方法线索，2月27日提交、三月编号。",
+      "decision": "L3",
+      "reason": "M03-C2：ST-Lite初版题名为Efficient Long-Horizon GUI Agents via Training-Free KV Cache Compression；侧重KV压缩效能及GUI任务性能，而非测试方法或可靠性保障，外围保留。",
       "topics": [
         "reliability",
         "evaluation"
@@ -1911,6 +2007,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.00188"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.00188v1",
+          "note": "初版方法、实验核查；非全部附录审查，无独立复现。"
         }
       ],
       "events": [
@@ -1925,10 +2026,11 @@
           "source": "https://arxiv.org/abs/2603.00188"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "初版作者署名（机构未充分核定）"
     },
     {
       "catalog_id": null,
@@ -2552,6 +2654,15 @@
       "returned": 8,
       "pagination": "8 exact initial HTML records; inspected core sections and selected tables, not every appendix; conference publication lookups limited, KDD list search hit/author page, find no matching text",
       "status": "completed-C1-selected-full-text-review"
+    },
+    {
+      "source": "arXiv initial full text, exact-title publication and boundary checks",
+      "query": "2603.15401 | 2603.29231 | 2603.23749 | 2603.13428 | 2603.28815 | 2603.02601 | 2603.02176 | 2603.00718 | 2603.07670 | 2603.04549 | 2603.29194 | 2603.23848 | 2603.25973 | 2603.00188; exact title + publication, SWE-Milestone ICML, MemoryCD ACL, SkillCraft original abstract, AgentAssay Zenodo",
+      "window": "2026-03 initial versions; later publication and date boundary",
+      "checked": "2026-12-18",
+      "returned": 14,
+      "pagination": "13初版HTML及1初版摘要；核心章节与选择性表格；非全索引，正式来源有限；Zenodo/HKUST portal访问失败",
+      "status": "completed-C2-selected-review"
     }
   ],
   "seed_audit": {
@@ -3627,5 +3738,5 @@
       }
     ]
   },
-  "batch_base_commit": "9230d208b5e02ccbbbb8355354f87bac9d86e877"
+  "batch_base_commit": "da23cb9c3d5cf35d7a956de2593a0f4339b5ca60"
 }

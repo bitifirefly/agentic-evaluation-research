@@ -116,3 +116,33 @@
 本批未运行论文代码；安全研究仅登记防御评价与抽象方法，不保存攻击载荷。B2覆盖限制保留（OpenReview验证受限、非会议和55团队全量枚举，arXiv分页未穷尽）。1月19篇、2月22篇（21 L1/1 L2）及年度与历史月报快照不变。下一 **M03-C2**：Skill组件及记忆行动一致性、非确定性回归/长时可靠性（优先SWE-Skills-Bench、SkillTester、AgentAssay、Beyond pass@1、Efficient Benchmarking）；再进入故障诊断、运行时与安全。当前仅更新目录及研究状态，正式三月报告留D。
 
 质量校验：8项仓库单元测试、validate.py（155篇/55团队/0自动候选）、56条筛选及148条冻结种子分流、8个L1目录ID/arXiv对应、初版全文证据、与1/2月已纳入集ID/题名去重、历史19/22计数均通过；本次仅目录、本月3过程文件及月度协议状态行更新，历史报告及快照未改。
+
+
+## M03-C2 · Skill、记忆行动、非确定性回归与长时可靠性（2026-12-18）
+
+基线 `da23cb9c3d5cf35d7a956de2593a0f4339b5ca60`。本轮选定14个待筛选记录，13篇初版HTML核查方法/实验/局限重点章节，SkillCraft初版HTML未取到、仅核[初版摘要](https://arxiv.org/abs/2603.00718v1)。未逐行审查附录，未运行论文代码或独立复现。按直接性和证据质量分类4 L1、2 L2、8 L3，既有SWE-Milestone升级，新增5正式目录条目；外围不计正式样本。
+
+| arXiv | 初版核查范围 | 等级 |
+|---|---|---|
+| [2603.15401](https://arxiv.org/html/2603.15401v1) | §3–5 | L1 |
+| [2603.29231](https://arxiv.org/html/2603.29231v1) | §3–7（含§7.3） | L1 |
+| [2603.23749](https://arxiv.org/html/2603.23749v1) | §3–6 | L1 |
+| [2603.13428](https://arxiv.org/html/2603.13428v1) | §3–5、局限 | L1 |
+| [2603.28815](https://arxiv.org/html/2603.28815v1) | §2–7（表9） | L2 |
+| [2603.02601](https://arxiv.org/html/2603.02601v1) | §3–10（含表5及E7） | L2 |
+| [2603.02176](https://arxiv.org/html/2603.02176v1) | 方法、实验 | L3 |
+| [2603.00718](https://arxiv.org/abs/2603.00718v1) | 初版摘要 | L3 |
+| [2603.07670](https://arxiv.org/html/2603.07670v1) | §5–6 | L3 |
+| [2603.04549](https://arxiv.org/html/2603.04549v1) | 方法、实验 | L3 |
+| [2603.29194](https://arxiv.org/html/2603.29194v1) | 方法、实验 | L3 |
+| [2603.23848](https://arxiv.org/html/2603.23848v1) | 方法、实验、局限 | L3 |
+| [2603.25973](https://arxiv.org/html/2603.25973v1) | 方法、实验 | L3 |
+| [2603.00188](https://arxiv.org/html/2603.00188v1) | 方法、实验 | L3 |
+
+发表复核：按题名精确查询 SWE-Skills-Bench、SkillTester、Beyond pass@1、Efficient Benchmarking、AgentAssay、SWE-Milestone、SkillCraft、MemoryCD、BeliefShift，结果为排名检索片段，未穷尽。未核前五项的正式会议出版，以预印本/技术报告标记；[SWE-Milestone](https://proceedings.mlr.press/v306/deng26d.html)正式版ICML 2026保留7月出版及初版EvoClaw别名；[MemoryCD](https://aclanthology.org/2026.findings-emnlp.1804/) 10月Findings of EMNLP、DOI明确，仍L3。SkillCraft的HKUST记录、AgentAssay的Zenodo记录访问失败，OpenAIRE转引Zenodo给出年初日期及3月1日解禁但字段一致性未核，暂按arXiv公告月；SkillCraft/ST-Lite分别2/28与2/27提交，不把提交日当公开日。未得到早于3月已核实论文公开资料；保留后续复核。
+
+质量判断：SkillTester表9为演示值，AgentAssay初版结果表/图/文字存在口径不一致，且其行为变化检出不代表实际功能退化检出，两者保留L2而非L1。SWE-Skills-Bench 49项、565需求初版数据；后来修订不混用。Beyond的23392已完成轮次与23760计划轮次分开，非独立复现，时长代理、领域混杂与样本选择限制。Efficient Benchmarking为排名保真、非绝对性能或缺陷检出保障。
+
+累计56条：12 L1、2 L2、8 L3、24待核直接/边界、1 AgentSuite日期未分配、9排除。目录160篇、55团队；本月未冻结。B2及C1覆盖限制、19条无ID线索、SWE-ABS/AgentFixer月界、CAR-bench迟到一月修订保留。下一M03-C3：故障归因、行为异常、协作一致性与故障管理，其后运行时/安全及剩余边界。
+
+质量校验：仓库8项单元测试及validate.py通过（160篇/55团队/0自动候选）；14个正式样本目录ID、arXiv、初版来源、3月归属、与1/2月ID及规范化题名去重均通过；42个非本批筛选记录及148条冻结种子审计保持不变，历史19/22计数不变。仅本批五文件变更。

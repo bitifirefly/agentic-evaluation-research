@@ -3602,7 +3602,7 @@
       "date": "2026-07",
       "status": "ICML 2026",
       "url": "https://proceedings.mlr.press/v306/deng26d.html",
-      "note": "通过从真实提交历史重建可验证的里程碑依赖图，评价编码智能体连续完成需求变更、保持系统完整性及控制错误传播的能力。12种模型与4种框架实验中，作者报告单独任务得分超过80%，连续任务最高38%；不同任务设置不可解释为同一任务的简单降幅。arXiv初版题名EvoClaw，合并为同一条目。",
+      "note": "通过从真实提交历史重建可验证的里程碑依赖图，评价编码智能体连续完成需求变更、保持系统完整性及控制错误传播的能力。12种模型与4种框架实验中，作者报告单独任务得分超过80%，连续任务最高38%；不同任务设置不可解释为同一任务的简单降幅。arXiv初版题名EvoClaw，合并为同一条目。 初版核查：初版EvoClaw从真实历史构造98个可验证里程碑、7仓库、5语言、124依赖；连续状态与独立标准状态对照，F2P/P2P验证并分析错误传播。评审模型辅助归因不构成独立因果证据；仓库规模、标准补丁基线与可替代实现限制推广。ICML正式版本按原目录保留其独立报告数据，不与初版混合。",
       "tags": [
         "evaluation",
         "regression",
@@ -3611,8 +3611,8 @@
       ],
       "labs": [],
       "arxiv": "2603.13428",
-      "checked": "2026-12-17",
-      "evidence": "原始论文摘要、正式出版记录及团队来源核查；未独立复现",
+      "checked": "2026-12-18",
+      "evidence": "M03-C2：§3–5、局限初版原始全文核查（2603.13428v1）；核心方法与实证证据；未独立复现。",
       "selection": {
         "route": "citation-impact",
         "team": "Gangda Deng、Le Cong、Mengdi Wang、Viktor Prasanna、Xingyao Wang 等",
@@ -3627,7 +3627,10 @@
         }
       },
       "publication_source": "https://proceedings.mlr.press/v306/deng26d.html",
-      "team_source": "https://swe-milestone.com/"
+      "team_source": "https://swe-milestone.com/",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.13428",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。"
     },
     {
       "id": "mcpmark",
@@ -4543,6 +4546,109 @@
       "first_public_source": "https://arxiv.org/abs/2603.26648",
       "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
       "publication_source": "https://proceedings.mlr.press/v306/he26n.html"
+    },
+    {
+      "id": "swe-skills-bench",
+      "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.15401",
+      "note": "49个公开Skill配真实仓库固定提交和需求级可执行测试，进行有/无Skill配对对照；初版单一Claude Code/Haiku 4.5组合中39项不变、7项提升、3项下降；平均通过率89.8%至91.0%，平均token开销增加10.5%。样本与模型单一，自动生成测试的正确性、基线天花板及Skill位置描述不一致限制推断；后续版本规模变化不倒填。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2603.15401",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.15401",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "checked": "2026-12-18",
+      "evidence": "M03-C2：§3–5初版原始全文核查（2603.15401v1）；核心方法与实证证据；未独立复现。"
+    },
+    {
+      "id": "beyond-pass1-reliability",
+      "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.29231",
+      "note": "按人工预估工时划分四档、三领域396任务，10种开源模型、2 scaffolds、每组合3次，计划23760、去重后完成23392轮；测量重复成功、方差放大、部分进展及行为崩溃起点。作者报告软件工程与数据处理的部分完成度随时长变化明显不同；人工时间代理与任务复杂度混杂、k=3、基础设施选择和缺失、单一时间截面限制外推。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2603.29231",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.29231",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "checked": "2026-12-18",
+      "evidence": "M03-C2：§3–7（含§7.3）初版原始全文核查（2603.29231v1）；核心方法与实证证据；未独立复现。"
+    },
+    {
+      "id": "efficient-agent-benchmarking",
+      "title": "Efficient Benchmarking of AI Agents",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.23749",
+      "note": "8套基准的逐任务成绩用时间与scaffold分布偏移交叉验证；作者报告历史通过率30%–70%的任务子集可减少44%–70%任务数，同时排名较绝对得分预测稳定。TerminalBench与HAL重复次数不同，HAL方差证据弱，SciCode中间难度题不足而方法失效；冷启动、模型迭代和分布漂移需全量重测，排名保真不等于缺陷检出或风险覆盖。",
+      "tags": [
+        "evaluation",
+        "testability"
+      ],
+      "labs": [],
+      "arxiv": "2603.23749",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.23749",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "checked": "2026-12-18",
+      "evidence": "M03-C2：§3–6初版原始全文核查（2603.23749v1）；核心方法与实证证据；未独立复现。"
+    },
+    {
+      "id": "skilltester",
+      "title": "SkillTester: Benchmarking Utility and Security of Agent Skills",
+      "date": "2026-03",
+      "status": "arXiv technical report",
+      "url": "https://arxiv.org/abs/2603.28815",
+      "note": "技术报告将有/无Skill匹配执行、调用门控、功能收益与token/时间成本、独立安全探针分开；表9为假设性示例而非实测，单次执行、预设探针及简单平均分不能认证安全，缺少系统对照实验证据。直接相关而保留L2；不把框架设计当验证效果。",
+      "tags": [
+        "evaluation",
+        "security",
+        "testability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2603.28815",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.28815",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。",
+      "checked": "2026-12-18",
+      "evidence": "M03-C2：§2–7（表9）初版原始全文核查（2603.28815v1）；直接相关方法，实验依据不足；未独立复现。"
+    },
+    {
+      "id": "agentassay",
+      "title": "AgentAssay: Token-Efficient Regression Testing for Non-Deterministic AI Agent Workflows",
+      "date": "2026-03",
+      "status": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2603.02601",
+      "note": "提出序贯统计三值判决、五维覆盖、变异/蜕变、CI/CD统计门控与行为指纹。作者报告5模型3场景7605试验；E7表5中行为检测率0.86而图示0.79，全文汇总另有0.94/0.98口径不一致；基线任务通过率均100%，未证明真实注入功能回归的检测效果。独立同分布假设、现有轨迹采集和新版本在线运行成本需验证。方法直接相关但实验可靠性有限，L2。",
+      "tags": [
+        "regression",
+        "testability",
+        "oracle",
+        "reliability",
+        "fuzzing"
+      ],
+      "labs": [],
+      "arxiv": "2603.02601",
+      "first_public_date": "2026-03",
+      "first_public_source": "https://arxiv.org/abs/2603.02601",
+      "first_public_precision_note": "按可核arXiv公告月份暂归；提交日另记，更早公开史未穷尽。 Zenodo二级索引时间字段有歧义，待原始记录核验。",
+      "checked": "2026-12-18",
+      "evidence": "M03-C2：§3–10（含表5及E7）初版原始全文核查（2603.02601v1）；直接相关方法，实验依据不足；未独立复现。"
     }
   ],
   "resources": [
