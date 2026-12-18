@@ -4,8 +4,8 @@
   "checked": "2026-12-18",
   "source_catalog_commit": "334d7f1bac0992b86a70b5726dc48475b237e318",
   "source_catalog_blob": "a0bd5efb43bac32c0eee8a20f7e4f3a8e27ca298",
-  "state": "M03-C5 completed; bounded-coverage sample ready for D review, not published",
-  "note": "C1–C5：28 L1、7 L2、14 L3、1日期未分配、9排除；限定覆盖样本35篇待D校验冻结。",
+  "state": "M03-D-limited-coverage-screening-frozen",
+  "note": "V1.0 限定覆盖正式样本冻结：35篇（L1=28、L2=7），14 L3、9 excluded、1 pending（AgentSuite日期未分配）；59条记录。样本依据C5提交 d6b622b73a537b053ad54b6e086b2e99d8250a4f；仅状态更新，记录与种子审计不变。",
   "records": [
     {
       "catalog_id": "reward-hacking-agents",

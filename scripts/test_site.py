@@ -109,7 +109,70 @@ class SiteTests(unittest.TestCase):
         import re
         abstract = re.search(r'<p class="review-abstract">(.*?)</p>', (ROOT / "reviews/2026-02-monthly.html").read_text(encoding="utf-8")).group(1)
         self.assertIn(abstract, md.read_text(encoding="utf-8"))
-        self.assertIn('<p class="summary">' + abstract + '</p>', (ROOT / "index.html").read_text(encoding="utf-8"))
+        self.assertIn("reviews/2026-02-monthly.html", Page(ROOT / "reports.html").links)
+
+    def test_march_review_and_quarter_structure(self):
+        from collections import Counter
+        import re
+        import unicodedata
+        def norm(t):
+            return ''.join(c.lower() for c in unicodedata.normalize('NFKC', t) if c.isalnum())
+        def load_month(m):
+            return json.loads((ROOT.parent / f"research/monthly/2026-{m}/screening.json").read_text(encoding="utf-8"))
+        months = [load_month(m) for m in ("01", "02", "03")]
+        admitted = [[r for r in month["records"] if r["decision"] in ("L1", "L2")] for month in months]
+        march = admitted[2]
+        self.assertEqual([len(a) for a in admitted], [19, 22, 35])
+        self.assertEqual(Counter(r["decision"] for r in months[2]["records"]),
+                         {"L1": 28, "L2": 7, "L3": 14, "excluded": 9, "pending": 1})
+        self.assertEqual(months[2]["state"], "M03-D-limited-coverage-screening-frozen")
+        self.assertEqual(len(months[2]["seed_audit"]["records"]), 148)
+        seen = set()
+        for rows in admitted:
+            for r in rows:
+                keys = {(k, str(r[k]).lower()) for k in ("catalog_id", "arxiv", "doi") if r.get(k)}
+                keys.add(("title", norm(r["title"])))
+                self.assertTrue(seen.isdisjoint(keys), r["title"])
+                seen.update(keys)
+        catalog = json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))
+        by_id = {p["id"]: p for p in catalog["papers"]}
+        review = ROOT / "reviews/2026-03-monthly.html"
+        page = Page(review)
+        self.assertTrue({"summary","landscape","papers","methods","resources","emerging","trends","gaps","bibliography","coverage"} <= page.ids)
+        self.assertEqual({i[4:] for i in page.ids if i.startswith("ref-")}, {r["catalog_id"] for r in march})
+        for r in march:
+            p = by_id[r["catalog_id"]]
+            self.assertTrue(r["first_public_date"].startswith("2026-03"))
+            self.assertEqual(p["first_public_date"], r["first_public_date"])
+            self.assertEqual(p["first_public_source"], r["date_source"])
+            self.assertEqual(p["arxiv"], r["arxiv"] or "")
+            self.assertEqual(set(p["tags"]), set(r["topics"]))
+            if r["decision"] == "L1":
+                self.assertTrue(any(e["level"] == "full-text" for e in r["evidence"]))
+        for name in ("index.html", "reports.html"):
+            self.assertIn("reviews/2026-03-monthly.html", Page(ROOT / name).links)
+        md = (ROOT.parent / "research/reports/2026-03-monthly.md").read_text(encoding="utf-8")
+        html = review.read_text(encoding="utf-8")
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        abstract = re.search(r'<p class="review-abstract">(.*?)</p>', html).group(1)
+        title = re.search(r'<h1>(.*?)</h1>', html).group(1)
+        self.assertIn(abstract, md)
+        self.assertIn('<p class="summary">' + abstract + '</p>', home)
+        self.assertIn(title, md)
+        self.assertIn(title, home)
+        self.assertIn(title, (ROOT / "reports.html").read_text(encoding="utf-8"))
+        self.assertIn("2026-12-18", home)
+        self.assertTrue((ROOT.parent / "research/monthly/2026-03/opportunities.md").is_file())
+        for topic in catalog["topics"]:
+            ns = [sum(topic["id"] in r["topics"] for r in rows) for rows in admitted]
+            totals = [19, 22, 35, 76]
+            ns.append(sum(ns))
+            vals = [f"{n}（{n / d * 100:.1f}%）" for n, d in zip(ns, totals)]
+            expected = "| " + " | ".join([topic["zh"], *vals]) + " |"
+            self.assertIn(expected, md)
+            expected_html = ''.join(f"<td>{v}</td>" for v in vals)
+            self.assertIn(expected_html, html)
+
 
     def test_independent_sections(self):
         home = Page(ROOT / "index.html")
