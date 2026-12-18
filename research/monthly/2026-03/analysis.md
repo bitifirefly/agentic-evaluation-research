@@ -1,0 +1,15 @@
+# M03-A · 初步分析（待M03-C核查）
+
+基于摘要与目录的研究线索，不代表全文审查、独立复现、正式月度样本或学界新增方法。
+
+| 既有纵向主线 | 三月存量候选及待检验问题 |
+|---|---|
+| 独立业务状态与轨迹Oracle | [AgentPex](https://arxiv.org/abs/2603.23806) 从指令中抽取行为约束；[SWE-ABS](https://arxiv.org/abs/2603.00520) 检验原基准的错误放行；[RewardHackingAgents](https://arxiv.org/abs/2603.11337) 将评分完整性作为目标。需区分结果正确、过程合规及评分基础设施自身可信。 |
+| 组件与真实环境测试 | [SpecOps](https://arxiv.org/abs/2603.10268) 测试真实GUI系统；[ResearchEnvBench](https://arxiv.org/abs/2603.06739) 执行环境成功判据具有方法参考价值，但仍需核清范围。Skill版本和记忆一致性本批未充分检索。 |
+| 故障诊断与修复 | [AgentFixer](https://arxiv.org/abs/2603.29848) 结合检测、根因和改进；[EmCoop/COOP²](https://arxiv.org/abs/2603.00349v1) 从合作约束出发，后续版本修复不可倒填。需比较真实干预、定位准确与修复回归。 |
+| 长时执行与持续保障 | [EvoClaw/SWE-Milestone](https://arxiv.org/abs/2603.13428v1) 将连续需求演进与错误累积纳入评测；[METR时间跨度说明](https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/) 提供指标敏感性背景。检验隔离任务与连续任务口径差异。 |
+| 安全与正常效用 | [公开竞赛研究](https://arxiv.org/abs/2603.15714) 和RewardHackingAgents提供独立可观测结果及评价完整性线索；竞赛分布与现实发生率不同。仅研究测量与防御，不记录攻击载荷。 |
+
+[METR维护者审查说明](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/) 可作为SWE-ABS的互补研究背景，前者观察人工可合并性，后者增强自动判据；两者样本并不相同，不能直接比较比例。
+
+目前不据数量推断真实学界增长；暂不登记正式科研机会或判断学术空白，待补检及全文核查后基于限定样本形成可证伪假设。下一检查点M03-B1。
