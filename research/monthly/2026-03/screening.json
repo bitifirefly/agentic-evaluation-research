@@ -4,8 +4,8 @@
   "checked": "2026-12-18",
   "source_catalog_commit": "334d7f1bac0992b86a70b5726dc48475b237e318",
   "source_catalog_blob": "a0bd5efb43bac32c0eee8a20f7e4f3a8e27ca298",
-  "state": "M03-B2 targeted search complete (limited coverage); awaiting M03-C full-text screening",
-  "note": "M03-A/B1/B2候选未正式分级，不统计N或推断趋势；目录和历史快照不变。B2无ID补查见检索日志，保留A种子分流快照。",
+  "state": "M03-C1 screening completed; partial monthly sample not frozen",
+  "note": "C1 8 L1（7新增正式目录、1既有升级）；38条直接/范围候选继续pending，月度N未冻结，禁止趋势推断。",
   "records": [
     {
       "catalog_id": "reward-hacking-agents",
@@ -143,8 +143,8 @@
       "publication_date": "2026-04",
       "date_source": "https://arxiv.org/abs/2603.10268",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "真实GUI环境自动测试专门框架，生成、准备、执行与独立验证的组合；ICSE记录核实，具体缺陷真值及检测能力待C。",
+      "decision": "L1",
+      "reason": "M03-C1：四个专责Agent负责测试生成、环境准备、执行、验证，结合独立环境观察与判断。五个真实Agent、每个测试框架99项测试；表8–10中SpecOps报告164个经人工确认的真阳性、15个假阳性、26个漏报，F1=0.89；平均每项约0.73美元、不到8分钟。测试对象/用例有限，各框架触发不同缺陷，不以观察到的缺陷全集推断总体召回；环境预配置、人工真值和特定模型/成本口径限制外推。",
       "topics": [
         "generation",
         "testability",
@@ -162,6 +162,11 @@
         {
           "level": "abstract",
           "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.10268v1",
+          "note": "初版主文重点核查：§4、§5.1–5.10（表5、8–10）、§6；未逐行审查全部附录、未独立复现。"
         }
       ],
       "events": [
@@ -176,10 +181,11 @@
           "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月；提交日期另记，不声称已穷尽此前公开史。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-A"
+      "discovery_batch": "M03-A",
+      "team": "Purdue University（Xiangyu Zhang团队）；UT San Antonio"
     },
     {
       "catalog_id": "agentfixer",
@@ -394,17 +400,17 @@
       "discovery_batch": "M03-A"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "swe-abs",
       "title": "SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark",
-      "url": "https://arxiv.org/abs/2603.00520",
+      "url": "https://proceedings.mlr.press/v306/yu26b.html",
       "arxiv": "2603.00520",
       "doi": null,
       "first_public_date": "2026-03",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2603.00520",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "M02迁移：v1及ICML正式摘要再核，增强测试套件以发现基准误判，直接相关。2月28日提交但3月编号；项目仓库2月13日创建不证明当时公开论文结果，早期提交历史API本轮不可访问；暂归3月，C阶段继续追查。正式版与初版拒绝率口径不一致，不直接合并。 B2再查正式论文集/IBM与早期公开史，仍无更早论文公开的直接证据；保持暂归三月。",
+      "decision": "L1",
+      "reason": "M03-C1：用程序切片覆盖增强与语义变异增强检验基准的误放行和误拒绝。v1对500个SWE-Bench Verified任务，251个增强有效，原通过11041个补丁中2184个被拒（19.78%）；对53/500存在金标过拟合的用例人工修正，并另抽样150个SWE-Bench Pro任务。仅为作者测试结果，增强后拒绝不等于每个补丁独立人工证明错误；依赖参考补丁、局部切片和人工纠错。2月28日提交但3月公告编号，早于三月公开仍无确证；暂归三月。",
       "topics": [
         "evaluation",
         "oracle",
@@ -428,6 +434,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.00520v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.00520v1",
+          "note": "初版主文重点核查：§3、§4.1–4.5（表1–3）、§5；未逐行审查全部附录、未独立复现。"
         }
       ],
       "events": [
@@ -442,10 +453,10 @@
           "source": "https://proceedings.mlr.press/v306/yu26b.html"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂以可核实的首次公开月份（arXiv公告月编号）归属，提交日另记；更早公开结果待核。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "team": null,
+      "team": "Lero/University of Limerick、CUHK Shenzhen、HKUST、University of Ottawa及独立研究者",
       "discovery_batch": "M03-A"
     },
     {
@@ -848,17 +859,17 @@
       "discovery_batch": "M03-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "safeaudit",
       "title": "Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety",
-      "url": "https://arxiv.org/abs/2603.18245",
+      "url": "https://aclanthology.org/2026.emnlp-main.73/",
       "arxiv": "2603.18245",
-      "doi": null,
+      "doi": "10.18653/2026.emnlp-main.73",
       "first_public_date": "2026-03",
-      "publication_date": null,
+      "publication_date": "2026-10",
       "date_source": "https://arxiv.org/abs/2603.18245",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "SafeAudit针对已有安全基准进行工作流覆盖审计，直接研究测试充分性；待验证覆盖定义、独立性与误判。",
+      "decision": "L1",
+      "reason": "M03-C1：SafeAudit枚举工具交互工作流，提取既有安全测试集可表达规则，以规则施加后残余行为占生成样本的比例近似审计覆盖不足。3个基准各抽4环境、3种主要被测模型、每种生成方案500用例同预算比较。表1存在部分对照优于该法的组合，不能据正文概括为全胜；指标依赖生成分布、规则表达与执行方式、既有判据，不是绝对覆盖率；开环生成、非外部强制约束。仅登记防御评测，不保存攻击载荷。",
       "topics": [
         "generation",
         "testability",
@@ -874,6 +885,15 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.18245v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.18245v1",
+          "note": "初版主文重点核查：§3、§4.1–4.6（表1、预算实验）、§5及Limitations；未逐行审查全部附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://aclanthology.org/2026.emnlp-main.73/"
         }
       ],
       "events": [
@@ -886,12 +906,18 @@
           "type": "arxiv-latest-revision",
           "date": "2026-08-15",
           "source": "https://arxiv.org/abs/2603.18245"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://aclanthology.org/2026.emnlp-main.73/"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Purdue University（Xiangyu Zhang、Ruqi Zhang等）"
     },
     {
       "catalog_id": null,
@@ -1608,7 +1634,7 @@
       "discovery_batch": "M03-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "procedure-aware-eval",
       "title": "Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation",
       "url": "https://arxiv.org/abs/2603.03116",
       "arxiv": "2603.03116",
@@ -1617,8 +1643,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.03116",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "PAE把过程合规与完成结果分离，研究表面成功中的流程失效；核查判据与人工标注独立性。",
+      "decision": "L1",
+      "reason": "M03-C1：PAE区分终态效用、效率、交互质量与程序完整性；按显式业务政策、轨迹与行为判据联合门控，以三种被测模型、航空及零售两个τ-bench领域、4次重复执行检验。作者报告27–78%原成功样本存在过程违规；150项抽样评判人工确认89.3%，另分析131个被标记的成功样本。GPT-5兼任部分被测与语义评判，动作集代理不等于完整真值；隐性规则、误拒、不同严重度和模拟用户限制外推。",
       "topics": [
         "oracle",
         "evaluation",
@@ -1632,6 +1658,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.03116v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.03116v1",
+          "note": "初版主文重点核查：§3、§4.1–4.3（表2）、§5.1–5.2、§6；未逐行审查全部附录、未独立复现。"
         }
       ],
       "events": [
@@ -1641,13 +1672,14 @@
           "source": "https://arxiv.org/abs/2603.03116"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Amadeus France"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "agentprocessbench",
       "title": "AgentProcessBench: Diagnosing Step-Level Process Quality in Tool-Using Agents",
       "url": "https://arxiv.org/abs/2603.14465",
       "arxiv": "2603.14465",
@@ -1656,8 +1688,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.14465",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "AgentProcessBench逐步人工标注及错误传播规则，直接测量工具使用轨迹过程质量；需核实初版标签和评审协议。",
+      "decision": "L1",
+      "reason": "M03-C1：四种既有任务来源、五种生成模型，1000条轨迹、8509个步骤标注；有效/探索中性/有害三级标签与错误传播规则，双人独立标注一致率89.1%（κ=0.767）。20个模型检验步骤正确率与首错定位，文中最佳步骤81.6%、首错65.8%（表3/§4.2）。标注者获得模型参考但要求独立复核，仍有主观性及潜在共同偏差；仅文本工具使用，首错定位不等于因果根因。KDD官方清单检索及作者页确认列名，ACM正式出版日期/DOI未核。",
       "topics": [
         "oracle",
         "evaluation",
@@ -1673,6 +1705,21 @@
           "level": "abstract",
           "source": "https://arxiv.org/html/2603.14465v1",
           "note": "初版HTML入口可访问，当前只确认题名/初版可达；全文未审查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.14465v1",
+          "note": "初版主文重点核查：§3.1–3.3、§4.1–4.3（表3、4）、§5、附录A；未逐行审查全部附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://kdd2026.kdd.org/papers/",
+          "note": "正式会议网页搜索索引列名；直接find无匹配，不能作为出版日期证明。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://hytn.github.io/publications/kdd2026-agentprocessbench/",
+          "note": "作者页列名KDD2026；出版日期待核。"
         }
       ],
       "events": [
@@ -1687,10 +1734,11 @@
           "source": "https://arxiv.org/abs/2603.14465"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "中国人民大学、北京交通大学、清华大学（v1作者单位）；后续KDD清单有单位变化"
     },
     {
       "catalog_id": null,
@@ -2033,17 +2081,17 @@
       "discovery_batch": "M03-B1"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "tau-knowledge",
       "title": "τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge",
-      "url": "https://arxiv.org/abs/2603.04370",
+      "url": "https://proceedings.mlr.press/v306/shi26ah.html",
       "arxiv": "2603.04370",
       "doi": null,
       "first_public_date": "2026-03",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2603.04370",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "将非结构化业务知识、用户交互、工具输出与可验证的合规状态变化联合评测；C阶段核对独立状态Oracle与重复执行设计。",
+      "decision": "L1",
+      "reason": "M03-C1：τ-Knowledge以结构化业务真值生成自然语言文档、工具及任务；银行模拟环境698份文档、97任务，按目标数据库状态判定结果，重复执行至4次并观察行动/检索指标。最佳pass^1为25.52%，最佳pass^4为13.40%（不同配置）；194条抽样轨迹人工检查4条关键模拟用户错误。金标文档输入仍有失败；不能据终态保证每步合规，模拟用户、单领域、自由检索条件和服务延迟不代表生产。",
       "topics": [
         "evaluation",
         "oracle",
@@ -2057,6 +2105,11 @@
         {
           "level": "abstract",
           "source": "https://proceedings.mlr.press/v306/shi26ah.html"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.04370v1",
+          "note": "初版主文重点核查：§3–4（任务设计、Review）、§5–7（表2、用户模拟检查）、§8；未逐行审查全部附录、未独立复现。"
         }
       ],
       "events": [
@@ -2071,23 +2124,24 @@
           "source": "https://proceedings.mlr.press/v306/shi26ah.html"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B2"
+      "discovery_batch": "M03-B2",
+      "team": "Sierra、Princeton University"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "glean-verification",
       "title": "Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
-      "url": "https://arxiv.org/abs/2603.02798",
+      "url": "https://proceedings.mlr.press/v306/zhang26fc.html",
       "arxiv": "2603.02798",
       "doi": null,
       "first_public_date": "2026-03",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2603.02798",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "GLEAN把领域规则映射为逐步轨迹证据并校准置信度，对不确定样本开展主动补证；初步直接相关，C核对数据泄漏、校准与适用边界。",
+      "decision": "L1",
+      "reason": "M03-C1：GLEAN把专业指南评分积累为轨迹代理证据，以贝叶斯逻辑回归将信号校准成正确概率，熵触发额外规则检查；三类临床诊断、两个模型，每个模型2000条测试轨迹且正确/错误各半，校准器用100条标签训练，含多基线和50条轨迹/三专家检查。报告辨别力和Brier校准改善；特定回顾性数据、人工平衡、同一骨干评判和规则版本限制概率迁移，真实分布与跨病例隔离仍需独立验证；不是确定性业务预言或临床部署证据。",
       "topics": [
         "oracle",
         "verification",
@@ -2101,6 +2155,11 @@
         {
           "level": "abstract",
           "source": "https://proceedings.mlr.press/v306/zhang26fc.html"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.02798v1",
+          "note": "初版主文重点核查：§3.1–3.3、§4.1–4.3（表1、校准消融、专家研究）、§5/Impact；未逐行审查全部附录、未独立复现。"
         }
       ],
       "events": [
@@ -2115,23 +2174,24 @@
           "source": "https://proceedings.mlr.press/v306/zhang26fc.html"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B2"
+      "discovery_batch": "M03-B2",
+      "team": "清华大学、University of Cambridge、Thomson Reuters Foundational Research"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "vision2web",
       "title": "Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification",
-      "url": "https://arxiv.org/abs/2603.26648",
+      "url": "https://proceedings.mlr.press/v306/he26n.html",
       "arxiv": "2603.26648",
       "doi": null,
       "first_public_date": "2026-03",
       "publication_date": "2026-07",
       "date_source": "https://arxiv.org/abs/2603.26648",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "分层评测编码Agent，结合GUI验证与视觉判据、工作流用例；C核查验证器有效性、初版与正式版规模，不因领域基准自动纳入。",
+      "decision": "L1",
+      "reason": "M03-C1：三层网站开发Agent评测，193个任务、918原型图、1255测试用例；测试依赖图拆为可执行工作流，GUI功能验证节点和VLM视觉判据分离。64任务约100工作流人工检查250节点、218判断一致（87.2%）；视觉排序与人工平均Spearman 0.66，人工间0.78。评判器仍有错、视觉主观、人工设计及Agent辅助标注引入偏差，不能把产出评测泛化为全部Agent可靠性；与SpecOps的直接行为测试有区别。",
       "topics": [
         "evaluation",
         "oracle",
@@ -2145,6 +2205,11 @@
         {
           "level": "abstract",
           "source": "https://proceedings.mlr.press/v306/he26n.html"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.26648v1",
+          "note": "初版主文重点核查：§2、§3.1–3.3、§4.1–4.4、§6；未逐行审查全部附录、未独立复现。"
         }
       ],
       "events": [
@@ -2164,10 +2229,11 @@
           "source": "https://proceedings.mlr.press/v306/he26n.html"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B2"
+      "discovery_batch": "M03-B2",
+      "team": "清华大学、智谱AI（初版注明部分作者实习期间完成）"
     },
     {
       "catalog_id": null,
@@ -2477,6 +2543,15 @@
       "returned": 6,
       "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
       "status": "completed-selected-record-check"
+    },
+    {
+      "source": "arXiv initial full text and formal publication verification",
+      "query": "https://arxiv.org/html/2603.10268v1 | https://arxiv.org/html/2603.00520v1 | https://arxiv.org/html/2603.03116v1 | https://arxiv.org/html/2603.14465v1 | https://arxiv.org/html/2603.18245v1 | https://arxiv.org/html/2603.04370v1 | https://arxiv.org/html/2603.02798v1 | https://arxiv.org/html/2603.26648v1 | title/venue exact search (SafeAudit EMNLP, AgentProcessBench KDD, PAE, SWE-ABS earlier public history, SpecOps ICSE)",
+      "window": "2026-03 initial versions; later publication and date boundary",
+      "checked": "2026-12-18",
+      "returned": 8,
+      "pagination": "8 exact initial HTML records; inspected core sections and selected tables, not every appendix; conference publication lookups limited, KDD list search hit/author page, find no matching text",
+      "status": "completed-C1-selected-full-text-review"
     }
   ],
   "seed_audit": {
@@ -3552,5 +3627,5 @@
       }
     ]
   },
-  "batch_base_commit": "d88f85dc95f02981630c2e5570bd6d0ba266b837"
+  "batch_base_commit": "9230d208b5e02ccbbbb8355354f87bac9d86e877"
 }

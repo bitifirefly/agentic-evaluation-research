@@ -94,3 +94,25 @@
 下一检查点 **M03-C1**：优先读独立业务状态、过程预言、基准效度、自动化生成及覆盖候选的初版主文、实验与局限；逐项决定L1/L2/L3/排除，补核版本与机构。后续C2–Ck处理Skill、记忆、故障诊断、可靠性、运行时、回归及安全；C阶段不追求全部候选纳入。初步季度分析仅使用可比限定样本，正式冻结以后进行。
 
 质量校验：固定目录blob git hash-object与GitHub一致；8项仓库单元测试及validate.py（148篇/55团队/0自动候选）通过；补充检查56条筛选、6条新ID唯一、与目录及前月ID/规范化题名不重复、日期/主题/证据URL、148条存量分流及M01/M02 L1+L2计数19/22通过。仅变更本月3个研究过程文件，无历史和网站改动。
+
+
+## M03-C1 · 核心全文核查：测试预言、覆盖与基准效度（2026-12-18）
+
+基线 main `9230d208b5e02ccbbbb8355354f87bac9d86e877`，目录148篇/55团队。恢复56条筛选记录；本批选择8条直接候选，按方法直接性而非机构名望或数量配额。逐一访问初版 arXiv HTML 主文、实验及选定局限/表格；全文证据及定位见 screening.json。所有8项均满足L1（核心方法+完整主文关键章节核查），7条为目录新增，1条既有SpecOps升级，目录155篇、55团队；尚未处理的38条三月直接/范围候选保持pending，另AgentSuite一项日期未分配，9项既有排除保留。没有冻结当月N，也没有独立复现。
+
+| 论文 | 初版全文 | 后续发表及核验限制 |
+|---|---|---|
+| SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments | [v1](https://arxiv.org/html/2603.10268v1) §4、§5.1–5.10（表5、8–10）、§6 | [2026-04正式来源](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments) |
+| SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark | [v1](https://arxiv.org/html/2603.00520v1) §3、§4.1–4.5（表1–3）、§5 | [2026-07正式来源](https://proceedings.mlr.press/v306/yu26b.html) |
+| Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety | [v1](https://arxiv.org/html/2603.18245v1) §3、§4.1–4.6（表1、预算实验）、§5及Limitations | [2026-10正式来源](https://aclanthology.org/2026.emnlp-main.73/) |
+| Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation | [v1](https://arxiv.org/html/2603.03116v1) §3、§4.1–4.3（表2）、§5.1–5.2、§6 | 预印本，未核实正式发表 |
+| AgentProcessBench: Diagnosing Step-Level Process Quality in Tool-Using Agents | [v1](https://arxiv.org/html/2603.14465v1) §3.1–3.3、§4.1–4.3（表3、4）、§5、附录A | [KDD会议清单](https://kdd2026.kdd.org/papers/)检索命中；[作者页](https://hytn.github.io/publications/kdd2026-agentprocessbench/)列名，ACM出版日期/DOI未核，直接find无匹配 |
+| τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge | [v1](https://arxiv.org/html/2603.04370v1) §3–4（任务设计、Review）、§5–7（表2、用户模拟检查）、§8 | [2026-07正式来源](https://proceedings.mlr.press/v306/shi26ah.html) |
+| Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification | [v1](https://arxiv.org/html/2603.02798v1) §3.1–3.3、§4.1–4.3（表1、校准消融、专家研究）、§5/Impact | [2026-07正式来源](https://proceedings.mlr.press/v306/zhang26fc.html) |
+| Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification | [v1](https://arxiv.org/html/2603.26648v1) §2、§3.1–3.3、§4.1–4.4、§6 | [2026-07正式来源](https://proceedings.mlr.press/v306/he26n.html) |
+
+具体核验：SWE-ABS再次检索2月公开史，当前未获得可核早于3月的论文公开证据（2/28提交，3月公告编号；项目创建不等于公开论文结果）。当前PMLR摘要与v1在251/500、19.78%等摘要核心数字一致；不将其他版本或未核清指标互换。SpecOps既有日期粒度由提交日降为公告月精度，正式4月保持不变。SafeAudit本轮补得EMNLP 2026正式集（10月、DOI），v2和正式版本不倒填；v1表1中有对照优于作者法的个别组合，避免正文“全部优势”的过度概括。AgentProcessBench的KDD官方网页搜索索引、作者页与初版模板互相印证列名，正式出版日/DOI仍留空；初版和正式清单存在作者单位变更，机构归属明确版本。τ-Knowledge最佳pass^1与最佳pass^4来自不同配置。其他3项ICML记录沿用B2正式来源，仅初版实验用于三月方法分析。GLEAN的校准实验人工平衡样本，不代表生产基率，跨病例隔离与迁移需核验。
+
+本批未运行论文代码；安全研究仅登记防御评价与抽象方法，不保存攻击载荷。B2覆盖限制保留（OpenReview验证受限、非会议和55团队全量枚举，arXiv分页未穷尽）。1月19篇、2月22篇（21 L1/1 L2）及年度与历史月报快照不变。下一 **M03-C2**：Skill组件及记忆行动一致性、非确定性回归/长时可靠性（优先SWE-Skills-Bench、SkillTester、AgentAssay、Beyond pass@1、Efficient Benchmarking）；再进入故障诊断、运行时与安全。当前仅更新目录及研究状态，正式三月报告留D。
+
+质量校验：8项仓库单元测试、validate.py（155篇/55团队/0自动候选）、56条筛选及148条冻结种子分流、8个L1目录ID/arXiv对应、初版全文证据、与1/2月已纳入集ID/题名去重、历史19/22计数均通过；本次仅目录、本月3过程文件及月度协议状态行更新，历史报告及快照未改。
