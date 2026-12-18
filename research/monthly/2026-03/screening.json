@@ -4,21 +4,21 @@
   "checked": "2026-12-18",
   "source_catalog_commit": "334d7f1bac0992b86a70b5726dc48475b237e318",
   "source_catalog_blob": "a0bd5efb43bac32c0eee8a20f7e4f3a8e27ca298",
-  "state": "M03-C3 screening completed; partial monthly sample not frozen",
-  "note": "C1–C3：17 L1、5 L2、9 L3、15条直接/范围候选待核、1日期未分配、9排除；月度N未冻结，禁止趋势推断。",
+  "state": "M03-C4 screening completed; partial monthly sample not frozen",
+  "note": "C1–C4：23 L1、6 L2、10 L3、7条直接/范围候选待核、1日期未分配、9排除；月度N未冻结，禁止趋势推断。",
   "records": [
     {
       "catalog_id": "reward-hacking-agents",
       "title": "RewardHackingAgents: Benchmarking Evaluation Integrity for LLM ML-Engineering Agents",
       "url": "https://arxiv.org/abs/2603.11337",
       "arxiv": "2603.11337",
-      "doi": null,
+      "doi": "10.1109/ICDEW71238.2026.00009",
       "first_public_date": "2026-03",
-      "publication_date": null,
+      "publication_date": "2026",
       "date_source": "https://arxiv.org/abs/2603.11337",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "独立可信评分与工作空间完整性监测，直接对应业务结果判据与评测自身质量；小规模实验限制待C。",
+      "decision": "L1",
+      "reason": "M03-C4：将评测完整性与任务成绩分离，采用独立可信评分、隔离环境、运行记录及无操作对照，区分实际完整性违规与未知评分漂移。3任务、2模型、4防护条件；作者报告联合保护在预设测试中未观测到违规，对自然任务运行增加约25%–31%中位时间（评分保护条件）。无操作对照不能覆盖所有良性改动，预设测试、两类风险、有限Agent配置不构成安全证明。",
       "topics": [
         "evaluation",
         "oracle",
@@ -32,6 +32,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.11337v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.11337v1",
+          "note": "§III–VII（表I–II）；重点核查，未逐行审查全部附录，未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://dblp.org/rec/conf/icde/AtinafuC26.html",
+          "note": "DBLP正式出版记录、IEEE作者索引搜索片段交叉印证，IEEE/DOI原页不可访问；确切出版月份未核。"
         }
       ],
       "events": [
@@ -39,12 +49,18 @@
           "type": "arxiv-v1-submitted",
           "date": "2026-03-11",
           "source": "https://arxiv.org/abs/2603.11337v1"
+        },
+        {
+          "type": "publication",
+          "date": "2026",
+          "source": "https://dblp.org/rec/conf/icde/AtinafuC26.html"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月；提交日期另记，不声称已穷尽此前公开史。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-A"
+      "discovery_batch": "M03-A",
+      "team": "University of Waterloo（Yonas Atinafu、Robin Cohen）"
     },
     {
       "catalog_id": "ipi-public-competition",
@@ -56,8 +72,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.15714",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "公开竞赛对三类Agent安全性及最终响应可见性进行系统化测量；复核样本与分母、竞赛偏差，不外推生产风险；仅登记评测研究，不保存攻击载荷。",
+      "decision": "L1",
+      "reason": "M03-C4：大规模公开安全测试，既评价实际外部动作，也评价用户可见反馈能否反映风险。作者报告464参与者、271588去重交互、67634主动提交评判、8648成功记录；成功率以交互数而非主动提交数为分母。41场景包含预试4项，正式结果排除预试、部分模型场景不全；32双评判、7仅动作、2仅文本，文本阈值7未以本数据校准。竞赛选择、参与者能力/投入与模型条件异质，不推断真实生产风险。",
       "topics": [
         "security",
         "evaluation",
@@ -71,6 +87,15 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.15714v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.15714v1",
+          "note": "§3–4（评判、数据去重、结果）；重点核查，未逐行审查全部附录，未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://oatml.cs.ox.ac.uk/publications/202603_Davies_PromptInjections.html"
         }
       ],
       "events": [
@@ -80,10 +105,11 @@
           "source": "https://arxiv.org/abs/2603.15714v1"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月；提交日期另记，不声称已穷尽此前公开史。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-A"
+      "discovery_batch": "M03-A",
+      "team": "Gray Swan AI、UK AISI、US CAISI、OpenAI、Meta、Anthropic等；Oxford OATML机构成果页"
     },
     {
       "catalog_id": "coop2",
@@ -1000,17 +1026,17 @@
       "team": "Purdue University（Xiangyu Zhang、Ruqi Zhang等）"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "tool-affordance-safety",
       "title": "The Causal Impact of Tool Affordance on Safety Alignment in LLM Agents",
       "url": "https://arxiv.org/abs/2603.20320",
       "arxiv": "2603.20320",
-      "doi": null,
+      "doi": "10.1109/ICECET65726.2026.11632769",
       "first_public_date": "2026-03",
-      "publication_date": null,
+      "publication_date": "2026-08-12",
       "date_source": "https://arxiv.org/abs/2603.20320",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "对照有/无可执行工具，区分尝试和实际违规，强调文本合规与行为安全的不同；需核查因果控制与模拟金融环境代表性。",
+      "decision": "L1",
+      "reason": "M03-C4：在确定性模拟业务账本中同一提示/规则分别评价纯文本、工具运行与外部拦截条件；1500为评价实例（含模型及条件重复），区分行为尝试与实际违规状态。两模型、温度0、单一业务、理想拦截与不同输出模态限制因果外推，未估运行间随机差异；正文五类压力描述只列举四类，不外推分项样本。PDF为作者接受稿，arXiv仅v1记录且摘要一致，未另取精确v1 PDF；不把后续发表日作为首发。",
       "topics": [
         "evaluation",
         "security",
@@ -1020,6 +1046,20 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.20320"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/pdf/2603.20320",
+          "note": "唯一v1记录摘要；可达未加版本后缀PDF §III–VI；重点核查，未逐行审查全部附录，未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.20320v1"
+        },
+        {
+          "level": "abstract",
+          "source": "https://pure.cardiffmet.ac.uk/en/publications/the-causal-impact-of-tool-affordance-on-safety-alignment-in-llm-a/",
+          "note": "机构官方索引检索片段列8/12出版及7/6–9会议；原页直开失败。arXiv关联DOI、PDF接受稿为交叉证据。"
         }
       ],
       "events": [
@@ -1027,12 +1067,18 @@
           "type": "arxiv-v1-submitted",
           "date": "2026-03-19",
           "source": "https://arxiv.org/abs/2603.20320"
+        },
+        {
+          "type": "publication",
+          "date": "2026-08-12",
+          "source": "https://pure.cardiffmet.ac.uk/en/publications/the-causal-impact-of-tool-affordance-on-safety-alignment-in-llm-a/"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Cardiff Metropolitan University、Clark University、Harvard Medical School（可达PDF署名）"
     },
     {
       "catalog_id": "mp-bench",
@@ -1278,7 +1324,7 @@
       "team": "Hong Kong Research Institute of Technology（作者自报）"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "verigrey",
       "title": "VeriGrey: Greybox Agent Validation",
       "url": "https://arxiv.org/abs/2603.17639",
       "arxiv": "2603.17639",
@@ -1287,8 +1333,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.17639",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "VeriGrey研究灰盒验证与变异检测方案、对照黑盒测试；仅记录防御性质量评价，不保存载荷。",
+      "decision": "L1",
+      "reason": "M03-C4：以灰盒行为覆盖反馈驱动自动化安全测试、独立环境判据验证结果，并衡量合法任务成功率。AgentDojo 97任务×2方法×3模型=582次测试活动，每活动至多100次执行；消融区分反馈与输入变化贡献。黑盒比较为作者重实现而非原工具，执行次数相同不等于token/时间相同；评估集中安全测试、同一生成/受测后端，实际Agent案例有限。仅保留防御性方法与覆盖局限。",
       "topics": [
         "fuzzing",
         "security",
@@ -1299,6 +1345,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.17639"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.17639v1",
+          "note": "§4–5（覆盖、实验与消融）、§6–7案例；重点核查，未逐行审查全部附录，未独立复现。"
         }
       ],
       "events": [
@@ -1308,13 +1359,14 @@
           "source": "https://arxiv.org/abs/2603.17639"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "NUS（Abhik Roychoudhury团队）、Max Planck Institute for Security and Privacy"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "chainfuzzer",
       "title": "ChainFuzzer: Greybox Fuzzing for Workflow-Level Multi-Tool Vulnerabilities in LLM Agents",
       "url": "https://arxiv.org/abs/2603.12614",
       "arxiv": "2603.12614",
@@ -1323,8 +1375,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.12614",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "ChainFuzzer以多工具工作流为安全测试对象，候选测试覆盖与有效缺陷验证；仅记录防御测量，不保存攻击流程。",
+      "decision": "L1",
+      "reason": "M03-C4：面向多工具工作流的灰盒质量测试，将工具间依赖、可重复执行与独立运行结果判定结合。作者对20开源应用、998工具开展测试，报告365项去重缺陷；抽样200条依赖链的人工严格正确率91.5%，未测所有可能路径的召回。GitHub流行度选择、单一目标模型、运行权限及环境差异、模型生成模块、缺陷去重与确认口径限制泛化；仅保存总体防御评估，不登记攻击细节或目标应用清单。",
       "topics": [
         "fuzzing",
         "security",
@@ -1334,6 +1386,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.12614"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.12614v1",
+          "note": "§4–6（表3、5、6、9）；重点核查，未逐行审查全部附录，未独立复现。"
         }
       ],
       "events": [
@@ -1343,10 +1400,11 @@
           "source": "https://arxiv.org/abs/2603.12614"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Sun Yat-sen University（Yuhong Nan、Zibin Zheng团队）"
     },
     {
       "catalog_id": null,
@@ -1637,17 +1695,17 @@
       "team": "Roblox、University of Illinois Chicago、Cambridge（初版署名）"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "trace-based-assurance",
       "title": "A Trace-Based Assurance Framework for Agentic AI Orchestration: Contracts, Testing, and Governance",
       "url": "https://arxiv.org/abs/2603.18096",
       "arxiv": "2603.18096",
-      "doi": null,
+      "doi": "10.5220/0014840300004015",
       "first_public_date": "2026-03",
-      "publication_date": null,
+      "publication_date": "2026",
       "date_source": "https://arxiv.org/abs/2603.18096",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "消息—动作轨迹、可执行步骤/轨迹契约、故障注入与治理，直接对应QA；需核实方法实施与实验而非框架概念。",
+      "decision": "L2",
+      "reason": "M03-C4：提出消息—动作轨迹、步骤/全轨迹契约、扰动与结构化故障注入、外部动作治理的统一协议，建议报告检测延迟、缓解、任务效用、终止与阻断。§I及§V明确完整实证仍待后续，指标与流程属方法设计，不能认定框架已完成实现或验证；L2。",
       "topics": [
         "verification",
         "oracle",
@@ -1659,6 +1717,16 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.18096"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.18096v1",
+          "note": "§III–V（轨迹契约、故障注入及度量）；重点核查，未逐行审查全部附录，未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://www.insticc.org/node/TechnicalProgram/ENASE/2026/presentationDetails/148403",
+          "note": "会议官方索引短文、5/22报告；直开JS限制。SCITEPRESS索引与researchr DOI一致，精确出版日未核。"
         }
       ],
       "events": [
@@ -1666,12 +1734,23 @@
           "type": "arxiv-v1-submitted",
           "date": "2026-03-18",
           "source": "https://arxiv.org/abs/2603.18096"
+        },
+        {
+          "type": "conference-presentation",
+          "date": "2026-05-22",
+          "source": "https://www.insticc.org/node/TechnicalProgram/ENASE/2026/presentationDetails/148403"
+        },
+        {
+          "type": "publication",
+          "date": "2026",
+          "source": "https://www.scitepress.org/PublishedPapers/2026/148403/"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L2",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "University of Bucharest（Paduraru、Bouruc、Stefanescu）"
     },
     {
       "catalog_id": "efficient-agent-benchmarking",
@@ -1770,7 +1849,7 @@
       "team": "Varun Pratap Bhardwaj（独立研究者）"
     },
     {
-      "catalog_id": null,
+      "catalog_id": "solver-aided-policy-verification",
       "title": "Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents",
       "url": "https://arxiv.org/abs/2603.20449",
       "arxiv": "2603.20449",
@@ -1779,8 +1858,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.20449",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "SMT运行时策略判定，以业务状态和工具参数限定动作；核查策略翻译正确性、误拒绝、任务效用。",
+      "decision": "L1",
+      "reason": "M03-C4：运行时以SMT验证工具动作是否满足编译后的业务策略。τ²-bench航空50任务、13工具、4次重复；作者报告无效写调用占比从约一半降为29%，但合法写调用也减少，结果不等同于安全独立真值。自动策略翻译存在语法、语义完整性和约束松紧问题，最终需人工调整且用同一基准调试；单领域、特定模型及误阻断与状态观测限制泛化。",
       "topics": [
         "verification",
         "oracle",
@@ -1794,6 +1873,15 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.20449v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.20449v1",
+          "note": "§2–5、§7；重点核查，未逐行审查全部附录，未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://homes.cs.washington.edu/~rjust/publ/WinstonWJ2026-abstract.html"
         }
       ],
       "events": [
@@ -1803,10 +1891,11 @@
           "source": "https://arxiv.org/abs/2603.20449"
         }
       ],
-      "recommendation": "direct-candidate",
+      "recommendation": "screened-L1",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "University of Washington（René Just团队）"
     },
     {
       "catalog_id": "procedure-aware-eval",
@@ -1966,8 +2055,8 @@
       "publication_date": null,
       "date_source": "https://arxiv.org/abs/2603.00540",
       "checked": "2026-12-18",
-      "decision": "pending",
-      "reason": "LOGIGEN重心为合成训练数据，但策略约束、边界状态及确定性验证可转用于测试生成；2月28日提交，三月编号。",
+      "decision": "L3",
+      "reason": "M03-C4：LOGIGEN将业务规则、边界状态、可执行任务合成与确定性终态判据结合，适合参考自动测试数据生成；主要实验目标为训练后的模型能力提升，非测试充分性、预言正确性或外部独立验证质量。声称总2万以上任务而难度图仅1万，统计口径待澄清；2/28提交、3月公告，外围保留。",
       "topics": [
         "generation",
         "oracle",
@@ -1977,6 +2066,11 @@
         {
           "level": "abstract",
           "source": "https://arxiv.org/abs/2603.00540"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.00540v1",
+          "note": "§3–5及§6；重点核查，未逐行审查全部附录，未独立复现。"
         }
       ],
       "events": [
@@ -1986,10 +2080,11 @@
           "source": "https://arxiv.org/abs/2603.00540"
         }
       ],
-      "recommendation": "scope-boundary-candidate",
+      "recommendation": "screened-L3",
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
-      "discovery_batch": "M03-B1"
+      "discovery_batch": "M03-B1",
+      "team": "Baidu、Tsinghua University（初版）"
     },
     {
       "catalog_id": null,
@@ -2774,6 +2869,15 @@
       "returned": 9,
       "pagination": "7 initial HTML + two original abstracts, latest PDFs (one same-month revision and one later); primary pages and ranked searches, incomplete OpenReview/ACM access",
       "status": "completed-C3-selected-review"
+    },
+    {
+      "source": "arXiv initial full text and targeted source/publication checks",
+      "query": "2603.11337 | 2603.15714 | 2603.20320 | 2603.17639 | 2603.12614 | 2603.18096 | 2603.20449 | 2603.00540; exact titles and publication, IEEE ICDEW DOI, ICECET DOI, ENASE program, Oxford OATML, UW author index",
+      "window": "2026-03 initial records and later publication",
+      "checked": "2026-12-18",
+      "returned": 8,
+      "pagination": "7初版HTML、1唯一v1摘要/可达作者接受稿PDF；IEEE/DOI、部分机构页面与SCITEPRESS直开受限，以正式索引片段交叉核验，非全量枚举",
+      "status": "completed-C4-selected-review"
     }
   ],
   "seed_audit": {
@@ -3849,5 +3953,5 @@
       }
     ]
   },
-  "batch_base_commit": "fb2a4eb52949bfd504730c80b83df5bf8fada0d3"
+  "batch_base_commit": "29a6a84615dd71597b5c6c50460b1e137b000374"
 }

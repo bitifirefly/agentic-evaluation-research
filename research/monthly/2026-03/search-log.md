@@ -171,3 +171,27 @@
 累计56条：17 L1、5 L2、9 L3、15待核直接/边界、1 AgentSuite日期未分配、9排除。165篇/55团队；M01 19、M02 22及年度快照不变。未冻结月度N。下一M03-C4：运行时验证、非安全故障注入/模糊测试、安全及完整性；随后剩余评测科学与范围边界M03-C5。
 
 质量校验：8项仓库单元测试、validate.py（165篇/55团队/0自动候选）通过；22个正式样本目录ID/arXiv对应、L1全文证据、三月归属及与1/2月ID/规范化题名去重通过；47条未选筛选记录及148条冻结种子审计未变，历史19/22计数不变。本批仅五文件更新。
+
+
+## M03-C4 · 运行时验证、故障注入、灰盒测试、安全与评测完整性（2026-12-18）
+
+基线 `29a6a84615dd71597b5c6c50460b1e137b000374`。选定8条待核记录，7篇初版HTML及一篇唯一v1摘要/可达作者接受稿PDF（Tool Affordance显式v1 PDF/HTML不可达；arXiv仅v1，摘要一致，未确认PDF原始字节版本）。6 L1、1 L2、1 L3；正式目录新增5、既有升级2（RewardHackingAgents、IPI公开竞赛）。仅保存防御性研究方法、评测口径、总体实验和局限；不保存攻击载荷、复现攻击步骤或应用缺陷清单，不运行论文代码、无独立复现。
+
+| arXiv | 核查范围 | 分级 |
+|---|---|---|
+| [2603.11337](https://arxiv.org/html/2603.11337v1) | §III–VII（表I–II） | L1 |
+| [2603.15714](https://arxiv.org/html/2603.15714v1) | §3–4（评判、数据去重、结果） | L1 |
+| [2603.20320](https://arxiv.org/pdf/2603.20320) | 唯一v1记录摘要；可达未加版本后缀PDF §III–VI | L1 |
+| [2603.17639](https://arxiv.org/html/2603.17639v1) | §4–5（覆盖、实验与消融）、§6–7案例 | L1 |
+| [2603.12614](https://arxiv.org/html/2603.12614v1) | §4–6（表3、5、6、9） | L1 |
+| [2603.18096](https://arxiv.org/html/2603.18096v1) | §III–V（轨迹契约、故障注入及度量） | L2 |
+| [2603.20449](https://arxiv.org/html/2603.20449v1) | §2–5、§7 | L1 |
+| [2603.00540](https://arxiv.org/html/2603.00540v1) | §3–5及§6 | L3 |
+
+出版/机构核验：逐题名+publication/venue检索，另查IEEE DOI、ENASE正式计划、Oxford OATML、UW作者页。RewardHackingAgents [DBLP](https://dblp.org/rec/conf/icde/AtinafuC26.html)与[IEEE作者页搜索索引](https://xplorestaging.ieee.org/author/37267919200)一致列ICDEW 2026 Workshop，DOI 10.1109/ICDEW71238.2026.00009，直接DOI及IEEE页受限，出版仅年精度。Tool Affordance [arXiv](https://arxiv.org/abs/2603.20320v1)关联正式DOI，[Cardiff Met正式机构索引](https://pure.cardiffmet.ac.uk/en/publications/the-causal-impact-of-tool-affordance-on-safety-alignment-in-llm-a/)显示ICECET 7/6–9会议、8/12出版（直开失败、索引片段核查），不混同三月初版。Trace-Based Assurance [ENASE计划](https://www.insticc.org/node/TechnicalProgram/ENASE/2026/presentationDetails/148403)列5/22短文报告，[出版索引](https://www.scitepress.org/PublishedPapers/2026/148403/)与researchr DOI线索一致；直接JS/出版页受限，出版日期仅年精度，完整实验未报告仍L2。IPI [Oxford OATML](https://oatml.cs.ox.ac.uk/publications/202603_Davies_PromptInjections.html)、Solver [UW作者页](https://homes.cs.washington.edu/~rjust/publ/WinstonWJ2026-abstract.html)均列arXiv，未核更晚正式出版；其余未核正式出版。LOGIGEN 2/28提交，按3月公告暂归，不作2月公开证据。检索排名片段非全量枚举。
+
+质量口径：RewardHackingAgents可信评分与无操作对照检验完整性而非一般攻击概率；IPI去重交互/主动提交/成功记录三种分母不可混用，41场景含4预试，主结果排除预试、场景及评判方式异质。VeriGrey等额运行次数非等额token，黑盒为自建基线；ChainFuzzer依赖链抽样正确性不等于全路径召回，缺陷数是作者报告。Tool Affordance 1500是执行实例并非1500独立任务；Solver自动策略编译存在遗漏、最终人工调优且任务召回损失；Trace-Based方法非已验证实现。LOGIGEN训练目标与QA不同，L3保留可执行环境和状态判据的参考价值。不得以安全测试样本推断生产风险。
+
+累计56条：23 L1、6 L2、10 L3、7直接/边界待核、1 AgentSuite日期未分配、9排除；目录170篇/55团队。历史快照不变，3月N未冻结。下一M03-C5：剩余环境/评测科学及范围边界、AgentSuite日期复核，必要时补检非安全故障注入和记忆行动一致性，再进入D。
+
+质量校验：8项仓库单元测试、validate.py（170篇/55团队/0自动候选）通过；29正式样本目录ID、arXiv对应、L1全文来源、3月归属及与1/2月ID、DOI、规范化题名去重通过；48未选筛选记录与148冻结种子审计不变，历史19/22计数不变，仅五文件更新。
