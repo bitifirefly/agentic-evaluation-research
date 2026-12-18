@@ -36,3 +36,61 @@
 下一检查点 **M03-B2**：定向核查ICSE/ISSTA/FSE/ASE/ICST、ICLR/ICML/NeurIPS、OpenReview和重点团队官方成果；优先覆盖未获得充分证据的独立状态判据、非安全故障注入、记忆—行动一致性、回归测试，复核日期边界和19条无ID未归月记录。随后C按优先级分批核查初版主文及正式出版证据；不将当前候选数量当成最终纳入数。
 
 质量校验：固定目录blob经本地git hash-object校验为 `a0bd5efb43bac32c0eee8a20f7e4f3a8e27ca298`；基于已重建站点快照8项单元测试及validate.py（148篇/55团队/0自动候选）通过。35条新增、50条累计筛选、148条种子分流、主题/日期/来源URL及本轮ID题名与前月交叉检查通过；不修改历史成果、站点或正式目录。
+
+
+## M03-B2 · 会议与重点团队定向补检（2026-12-18）
+
+基线 main `d88f85dc95f02981630c2e5570bd6d0ba266b837`；catalog blob `a0bd5efb43bac32c0eee8a20f7e4f3a8e27ca298`。对ICSE、ISSTA、FSE、ASE、ICST、ICLR、ICML、NeurIPS及OpenReview进行关键词/题名反查；与Princeton SAgE、Sierra/Berkeley、Stanford/CMU、MSR/IBM、清华/HKUST/UIUC/Purdue、Google/Anthropic/OpenAI/Meta、Amazon/Scale、Columbia/SMU/ETH、Oxford/Toronto/METR分组定向检索。实际搜索式、返回局限和6个新ID见 screening.searches。此为重点团队抽样与开放反查，**不是55个团队逐站全覆盖或会议逐篇枚举**；部分会议/组未得到可用独立命中，无完整召回统计。四组非安全故障注入、跨会话记忆—行动、回归与状态Oracle补检未带来额外已验证三月新ID（并非领域零结果）；AgentAssay等既有候选重复出现。OpenReview多处验证挑战，未取得完整首公开时间；ICST及NeurIPS等并无完整可核会刊检索覆盖。
+
+### 新候选与跨会议去重
+
+| arXiv | 判断 | 核对要点 |
+|---|---|---|
+| [τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge](https://arxiv.org/abs/2603.04370) | direct-candidate | 将非结构化业务知识、用户交互、工具输出与可验证的合规状态变化联合评测；C阶段核对独立状态Oracle与重复执行设计。 [ICML正式源](https://proceedings.mlr.press/v306/shi26ah.html)（2026-07）。 |
+| [Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification](https://arxiv.org/abs/2603.02798) | direct-candidate | GLEAN把领域规则映射为逐步轨迹证据并校准置信度，对不确定样本开展主动补证；初步直接相关，C核对数据泄漏、校准与适用边界。 [ICML正式源](https://proceedings.mlr.press/v306/zhang26fc.html)（2026-07）。 |
+| [Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification](https://arxiv.org/abs/2603.26648) | direct-candidate | 分层评测编码Agent，结合GUI验证与视觉判据、工作流用例；C核查验证器有效性、初版与正式版规模，不因领域基准自动纳入。 [ICML正式源](https://proceedings.mlr.press/v306/he26n.html)（2026-07）。 |
+| [Can AI Agents Agree?](https://arxiv.org/abs/2603.01213) | direct-candidate | 以可控拜占庭成员比例、组规模与同步通信模拟测试协作一致性及活性，区分超时/无法收敛与值错误；C核对实验设计及真值。 |
+| [AsgardBench -- Evaluating Visually Grounded Interactive Planning Under Minimal Feedback](https://arxiv.org/abs/2603.15888) | scope-boundary-candidate | 控制物体状态、位置、场景与反馈以隔离计划修复能力；偏具身能力评测，若方法可转用于Agent状态变化测试再判断。 |
+| [Drop the Hierarchy and Roles: How Self-Organizing LLM Agents Outperform Designed Structures](https://arxiv.org/abs/2603.28990) | scope-boundary-candidate | 不同协作拓扑、模型与规模的比较实验；侧重架构性能，待核可靠性指标及可重复性是否足以纳入。 |
+
+3篇ICML正式论文集（τ-Knowledge、GLEAN、Vision2Web）为后续发表事件，不替代首公开月份。以上6篇均以arXiv公告编号月暂归三月；只核原始摘要与版本史，未核完整初版，机构/早期公开史、实验及质量等级留C。另有会议线索（正式日期不等于首公开）：[AgentNoiseBench](https://arxiv.org/abs/2602.11348)、[AgentLAB](https://arxiv.org/abs/2602.16901)、[MemoryArena](https://arxiv.org/abs/2602.16313)、[Towards a Science of AI Agent Reliability](https://arxiv.org/abs/2602.16666)、[Goal-Directedness](https://arxiv.org/abs/2602.08964)、[Implicit Intelligence](https://arxiv.org/abs/2602.20424)、[Trajectory-SFT](https://arxiv.org/abs/2602.01611)、[BioAgent Bench](https://arxiv.org/abs/2601.21800)、[Agentic Confidence Calibration](https://arxiv.org/abs/2601.15778)、[Beyond the Final Answer](https://arxiv.org/abs/2510.02837)、[Measuring Agents in Production](https://arxiv.org/abs/2512.04123)、[UltraHorizon](https://arxiv.org/abs/2509.21766)、[NL2Repo-Bench](https://arxiv.org/abs/2512.12730)、[Human-agent interactions](https://arxiv.org/abs/2510.09801) 非三月arXiv编号；[Tool-calling RL](https://arxiv.org/abs/2606.00135)、[AgentWebBench](https://arxiv.org/abs/2604.10938)、[AgentHijack](https://arxiv.org/abs/2605.25707)、[STABLEVAL](https://arxiv.org/abs/2605.02122)、[RoTS](https://arxiv.org/abs/2605.29447)、[AgentBeats](https://arxiv.org/abs/2606.13608) 为后续编号线索，未证实三月公开。既有[ProtocolBench](https://proceedings.mlr.press/v306/du26l.html)存在更早OpenReview投稿线索，不按七月正式发表增加三月记录。ICSE workshop [Metrics Catalogue](https://conf.researchr.org/details/icse-2026/agent-2026-papers/13/A-Catalogue-of-Evaluation-Metrics-for-LLM-Based-Multi-Agent-Frameworks-in-Software-En)未证实三月首公开；ICLR Agents in the Wild [PDF](https://openreview.net/pdf?id=UFukKhqCpr)访问受限；两者先留日志线索，不计本月候选数。METR [Frontier Risk Report](https://metr.org/frontier-risk-report)覆盖二至三月风险但发布在后，不按报告观察窗口归三月。
+
+### A阶段19条无ID日期队列逐题复核
+
+保留A阶段冻结审计分流，以下为B2追加证据，不修改正式catalog或历史月度快照。5条获得可核非三月原始编号/机构说明日期证据（不是证明其更早公开史已穷尽），其余14条目前无可靠三月首次公开证据；其中部分有较早或较晚线索，仍不猜测。CausalArmor属二月arXiv编号且未列M02正式筛选，留M02增补候选作后续独立决策，不自动改变二月冻结N。
+
+| catalog ID | 证据/线索 | 本轮判断 |
+|---|---|---|
+| agentinspect | [来源](https://publications.polymtl.ca/83262/) | 定位机构库/ISSTA，未证实首公开月份 |
+| mast | [来源](https://arxiv.org/abs/2503.13657) | 同题作者，2025-03 arXiv；非2026-03 |
+| emerging-trends | [来源](https://sage.cs.princeton.edu/trends/) | 官方项目定位，未证实早期版本日 |
+| crux-followup | [来源](https://cruxevals.com/research-notes/crux-2-followup/) | 原研究说明定位，未证实首公开月份 |
+| yehudai-agent-survey | [来源](https://arxiv.org/abs/2503.16416) | 与ACL2026作者相同，2025-03 arXiv，后于2026-04修订 |
+| sensei-reverse | [来源](https://link.springer.com/article/10.1007/s42979-026-05237-5) | 正式来源定位，未证实此前公开史 |
+| mcp-injector | [来源](https://neurips.cc/virtual/2026/poster/151564) | 原正式结果及作者项目线索，未定位日期可靠预印本 |
+| apr-agent-traceability | [来源](https://www.cs.columbia.edu/~junfeng/papers/apr-agents/) | 原作者页面与ISSTA定位，未证实首公开月份 |
+| refineact | [来源](https://lab-design.github.io/papers/ASE-26/) | 作者实验室及正式发表定位，未证实首公开月份 |
+| metr-monitorability | [来源](https://arxiv.org/abs/2612.25063) | 同题原始arXiv 12月15日提交，12月机构说明；不计三月 |
+| siren | [来源](https://safeguards.anthropic.com/2026/siren/) | 机构说明定位，未证实早期公开史 |
+| causalarmor | [来源](https://arxiv.org/abs/2602.07918) | 同题同方法原始记录2月8日提交，ICML2026；核M02迟到线索，不计三月 |
+| collaboration-saturation | [来源](https://www.nature.com/articles/s42256-026-01268-y) | 正式记录检索命中，原页访问失败，预印本待查 |
+| scaling-collaborative-effort | [来源](https://www.cs.cmu.edu/~sherryw/assets/pubs/2025-collabagent.pdf) | 作者PDF早期题名线索；日期不可仅从路径确定 |
+| metr-time-horizon-11 | [来源](https://evals.alignment.org/blog/2026-01-29-time-horizon-1-1/) | 明确Jan 29 2026机构说明；非三月 |
+| ramp-ai-config | [来源](https://arxiv.org/abs/2608.25241) | 同题arXiv搜索命中8月编号，原页本轮未完整取得；待复核 |
+| agentbreaker | [来源](https://zenodo.org/records/21063932) | ISSTA与artifact定位，未证实首次论文公开 |
+| rely-se | [来源](https://conf.researchr.org/details/ase-2026/ase-2026-tools-and-data-sets/62/RELY-SE-A-Dashboard-for-Measuring-Operational-Reliability-of-AI-Coding-Agents) | 正式会议定位，首公开日待查 |
+| computer-agent-arena | [来源](https://openreview.net/pdf/c89502c51b47570070dc2ff01ed59675c43abd51.pdf) | OpenReview早期投稿版本索引存在，精确公开日期未核实 |
+
+### 遗留时间边界
+
+- SWE-ABS：再查[正式ICML](https://proceedings.mlr.press/v306/yu26b.html)、[项目](https://github.com/OpenAgentEval/SWE-ABS)与组织仓库列表，后者仅显示活动元数据，早期页面内容不能证明论文结果当时公开；仍按3月公告编号暂归三月。
+- AgentFixer：[IBM](https://research.ibm.com/publications/agentfixer-from-failure-detection-to-fix-recommendations-in-agentic-systems)正式四月，第三方二月提交元数据并非公开证据；暂归三月，优先核初版。COOP²保持A阶段边界披露。
+- AgentSuite：[OpenReview](https://openreview.net/forum?id=2Exmr1eIKZ)再次被人机验证阻断，七月[PMLR](https://proceedings.mlr.press/v306/suh26a.html)不能证明此前不存在公开稿，不分配月份。
+
+### 总结、校验与下一检查点
+
+新增6条（4直接、2范围边界），累计56条详细筛选：30直接、16范围边界、2背景、3邻月/既有、1未归月、3范围排除、1撤回。46条三月候选尚未分级，**不是正式纳入N**。目录仍148篇/55团队；1月19、2月22及历史网站快照保持不变。未独立复现或执行论文代码。检索覆盖仍受排名及分页限制，特别是非安全故障注入、跨会话真实行动、完整会议/实验室检索；不把未检索到的结果当零。
+
+下一检查点 **M03-C1**：优先读独立业务状态、过程预言、基准效度、自动化生成及覆盖候选的初版主文、实验与局限；逐项决定L1/L2/L3/排除，补核版本与机构。后续C2–Ck处理Skill、记忆、故障诊断、可靠性、运行时、回归及安全；C阶段不追求全部候选纳入。初步季度分析仅使用可比限定样本，正式冻结以后进行。
+
+质量校验：固定目录blob git hash-object与GitHub一致；8项仓库单元测试及validate.py（148篇/55团队/0自动候选）通过；补充检查56条筛选、6条新ID唯一、与目录及前月ID/规范化题名不重复、日期/主题/证据URL、148条存量分流及M01/M02 L1+L2计数19/22通过。仅变更本月3个研究过程文件，无历史和网站改动。

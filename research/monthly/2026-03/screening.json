@@ -4,8 +4,8 @@
   "checked": "2026-12-18",
   "source_catalog_commit": "334d7f1bac0992b86a70b5726dc48475b237e318",
   "source_catalog_blob": "a0bd5efb43bac32c0eee8a20f7e4f3a8e27ca298",
-  "state": "M03-B1 open thematic search complete (limited coverage); not final screening",
-  "note": "M03-A/B1候选未正式分级；不统计N或推断趋势。目录和历史快照不变。",
+  "state": "M03-B2 targeted search complete (limited coverage); awaiting M03-C full-text screening",
+  "note": "M03-A/B1/B2候选未正式分级，不统计N或推断趋势；目录和历史快照不变。B2无ID补查见检索日志，保留A种子分流快照。",
   "records": [
     {
       "catalog_id": "reward-hacking-agents",
@@ -192,7 +192,7 @@
       "date_source": "https://arxiv.org/abs/2603.29848",
       "checked": "2026-12-18",
       "decision": "pending",
-      "reason": "故障检测与根因分析、修复建议及回归；arXiv编号为3月末，提交日期显示2月18日；ResearchGate二月标记可能继承提交元数据，不是明确公开日。暂归3月，优先查更早公开历史；正式Workshop四月独立记录。",
+      "reason": "故障检测与根因分析、修复建议及回归；arXiv编号为3月末，提交日期显示2月18日；ResearchGate二月标记可能继承提交元数据，不是明确公开日。暂归3月，优先查更早公开历史；正式Workshop四月独立记录。 B2再查正式论文集/IBM与早期公开史，仍无更早论文公开的直接证据；保持暂归三月。",
       "topics": [
         "diagnosis",
         "oracle",
@@ -404,7 +404,7 @@
       "date_source": "https://arxiv.org/abs/2603.00520",
       "checked": "2026-12-18",
       "decision": "pending",
-      "reason": "M02迁移：v1及ICML正式摘要再核，增强测试套件以发现基准误判，直接相关。2月28日提交但3月编号；项目仓库2月13日创建不证明当时公开论文结果，早期提交历史API本轮不可访问；暂归3月，C阶段继续追查。正式版与初版拒绝率口径不一致，不直接合并。",
+      "reason": "M02迁移：v1及ICML正式摘要再核，增强测试套件以发现基准误判，直接相关。2月28日提交但3月编号；项目仓库2月13日创建不证明当时公开论文结果，早期提交历史API本轮不可访问；暂归3月，C阶段继续追查。正式版与初版拒绝率口径不一致，不直接合并。 B2再查正式论文集/IBM与早期公开史，仍无更早论文公开的直接证据；保持暂归三月。",
       "topics": [
         "evaluation",
         "oracle",
@@ -649,7 +649,7 @@
       "date_source": null,
       "checked": "2026-12-18",
       "decision": "pending",
-      "reason": "PMLR正式集确认2026年7月，OpenReview论坛仍需人机验证，API/API2均不可达；公开检索仅找到后续项目及正式结果，不能从提交、仓库创建日或搜索索引日期推定首次公开。保持未分配，不计三月N。",
+      "reason": "PMLR正式集确认2026年7月，OpenReview论坛仍需人机验证，API/API2均不可达；公开检索仅找到后续项目及正式结果，不能从提交、仓库创建日或搜索索引日期推定首次公开。保持未分配，不计三月N。 B2重访OpenReview论坛仍为人机验证；PMLR七月记录再次确认，不分配月份。",
       "topics": [
         "evaluation",
         "testability",
@@ -2031,6 +2031,261 @@
       "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
       "date_rule_source": "https://info.arxiv.org/help/availability.html",
       "discovery_batch": "M03-B1"
+    },
+    {
+      "catalog_id": null,
+      "title": "τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge",
+      "url": "https://arxiv.org/abs/2603.04370",
+      "arxiv": "2603.04370",
+      "doi": null,
+      "first_public_date": "2026-03",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2603.04370",
+      "checked": "2026-12-18",
+      "decision": "pending",
+      "reason": "将非结构化业务知识、用户交互、工具输出与可验证的合规状态变化联合评测；C阶段核对独立状态Oracle与重复执行设计。",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.04370"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/shi26ah.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-04",
+          "source": "https://arxiv.org/abs/2603.04370"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/shi26ah.html"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M03-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
+      "url": "https://arxiv.org/abs/2603.02798",
+      "arxiv": "2603.02798",
+      "doi": null,
+      "first_public_date": "2026-03",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2603.02798",
+      "checked": "2026-12-18",
+      "decision": "pending",
+      "reason": "GLEAN把领域规则映射为逐步轨迹证据并校准置信度，对不确定样本开展主动补证；初步直接相关，C核对数据泄漏、校准与适用边界。",
+      "topics": [
+        "oracle",
+        "verification",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.02798"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/zhang26fc.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-03",
+          "source": "https://arxiv.org/abs/2603.02798"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/zhang26fc.html"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M03-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification",
+      "url": "https://arxiv.org/abs/2603.26648",
+      "arxiv": "2603.26648",
+      "doi": null,
+      "first_public_date": "2026-03",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2603.26648",
+      "checked": "2026-12-18",
+      "decision": "pending",
+      "reason": "分层评测编码Agent，结合GUI验证与视觉判据、工作流用例；C核查验证器有效性、初版与正式版规模，不因领域基准自动纳入。",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.26648"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/he26n.html"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-27",
+          "source": "https://arxiv.org/abs/2603.26648"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-07-20",
+          "source": "https://arxiv.org/abs/2603.26648"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/he26n.html"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M03-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "Can AI Agents Agree?",
+      "url": "https://arxiv.org/abs/2603.01213",
+      "arxiv": "2603.01213",
+      "doi": null,
+      "first_public_date": "2026-03",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2603.01213",
+      "checked": "2026-12-18",
+      "decision": "pending",
+      "reason": "以可控拜占庭成员比例、组规模与同步通信模拟测试协作一致性及活性，区分超时/无法收敛与值错误；C核对实验设计及真值。",
+      "topics": [
+        "reliability",
+        "evaluation",
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.01213"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-01",
+          "source": "https://arxiv.org/abs/2603.01213"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-03-12",
+          "source": "https://arxiv.org/abs/2603.01213"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M03-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "AsgardBench -- Evaluating Visually Grounded Interactive Planning Under Minimal Feedback",
+      "url": "https://arxiv.org/abs/2603.15888",
+      "arxiv": "2603.15888",
+      "doi": null,
+      "first_public_date": "2026-03",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2603.15888",
+      "checked": "2026-12-18",
+      "decision": "pending",
+      "reason": "控制物体状态、位置、场景与反馈以隔离计划修复能力；偏具身能力评测，若方法可转用于Agent状态变化测试再判断。",
+      "topics": [
+        "evaluation",
+        "testability",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.15888"
+        },
+        {
+          "level": "abstract",
+          "source": "https://www.microsoft.com/en-us/research/publication/asgardbench-evaluating-visually-grounded-interactive-planning-under-minimal-feedback/?lang=ja"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-16",
+          "source": "https://arxiv.org/abs/2603.15888"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-03-18",
+          "source": "https://arxiv.org/abs/2603.15888"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M03-B2"
+    },
+    {
+      "catalog_id": null,
+      "title": "Drop the Hierarchy and Roles: How Self-Organizing LLM Agents Outperform Designed Structures",
+      "url": "https://arxiv.org/abs/2603.28990",
+      "arxiv": "2603.28990",
+      "doi": null,
+      "first_public_date": "2026-03",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2603.28990",
+      "checked": "2026-12-18",
+      "decision": "pending",
+      "reason": "不同协作拓扑、模型与规模的比较实验；侧重架构性能，待核可靠性指标及可重复性是否足以纳入。",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.28990"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-30",
+          "source": "https://arxiv.org/abs/2603.28990"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按arXiv公告编号月，提交日另记；更早公开史未穷尽。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M03-B2"
     }
   ],
   "searches": [
@@ -2149,6 +2404,78 @@
       "checked": "2026-12-18",
       "returned": 35,
       "pagination": "35 distinct exact IDs; 11 v1 abstract endpoints retrieved; 3 further v1 HTML entrypoints accessible; others use current abstract/metadata, no full-text screening",
+      "status": "completed-selected-record-check"
+    },
+    {
+      "source": "conference targeted web",
+      "query": "ICSE 2026 agent testing evaluation reliability diagnosis agent March preprint site:conf.researchr.org | ISSTA 2026 agent testing evaluation failures agent March arxiv site:conf.researchr.org | FSE 2026 LLM agent testing evaluation March arxiv site:conf.researchr.org | ASE 2026 agent testing evaluation reliability March arxiv site:conf.researchr.org | ICST 2026 LLM agent testing evaluation March | ICLR 2026 agent evaluation reliability benchmark March 2026 workshop OpenReview | ICML 2026 agent evaluation benchmark reliability March 2026 site:proceedings.mlr.press/v306 | NeurIPS 2026 agent evaluation benchmark reliability March 2026 arxiv",
+      "window": "2026-03 UTC + 邻月及较早公开版本",
+      "checked": "2026-12-18",
+      "returned": null,
+      "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
+      "status": "limited-conference-search"
+    },
+    {
+      "source": "conference title/arXiv reverse lookup",
+      "query": "\"GLEAN: Guideline-Grounded Evidence Accumulation\" arxiv | \"Beyond the Final Answer: Evaluating the Reasoning Trajectories\" arxiv | \"On Effectiveness and Efficiency of Agentic Tool-calling\" arxiv | \"Implicit Intelligence\" \"Evaluating Agents\" arxiv | \"What Do Agents Learn from Trajectory-SFT\" arxiv | \"How can we assess human-agent interactions\" arxiv | \"Vision2Web\" arxiv | \"A Catalogue of Evaluation Metrics for LLM-Based Multi-Agent Frameworks\" arxiv | \"BioAgent Bench\" arxiv | \"A Behavioural and Representational Evaluation of Goal-Directedness\" arxiv | \"Evaluating Conversational Agents over Unstructured Knowledge\" arxiv | \"AgentSuite\" \"COBA\" OpenReview first posted | \"UFukKhqCpr\" agent randomness",
+      "window": "2026-03 UTC + 邻月及较早公开版本",
+      "checked": "2026-12-18",
+      "returned": null,
+      "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
+      "status": "limited-title-lookup"
+    },
+    {
+      "source": "grouped institution targeted web",
+      "query": "Princeton SAgE Sierra Berkeley AgentBeats agent evaluation March 2026 benchmark arxiv 2603 | Stanford CMU Berkeley agent reliability evaluation March 2026 arxiv 2603 tool agents | Microsoft Research IBM Research agent testing evaluation March 2026 arxiv 2603 | Tsinghua HKUST UIUC Purdue agent testing failure evaluation March 2026 arxiv 2603 | Google Research Anthropic OpenAI Meta agent safety evaluation March 2026 arxiv 2603 | Amazon Science Scale AI agent evaluation March 2026 arxiv 2603 | Columbia SMU ETH Zurich agent verification testing March 2026 arxiv 2603 | Oxford Toronto METR agent reliability evaluation March 2026 arxiv 2603",
+      "window": "2026-03 UTC + 邻月及较早公开版本",
+      "checked": "2026-12-18",
+      "returned": null,
+      "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
+      "status": "limited-team-search"
+    },
+    {
+      "source": "no-ID catalogue title searches",
+      "query": "\"AgentInspect: Diagnosing Behavioral Failures in Artificial Intelligence Agents\" earliest arxiv preprint | \"Why Do Multi-Agent LLM Systems Fail?\" earliest arxiv preprint | \"Emerging Trends in AI Agent Evaluation\" earliest arxiv preprint | \"Can frontier AI agents conduct open-ended AI research? Follow-up experiments with GPT-6 Astra and Claude Fable 5.1\" earliest arxiv preprint | \"A Survey on Evaluation of LLM-based Agents\" earliest arxiv preprint | \"Reverse Engineering of Chatbot Behaviour for Automated Testing\" earliest arxiv preprint | \"The Scaling Paradox of Tool-Calling LLM Agents Under Realistic MCP Faults\" earliest arxiv preprint | \"Understanding Automated Program Repair Agents Through the Lens of Traceability: An Empirical Study\" earliest arxiv preprint | \"RefineAct: Automatic Runtime Verification of LLM Agent Actions\" earliest arxiv preprint | \"Measuring AI Abilities to Conceal and Detect Off Task Actions\" earliest arxiv preprint | \"Measuring and mitigating agent sandbox escape with Siren\" earliest arxiv preprint | \"Causal Armor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution\" earliest arxiv preprint | \"Capable language models can outgrow the benefits of collaboration\" earliest arxiv preprint | \"Scaling Collaborative Effort with Agents\" earliest arxiv preprint | \"Time Horizon 1.1\" earliest arxiv preprint | \"A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption\" earliest arxiv preprint | \"AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents\" earliest arxiv preprint | \"RELY-SE: A Dashboard for Measuring Operational Reliability of AI Coding Agents\" earliest arxiv preprint | \"Computer Agent Arena: Toward Human-Centric Evaluation and Analysis of Computer-Use Agents\" earliest arxiv preprint",
+      "window": "2026-03 UTC + 邻月及较早公开版本",
+      "checked": "2026-12-18",
+      "returned": 19,
+      "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
+      "status": "19-title-search-completed"
+    },
+    {
+      "source": "date boundaries and additional titles",
+      "query": "AsgardBench Evaluating Visually Grounded Interactive Planning arxiv | \"A Survey on Evaluation of LLM-based Agents\" site:arxiv.org | \"CausalArmor\" site:arxiv.org | \"Scaling Collaborative Effort with Agents\" site:arxiv.org | \"AgentSuite\" OpenReview first public March February 2026 | \"SWE-ABS\" February 2026 preprint github | \"AgentFixer\" February March 2026 IBM preprint | \"A Catalogue of Evaluation Metrics for LLM-Based Multi-Agent Frameworks\" arxiv | \"Computer Agent Arena\" site:openreview.net/forum",
+      "window": "2026-03 UTC + 邻月及较早公开版本",
+      "checked": "2026-12-18",
+      "returned": null,
+      "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
+      "status": "limited-date-boundary"
+    },
+    {
+      "source": "further conference title searches",
+      "query": "\"AgentNoiseBench\" arxiv | \"AgentLAB Benchmarking LLM Agents against Long-Horizon Attacks\" arxiv | \"AgentWebBench\" arxiv | \"AgentHijack Benchmarking Computer Use Agent Robustness\" arxiv | \"UltraHorizon Benchmarking Agent Capabilities\" arxiv | \"Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks\" arxiv | \"Recovering Policy-Induced Errors Benchmarking Trajectory Synthesis\" arxiv | \"Agentic Confidence Calibration\" arxiv | \"Measuring Agents in Production\" arxiv | \"STABLEVAL Disagreement-Aware\" arxiv | \"ProtocolBench Which LLM MultiAgent Protocol\" arxiv | \"NL2Repo-Bench\" arxiv | \"GUI-RobustEval\" \"RoTS\" arxiv",
+      "window": "2026-03 UTC + 邻月及较早公开版本",
+      "checked": "2026-12-18",
+      "returned": null,
+      "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
+      "status": "limited-title-lookup"
+    },
+    {
+      "source": "targeted coverage gap searches",
+      "query": "site:arxiv.org/abs/2603 \"agent\" \"fault injection\" | site:arxiv.org/abs/2603 \"agent\" \"memory\" \"action\" consistency benchmark | site:arxiv.org/abs/2603 \"agent\" \"regression testing\" | site:arxiv.org/abs/2603 \"agent\" \"state\" \"oracle\" benchmark",
+      "window": "2026-03 UTC + 邻月及较早公开版本",
+      "checked": "2026-12-18",
+      "returned": null,
+      "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
+      "status": "limited-topic-search"
+    },
+    {
+      "source": "primary paper records",
+      "query": "2603.04370 | 2603.02798 | 2603.26648 | 2603.01213 | 2603.15888 | 2603.28990",
+      "window": "2026-03 UTC + 邻月及较早公开版本",
+      "checked": "2026-12-18",
+      "returned": 6,
+      "pagination": "排名检索片段，非完整枚举；返回计数不可跨查询去重",
       "status": "completed-selected-record-check"
     }
   ],
@@ -3225,5 +3552,5 @@
       }
     ]
   },
-  "batch_base_commit": "475b5add7e5307caa3cfa10ae4bfd692d33d3acb"
+  "batch_base_commit": "d88f85dc95f02981630c2e5570bd6d0ba266b837"
 }
