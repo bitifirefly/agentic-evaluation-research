@@ -1,0 +1,301 @@
+{
+  "as_of": "2026-12-19",
+  "base_commit": "96deac5c1b1ce89152b5f19c8484e7fee52e6236",
+  "status": "same-editor-provisional",
+  "independent_evidence_count": null,
+  "independent_team_count": null,
+  "scope": "linked = explicit Markdown URLs by document order, not all evidence. Question codes are editorial, context_threads are not membership. See opportunities.md and e1-sources.md.",
+  "monthly": [
+    {
+      "id": "M01-O01",
+      "title": "多层业务状态Oracle",
+      "line": 7,
+      "linked": [
+        "gaming-the-judge",
+        "lost-in-simulation",
+        "aema"
+      ],
+      "questions": [
+        "Q1"
+      ],
+      "basis": "独立验收业务结果和合法过程"
+    },
+    {
+      "id": "M01-O02",
+      "title": "故障驱动回归",
+      "line": 8,
+      "linked": [
+        "reliabilitybench",
+        "beyond-success-rate",
+        "dfah-replayable-financial"
+      ],
+      "questions": [
+        "Q3"
+      ],
+      "basis": "以单位预算确认缺陷，恢复率为另一终点"
+    },
+    {
+      "id": "M01-O03",
+      "title": "轨迹异常与因果诊断",
+      "line": 9,
+      "linked": [
+        "maestro-mas",
+        "agenttrace-observability",
+        "trajectory-guard"
+      ],
+      "questions": [
+        "Q4"
+      ],
+      "basis": "区分异常筛选和干预验因"
+    },
+    {
+      "id": "M02-O01",
+      "title": "独立业务状态与轨迹Oracle",
+      "line": 5,
+      "linked": [
+        "general-agentbench",
+        "pcas",
+        "agentrx"
+      ],
+      "questions": [
+        "Q1"
+      ],
+      "basis": "独立状态和轨迹，另保留候选选择缺口"
+    },
+    {
+      "id": "M02-O02",
+      "title": "Skill组件双轨回归",
+      "line": 12,
+      "linked": [
+        "skillsbench",
+        "skill-inject"
+      ],
+      "questions": [
+        "Q5"
+      ],
+      "basis": "组件功能与授权分轨"
+    },
+    {
+      "id": "M02-O03",
+      "title": "记忆—行动一致性",
+      "line": 19,
+      "linked": [
+        "ama-bench",
+        "memoryarena"
+      ],
+      "questions": [
+        "Q6"
+      ],
+      "basis": "区分记忆正确与业务操作正确"
+    },
+    {
+      "id": "M02-O04",
+      "title": "故障覆盖与因果诊断",
+      "line": 26,
+      "linked": [
+        "mas-fire",
+        "cam-causal-analysis",
+        "chief-failure-attribution"
+      ],
+      "questions": [
+        "Q3",
+        "Q4"
+      ],
+      "basis": "将检出率与归因、修复复测拆开"
+    },
+    {
+      "id": "M02-O05",
+      "title": "长上下文及运行时恢复验证",
+      "line": 33,
+      "linked": [
+        "loca-bench",
+        "wink-recovery",
+        "pcas"
+      ],
+      "questions": [
+        "Q7",
+        "Q9"
+      ],
+      "basis": "拆开长时执行恢复与策略门控的效用"
+    },
+    {
+      "id": "M03-O01",
+      "title": "独立业务状态—轨迹联合测试预言及其自验证（建议首选）",
+      "line": 5,
+      "linked": [
+        "specops",
+        "swe-abs",
+        "procedure-aware-eval",
+        "enterpriseops-gym",
+        "reward-hacking-agents",
+        "astra-bench"
+      ],
+      "questions": [
+        "Q1",
+        "Q2"
+      ],
+      "basis": "拆开业务系统是否合格与判据本身是否正确"
+    },
+    {
+      "id": "M03-O02",
+      "title": "面向非安全业务故障的覆盖引导测试与因果诊断",
+      "line": 13,
+      "linked": [
+        "verigrey",
+        "chainfuzzer",
+        "cloud-opsbench",
+        "mp-bench",
+        "agentfixer",
+        "graph-self-healing-tool-routing"
+      ],
+      "questions": [
+        "Q3",
+        "Q4"
+      ],
+      "basis": "拆开覆盖引导发现与因果定位，限制于业务故障"
+    },
+    {
+      "id": "M03-O03",
+      "title": "Skill及Harness组件增量质量和版本回归",
+      "line": 21,
+      "linked": [
+        "swe-skills-bench",
+        "skilltester",
+        "researchenvbench"
+      ],
+      "questions": [
+        "Q5"
+      ],
+      "basis": "增加开销、版本和 Harness 交互"
+    },
+    {
+      "id": "M03-O04",
+      "title": "跨会话记忆—行动一致性与状态时效性测试",
+      "line": 29,
+      "linked": [
+        "androtmem",
+        "astra-bench",
+        "memoryarena",
+        "ama-bench"
+      ],
+      "questions": [
+        "Q6"
+      ],
+      "basis": "增加时效、撤回和外部业务状态"
+    },
+    {
+      "id": "M03-O05",
+      "title": "非确定性连续回归、预算分配与长时可靠性",
+      "line": 37,
+      "linked": [
+        "beyond-pass1-reliability",
+        "swe-milestone",
+        "efficient-agent-benchmarking",
+        "agentassay"
+      ],
+      "questions": [
+        "Q8"
+      ],
+      "basis": "固定预算下的发布退化识别，长任务单列为分层"
+    },
+    {
+      "id": "M03-O06",
+      "title": "自然语言业务规则编译测试与运行时门控",
+      "line": 45,
+      "linked": [
+        "solver-aided-policy-verification",
+        "trace-based-assurance",
+        "glean-verification"
+      ],
+      "questions": [
+        "Q9"
+      ],
+      "basis": "加入规则编译正确性与独立参考规范"
+    }
+  ],
+  "questions": {
+    "Q1": "独立业务验收",
+    "Q2": "判据自验证",
+    "Q3": "故障测试充分性",
+    "Q4": "根因定位与修复验证",
+    "Q5": "组件版本回归",
+    "Q6": "记忆与行动时效",
+    "Q7": "长时执行恢复",
+    "Q8": "持续回归的预算分配",
+    "Q9": "规则编译与运行时约束"
+  },
+  "leads": {
+    "A": {
+      "primary": "Q2",
+      "related": [
+        "Q8"
+      ],
+      "context_threads": [
+        "RT-C2-04"
+      ],
+      "d3_candidates": [
+        "D3-062"
+      ],
+      "anchors": [
+        "reliability",
+        "reliabilitybench",
+        "beyond-pass1-reliability",
+        "dfah-replayable-financial"
+      ],
+      "comparators": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "next_review": "核查独立指标变更及已知缺陷的可获得性"
+    },
+    "B": {
+      "primary": "Q1",
+      "related": [
+        "Q2",
+        "Q9"
+      ],
+      "context_threads": [
+        "RT-C4-11"
+      ],
+      "d3_candidates": [
+        "D3-068",
+        "D3-099"
+      ],
+      "anchors": [
+        "silent-egress",
+        "enterpriseops-gym",
+        "researchenvbench"
+      ],
+      "comparators": [
+        "B1",
+        "B2"
+      ],
+      "next_review": "核查补偿语义、事件完整性和真值独立性"
+    },
+    "C": {
+      "primary": "Q4",
+      "related": [
+        "Q3"
+      ],
+      "context_threads": [
+        "RT-C1-01"
+      ],
+      "d3_candidates": [
+        "D3-013"
+      ],
+      "anchors": [
+        "agentfixer",
+        "canonical-path-deviation",
+        "agentrx",
+        "chief-failure-attribution"
+      ],
+      "comparators": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "next_review": "先核查配对可得性与选择偏差，暂缓独立选题"
+    }
+  }
+}
