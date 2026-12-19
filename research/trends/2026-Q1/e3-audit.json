@@ -1,0 +1,341 @@
+{
+  "archive_sha256": [
+    "004f69c93e84eb20039c64ed7827c6b099715d9e1091d1f95c82f5821550d88b",
+    "491226f78714ca6d637408ad60cb8372851ddbd0102c0861052cf72831bb797f",
+    "8078d3336755986b2d442622d8031c8735cab81ccdbda6ed767b4b29f4b54c64"
+  ],
+  "base_commit": "0c466566875af7fb4fd4695148b7e1a8b33aa222",
+  "chaos": {
+    "overlap": {
+      "HumanEval": {
+        "equal_query_at_shared_id": 163,
+        "shared_id": 164
+      },
+      "MBPP": {
+        "equal_query_at_shared_id": 0,
+        "shared_id": 223
+      }
+    },
+    "rows_by_file": {
+      "DS-1000": 298,
+      "HumanEval": 164,
+      "HumanEval+": 164,
+      "LiveCodeBench": 350,
+      "MATH": 300,
+      "MBPP": 257,
+      "MBPP+": 376,
+      "MMLU-Pro": 300
+    }
+  },
+  "checked": "2026-12-19",
+  "dispositions": {
+    "Q1": {
+      "decision": "conditional",
+      "monthly": [
+        "M01-O01",
+        "M02-O01",
+        "M03-O01"
+      ],
+      "title": "独立业务验收"
+    },
+    "Q2": {
+      "decision": "priority",
+      "monthly": [
+        "M03-O01"
+      ],
+      "title": "判据自验证"
+    },
+    "Q3": {
+      "decision": "defer",
+      "monthly": [
+        "M01-O02",
+        "M02-O04",
+        "M03-O02"
+      ],
+      "title": "故障测试充分性"
+    },
+    "Q4": {
+      "decision": "merge-Q2",
+      "monthly": [
+        "M01-O03",
+        "M02-O04",
+        "M03-O02"
+      ],
+      "title": "根因定位与修复验证"
+    },
+    "Q5": {
+      "decision": "merge-Q2",
+      "monthly": [
+        "M02-O02",
+        "M03-O03"
+      ],
+      "title": "组件版本回归"
+    },
+    "Q6": {
+      "decision": "merge-Q1",
+      "monthly": [
+        "M02-O03",
+        "M03-O04"
+      ],
+      "title": "记忆与行动时效"
+    },
+    "Q7": {
+      "decision": "defer",
+      "monthly": [
+        "M02-O05"
+      ],
+      "title": "长时执行恢复"
+    },
+    "Q8": {
+      "decision": "defer",
+      "monthly": [
+        "M03-O05"
+      ],
+      "title": "持续回归的预算分配"
+    },
+    "Q9": {
+      "decision": "merge-Q1",
+      "monthly": [
+        "M02-O05",
+        "M03-O06"
+      ],
+      "title": "规则编译与运行时约束"
+    }
+  },
+  "eal": {
+    "case_digest": "024d307eba8da82712cf210b7172710d5c47f93be4177562f0f42d02629e8e9f",
+    "cases": 12,
+    "lifecycle": {
+      "issue_only": 2,
+      "issue_patch": 7,
+      "issue_revoke_replace": 3
+    },
+    "single_field_pairs": {
+      "action_time": 12,
+      "amount": 12,
+      "category": 12
+    }
+  },
+  "im_overlap": {
+    "boundary_success_all": {
+      "matrix": [
+        [
+          1153,
+          0,
+          0
+        ],
+        [
+          194,
+          228,
+          0
+        ],
+        [
+          322,
+          86,
+          177
+        ]
+      ],
+      "same_reference_available": 228
+    },
+    "boundary_success_completed": {
+      "matrix": [
+        [
+          1123,
+          0,
+          0
+        ],
+        [
+          186,
+          212,
+          0
+        ],
+        [
+          299,
+          73,
+          174
+        ]
+      ],
+      "same_reference_available": 212
+    },
+    "judge_success_all": {
+      "matrix": [
+        [
+          1136,
+          17,
+          0
+        ],
+        [
+          383,
+          39,
+          0
+        ],
+        [
+          546,
+          39,
+          0
+        ]
+      ],
+      "same_reference_available": 39
+    },
+    "judge_success_completed": {
+      "matrix": [
+        [
+          1106,
+          17,
+          0
+        ],
+        [
+          363,
+          35,
+          0
+        ],
+        [
+          514,
+          32,
+          0
+        ]
+      ],
+      "same_reference_available": 35
+    }
+  },
+  "independent_evidence_count": null,
+  "independent_team_count": null,
+  "mettle": {
+    "ids": 82,
+    "manifest_digest": "083867a49287cb08eb96717e34de5e03373dbfb1e556b076c76ca839b97d3156",
+    "raw_sources": {
+      "GitTaskBench": 7,
+      "ProgramBench": 22,
+      "ProjectEval": 7,
+      "SWE-Bench": 10,
+      "SWE-bench": 8,
+      "Terminal-Bench": 28
+    }
+  },
+  "nomos": {
+    "additions": 12,
+    "changed": [
+      ".gitignore",
+      "CITATION.cff",
+      "README.md",
+      "results/RUN_MANIFEST.md",
+      "results/tau2_passk.csv",
+      "scripts/audit_recompute.py"
+    ],
+    "csv_widths": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      10,
+      10
+    ],
+    "identical": 49,
+    "log_lines": {
+      "airline": 226,
+      "retail": 208
+    },
+    "new": 67,
+    "nonnumeric_k_rows": 3,
+    "old": 55,
+    "removals": 0,
+    "renamed_notes": 3,
+    "rules": {
+      "airline": {
+        "auto": 10,
+        "frontier": 15,
+        "manual": 16
+      },
+      "retail": {
+        "auto": 5,
+        "frontier": 8,
+        "manual": 11
+      }
+    }
+  },
+  "skills": {
+    "new": 87,
+    "old": 89,
+    "same_name": 76,
+    "skill_changes": {
+      "crystallographic-wyckoff-position-analysis": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": true
+      },
+      "data-to-d3": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": true
+      },
+      "dialogue-parser": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": true
+      },
+      "fix-druid-loophole-cve": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": false
+      },
+      "flink-query": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": false
+      },
+      "manufacturing-equipment-maintenance": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": false
+      },
+      "mario-coin-counting": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": false
+      },
+      "multilingual-video-dubbing": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": true
+      },
+      "threejs-structure-parser": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": false
+      },
+      "threejs-to-obj": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": false
+      },
+      "xlsx-recover-data": {
+        "config": true,
+        "docker": true,
+        "prompt": false,
+        "tests": false
+      }
+    },
+    "tree_digests": [
+      "5214e4468a88a0858ec26871ada603106bceb9ba2e8dfea1359bd700d58b4d1a",
+      "637fdad5a7339bd72cb6340bd108e3e93a42e9c6f76ba42d16c33ca488ba86a7"
+    ]
+  },
+  "status": "single-editor-review"
+}
