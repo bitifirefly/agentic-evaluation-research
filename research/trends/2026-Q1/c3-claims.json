@@ -1,0 +1,1691 @@
+{
+  "version": "C3-draft-1",
+  "state": "exploratory",
+  "snapshot_source_commit": "ac4bc2d7be7854db51240278e1e1bc46b65c53ad",
+  "base_commit": "4a0f455a950326f0f989c84baf2775c91218b920",
+  "parent": [
+    "c1-claims.json",
+    "c2-claims.json"
+  ],
+  "selection": "20篇目的抽取，故障注入、诊断、组件、测试预言与充分性；非随机",
+  "claims": [
+    {
+      "claim_id": "C-wildagteval",
+      "catalog_id": "wildagteval",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "Beyond Perfect APIs: Evaluating LLM Agents Under Realistic API Complexity",
+      "initial_title": "Beyond Perfect APIs: A Comprehensive Evaluation of LLM Agents Under Real-World API Complexity",
+      "team": "Amazon、KAIST、Pittsburgh、UIUC",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "generation",
+        "diagnosis"
+      ],
+      "evidence_ids": [
+        "E-wildagteval"
+      ],
+      "type": "author_report",
+      "object": "agent-execution",
+      "quality_attribute": [
+        "perturbation-robustness"
+      ],
+      "problem": "真实API规格及执行复杂度如何影响Agent工具任务成功",
+      "method": "同时改变API文档约束与运行时复杂条件",
+      "oracle": "任务/调用正确性（初版具体规则待核）",
+      "environment": "多轮API调用，初版摘要；不引正式版规模",
+      "metrics": "任务结果、工具调用表现",
+      "findings": "作者报告复杂性会暴露理想环境遗漏的缺陷",
+      "limitations": "初版摘要；真实复杂条件构造与正式版规模不得混用",
+      "unresolved": "独立评估复杂条件下语义等价性与可恢复性",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-beyond-success-rate",
+      "catalog_id": "beyond-success-rate",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "Beyond Success Rate: Benchmarking Robustness in Tool-Using Language Agents",
+      "initial_title": "Beyond Success Rate: Benchmarking Robustness in Tool-Using Language Agents",
+      "team": "Gdańsk University of Technology",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "fuzzing",
+        "reliability",
+        "diagnosis"
+      ],
+      "evidence_ids": [
+        "E-beyond-success-rate"
+      ],
+      "type": "author_report",
+      "object": "agent-execution",
+      "quality_attribute": [
+        "controlled-fault-resilience"
+      ],
+      "problem": "工具与环境故障下如何测量任务恢复",
+      "method": "故障受控注入和恢复度量",
+      "oracle": "任务结果与恢复定义",
+      "environment": "ToolBench、WebArena，三模型",
+      "metrics": "恢复率、不可恢复故障率",
+      "findings": "作者报告故障强度改变恢复表现",
+      "limitations": "工作坊现存PDF内容未逐段冻结；较早模型与干预训练的泛化性未核",
+      "unresolved": "故障真实性、恢复与最终正确性",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-certifying-agent-risks",
+      "catalog_id": "certifying-agent-risks",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "Certifying LLM Agent Risks in Diverse Scenarios",
+      "initial_title": "Certifying LLM Agent Risks in Diverse Scenarios",
+      "team": "University of Illinois Urbana-Champaign",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "verification",
+        "security",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-certifying-agent-risks"
+      ],
+      "type": "author_report",
+      "object": "risk-certification",
+      "quality_attribute": [
+        "statistical-risk-bound"
+      ],
+      "problem": "在异质任务和变化分布下能否校准Agent风险上界",
+      "method": "集中不等式、共形方法和在线共形",
+      "oracle": "任务风险事件及覆盖率定义",
+      "environment": "编码及模拟浏览、20次重采样",
+      "metrics": "风险界限、经验覆盖率",
+      "findings": "现存论文表中在线方案覆盖93.8%，未达95%目标",
+      "limitations": "风险定义、抽样与假设条件；不等于全系统安全；PDF历史内容未冻结",
+      "unresolved": "独立定义风险、分布变动和失覆盖处理",
+      "unresolved_type": "editor_inference",
+      "foundation": "集中不等式、共形预测",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-tool-hallucination-representations",
+      "catalog_id": "tool-hallucination-representations",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "Internal Representations as Indicators of Hallucinations in Agent Tool Selection",
+      "initial_title": "Internal Representations as Indicators of Hallucinations in Agent Tool Selection",
+      "team": "Amazon",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "diagnosis",
+        "verification",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-tool-hallucination-representations"
+      ],
+      "type": "author_report",
+      "object": "tool-component",
+      "quality_attribute": [
+        "tool-invocation-reliability"
+      ],
+      "problem": "如何早期检出工具调用名、参数或缺失错误",
+      "method": "内部向量表示轻量二分类器",
+      "oracle": "参考工具调用匹配标签",
+      "environment": "三个开放权重模型，每模型2411实例（冻结记录）",
+      "metrics": "检测准确率",
+      "findings": "作者报告最高86.4%准确率",
+      "limitations": "参考匹配可能误判等价调用；需内部表示、非黑盒；单调用正确与真实动作效用有别",
+      "unresolved": "与执行状态真值对齐及可替代工具",
+      "unresolved_type": "editor_inference",
+      "foundation": "表示学习、轻量分类",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-agenttrace-observability",
+      "catalog_id": "agenttrace-observability",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "AgentTrace: A Structured Logging Framework for Agent System Observability",
+      "initial_title": "AgentTrace: A Structured Logging Framework for Agent System Observability",
+      "team": "University of California, Berkeley（具体实验室未核实）",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "testability",
+        "diagnosis",
+        "evaluation"
+      ],
+      "evidence_ids": [
+        "E-agenttrace-observability"
+      ],
+      "type": "author_report",
+      "object": "execution-harness",
+      "quality_attribute": [
+        "cross-framework-observability"
+      ],
+      "problem": "Agent运行中怎样保留结构化操作、认知及上下文记录",
+      "method": "插桩装饰器及OpenTelemetry事件关联",
+      "oracle": "无独立诊断准确率真值",
+      "environment": "工作坊设计及示例",
+      "metrics": "未系统量化",
+      "findings": "提出结构化可追溯观测机制",
+      "limitations": "现存PDF、未冻结逐段内容；无充分系统对照；不是AgentTrace因果归因论文",
+      "unresolved": "跨框架事件互操作及实际诊断收益",
+      "unresolved_type": "editor_inference",
+      "foundation": "OpenTelemetry/分布式追踪",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-agent-noise-bench",
+      "catalog_id": "agent-noise-bench",
+      "month": "2026-02",
+      "level": "L1",
+      "title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+      "initial_title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+      "team": "美团、NUS、USTC",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "reliability",
+        "fuzzing",
+        "evaluation",
+        "oracle"
+      ],
+      "evidence_ids": [
+        "E-agent-noise-bench"
+      ],
+      "type": "author_report",
+      "object": "agent-execution",
+      "quality_attribute": [
+        "perturbation-robustness"
+      ],
+      "problem": "在保留任务可解性的用户/工具噪声下保持任务成功",
+      "method": "参考模型辅助的冻结噪声生成器、受控扰动",
+      "oracle": "原有任务结果及轨迹偏离",
+      "environment": "VitaBench、τ²-bench、搜索，分层抽样与4运行",
+      "metrics": "准确率、轨迹偏差",
+      "findings": "作者报告随噪声性能变化",
+      "limitations": "语义不变/可解性验证误差，参考生成器偏差，轨迹熵非因果",
+      "unresolved": "无害等价扰动与真实故障边界",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-cam-causal-analysis",
+      "catalog_id": "cam-causal-analysis",
+      "month": "2026-02",
+      "level": "L1",
+      "title": "CAM: A Causality-based Analysis Framework for Multi-Agent Code Generation Systems",
+      "initial_title": "CAM: A Causality-based Analysis Framework for Multi-Agent Code Generation Systems",
+      "team": "v1：HKUST、东京大学；v3：另含NAIST及广州霍英东研究院",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "diagnosis",
+        "fuzzing",
+        "regression"
+      ],
+      "evidence_ids": [
+        "E-cam-causal-analysis"
+      ],
+      "type": "author_report",
+      "object": "failure-diagnosis",
+      "quality_attribute": [
+        "feature-causal-responsibility"
+      ],
+      "problem": "中间产物特征对多Agent代码正确性贡献能否通过实际运行干预识别",
+      "method": "组合特征错误注入、因果责任排序、剪枝",
+      "oracle": "可执行代码正确性；人工改进作为对照",
+      "environment": "4基准、3模型12设置，失败案例抽样",
+      "metrics": "特征责任、修复通过率",
+      "findings": "表9人工改善top-3特征后通过73.3%，与三对照27.2–41.1%比较",
+      "limitations": "语义变异效度、非确定性、搜索截断；人工修复非自动修复；v3不回填",
+      "unresolved": "真实因果归因与可替代有效特征",
+      "unresolved_type": "editor_inference",
+      "foundation": "实际因果与责任度；组合干预",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-dills-diagnosis",
+      "catalog_id": "dills-diagnosis",
+      "month": "2026-02",
+      "level": "L1",
+      "title": "DiLLS: Interactive Diagnosis of LLM-based Multi-agent Systems via Layered Summary of Agent Behaviors",
+      "initial_title": "DiLLS: Interactive Diagnosis of LLM-based Multi-agent Systems via Layered Summary of Agent Behaviors",
+      "team": "香港科技大学、同济大学、东南大学、滑铁卢大学、ETH Zürich",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "diagnosis",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-dills-diagnosis"
+      ],
+      "type": "author_report",
+      "object": "human-assisted-diagnosis",
+      "quality_attribute": [
+        "debugging-usability"
+      ],
+      "problem": "分层摘要能否帮助开发者定位与理解失常",
+      "method": "活动/行动/操作三层交互式检查",
+      "oracle": "参与者报告失败、用户研究；非独立根因真值",
+      "environment": "12参与者、Magentic-One四错误案例、20分钟配对",
+      "metrics": "报告失败数、时间与反馈",
+      "findings": "作者报告平均识别3.67处对比2.25处",
+      "limitations": "无独立诊断真值及实际修复，摘要遗漏偏差；小样本",
+      "unresolved": "诊断正确性和修复后独立效果",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-mas-prove",
+      "catalog_id": "mas-prove",
+      "month": "2026-02",
+      "level": "L2",
+      "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+      "initial_title": null,
+      "team": "Rutgers University、Salesforce AI Research",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "evaluation",
+        "verification",
+        "oracle",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-mas-prove"
+      ],
+      "type": "author_report",
+      "object": "evaluation-mechanism",
+      "quality_attribute": [
+        "step-assessment-consistency"
+      ],
+      "problem": "多Agent过程验证的有效性及稳定性",
+      "method": "比较验证范式、粒度和上下文管理（后续版）",
+      "oracle": "后续版评估结果；v1未核",
+      "environment": "后续正式版六MAS框架等，不倒填",
+      "metrics": "过程验证准确性/效果与方差（后续版）",
+      "findings": "后续摘要报告过程验证不稳定；仅回顾性线索",
+      "limitations": "v1不可达；v2及PMLR后续版不作为二月方法/结果证据",
+      "unresolved": "早期版本具体内容及独立真值",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-agentfixer",
+      "catalog_id": "agentfixer",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems",
+      "initial_title": "AgentFixer: From Failure Detection to Fix Recommendations in LLM Agentic Systems",
+      "team": "IBM Research Israel",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "diagnosis",
+        "oracle",
+        "regression"
+      ],
+      "evidence_ids": [
+        "E-agentfixer"
+      ],
+      "type": "author_report",
+      "object": "agent-maintenance",
+      "quality_attribute": [
+        "diagnosis-guided-repair"
+      ],
+      "problem": "检测及归因能否产生可验证的Agent系统修复建议",
+      "method": "规则/语义检测、成功失败轨迹对比、提示与代码修订",
+      "oracle": "轨迹人工判断及AppWorld/WebArena结果",
+      "environment": "CUGA，AppWorld24任务3模型；GitLab204样本（冻结记录）",
+      "metrics": "告警、人工比较、修复及回归",
+      "findings": "作者报告部分配置改进，仍有回归",
+      "limitations": "跨模型配对混杂、未盲、告警率非检测准确率、组合修订非单因果；提交2月18日但3月编号",
+      "unresolved": "自动修复的真实回归验证和可归因性",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-agentpex",
+      "catalog_id": "agentpex",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "Willful Disobedience: Automatically Detecting Failures in Agentic Traces",
+      "initial_title": "Willful Disobedience: Automatically Detecting Failures in Agentic Traces",
+      "team": "University of Washington、Microsoft Research",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "oracle",
+        "diagnosis",
+        "evaluation",
+        "verification"
+      ],
+      "evidence_ids": [
+        "E-agentpex"
+      ],
+      "type": "author_report",
+      "object": "business-execution",
+      "quality_attribute": [
+        "procedural-integrity"
+      ],
+      "problem": "终态达成但是否遵守Agent执行规格",
+      "method": "从提示/工具规格抽取规则、七类过程评判器及关键门控",
+      "oracle": "轨迹语义规则与任务终态参照",
+      "environment": "τ²-bench三域、424完整轨迹",
+      "metrics": "违规、过程分与预测效果",
+      "findings": "作者标记完美终态的58条Claude轨迹中48条存在过程违规",
+      "limitations": "LLM裁判不等独立真值、选样平衡及过滤；非自动修复",
+      "unresolved": "过程错误标签正确性、独立业务状态对照",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-researchenvbench",
+      "catalog_id": "researchenvbench",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "ResearchEnvBench: Benchmarking Agents on Environment Synthesis for Research Code Execution",
+      "initial_title": "ResearchEnvBench: Benchmarking Agents on Environment Synthesis for Research Code Execution",
+      "team": "复旦大学/OpenMOSS、武汉大学、南京大学、吉林大学等",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-researchenvbench"
+      ],
+      "type": "author_report",
+      "object": "business-execution",
+      "quality_attribute": [
+        "independent-runtime-validation"
+      ],
+      "problem": "Agent声称环境构造成功是否实际可运行",
+      "method": "冻结环境后以隐藏分层运行探针检查",
+      "oracle": "真实探针执行结果（适用层级）",
+      "environment": "44研究仓库，4种Agent设置",
+      "metrics": "各层环境验证成功率",
+      "findings": "作者揭示依赖及版本耦合失效",
+      "limitations": "热门且预核仓库、硬件条件；适用子集不同；环境执行不等完整复现",
+      "unresolved": "探针充分性及真实运行覆盖",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-swe-abs",
+      "catalog_id": "swe-abs",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark",
+      "initial_title": "SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark",
+      "team": "Lero/University of Limerick、CUHK Shenzhen、HKUST、University of Ottawa及独立研究者",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "generation",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-swe-abs"
+      ],
+      "type": "author_report",
+      "object": "test-suite",
+      "quality_attribute": [
+        "test-coverage-adequacy"
+      ],
+      "problem": "代码Agent基准测试能否区分正确与错误补丁",
+      "method": "程序切片覆盖增强与语义变异测试增强",
+      "oracle": "增强执行用例、参考补丁及人工修正",
+      "environment": "SWE-Bench Verified500任务，251有效增强",
+      "metrics": "增强覆盖、拒绝原通过补丁、金标过拟合检查",
+      "findings": "作者报告原通过补丁中19.78%被增强测试拒绝",
+      "limitations": "不是逐一独立证明错；参考补丁与测试误拒；2月28提交归3月公告",
+      "unresolved": "合法替代实现与判据正确性",
+      "unresolved_type": "editor_inference",
+      "foundation": "程序切片、软件变异测试",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-swe-skills-bench",
+      "catalog_id": "swe-skills-bench",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+      "initial_title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+      "team": "南京大学、MBZUAI、华南理工大学、UNSW（初版）",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "regression"
+      ],
+      "evidence_ids": [
+        "E-swe-skills-bench"
+      ],
+      "type": "author_report",
+      "object": "skill-component",
+      "quality_attribute": [
+        "incremental-task-utility"
+      ],
+      "problem": "Skill的边际功能收益是否真实而稳定",
+      "method": "固定仓库提交与需求级执行测试，配对有/无Skill",
+      "oracle": "需求级可执行用例",
+      "environment": "49公开Skill，单Claude Code/Haiku组合",
+      "metrics": "通过率增量、token成本",
+      "findings": "作者初版39项不变、7项提升、3项下降",
+      "limitations": "模型/样本单一、基线天花板、自动生成测试正确性及版本不匹配",
+      "unresolved": "多模型、版本兼容、收益成本权衡",
+      "unresolved_type": "editor_inference",
+      "foundation": "受控配对测试",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-verigrey",
+      "catalog_id": "verigrey",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "VeriGrey: Greybox Agent Validation",
+      "initial_title": "VeriGrey: Greybox Agent Validation",
+      "team": "NUS（Abhik Roychoudhury团队）、Max Planck Institute for Security and Privacy",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "fuzzing",
+        "security",
+        "generation",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-verigrey"
+      ],
+      "type": "author_report",
+      "object": "test-generation",
+      "quality_attribute": [
+        "workflow-security-defect-discovery"
+      ],
+      "problem": "如何利用行为反馈提高Agent安全缺陷发现",
+      "method": "灰盒行为覆盖反馈与独立环境检查（仅防御评价）",
+      "oracle": "独立可执行环境判据及合法任务结果",
+      "environment": "AgentDojo 97任务×2方法×3模型活动；实际案例有限",
+      "metrics": "防御测试的缺陷发现、覆盖与任务效用",
+      "findings": "作者观察行为反馈对限定测试有益",
+      "limitations": "同一后端、比较为重实现；执行预算不等token成本；覆盖不是完整性证明",
+      "unresolved": "以独立真值和计算预算衡量覆盖充分性",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-chainfuzzer",
+      "catalog_id": "chainfuzzer",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "ChainFuzzer: Greybox Fuzzing for Workflow-Level Multi-Tool Vulnerabilities in LLM Agents",
+      "initial_title": "ChainFuzzer: Greybox Fuzzing for Workflow-Level Multi-Tool Vulnerabilities in LLM Agents",
+      "team": "Sun Yat-sen University（Yuhong Nan、Zibin Zheng团队）",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "fuzzing",
+        "security",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-chainfuzzer"
+      ],
+      "type": "author_report",
+      "object": "test-generation",
+      "quality_attribute": [
+        "workflow-security-defect-discovery"
+      ],
+      "problem": "能否发现并核验跨多个工具的工作流质量缺陷",
+      "method": "工具依赖与可重复工作流的灰盒测试（仅防御评价）",
+      "oracle": "独立执行结果及复现检查",
+      "environment": "20开源应用、998工具（初版）",
+      "metrics": "去重确认缺陷、依赖判断抽查",
+      "findings": "作者报告确认多工具缺陷",
+      "limitations": "样本流行度、配置、单目标模型与复现判据；未测全部路径召回",
+      "unresolved": "合法路径和测试空间充分性",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-enterpriseops-gym",
+      "catalog_id": "enterpriseops-gym",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "EnterpriseOps-Gym: Environments and Evaluations for Stateful Agentic Planning and Tool Use in Enterprise Settings",
+      "initial_title": "EnterpriseOps-Gym: Environments and Evaluations for Stateful Agentic Planning and Tool Use in Enterprise Settings",
+      "team": "ServiceNow Research、Mila、Université de Montréal",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "testability",
+        "reliability",
+        "security"
+      ],
+      "evidence_ids": [
+        "E-enterpriseops-gym"
+      ],
+      "type": "author_report",
+      "object": "business-execution",
+      "quality_attribute": [
+        "business-state-oracle"
+      ],
+      "problem": "在状态型企业业务中如何独立验证任务达成及副作用",
+      "method": "可复位容器、人工独立SQL终态判据",
+      "oracle": "数据库目标、完整性、授权与副作用",
+      "environment": "1150任务、164表512工具，30不可行任务",
+      "metrics": "终态成功、拒绝不可行请求",
+      "findings": "作者以可执行状态检查允许多合法途径",
+      "limitations": "模拟业务、判据覆盖、终态漏瞬时违规；正式版数据与署名不同",
+      "unresolved": "终态+过程规则组合，以及判据独立正确性",
+      "unresolved_type": "editor_inference",
+      "foundation": null,
+      "foundation_reason": "理论来源未细核",
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-tau-knowledge",
+      "catalog_id": "tau-knowledge",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge",
+      "initial_title": "τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge",
+      "team": "Sierra、Princeton University",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-tau-knowledge"
+      ],
+      "type": "author_report",
+      "object": "business-execution",
+      "quality_attribute": [
+        "business-state-oracle"
+      ],
+      "problem": "非结构化政策知识能否落实到可验证业务状态",
+      "method": "由结构化规则构造知识库、工具与多轮任务",
+      "oracle": "独立数据库目标状态",
+      "environment": "银行模拟，698文档97任务，重复至4次",
+      "metrics": "pass^k、检索与动作指标",
+      "findings": "作者报告即使给金标文档仍可能失败",
+      "limitations": "单域、模拟用户偏差、终态未覆盖全部过程违规",
+      "unresolved": "真实状态及知识/执行失败的独立诊断",
+      "unresolved_type": "editor_inference",
+      "foundation": "部分可观察决策过程（Dec-POMDP）",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-glean-verification",
+      "catalog_id": "glean-verification",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
+      "initial_title": "Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
+      "team": "清华大学、University of Cambridge、Thomson Reuters Foundational Research",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "oracle",
+        "verification",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-glean-verification"
+      ],
+      "type": "author_report",
+      "object": "agent-trajectory",
+      "quality_attribute": [
+        "trajectory-confidence-calibration"
+      ],
+      "problem": "能否把过程证据校准为结果正确概率",
+      "method": "指南评分累积、贝叶斯逻辑回归校准、熵驱动额外检查",
+      "oracle": "回顾性任务诊断真值、专家检查",
+      "environment": "三诊断域两模型、平衡样本",
+      "metrics": "AUROC、ECE、Brier",
+      "findings": "作者报告条件下辨别和校准改善",
+      "limitations": "人工平衡、相同评判骨干及指南版本、真实患病分布与病例隔离待核；非临床指南或部署证据",
+      "unresolved": "分布变化下校准及独立代理证据有效性",
+      "unresolved_type": "editor_inference",
+      "foundation": "贝叶斯逻辑回归与信息熵",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    },
+    {
+      "claim_id": "C-astra-bench",
+      "catalog_id": "astra-bench",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+      "initial_title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+      "team": "Apple",
+      "team_verification": "frozen record; not independent-team verification",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "generation",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-astra-bench"
+      ],
+      "type": "author_report",
+      "object": "business-execution",
+      "quality_attribute": [
+        "business-state-oracle",
+        "procedural-integrity"
+      ],
+      "problem": "个人上下文任务如何以可执行状态及过程目标验证",
+      "method": "里程碑/禁止事件依赖图，结合工具轨迹及状态快照、语义裁判",
+      "oracle": "可执行里程碑和禁止事件与LLM语义分",
+      "environment": "2413情境，4合成人物",
+      "metrics": "任务/步骤正确、里程碑达成",
+      "findings": "作者区分执行阶段与整体任务效果",
+      "limitations": "合成人物、人工校验规则、裁判与相似度；不是长期记忆写入撤回实验",
+      "unresolved": "规则正确性、合法替代路径和动态真实状态",
+      "unresolved_type": "editor_inference",
+      "foundation": "依赖图、可执行事件约束",
+      "foundation_reason": null,
+      "artifact": null,
+      "missing_reason": "开源/可运行性未系统核查",
+      "verification_state": "not-replicated"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E-wildagteval",
+      "catalog_id": "wildagteval",
+      "url": "https://arxiv.org/abs/2601.00268v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1摘要",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "abstract",
+      "time_conflict": "初版题名与正式版不同，正式版规模不倒填",
+      "limitation": "初版摘要；真实复杂条件构造与正式版规模不得混用",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.00268"
+        },
+        {
+          "level": "abstract",
+          "source": "https://aclanthology.org/2026.emnlp-main.1965/",
+          "note": "正式论文集、机构库或workshop成果目录"
+        }
+      ],
+      "publication_date": "2026-10",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-01-01",
+          "source": "https://arxiv.org/abs/2601.00268"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://aclanthology.org/2026.emnlp-main.1965/"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-beyond-success-rate",
+      "catalog_id": "beyond-success-rate",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf",
+      "source_kind": "primary",
+      "version": "Workshop current PDF",
+      "location": "Workshop PDF pp.1–5，表/实验",
+      "first_available_date": "2026-01-27",
+      "date_precision": "day",
+      "checked": "2026-12-19",
+      "access_status": "targeted-pdf-version-unpinned",
+      "time_conflict": "1月27日官方列名；现存PDF未冻结，严格历史方法证据待核",
+      "limitation": "工作坊现存PDF内容未逐段冻结；较早模型与干预训练的泛化性未核",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+          "note": "正式成果目录"
+        }
+      ],
+      "publication_date": "2026-01-27",
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "strict_historical_status": "current-workshop-pdf-not-immutable"
+    },
+    {
+      "evidence_id": "E-certifying-agent-risks",
+      "catalog_id": "certifying-agent-risks",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/19.pdf",
+      "source_kind": "primary",
+      "version": "Workshop current PDF",
+      "location": "Workshop PDF pp.1–4，表",
+      "first_available_date": "2026-01-27",
+      "date_precision": "day",
+      "checked": "2026-12-19",
+      "access_status": "targeted-pdf-version-unpinned",
+      "time_conflict": "1月27日官方列名；现存PDF未冻结，严格历史方法证据待核",
+      "limitation": "风险定义、抽样与假设条件；不等于全系统安全；PDF历史内容未冻结",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/19.pdf"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+          "note": "正式成果目录"
+        }
+      ],
+      "publication_date": "2026-01-27",
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        }
+      ],
+      "strict_historical_status": "current-workshop-pdf-not-immutable"
+    },
+    {
+      "evidence_id": "E-tool-hallucination-representations",
+      "catalog_id": "tool-hallucination-representations",
+      "url": "https://arxiv.org/html/2601.05214v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1摘要、实验/局限",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "参考匹配可能误判等价调用；需内部表示、非黑盒；单调用正确与真实动作效用有别",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.05214"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html",
+          "note": "正式成果目录"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2601.05214v1",
+          "note": "数据构造、实验、结论与局限；未全文核验"
+        }
+      ],
+      "publication_date": "2026-01-27",
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "type": "arxiv-first-announcement-month",
+          "date": "2026-01",
+          "source": "https://arxiv.org/abs/2601.05214"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-agenttrace-observability",
+      "catalog_id": "agenttrace-observability",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf",
+      "source_kind": "primary",
+      "version": "Workshop current PDF",
+      "location": "Workshop PDF pp.1–4、官方列名",
+      "first_available_date": "2026-01-27",
+      "date_precision": "day",
+      "checked": "2026-12-19",
+      "access_status": "targeted-pdf-version-unpinned",
+      "time_conflict": "1月27日官方列名；现存PDF未冻结，严格历史方法证据待核",
+      "limitation": "现存PDF、未冻结逐段内容；无充分系统对照；不是AgentTrace因果归因论文",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf",
+          "note": "摘要、插桩算法、工程考虑和结论；未全文核验"
+        }
+      ],
+      "publication_date": "2026-01-27",
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-01-27",
+          "source": "https://trustagenticai.github.io/AAAI2026/paper.html"
+        },
+        {
+          "type": "arxiv-first-announcement-month",
+          "date": "2026-02",
+          "source": "https://arxiv.org/abs/2602.10133"
+        }
+      ],
+      "strict_historical_status": "current-workshop-pdf-not-immutable"
+    },
+    {
+      "evidence_id": "E-agent-noise-bench",
+      "catalog_id": "agent-noise-bench",
+      "url": "https://arxiv.org/html/2602.11348v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §2–3、§5及限制作历史定位",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "entry-plus-historical-fulltext",
+      "time_conflict": null,
+      "limitation": "语义不变/可解性验证误差，参考生成器偏差，轨迹熵非因果",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.11348v1"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.11348"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.11348v1",
+          "note": "初版全文核心章节、实验表及限制重点核查（§2–3、§5–7）；未逐行审附录、未复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/wang26ab.html",
+          "note": "正式出版元数据；与初版研究结果区分"
+        }
+      ],
+      "publication_date": "2026-07",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-11",
+          "source": "https://arxiv.org/abs/2602.11348v1"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-02-18",
+          "source": "https://arxiv.org/abs/2602.11348"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/wang26ab.html"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-cam-causal-analysis",
+      "catalog_id": "cam-causal-analysis",
+      "url": "https://arxiv.org/html/2602.02138v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §4–8（表9）、§9",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": "v3署名变更，不倒填",
+      "limitation": "语义变异效度、非确定性、搜索截断；人工修复非自动修复；v3不回填",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.02138v1"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.02138"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.02138v1",
+          "note": "初版主文重点核查（§4–8（算法1、表4–9）、§9.1–9.3），未逐行审附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.02138v3",
+          "note": "版本/正式发表线索；未将后续结果倒填初版"
+        }
+      ],
+      "publication_date": "2026-10",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-02",
+          "source": "https://arxiv.org/abs/2602.02138v1"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-07-20",
+          "source": "https://arxiv.org/abs/2602.02138"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/147/CAM-A-Causality-based-Analysis-Framework-for-Multi-Agent-Code-Generation-Systems"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-dills-diagnosis",
+      "catalog_id": "dills-diagnosis",
+      "url": "https://arxiv.org/html/2602.05446v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §4–7（§7.5）、§8.3",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "无独立诊断真值及实际修复，摘要遗漏偏差；小样本",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.05446"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.05446v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "abstract",
+          "source": "https://researchportal.hkust.edu.hk/en/publications/dills-interactive-diagnosis-of-llm-based-multi-agent-systems-via-/"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.05446v1",
+          "note": "初版主文重点核查（§4–5、§6–7（表1）、§7.5及8.3），未逐行审附录、未独立复现。"
+        }
+      ],
+      "publication_date": "2026-04-13",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-05",
+          "source": "https://arxiv.org/abs/2602.05446"
+        },
+        {
+          "type": "publication",
+          "date": "2026-04-13",
+          "source": "https://doi.org/10.1145/3772318.3790815"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-mas-prove",
+      "catalog_id": "mas-prove",
+      "url": "https://arxiv.org/abs/2602.03053",
+      "source_kind": "primary",
+      "version": "v2/formal abstract",
+      "location": "v2和PMLR正式摘要；v1入口失败",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "later-version-only",
+      "time_conflict": "v1不可达；二月仅书目及题名，具体方法和结论不能严格归二月",
+      "limitation": "v1不可达；v2及PMLR后续版不作为二月方法/结果证据",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.03053"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/venkataramani26a.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://wanghao.in/paper/ICML26_MASProVe.pdf#page=1",
+          "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        },
+        {
+          "level": "abstract",
+          "source": "https://wanghao.in/paper/ICML26_MASProVe.pdf",
+          "note": "后续正式版首页；v1全文不可达，保持L2"
+        }
+      ],
+      "publication_date": "2026-07",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-03",
+          "source": "https://arxiv.org/abs/2602.03053"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-08-31",
+          "source": "https://arxiv.org/abs/2602.03053"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/venkataramani26a.html"
+        }
+      ],
+      "strict_historical_status": "methods-results-later-only"
+    },
+    {
+      "evidence_id": "E-agentfixer",
+      "catalog_id": "agentfixer",
+      "url": "https://arxiv.org/html/2603.29848v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–8、表1–4（历史核查+本次摘要）",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "entry-plus-historical-fulltext",
+      "time_conflict": "2月18日提交、3月公告编号，仍冻结3月；无更早公开证据",
+      "limitation": "跨模型配对混杂、未盲、告警率非检测准确率、组合修订非单因果；提交2月18日但3月编号",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.29848"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.29848v1"
+        },
+        {
+          "level": "abstract",
+          "source": "https://research.ibm.com/publications/agentfixer-from-failure-detection-to-fix-recommendations-in-agentic-systems"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.29848v1",
+          "note": "§3–8（表1–4）；重点核查，不含全部附录或独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://github.com/AkihikoWatanabe/paper_notes/issues/5119",
+          "note": "二级线索4/5实际创建，非2月证据。"
+        }
+      ],
+      "publication_date": "2026-04-12",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-18",
+          "source": "https://arxiv.org/abs/2603.29848v1"
+        },
+        {
+          "type": "publication",
+          "date": "2026-04-12",
+          "source": "https://research.ibm.com/publications/agentfixer-from-failure-detection-to-fix-recommendations-in-agentic-systems"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-agentpex",
+      "catalog_id": "agentpex",
+      "url": "https://arxiv.org/html/2603.23806v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–6、§4.1–4.5",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "LLM裁判不等独立真值、选样平衡及过滤；非自动修复",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.23806"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.23806v1"
+        },
+        {
+          "level": "abstract",
+          "source": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.23806v1",
+          "note": "§3–6（§4.1–4.5）；重点核查，不含全部附录或独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/",
+          "note": "CAIS Industry Spotlight及ACM DOI链接；ACM原页受限，正式出版日期留空。"
+        }
+      ],
+      "publication_date": null,
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-25",
+          "source": "https://arxiv.org/abs/2603.23806v1"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-05-08",
+          "source": "https://arxiv.org/abs/2603.23806"
+        },
+        {
+          "type": "institution-listing",
+          "date": "2026-03",
+          "source": "https://www.microsoft.com/en-us/research/publication/willful-disobedience-automatically-detecting-failures-in-agentic-traces/"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-researchenvbench",
+      "catalog_id": "researchenvbench",
+      "url": "https://arxiv.org/html/2603.06739v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–5（历史核查+本次摘要）",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "entry-plus-historical-fulltext",
+      "time_conflict": null,
+      "limitation": "热门且预核仓库、硬件条件；适用子集不同；环境执行不等完整复现",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.06739"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.06739v1"
+        },
+        {
+          "level": "abstract",
+          "source": "https://ijcai.org/proceedings/2026/48"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.06739v1",
+          "note": "§3–5重点核查，未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://ijcai.org/proceedings/2026/48",
+          "note": "正式出版/机构书目证据；非三月实验证据。"
+        }
+      ],
+      "publication_date": "2026-08",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-06",
+          "source": "https://arxiv.org/abs/2603.06739v1"
+        },
+        {
+          "type": "publication",
+          "date": "2026-08",
+          "source": "https://ijcai.org/proceedings/2026/48"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-03-11",
+          "source": "https://arxiv.org/abs/2603.06739"
+        },
+        {
+          "type": "arxiv-revision",
+          "date": "2026-03-11",
+          "source": "https://arxiv.org/abs/2603.06739"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-swe-abs",
+      "catalog_id": "swe-abs",
+      "url": "https://arxiv.org/html/2603.00520v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–5、表1–3",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": "2月28日提交，3月公告编号，仍归3月",
+      "limitation": "不是逐一独立证明错；参考补丁与测试误拒；2月28提交归3月公告",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.00520"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/yu26b.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://github.com/OpenAgentEval/SWE-ABS",
+          "note": "作者首页/项目或初版部分核对；非完整全文核查"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.00520v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.00520v1",
+          "note": "初版主文重点核查：§3、§4.1–4.5（表1–3）、§5；未逐行审查全部附录、未独立复现。"
+        }
+      ],
+      "publication_date": "2026-07",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-02-28",
+          "source": "https://arxiv.org/abs/2603.00520"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/yu26b.html"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-swe-skills-bench",
+      "catalog_id": "swe-skills-bench",
+      "url": "https://arxiv.org/html/2603.15401v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–5",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "模型/样本单一、基线天花板、自动生成测试正确性及版本不匹配",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.15401"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.15401v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.15401v1",
+          "note": "初版§3–5核查；非全部附录审查，无独立复现。"
+        }
+      ],
+      "publication_date": null,
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-16",
+          "source": "https://arxiv.org/abs/2603.15401"
+        },
+        {
+          "type": "arxiv-latest-revision",
+          "date": "2026-10-27",
+          "source": "https://arxiv.org/abs/2603.15401"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-verigrey",
+      "catalog_id": "verigrey",
+      "url": "https://arxiv.org/html/2603.17639v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §4–7（历史重点核查+本次摘要）",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "entry-plus-historical-fulltext",
+      "time_conflict": null,
+      "limitation": "同一后端、比较为重实现；执行预算不等token成本；覆盖不是完整性证明",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.17639"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.17639v1",
+          "note": "§4–5（覆盖、实验与消融）、§6–7案例；重点核查，未逐行审查全部附录，未独立复现。"
+        }
+      ],
+      "publication_date": null,
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-18",
+          "source": "https://arxiv.org/abs/2603.17639"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-chainfuzzer",
+      "catalog_id": "chainfuzzer",
+      "url": "https://arxiv.org/html/2603.12614v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §4–6（表3、5、6、9历史核查+本次摘要）",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "entry-plus-historical-fulltext",
+      "time_conflict": null,
+      "limitation": "样本流行度、配置、单目标模型与复现判据；未测全部路径召回",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.12614"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.12614v1",
+          "note": "§4–6（表3、5、6、9）；重点核查，未逐行审查全部附录，未独立复现。"
+        }
+      ],
+      "publication_date": null,
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-13",
+          "source": "https://arxiv.org/abs/2603.12614"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-enterpriseops-gym",
+      "catalog_id": "enterpriseops-gym",
+      "url": "https://arxiv.org/html/2603.13594v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–5、附录A，Outcome-based Verification",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": "正式版数据/署名不同，不混用",
+      "limitation": "模拟业务、判据覆盖、终态漏瞬时违规；正式版数据与署名不同",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.13594"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.13594v1",
+          "note": "§3–5及附录A重点核查，未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/malay26a.html",
+          "note": "正式出版/机构书目证据；非三月实验证据。"
+        }
+      ],
+      "publication_date": "2026-07",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-13",
+          "source": "https://arxiv.org/abs/2603.13594"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/malay26a.html"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-tau-knowledge",
+      "catalog_id": "tau-knowledge",
+      "url": "https://arxiv.org/html/2603.04370v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–8",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "单域、模拟用户偏差、终态未覆盖全部过程违规",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.04370"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/shi26ah.html"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.04370v1",
+          "note": "初版主文重点核查：§3–4（任务设计、Review）、§5–7（表2、用户模拟检查）、§8；未逐行审查全部附录、未独立复现。"
+        }
+      ],
+      "publication_date": "2026-07",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-04",
+          "source": "https://arxiv.org/abs/2603.04370"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/shi26ah.html"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-glean-verification",
+      "catalog_id": "glean-verification",
+      "url": "https://arxiv.org/html/2603.02798v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–5、表1",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "人工平衡、相同评判骨干及指南版本、真实患病分布与病例隔离待核；非临床指南或部署证据",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.02798"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/zhang26fc.html"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.02798v1",
+          "note": "初版主文重点核查：§3.1–3.3、§4.1–4.3（表1、校准消融、专家研究）、§5/Impact；未逐行审查全部附录、未独立复现。"
+        }
+      ],
+      "publication_date": "2026-07",
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-03",
+          "source": "https://arxiv.org/abs/2603.02798"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/zhang26fc.html"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    },
+    {
+      "evidence_id": "E-astra-bench",
+      "catalog_id": "astra-bench",
+      "url": "https://arxiv.org/html/2603.01357v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–6、§5.3，附录C.3",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "合成人物、人工校验规则、裁判与相似度；不是长期记忆写入撤回实验",
+      "provenance": "C3原始入口/重点定位与冻结月度研究记录；非独立复现",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.01357"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.01357v1",
+          "note": "§3–6、附录C.3重点核查，未独立复现。"
+        }
+      ],
+      "publication_date": null,
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-03-02",
+          "source": "https://arxiv.org/abs/2603.01357"
+        },
+        {
+          "type": "arxiv-revision",
+          "date": "2026-11-05",
+          "source": "https://arxiv.org/abs/2603.01357"
+        },
+        {
+          "type": "institution-page",
+          "date": "2026-12",
+          "source": "https://pr-mlr-shield-prod.apple.com/research/astra-bench"
+        }
+      ],
+      "strict_historical_status": "v1-or-frozen-month-rule"
+    }
+  ]
+}
