@@ -17,6 +17,12 @@ An open research observatory for testing, evaluation, reliability and continuous
 ## 研究目标
 以 **Testing of Agents** 为核心，研究智能体软件系统自身的质量，而非泛化收集使用 Agent 测试传统软件的论文。覆盖模型与 Harness 交互、业务行为、测试预言、可靠性、安全、诊断、回归及持续保障。以研究证据为基础，不做未经核查的排行榜或宣传。
 
+## 研究与发布机制
+
+固定公开月度和年度综述。季度复核与半年研判用于内部研究，深度专题随技术发展按需发表。科研趋势以 2026 年 1 月为起点，按月持续更新，跨年保留同一研究线索。
+
+[机制定稿 V1.0](research/PROTOCOL.md#研究与发布机制-v10) · [月度协议](research/MONTHLY-PROTOCOL.md) · [纵向研究协议](research/trends/PROTOCOL.md)
+
 ## 网站导航
 [研究综述](https://aer.edustack.org/reports.html) · [研究成果](https://aer.edustack.org/papers.html) · [研究团队](https://aer.edustack.org/labs.html) · [研究分类](https://aer.edustack.org/topics.html) · [工具与资源](https://aer.edustack.org/resources.html) · [待筛选成果](https://aer.edustack.org/candidates.html) · [检索来源](https://aer.edustack.org/sources.html)
 
