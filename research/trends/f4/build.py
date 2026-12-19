@@ -57,4 +57,13 @@ if __name__ == '__main__':
     data = json.dumps(build(), ensure_ascii=False).replace('<', r'\u003c')
     html = (HERE / 'view.html').read_text(encoding='utf8')
     assert html.count('/*DATA*/') == 1
+    if '--public' in argv[2:]:
+        home = (ROOT / 'docs/index.html').read_text(encoding='utf8')
+        nav = home[home.index('<nav class="primary-nav"'):].split('</nav>', 1)[0] + '</nav>'
+        nav = nav.replace(' aria-current="page"', '').replace(
+            'href="trends.html"', 'href="trends.html" aria-current="page"')
+        assert 'aria-current="page"' in nav
+        html = html.replace('研究观察站　/　T01–F4　审阅版', '研究观察站　/　科研趋势')
+        html = html.replace('<b>AER</b>', '<a href="./"><b>AER</b></a>')
+        html = html.replace('</header>', '<div class="bar">' + nav + '</div></header>')
     Path(argv[1]).write_text(html.replace('/*DATA*/', data), encoding='utf8')
