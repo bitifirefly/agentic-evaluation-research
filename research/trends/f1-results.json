@@ -1,0 +1,563 @@
+{
+  "D1_to_D3_review": {
+    "affected": {
+      "D1_edges": [
+        "R-C2-002",
+        "R-C2-004",
+        "R-C3-012"
+      ],
+      "D3_candidates": [
+        "D3-062"
+      ],
+      "lead_questions": [
+        "Q2"
+      ],
+      "monthly_links": [],
+      "questions_from_monthly": [],
+      "review_records": [
+        "R-C2-002",
+        "R-C2-004",
+        "R-C2-019",
+        "R-C2-027",
+        "R-C2-032",
+        "R-C3-012",
+        "R-C3-013",
+        "R-C4-004",
+        "R-C4-036"
+      ],
+      "threads": [
+        "RT-C2-04",
+        "RT-C3-08"
+      ]
+    },
+    "final": {
+      "L1": {
+        "both_adjacent": [],
+        "edges": 8,
+        "threads": 6
+      },
+      "empirical": {
+        "both_adjacent": [
+          "RT-C2-04"
+        ],
+        "edges": 16,
+        "threads": 9
+      },
+      "empirical_L1": {
+        "both_adjacent": [],
+        "edges": 7,
+        "threads": 6
+      },
+      "empirical_without_SAgE": {
+        "both_adjacent": [],
+        "edges": 13,
+        "threads": 9
+      },
+      "problem": {
+        "both_adjacent": [
+          "RT-C2-04"
+        ],
+        "edges": 19,
+        "threads": 10
+      }
+    },
+    "partial_equals_full": true,
+    "prior_empirical": {
+      "both_adjacent": [],
+      "edges": 13,
+      "threads": 9
+    }
+  },
+  "PCAS_conservative_review": {
+    "D1_edges": [
+      "R-C2-007"
+    ],
+    "D3_candidates": [],
+    "lead_questions": [],
+    "monthly_links": [
+      "M02-O01",
+      "M02-O05"
+    ],
+    "questions_from_monthly": [
+      "Q1",
+      "Q7",
+      "Q9"
+    ],
+    "review_records": [
+      "R-C2-007",
+      "R-C2-010",
+      "R-C2-036",
+      "R-C2-038",
+      "R-C2-040",
+      "R-C2-042",
+      "R-C3-048",
+      "R-C4-008",
+      "R-C4-022",
+      "R-C4-048"
+    ],
+    "threads": [
+      "RT-C2-05"
+    ]
+  },
+  "all_pairs_sha256": "7854dc3807441f4f377ae81b06742e9a0e60376f023efed7f6e0b59e4f4c3b4c",
+  "april_preview": {
+    "N_m": null,
+    "accepted_delta": 0,
+    "groups": {
+      "late_queue": [
+        "car-bench",
+        "causalarmor"
+      ],
+      "other_month": [
+        "agentspec",
+        "beyond-final-code",
+        "coding-tool-security"
+      ],
+      "pending_this_month": [
+        "aj-bench",
+        "arxiv:2604.10938",
+        "divert",
+        "errorprobe",
+        "flare",
+        "framework-bug-triggers",
+        "skills-credential-risk",
+        "traceelephant"
+      ],
+      "previously_included": [
+        "agentfixer",
+        "agenttrace-causal-graph",
+        "dills-diagnosis",
+        "specops"
+      ],
+      "unassigned": [
+        "agentsuite"
+      ]
+    },
+    "historical_comparison": {
+      "agentfixer": {
+        "first": "2026-03",
+        "incoming_event_types": [
+          "publication-or-catalog-date"
+        ],
+        "incoming_publication": "2026-04-12",
+        "old_publication": "2026-04-12",
+        "reconcile": false
+      },
+      "agenttrace-causal-graph": {
+        "first": "2026-03",
+        "incoming_event_types": [
+          "catalog-date-not-verified-publication"
+        ],
+        "incoming_publication": null,
+        "old_publication": "2026-04",
+        "reconcile": true
+      },
+      "dills-diagnosis": {
+        "first": "2026-02",
+        "incoming_event_types": [
+          "publication-or-catalog-date"
+        ],
+        "incoming_publication": "2026-04-13",
+        "old_publication": "2026-04-13",
+        "reconcile": false
+      },
+      "specops": {
+        "first": "2026-03",
+        "incoming_event_types": [
+          "publication-or-catalog-date"
+        ],
+        "incoming_publication": "2026-04",
+        "old_publication": "2026-04",
+        "reconcile": false
+      }
+    },
+    "state": "M04-A-complete-limited-coverage"
+  },
+  "base_commit": "2e36de6c45ffecebd22ac3ce94771ee7178de704",
+  "formal_growth": null,
+  "formal_rolling": null,
+  "independent_evidence_count": null,
+  "independent_team_count": null,
+  "march_routes": {
+    "D3_prior_screen": {
+      "adjacent": 69,
+      "interface-hypothesis": 4,
+      "narrow-candidate": 3,
+      "uncertain": 6
+    },
+    "cross": 1435,
+    "probes": [
+      "D3-013",
+      "D3-068",
+      "D3-099"
+    ],
+    "retained": [
+      "R-C1-034",
+      "R-C1-043",
+      "R-C1-047",
+      "R-C1-049",
+      "R-C1-050",
+      "R-C1-051",
+      "R-C2-001",
+      "R-C2-003",
+      "R-C2-004",
+      "R-C2-006",
+      "R-C2-007",
+      "R-C3-003",
+      "R-C3-008",
+      "R-C4-038",
+      "R-C4-040"
+    ],
+    "routes": {
+      "family_or_strict_or_same_topics": {
+        "missed_probes": [],
+        "missed_retained": [],
+        "pairs": 142
+      },
+      "object_quality": {
+        "missed_probes": [
+          "D3-013",
+          "D3-068",
+          "D3-099"
+        ],
+        "missed_retained": [],
+        "pairs": 17
+      },
+      "quality_family": {
+        "missed_probes": [],
+        "missed_retained": [],
+        "pairs": 130
+      },
+      "same_topics": {
+        "missed_probes": [
+          "D3-013",
+          "D3-068",
+          "D3-099"
+        ],
+        "missed_retained": [
+          "R-C1-034",
+          "R-C1-043",
+          "R-C1-047",
+          "R-C1-049",
+          "R-C1-050",
+          "R-C1-051",
+          "R-C2-001",
+          "R-C2-003",
+          "R-C2-004",
+          "R-C2-006",
+          "R-C3-008",
+          "R-C4-038",
+          "R-C4-040"
+        ],
+        "pairs": 20
+      },
+      "same_topics_or_object_quality": {
+        "missed_probes": [
+          "D3-013",
+          "D3-068",
+          "D3-099"
+        ],
+        "missed_retained": [],
+        "pairs": 35
+      },
+      "shared_topic": {
+        "missed_probes": [],
+        "missed_retained": [],
+        "pairs": 1243
+      }
+    },
+    "secondary_outside_union": [
+      [
+        "glean-verification",
+        "reliability"
+      ],
+      [
+        "reliability",
+        "solver-aided-policy-verification"
+      ],
+      [
+        "reliability",
+        "tau-knowledge"
+      ]
+    ]
+  },
+  "mode": "retrospective, limited coverage",
+  "original_experiments": false,
+  "outside_queue_checks": {
+    "2026-01-shared": {
+      "pair": [
+        "beyond-success-rate",
+        "verigrey"
+      ],
+      "pool": 488
+    },
+    "2026-01-zero": {
+      "pair": [
+        "agentic-confidence",
+        "verigrey"
+      ],
+      "pool": 81
+    },
+    "2026-02-shared": {
+      "pair": [
+        "loca-bench",
+        "swe-abs"
+      ],
+      "pool": 544
+    },
+    "2026-02-zero": {
+      "pair": [
+        "memoryarena",
+        "verigrey"
+      ],
+      "pool": 94
+    }
+  },
+  "quarter_routes": {
+    "cross": 1853,
+    "probes": [
+      "D3-013",
+      "D3-062",
+      "D3-068",
+      "D3-086",
+      "D3-099"
+    ],
+    "retained": [
+      "R-C1-034",
+      "R-C1-043",
+      "R-C1-047",
+      "R-C1-049",
+      "R-C1-050",
+      "R-C1-051",
+      "R-C2-001",
+      "R-C2-002",
+      "R-C2-003",
+      "R-C2-004",
+      "R-C2-006",
+      "R-C2-007",
+      "R-C3-003",
+      "R-C3-008",
+      "R-C3-011",
+      "R-C3-012",
+      "R-C3-014",
+      "R-C4-038",
+      "R-C4-040"
+    ],
+    "routes": {
+      "family_or_strict_or_same_topics": {
+        "missed_probes": [],
+        "missed_retained": [],
+        "pairs": 200
+      },
+      "object_quality": {
+        "missed_probes": [
+          "D3-013",
+          "D3-062",
+          "D3-068",
+          "D3-086",
+          "D3-099"
+        ],
+        "missed_retained": [],
+        "pairs": 23
+      },
+      "quality_family": {
+        "missed_probes": [],
+        "missed_retained": [],
+        "pairs": 182
+      },
+      "same_topics": {
+        "missed_probes": [
+          "D3-013",
+          "D3-062",
+          "D3-068",
+          "D3-086",
+          "D3-099"
+        ],
+        "missed_retained": [
+          "R-C1-034",
+          "R-C1-043",
+          "R-C1-047",
+          "R-C1-049",
+          "R-C1-050",
+          "R-C1-051",
+          "R-C2-001",
+          "R-C2-002",
+          "R-C2-003",
+          "R-C2-004",
+          "R-C2-006",
+          "R-C3-008",
+          "R-C3-011",
+          "R-C3-012",
+          "R-C3-014",
+          "R-C4-038",
+          "R-C4-040"
+        ],
+        "pairs": 31
+      },
+      "same_topics_or_object_quality": {
+        "missed_probes": [
+          "D3-013",
+          "D3-062",
+          "D3-068",
+          "D3-086",
+          "D3-099"
+        ],
+        "missed_retained": [],
+        "pairs": 51
+      },
+      "shared_topic": {
+        "missed_probes": [],
+        "missed_retained": [],
+        "pairs": 1603
+      }
+    },
+    "secondary_outside_union": [
+      [
+        "agentic-confidence",
+        "reliability"
+      ],
+      [
+        "glean-verification",
+        "reliability"
+      ],
+      [
+        "reliability",
+        "solver-aided-policy-verification"
+      ],
+      [
+        "reliability",
+        "tau-knowledge"
+      ]
+    ]
+  },
+  "replay": {
+    "2026-01": {
+      "added": 19,
+      "added_pair_sha256": "8bb39e5308126b803fe6836948a521a3dc453f4fa9df184faac682778173f9ee",
+      "added_pairs": 171,
+      "cross": 0,
+      "cumulative": 19,
+      "levels": {
+        "L1": 1,
+        "L2": 18
+      },
+      "old_pairs_reused": 0,
+      "problem_view": {
+        "both_adjacent": [],
+        "edges": 0,
+        "ids": {},
+        "threads": 0
+      },
+      "repeat_delta": [
+        0,
+        0
+      ],
+      "within": 171
+    },
+    "2026-02": {
+      "added": 22,
+      "added_pair_sha256": "cc8e7c617b261397dd7f49fb3a438e72d70252ab1af4d0c86f3cba3501b48ff6",
+      "added_pairs": 649,
+      "cross": 418,
+      "cumulative": 41,
+      "levels": {
+        "L1": 21,
+        "L2": 1
+      },
+      "old_pairs_reused": 171,
+      "problem_view": {
+        "both_adjacent": [],
+        "edges": 4,
+        "ids": {
+          "RT-C2-04": [
+            "R-C2-002"
+          ],
+          "RT-C3-08": [
+            "R-C3-011",
+            "R-C3-012",
+            "R-C3-014"
+          ]
+        },
+        "threads": 2
+      },
+      "repeat_delta": [
+        0,
+        0
+      ],
+      "within": 231
+    },
+    "2026-03": {
+      "added": 35,
+      "added_pair_sha256": "255d38395ca3d61b48b4ec754e1c2c72873ff1685a22842a380487e0300a1300",
+      "added_pairs": 2030,
+      "cross": 1435,
+      "cumulative": 76,
+      "levels": {
+        "L1": 28,
+        "L2": 7
+      },
+      "old_pairs_reused": 820,
+      "problem_view": {
+        "both_adjacent": [
+          "RT-C2-04"
+        ],
+        "edges": 19,
+        "ids": {
+          "RT-C1-01": [
+            "R-C1-034",
+            "R-C1-049",
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "RT-C1-02": [
+            "R-C1-043",
+            "R-C3-003"
+          ],
+          "RT-C1-03": [
+            "R-C1-047"
+          ],
+          "RT-C2-04": [
+            "R-C2-002",
+            "R-C2-003",
+            "R-C2-004"
+          ],
+          "RT-C2-05": [
+            "R-C2-007"
+          ],
+          "RT-C2-06": [
+            "R-C2-006"
+          ],
+          "RT-C2-07": [
+            "R-C2-001"
+          ],
+          "RT-C3-08": [
+            "R-C3-011",
+            "R-C3-012",
+            "R-C3-014"
+          ],
+          "RT-C3-10": [
+            "R-C3-008"
+          ],
+          "RT-C4-11": [
+            "R-C4-038",
+            "R-C4-040"
+          ]
+        },
+        "threads": 10
+      },
+      "repeat_delta": [
+        0,
+        0
+      ],
+      "within": 595
+    }
+  },
+  "schema": "T01-F1-replay-1",
+  "screening_blobs": {
+    "2026-01": "a3c15d492dfaf5cea355d90741f48ba3f84049ad",
+    "2026-02": "a979f6a62ae2bec3a267dece6e1afb2407fb809c",
+    "2026-03": "cea7e2bf86bc6b829abbfec8c0d0d24903cb8bfd",
+    "2026-04": "2fd4def130f91decc9ba9c64b1b3110d81503edf"
+  },
+  "snapshot_source": "ac4bc2d7be7854db51240278e1e1bc46b65c53ad"
+}
