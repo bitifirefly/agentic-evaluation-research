@@ -1,0 +1,2001 @@
+{
+  "version": 1,
+  "month": "2026-04",
+  "checked": "2026-12-19",
+  "source_catalog_commit": "ac4bc2d7be7854db51240278e1e1bc46b65c53ad",
+  "source_catalog_blob": "209b1d57356ba4aba409eee8b765daf5d8656d78",
+  "state": "M04-A-complete-limited-coverage",
+  "note": "仅存量分流及前月线索回收，无正式L1/L2纳入；未完成开放检索、无ID日期复核或全文审读。",
+  "records": [
+    {
+      "catalog_id": "framework-bug-triggers",
+      "title": "Understanding Bugs in Modern Agentic Frameworks: A Study of Symptoms, Root Causes, and Triggering Conditions",
+      "url": "https://arxiv.org/abs/2604.08906",
+      "arxiv": "2604.08906",
+      "doi": "10.1145/3832783.3834378",
+      "first_public_date": "2026-04",
+      "publication_date": "2026-10",
+      "date_source": "https://arxiv.org/abs/2604.08906",
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "五层框架缺陷分类及触发条件挖掘；初版题名 Dissecting Bug Triggers and Failure Modes in Modern Agentic Frameworks: An Empirical Study，后续题名/实验调整待C核对。",
+      "topics": [
+        "testability",
+        "diagnosis",
+        "generation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.08906"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.08906v1",
+          "note": "初版题名及摘要核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-10",
+          "source": "https://arxiv.org/abs/2604.08906"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://arxiv.org/abs/2604.08906",
+          "note": "沿用既有目录发表事件，C复核"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月；提交日另记，未穷尽此前公开史。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "flare",
+      "title": "FLARE: Agentic Coverage-Guided Fuzzing for LLM-Based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2604.05289",
+      "arxiv": "2604.05289",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.05289",
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "从多智能体定义抽取规格、测试预言与覆盖空间，覆盖引导测试；C核查缺陷检出、覆盖判据及合法行为。",
+      "topics": [
+        "fuzzing",
+        "testability",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.05289"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-07",
+          "source": "https://arxiv.org/abs/2604.05289"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月；提交日另记，未穷尽此前公开史。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "traceelephant",
+      "title": "Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2604.22708",
+      "arxiv": "2604.22708",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2604.22708",
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "完整执行轨迹与可重放环境的故障归因基准，C核查真值、因果证据及可复现性。",
+      "topics": [
+        "diagnosis",
+        "evaluation",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.22708"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-24",
+          "source": "https://arxiv.org/abs/2604.22708"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://aclanthology.org/2026.acl-long.912/",
+          "note": "沿用既有目录发表事件，C复核"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月；提交日另记，未穷尽此前公开史。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "divert",
+      "title": "Efficient Agent Evaluation via Diversity-Guided User Simulation",
+      "url": "https://arxiv.org/abs/2604.21480",
+      "arxiv": "2604.21480",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2604.21480",
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "基于快照的多轮用户模拟、分支探索与覆盖，C核查状态可重放及缺陷检出成本。",
+      "topics": [
+        "generation",
+        "fuzzing",
+        "evaluation",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.21480"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-23",
+          "source": "https://arxiv.org/abs/2604.21480"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://aclanthology.org/2026.acl-industry.112/",
+          "note": "沿用既有目录发表事件，C复核"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月；提交日另记，未穷尽此前公开史。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "errorprobe",
+      "title": "Towards Self-Improving Error Diagnosis in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2604.17658",
+      "arxiv": "2604.17658",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2604.17658",
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "基于异常追溯、可执行证据验证假设及经过验证的记忆，C核查独立真值与实际修复闭环。",
+      "topics": [
+        "diagnosis",
+        "oracle",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.17658"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-19",
+          "source": "https://arxiv.org/abs/2604.17658"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://aclanthology.org/2026.findings-acl.98/",
+          "note": "沿用既有目录发表事件，C复核"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月；提交日另记，未穷尽此前公开史。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "aj-bench",
+      "title": "AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation",
+      "url": "https://arxiv.org/abs/2604.18240",
+      "arxiv": "2604.18240",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2604.18240",
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "评价具备环境交互的裁判Agent，区分取证、状态核验及过程核验；C核查裁判真值、误放行/误拒及交叉任务有效性。",
+      "topics": [
+        "oracle",
+        "evaluation",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.18240"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-20",
+          "source": "https://arxiv.org/abs/2604.18240"
+        },
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://aclanthology.org/2026.findings-acl.1269/",
+          "note": "沿用既有目录发表事件，C复核"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月；提交日另记，未穷尽此前公开史。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "skills-credential-risk",
+      "title": "How Your Credentials Are Leaked by LLM Agent Skills: An Empirical Study",
+      "url": "https://arxiv.org/abs/2604.03070",
+      "arxiv": "2604.03070",
+      "doi": "10.1145/3832783.3834373",
+      "first_public_date": "2026-04",
+      "publication_date": "2026-10",
+      "date_source": "https://arxiv.org/abs/2604.03070",
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "既有正式版补获初版别名 Credential Leakage in LLM Agent Skills: A Large-Scale Empirical Study；静态与隔离执行相结合的Skill安全测试。",
+      "topics": [
+        "security",
+        "testability",
+        "verification"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.03070"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.03070v1",
+          "note": "初版题名及摘要核查"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-03",
+          "source": "https://arxiv.org/abs/2604.03070"
+        },
+        {
+          "type": "publication",
+          "date": "2026-10",
+          "source": "https://doi.org/10.1145/3832783.3834373",
+          "note": "沿用既有目录发表事件，C复核"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按arXiv公告编号月；提交日另记，未穷尽此前公开史。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": null,
+      "title": "AgentWebBench: Benchmarking Multi-Agent Coordination in Agentic Web",
+      "url": "https://arxiv.org/abs/2604.10938",
+      "arxiv": "2604.10938",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.10938",
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "M03-B2保留线索，协作检索与证据质量评测；主要为领域任务能力，待核是否直接贡献测试科学。",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.10938"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-13",
+          "source": "https://arxiv.org/abs/2604.10938"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按arXiv公告编号月；提交日另记，未穷尽此前公开史。",
+      "date_rule_source": "https://info.arxiv.org/help/availability.html",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "agentspec",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "url": "https://arxiv.org/abs/2503.18666",
+      "arxiv": "2503.18666",
+      "doi": null,
+      "first_public_date": "2025-03",
+      "publication_date": "2026-04",
+      "date_source": "https://arxiv.org/abs/2503.18666",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "更早首公开，四月不是新增月份。",
+      "topics": [
+        "verification",
+        "security",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2503.18666",
+          "note": "原始摘要和版本史"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication-or-catalog-date",
+          "date": "2026-04",
+          "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/29/AgentSpec-Customizable-Runtime-Enforcement-for-Safe-and-Reliable-LLM-Agents"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "specops",
+      "title": "SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments",
+      "url": "https://arxiv.org/abs/2603.10268",
+      "arxiv": "2603.10268",
+      "doi": "10.1145/3744916.3787778",
+      "first_public_date": "2026-03",
+      "publication_date": "2026-04",
+      "date_source": "https://arxiv.org/abs/2603.10268",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "已纳入2026-03冻结样本，不重复计数；目录日期为出版/版本事件。",
+      "topics": [
+        "generation",
+        "testability",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.10268",
+          "note": "沿用已核月度记录"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication-or-catalog-date",
+          "date": "2026-04",
+          "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "beyond-final-code",
+      "title": "Beyond Final Code: A Process-Oriented Error Analysis of Software Development Agents in Real-World GitHub Scenarios",
+      "url": "https://arxiv.org/abs/2503.12374",
+      "arxiv": "2503.12374",
+      "doi": null,
+      "first_public_date": "2025-03",
+      "publication_date": "2026-04",
+      "date_source": "https://arxiv.org/abs/2503.12374",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "更早首公开，四月不是新增月份。",
+      "topics": [
+        "diagnosis",
+        "evaluation",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2503.12374",
+          "note": "原始摘要和版本史"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication-or-catalog-date",
+          "date": "2026-04",
+          "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/98/Beyond-Final-Code-A-Process-Oriented-Error-Analysis-of-Software-Development-Agents-i"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "agentfixer",
+      "title": "AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems",
+      "url": "https://arxiv.org/abs/2603.29848",
+      "arxiv": "2603.29848",
+      "doi": "10.1145/3786167.3788427",
+      "first_public_date": "2026-03",
+      "publication_date": "2026-04-12",
+      "date_source": "https://arxiv.org/abs/2603.29848",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "已纳入2026-03冻结样本，不重复计数；目录日期为出版/版本事件。",
+      "topics": [
+        "diagnosis",
+        "oracle",
+        "regression"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.29848",
+          "note": "沿用已核月度记录"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication-or-catalog-date",
+          "date": "2026-04-12",
+          "source": "https://doi.org/10.1145/3786167.3788427"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "dills-diagnosis",
+      "title": "DiLLS: Interactive Diagnosis of LLM-based Multi-agent Systems via Layered Summary of Agent Behaviors",
+      "url": "https://arxiv.org/abs/2602.05446",
+      "arxiv": "2602.05446",
+      "doi": "10.1145/3772318.3790815",
+      "first_public_date": "2026-02",
+      "publication_date": "2026-04-13",
+      "date_source": "https://arxiv.org/abs/2602.05446",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "已纳入2026-02冻结样本，不重复计数；目录日期为出版/版本事件。",
+      "topics": [
+        "diagnosis",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.05446",
+          "note": "沿用已核月度记录"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication-or-catalog-date",
+          "date": "2026-04-13",
+          "source": "https://doi.org/10.1145/3772318.3790815"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "agenttrace-causal-graph",
+      "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2603.14688",
+      "arxiv": "2603.14688",
+      "doi": null,
+      "first_public_date": "2026-03",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2603.14688",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "已纳入2026-03冻结样本，不重复计数；目录日期为出版/版本事件。",
+      "topics": [
+        "diagnosis",
+        "reliability",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.14688",
+          "note": "沿用已核月度记录"
+        }
+      ],
+      "events": [
+        {
+          "type": "catalog-date-not-verified-publication",
+          "date": "2026-04",
+          "source": "https://arxiv.org/abs/2603.14688"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "coding-tool-security",
+      "title": "Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment",
+      "url": "https://arxiv.org/abs/2509.05755",
+      "arxiv": "2509.05755",
+      "doi": null,
+      "first_public_date": "2025-09",
+      "publication_date": "2026-10",
+      "date_source": "https://arxiv.org/abs/2509.05755",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "更早首公开，四月不是新增月份。",
+      "topics": [
+        "security",
+        "verification",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2509.05755",
+          "note": "原始摘要和版本史"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication-or-catalog-date",
+          "date": "2026-10",
+          "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/176/Red-Teaming-Coding-Agents-from-a-Tool-Invocation-Perspective-An-Empirical-Security-A"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "car-bench",
+      "title": "CAR-bench: Evaluating the Consistency and Limit-Awareness of LLM Agents under Real-World Uncertainty",
+      "url": "https://arxiv.org/abs/2601.22027",
+      "arxiv": "2601.22027",
+      "doi": null,
+      "first_public_date": "2026-01",
+      "publication_date": "2026-07",
+      "date_source": "https://arxiv.org/abs/2601.22027",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "首公开线索早于四月；既有迟到补录待办，独立修订原月份，不改变冻结样本。",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.22027",
+          "note": "原始摘要和版本史"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication-or-catalog-date",
+          "date": "2026-07",
+          "source": "https://aclanthology.org/2026.acl-long.1886/"
+        },
+        {
+          "type": "late-discovery-queue",
+          "date": "2026-12-19",
+          "source": "https://arxiv.org/abs/2601.22027"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "causalarmor",
+      "title": "Causal Armor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+      "url": "https://arxiv.org/abs/2602.07918",
+      "arxiv": "2602.07918",
+      "doi": null,
+      "first_public_date": "2026-02",
+      "publication_date": "2026",
+      "date_source": "https://arxiv.org/abs/2602.07918",
+      "checked": "2026-12-19",
+      "decision": "excluded",
+      "reason": "首公开线索早于四月；既有迟到补录待办，独立修订原月份，不改变冻结样本。",
+      "topics": [
+        "security",
+        "verification",
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.07918",
+          "note": "本轮原始摘要及版本史已复核"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication-or-catalog-date",
+          "date": "2026",
+          "source": "https://research.google/pubs/causal-armor-efficient-indirect-prompt-injection-guardrails-via-causal-attribution/"
+        },
+        {
+          "type": "late-discovery-queue",
+          "date": "2026-12-19",
+          "source": "https://arxiv.org/abs/2602.07918"
+        }
+      ],
+      "recommendation": "outside-month",
+      "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": "agentsuite",
+      "title": "AgentSuite: Toward More Reliable Agent Evaluation with a Component-Based Benchmark Auditing Pipeline",
+      "url": "https://proceedings.mlr.press/v306/suh26a.html",
+      "arxiv": null,
+      "doi": null,
+      "first_public_date": null,
+      "publication_date": "2026-07",
+      "date_source": null,
+      "checked": "2026-12-19",
+      "decision": "pending",
+      "reason": "OpenReview仍需验证，PMLR七月正式记录不能证实首次公开月份；暂不归四月。",
+      "topics": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/suh26a.html"
+        },
+        {
+          "level": "abstract",
+          "source": "https://github.com/Agent-Suite/AgentSuite"
+        },
+        {
+          "level": "abstract",
+          "source": "https://api.github.com/repos/Agent-Suite/AgentSuite",
+          "note": "仅仓库创建日期证据，不是论文首次公开"
+        },
+        {
+          "level": "abstract",
+          "source": "https://openreview.net/forum?id=2Exmr1eIKZ",
+          "note": "访问遇验证页面；非日期证据"
+        }
+      ],
+      "events": [
+        {
+          "type": "publication",
+          "date": "2026-07",
+          "source": "https://proceedings.mlr.press/v306/suh26a.html"
+        }
+      ],
+      "recommendation": "unassigned-date",
+      "discovery_batch": "M04-A"
+    }
+  ],
+  "searches": [
+    {
+      "batch": "M04-A",
+      "source": "GitHub catalog, M01–M03 screenings and candidates",
+      "query": "全175条按前月证据、arXiv公告编号、目录日期、既有别名分流",
+      "checked": "2026-12-19",
+      "result": "175条；自动候选0且成功扫描null"
+    },
+    {
+      "batch": "M04-A",
+      "source": "arXiv 原始摘要、版本史",
+      "query": [
+        "2604.08906",
+        "2604.05289",
+        "2604.22708",
+        "2604.21480",
+        "2604.17658",
+        "2604.18240",
+        "2604.03070",
+        "2604.10938",
+        "2503.18666",
+        "2503.12374",
+        "2509.05755",
+        "2601.22027",
+        "2602.07918",
+        "2604.08906v1",
+        "2604.03070v1"
+      ],
+      "checked": "2026-12-19",
+      "result": "四月8项原始记录；两项初版题名；CausalArmor原始摘要和版本史再次核实。"
+    },
+    {
+      "batch": "M04-A",
+      "source": "web及OpenReview/PMLR",
+      "query": [
+        "AgentSuite Component-Based Benchmark Auditing preprint 2026 April OpenReview",
+        "AgentInspect Diagnosing Behavioral Failures arxiv preprint 2026",
+        "The Scaling Paradox Realistic MCP Faults arxiv",
+        "RefineAct Automatic Runtime Verification arxiv 2026"
+      ],
+      "checked": "2026-12-19",
+      "result": "AgentSuite验证墙，AgentInspect/RefineAct机构线索不证实首公开日期；未重新逐题穷尽无ID队列，开放及会议检索待B。"
+    }
+  ],
+  "seed_audit": {
+    "catalog_total": 175,
+    "tracking_teams": 55,
+    "automatic_candidates": 0,
+    "automatic_scan_last_success": null,
+    "disposition_counts": {
+      "other-arxiv-announcement-month-hint": 67,
+      "no-arxiv-unassigned-or-dated-organization-note": 13,
+      "prior-screened-date": 78,
+      "unassigned-date": 1,
+      "april-direct-pending": 7,
+      "outside-month-detailed": 9
+    },
+    "records": [
+      {
+        "catalog_id": "alpha-smith",
+        "arxiv": "2612.20320",
+        "catalog_date": "2026-12-13",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentest",
+        "arxiv": "2610.28116",
+        "catalog_date": "2026-10-20",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "harnesstester",
+        "arxiv": "2610.04921",
+        "catalog_date": "2026-10-04",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentbug-smith",
+        "arxiv": "2609.37864",
+        "catalog_date": "2026-09-29",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "tangent",
+        "arxiv": "2608.08413",
+        "catalog_date": "2026-10-12",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentinspect",
+        "arxiv": null,
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "agentrx",
+        "arxiv": "2602.02475",
+        "catalog_date": "2026-10",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "reliability",
+        "arxiv": "2602.16666",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "hal",
+        "arxiv": "2510.11977",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "mast",
+        "arxiv": "2503.13657",
+        "catalog_date": "2025",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint",
+        "alias_source": "https://arxiv.org/abs/2503.13657",
+        "alias_note": "既有证据线索，未修改目录"
+      },
+      {
+        "catalog_id": "qa-practices",
+        "arxiv": "2609.17698",
+        "catalog_date": "2026-09-15",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "trace-trial",
+        "arxiv": "2610.32285",
+        "catalog_date": "2026-10-23",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "emerging-trends",
+        "arxiv": null,
+        "catalog_date": "2026-10-19",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "crux-followup",
+        "arxiv": null,
+        "catalog_date": "2026-10-20",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "enterprise-eval",
+        "arxiv": "2611.14493",
+        "catalog_date": "2026-11-10",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "blackbox-selection",
+        "arxiv": "2611.34617",
+        "catalog_date": "2026-11",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "tap-formal",
+        "arxiv": "2612.19882",
+        "catalog_date": "2026-12-12",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "log-analysis",
+        "arxiv": "2605.08545",
+        "catalog_date": "2026-05-08",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "life-after-saturation",
+        "arxiv": "2606.26158",
+        "catalog_date": "2026-06-23",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "inference-flaws",
+        "arxiv": "2411.17501",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "crux-shadow",
+        "arxiv": "2607.27191",
+        "catalog_date": "2026-07-29",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "map-production",
+        "arxiv": "2512.04123",
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "yehudai-agent-survey",
+        "arxiv": "2503.16416",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint",
+        "alias_source": "https://arxiv.org/abs/2503.16416",
+        "alias_note": "既有证据线索，未修改目录"
+      },
+      {
+        "catalog_id": "agentbeats",
+        "arxiv": "2606.13608",
+        "catalog_date": "2026-06-11",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentsuite",
+        "arxiv": null,
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "unassigned-date"
+      },
+      {
+        "catalog_id": "pulse-human-agent",
+        "arxiv": "2510.09801",
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentic-confidence",
+        "arxiv": "2601.15778",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "leaderboard-reliability",
+        "arxiv": "2610.00651",
+        "catalog_date": "2026-09-30",
+        "first_public_date": "2026-09-30",
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "metr-horizon-assumptions",
+        "arxiv": null,
+        "catalog_date": "2026-03-20",
+        "first_public_date": "2026-03-20",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "metr-swe-prs",
+        "arxiv": null,
+        "catalog_date": "2026-03-10",
+        "first_public_date": "2026-03-10",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agent-eval-boundary",
+        "arxiv": "2607.06873",
+        "catalog_date": "2026-07-08",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "ata-meta-agent",
+        "arxiv": null,
+        "catalog_date": "2026-03",
+        "first_public_date": "2025-08",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "structural-testing-industry",
+        "arxiv": "2601.18827",
+        "catalog_date": "2026-01-25",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "logichunter",
+        "arxiv": "2607.06195",
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "sensei-e2e",
+        "arxiv": null,
+        "catalog_date": "2026-03",
+        "first_public_date": "2025",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "sensei-reverse",
+        "arxiv": null,
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "agent-reactive-bugs",
+        "arxiv": "2607.15684",
+        "catalog_date": "2026-07-17",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "sail-testing-practices",
+        "arxiv": "2509.19185",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "framework-bug-triggers",
+        "arxiv": "2604.08906",
+        "catalog_date": "2026-10",
+        "first_public_date": "2026-04",
+        "disposition": "april-direct-pending"
+      },
+      {
+        "catalog_id": "flare",
+        "arxiv": "2604.05289",
+        "catalog_date": "2026-04-07",
+        "first_public_date": "2026-04",
+        "disposition": "april-direct-pending"
+      },
+      {
+        "catalog_id": "hacker-fixer",
+        "arxiv": "2606.08960",
+        "catalog_date": "2026-06-08",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agent-noise-bench",
+        "arxiv": "2602.11348",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agent-robust-bench",
+        "arxiv": "2605.11928",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "toolmaze",
+        "arxiv": "2606.05806",
+        "catalog_date": "2026-06-04",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "mcp-injector",
+        "arxiv": null,
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "maintaining-benchmarks",
+        "arxiv": "2609.34262",
+        "catalog_date": "2026-09-28",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "protocol-validity",
+        "arxiv": "2607.22368",
+        "catalog_date": "2026-07-24",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "reward-hacking-agents",
+        "arxiv": "2603.11337",
+        "catalog_date": "2026",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agentlens",
+        "arxiv": "2605.12925",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "whowhen-pro",
+        "arxiv": "2607.09996",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "traceelephant",
+        "arxiv": "2604.22708",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-04",
+        "disposition": "april-direct-pending"
+      },
+      {
+        "catalog_id": "verifymas",
+        "arxiv": "2605.17467",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentforesight",
+        "arxiv": "2605.08715",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "harnessfix",
+        "arxiv": "2606.06324",
+        "catalog_date": "2026-06-04",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "probe-recovery",
+        "arxiv": "2605.08717",
+        "catalog_date": "2026-05",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "oat-attribution",
+        "arxiv": "2607.12747",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "cam-causal-analysis",
+        "arxiv": "2602.02138",
+        "catalog_date": "2026-10",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agentdebugx",
+        "arxiv": "2607.18754",
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "apr-agent-traceability",
+        "arxiv": null,
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "agentspec",
+        "arxiv": "2503.18666",
+        "catalog_date": "2026-04",
+        "first_public_date": "2025-03",
+        "disposition": "outside-month-detailed"
+      },
+      {
+        "catalog_id": "refineact",
+        "arxiv": null,
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "agentpex",
+        "arxiv": "2603.23806",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "monitoring-monitorability",
+        "arxiv": "2512.18311",
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "sleight-bench",
+        "arxiv": "2605.16626",
+        "catalog_date": "2026-05-15",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "metr-monitorability",
+        "arxiv": "2612.25063",
+        "catalog_date": "2026-12-15",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint",
+        "alias_source": "https://arxiv.org/abs/2612.25063",
+        "alias_note": "既有证据线索，未修改目录"
+      },
+      {
+        "catalog_id": "siren",
+        "arxiv": null,
+        "catalog_date": "2026-11-24",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "ipi-public-competition",
+        "arxiv": "2603.15714",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "untrusted-content-masking",
+        "arxiv": "2607.05277",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "vfm-governance",
+        "arxiv": "2611.23074",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "pi-hunter",
+        "arxiv": "2606.12737",
+        "catalog_date": "2026-06",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "causalarmor",
+        "arxiv": "2602.07918",
+        "catalog_date": "2026",
+        "first_public_date": "2026-02",
+        "disposition": "outside-month-detailed",
+        "alias_source": "https://arxiv.org/abs/2602.07918",
+        "alias_note": "既有证据线索，未修改目录"
+      },
+      {
+        "catalog_id": "ama-bench",
+        "arxiv": "2602.22769",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "evomembench",
+        "arxiv": "2605.18421",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "compact-bench",
+        "arxiv": "2611.25673",
+        "catalog_date": "2026-11-19",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "coop2",
+        "arxiv": "2603.00349",
+        "catalog_date": "2026",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agentworld-collaboration",
+        "arxiv": "2609.31590",
+        "catalog_date": "2026-09-25",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentcollabbench",
+        "arxiv": "2605.08647",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "collaboration-saturation",
+        "arxiv": null,
+        "catalog_date": "2026-07-24",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "lost-in-simulation",
+        "arxiv": "2601.17087",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "collaborative-gym",
+        "arxiv": "2412.15701",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "scaling-collaborative-effort",
+        "arxiv": null,
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "deskcraft",
+        "arxiv": "2606.03103",
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "metr-time-horizon-11",
+        "arxiv": null,
+        "catalog_date": "2026-01-29",
+        "first_public_date": "2026-01-29",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "specops",
+        "arxiv": "2603.10268",
+        "catalog_date": "2026-04",
+        "first_public_date": "2026-03",
+        "disposition": "outside-month-detailed"
+      },
+      {
+        "catalog_id": "beyond-final-code",
+        "arxiv": "2503.12374",
+        "catalog_date": "2026-04",
+        "first_public_date": "2025-03",
+        "disposition": "outside-month-detailed"
+      },
+      {
+        "catalog_id": "llmmas-otel",
+        "arxiv": "2608.24271",
+        "catalog_date": "2026-05",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "ramp-ai-config",
+        "arxiv": "2608.25241",
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint",
+        "alias_source": "https://arxiv.org/abs/2608.25241",
+        "alias_note": "M03搜索线索，未完整复核"
+      },
+      {
+        "catalog_id": "agentfixer",
+        "arxiv": "2603.29848",
+        "catalog_date": "2026-04-12",
+        "first_public_date": "2026-03",
+        "disposition": "outside-month-detailed"
+      },
+      {
+        "catalog_id": "agentchaosbench",
+        "arxiv": "2608.14680",
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentbreaker",
+        "arxiv": null,
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "coding-tool-security",
+        "arxiv": "2509.05755",
+        "catalog_date": "2026-10",
+        "first_public_date": "2025-09",
+        "disposition": "outside-month-detailed",
+        "alias_source": "https://arxiv.org/abs/2509.05755",
+        "alias_note": "既有证据线索，未修改目录"
+      },
+      {
+        "catalog_id": "skills-credential-risk",
+        "arxiv": "2604.03070",
+        "catalog_date": "2026-10",
+        "first_public_date": "2026-04",
+        "disposition": "april-direct-pending",
+        "alias_source": "https://arxiv.org/abs/2604.03070",
+        "alias_note": "既有证据线索，未修改目录"
+      },
+      {
+        "catalog_id": "wink-recovery",
+        "arxiv": "2602.17037",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agent-config-study",
+        "arxiv": "2602.14690",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "rely-se",
+        "arxiv": null,
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "memoryarena",
+        "arxiv": "2602.16313",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "loca-bench",
+        "arxiv": "2602.07962",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agenthijack",
+        "arxiv": "2605.25707",
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "protocolbench",
+        "arxiv": "2510.17149",
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "divert",
+        "arxiv": "2604.21480",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-04",
+        "disposition": "april-direct-pending"
+      },
+      {
+        "catalog_id": "car-bench",
+        "arxiv": "2601.22027",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-01",
+        "disposition": "outside-month-detailed",
+        "alias_source": "https://arxiv.org/abs/2601.22027",
+        "alias_note": "既有证据线索，未修改目录"
+      },
+      {
+        "catalog_id": "gauge",
+        "arxiv": "2609.12191",
+        "catalog_date": "2026-10",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "traject-bench",
+        "arxiv": "2510.04550",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "computer-agent-arena",
+        "arxiv": null,
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "no-arxiv-unassigned-or-dated-organization-note"
+      },
+      {
+        "catalog_id": "managerbench",
+        "arxiv": "2510.00857",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "cooperbench",
+        "arxiv": "2601.13295",
+        "catalog_date": "2026-01-19",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "mobilesafetybench",
+        "arxiv": "2410.17520",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "researchenvbench",
+        "arxiv": "2603.06739",
+        "catalog_date": "2026-08",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "tau2-bench",
+        "arxiv": "2506.07982",
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "swe-bench-pro",
+        "arxiv": "2509.16941",
+        "catalog_date": "2026-07",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentracer",
+        "arxiv": "2509.03312",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "openagentsafety",
+        "arxiv": "2507.06134",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "gaia2",
+        "arxiv": "2602.11964",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "dover",
+        "arxiv": "2512.06749",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "swe-milestone",
+        "arxiv": "2603.13428",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "mcpmark",
+        "arxiv": "2509.24002",
+        "catalog_date": "2026",
+        "first_public_date": null,
+        "disposition": "other-arxiv-announcement-month-hint"
+      },
+      {
+        "catalog_id": "agentic-uq",
+        "arxiv": "2601.15703",
+        "catalog_date": "2026-10",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "errorprobe",
+        "arxiv": "2604.17658",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-04",
+        "disposition": "april-direct-pending"
+      },
+      {
+        "catalog_id": "aj-bench",
+        "arxiv": "2604.18240",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-04",
+        "disposition": "april-direct-pending"
+      },
+      {
+        "catalog_id": "maestro-mas",
+        "arxiv": "2601.00481",
+        "catalog_date": "2026-01",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "wildagteval",
+        "arxiv": "2601.00268",
+        "catalog_date": "2026-10",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "reliabilitybench",
+        "arxiv": "2601.06112",
+        "catalog_date": "2026-01",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "when-agents-fail-to-act",
+        "arxiv": "2601.16280",
+        "catalog_date": "2026-05",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "safepro",
+        "arxiv": "2601.06663",
+        "catalog_date": "2026-01",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "aema",
+        "arxiv": "2601.11903",
+        "catalog_date": "2026-01-27",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "beyond-success-rate",
+        "arxiv": null,
+        "catalog_date": "2026-01-27",
+        "first_public_date": "2026-01-27",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "certifying-agent-risks",
+        "arxiv": null,
+        "catalog_date": "2026-01-27",
+        "first_public_date": "2026-01-27",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "trustbench-runtime",
+        "arxiv": "2603.09157",
+        "catalog_date": "2026-01-27",
+        "first_public_date": "2026-01-27",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "tool-hallucination-representations",
+        "arxiv": "2601.05214",
+        "catalog_date": "2026-01-27",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "gaming-the-judge",
+        "arxiv": "2601.14691",
+        "catalog_date": "2026-10",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "dfah-replayable-financial",
+        "arxiv": "2601.15322",
+        "catalog_date": "2026-01",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "trajectory-guard",
+        "arxiv": "2601.00516",
+        "catalog_date": "2026-01-27",
+        "first_public_date": "2026-01",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "intentguard",
+        "arxiv": null,
+        "catalog_date": "2026-01-27",
+        "first_public_date": "2026-01-27",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agenttrace-observability",
+        "arxiv": "2602.10133",
+        "catalog_date": "2026-01-27",
+        "first_public_date": "2026-01-27",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "mas-prove",
+        "arxiv": "2602.03053",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "mas-fire",
+        "arxiv": "2602.19843",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "chief-failure-attribution",
+        "arxiv": "2602.23701",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "pcas",
+        "arxiv": "2602.16708",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "dills-diagnosis",
+        "arxiv": "2602.05446",
+        "catalog_date": "2026-04-13",
+        "first_public_date": "2026-02",
+        "disposition": "outside-month-detailed"
+      },
+      {
+        "catalog_id": "skillsbench",
+        "arxiv": "2602.12670",
+        "catalog_date": "2026-02-10",
+        "first_public_date": "2026-02-10",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "canonical-path-deviation",
+        "arxiv": "2602.19008",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "mt-agentrisk-toolshield",
+        "arxiv": "2602.13379",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agentlab-long-horizon",
+        "arxiv": "2602.16901",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agentdyn",
+        "arxiv": "2602.03117",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agentpi-landscape",
+        "arxiv": "2602.10453",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "skill-inject",
+        "arxiv": "2602.20156",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "silent-egress",
+        "arxiv": "2602.22450",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "general-agentbench",
+        "arxiv": "2602.18998",
+        "catalog_date": "2026-02",
+        "first_public_date": "2026-02",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "swe-abs",
+        "arxiv": "2603.00520",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "safeaudit",
+        "arxiv": "2603.18245",
+        "catalog_date": "2026-10",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "procedure-aware-eval",
+        "arxiv": "2603.03116",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agentprocessbench",
+        "arxiv": "2603.14465",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "tau-knowledge",
+        "arxiv": "2603.04370",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "glean-verification",
+        "arxiv": "2603.02798",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "vision2web",
+        "arxiv": "2603.26648",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "swe-skills-bench",
+        "arxiv": "2603.15401",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "beyond-pass1-reliability",
+        "arxiv": "2603.29231",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "efficient-agent-benchmarking",
+        "arxiv": "2603.23749",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "skilltester",
+        "arxiv": "2603.28815",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agentassay",
+        "arxiv": "2603.02601",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "mp-bench",
+        "arxiv": "2603.25001",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "agenttrace-causal-graph",
+        "arxiv": "2603.14688",
+        "catalog_date": "2026-04",
+        "first_public_date": "2026-03",
+        "disposition": "outside-month-detailed"
+      },
+      {
+        "catalog_id": "trajeval-coherence-collapse",
+        "arxiv": "2603.24631",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "eager-failure-management",
+        "arxiv": "2603.21522",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "can-ai-agents-agree",
+        "arxiv": "2603.01213",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "tool-affordance-safety",
+        "arxiv": "2603.20320",
+        "catalog_date": "2026-08-12",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "verigrey",
+        "arxiv": "2603.17639",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "chainfuzzer",
+        "arxiv": "2603.12614",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "trace-based-assurance",
+        "arxiv": "2603.18096",
+        "catalog_date": "2026",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "solver-aided-policy-verification",
+        "arxiv": "2603.20449",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "cloud-opsbench",
+        "arxiv": "2603.00468",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "enterpriseops-gym",
+        "arxiv": "2603.13594",
+        "catalog_date": "2026-07",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "androtmem",
+        "arxiv": "2603.18429",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "astra-bench",
+        "arxiv": "2603.01357",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      },
+      {
+        "catalog_id": "graph-self-healing-tool-routing",
+        "arxiv": "2603.01548",
+        "catalog_date": "2026-03",
+        "first_public_date": "2026-03",
+        "disposition": "prior-screened-date"
+      }
+    ]
+  }
+}
