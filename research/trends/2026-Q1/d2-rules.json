@@ -1,0 +1,128 @@
+{
+  "status": "draft-not-approved",
+  "date": "2026-12-19",
+  "source_base": "20d5c403e734e16d07bcd81e814bde81394ebcff",
+  "scope": "D2 exploratory overlay; editorial thresholds developed after seeing Q1, not preregistered or externally validated; three-month thresholds and independent evidence are proposed minimums for this trial, not universal laws.",
+  "common_gate": {
+    "direct_problem": "固定可操作问题；至少两不同冻结月的直接同问题边；仅相邻/互补/术语不算。",
+    "historical_source": "证据本身有可核历史版本及时间锚；冻结首次公开归属与正文版本、正式发表分离。不能把后期稿回填。",
+    "reported_experiment": "两端定向原文支持具体操作及作者报告；设计、摘要只支持信号。若是概念/方法贡献，也需明确验证对象，不能以作者设计示例当实验。",
+    "independent_evidence": "至少两可核的独立研究组和相应关键证据；作者身份、合作、任务/轨迹/标签、代码/模型与实验设计复用分别记录；相同祖先不必取消创新但同一数据不能重复计独立验证。未知为null。",
+    "coverage": "声明限定样本及检索差异；对基于新增、未检出、增长、消失的判断需可比较覆盖和前置窗口。覆盖不足时只报正向观察，不报总体热度、缺席或增长；在本试验中正式认证仍挂起。",
+    "counterexample_check": "按同问题、同判据、适用边界搜索有反证的原始论文；明确不同真值、样本选择、共同基准、版本、替代解释。未核不能通过。",
+    "independent_review": "真实独立研究者在隐藏旧标签的证据包上复核、保留分歧；本编辑器自审不能算。正式定稿仍需负责人审阅。"
+  },
+  "types": {
+    "persistent": {
+      "label": "持续型",
+      "evidence": [
+        "每一声称相邻月之间有直接问题边；两个月为重复观察候选，三个连续月是本试验较严格的连续观察条件",
+        "在至少两个独立研究组的原文实证证据下验证同问题与范围"
+      ],
+      "required": {
+        "same_operational_problem": "共同问题明确",
+        "direct_adjacent_edges": "声称连续区间每对相邻月存在直接关系",
+        "three_months": "至少三连续冻结月（试验阈值，不是普适事实）",
+        "independent_corroboration": "独立组及实证核实"
+      },
+      "falsifier": "仅1、3月直连不能叫1–3月连续；中月摘要降级、共享数据去重或单篇删除后断开则降级。缺月不能证明消失。"
+    },
+    "emerging": {
+      "label": "新兴型",
+      "evidence": [
+        "先区分首次在本站观察、明确新方法与领域层新兴；核实此前窗口与同义旧方法",
+        "至少两个月的独立后续研究对新机制或可操作新问题具有确证；不能依据论文数增长"
+      ],
+      "required": {
+        "prior_scope_checked": "限定历史窗口及同义检索可比较",
+        "novelty_on_defined_scope": "相对明确基线有具体机制差异",
+        "cross_month_independent_followup": "至少跨两月独立实证跟进",
+        "alternative_growth_checked": "排查覆盖变化和论文版本重复"
+      },
+      "falsifier": "已有早期同问题/同机制论文即否定‘Q1首次出现’这一具体主张；不能否定新的细化机制。未查到早期论文≠首次。"
+    },
+    "convergence": {
+      "label": "收敛型",
+      "evidence": [
+        "共同问题的不同研究组，在后续时点采用可操作等价的核心机制或接口",
+        "证明原先存在不一致/不同路线，后续机制趋同；并区分共同基准、引用复制与独立趋同"
+      ],
+      "required": {
+        "initial_distinct_routes": "早期确有可核不同路线",
+        "later_equivalent_mechanism": "后续机制实质趋同，而非共有关键词",
+        "shared_dependency_checked": "排除单一代码/基准或共同方法祖先造成的假趋同",
+        "time_direction": "至少两月有方向变化"
+      },
+      "falsifier": "不同真假标签、任务尺度或仅共享配对设计时只能认定平行/共同机制信号；没有纵向变化不能称收敛。"
+    },
+    "divergence": {
+      "label": "分化型",
+      "evidence": [
+        "同一可操作问题、跨月份至少两独立解决路线；说明机制、输入输出与假设差异",
+        "对可比较的任务/预言进行共同条件测试，或文献中明确可核的取舍证据；区分互补与冲突"
+      ],
+      "required": {
+        "same_operational_problem": "同缺陷和操作目标",
+        "distinct_solutions": "不同机制且非仅领域或基准换皮",
+        "time_direction": "至少两个不同月份有路线证据",
+        "comparable_tradeoff": "共同条件比较或明确有证据的机制取舍"
+      },
+      "falsifier": "仅不同对象、不同标注真值或互补层，不能判相互竞争/分化；未见比较不等同路线无用。"
+    },
+    "fusion": {
+      "label": "融合型",
+      "evidence": [
+        "两个事先有独立研究定义的技术方向（记录其前期源和月份）",
+        "后期论文明确集成两方向，可定位数据/接口与具体实施、分别贡献的消融或匹配对照"
+      ],
+      "required": {
+        "prior_distinct_directions": "两个此前明确研究方向",
+        "explicit_integration": "原文确认实际集成而非引用或想象",
+        "functional_interface": "可核的输入输出接口",
+        "integration_validation": "有验证或消融证明联合机制贡献"
+      },
+      "falsifier": "只引用、提出结合、框架罗列或可互补皆不能称已融合；单模块可解释结果时保留替代解释。"
+    },
+    "engineering": {
+      "label": "工程化型",
+      "evidence": [
+        "将真实应用测试、可控预生产、真实生产部署及持续运行分别记录",
+        "跨月份存在相同可操作质量机制从研究环境移向真实应用的明确可核联系；记录环境、版本、复位、成本、失败模式；若称持续保障另需运行/回归记录"
+      ],
+      "required": {
+        "linked_earlier_method": "早期与后期同机制有直接证据",
+        "real_target": "真实目标系统，而非仅真实感模拟",
+        "reproducible_workflow": "具体测试/运行环境与判据",
+        "deployment_boundary": "测试/预生产/生产/持续回归界线明确"
+      },
+      "falsifier": "题名 production-like/deployed 不能代替真实目标；一次真实应用试验不是长期生产可靠性或商业验证；未有早期方法桥不成立跨月演化。"
+    },
+    "stalled": {
+      "label": "停滞型",
+      "evidence": [
+        "同一明确可操作问题跨三连续月（试验阈值），至少两独立负结果或作者明确尚未解决及相应实证",
+        "在固定或可校准测试条件下有重复未解决证据；有记录的相关解决路线/正例补检"
+      ],
+      "required": {
+        "repeated_failures": "至少两独立负结果/实际未解决证据",
+        "three_months": "三连续月的直接问题证据",
+        "comparable_conditions": "判据、预算、模型和任务可比较或已分层",
+        "solution_countersearch": "系统回查可能已解决的反例"
+      },
+      "falsifier": "只重复叙述困难、缺少论文、不同指标、后文已给适用条件内方案，均不能认定停滞。反例可以只推翻特定范围。"
+    }
+  },
+  "assessment_states": [
+    "observed-signal",
+    "hypothesis-only",
+    "specific-claim-refuted",
+    "insufficient",
+    "not-assessed",
+    "eligible-for-owner-review"
+  ],
+  "decision_semantics": {
+    "common": "all pass + type-specific criteria all pass => eligible for owner review (not automatic release); explicit contradiction blocks specified claim; unknown or partial => unresolved. Distinct evidence types never pooled into confidence score.",
+    "actual_matrix": "observed-signal: positive but limited evidence; hypothesis-only: not executed/verified; specific-claim-refuted: narrow asserted claim contradicted by evidence, not entire research direction; insufficient: checked gate unavailable; not-assessed: not targeted, not a negative result; eligible-for-owner-review: not used on current Q1."
+  },
+  "runtime_scope": "Unit cases exercise tri-state conjunction only; not automatic scientific classifier. Manual judgment links remain traceable."
+}

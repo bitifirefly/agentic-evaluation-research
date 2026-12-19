@@ -1,0 +1,1288 @@
+{
+  "status": "exploratory-same-editor",
+  "date": "2026-12-19",
+  "base_commit": "20d5c403e734e16d07bcd81e814bde81394ebcff",
+  "frozen_snapshot_unchanged": true,
+  "outside_context_sources": [
+    {
+      "id": "CTX-01",
+      "title": "Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
+      "date": "2025",
+      "url": "https://arxiv.org/abs/2505.00212",
+      "locator": "摘要及v1提交历史",
+      "supports": "Who&When 数据集和定位责任智能体、致败步骤的明确问题早于Q1；不计冻结76篇。"
+    },
+    {
+      "id": "CTX-02",
+      "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "date": "2024-06",
+      "url": "https://arxiv.org/abs/2406.12045",
+      "locator": "摘要及v1提交历史",
+      "supports": "业务端状态对比和重复成功pass^k早于Q1；不否定长时分层创新。"
+    },
+    {
+      "id": "CTX-03",
+      "title": "ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning",
+      "date": "2025",
+      "url": "https://proceedings.mlr.press/v267/chen25ae.html",
+      "locator": "PMLR摘要及2025卷元数据",
+      "supports": "形式化规则安全推理针对智能体动作轨迹早于Q1；不同架构的技术差异仍待查。"
+    },
+    {
+      "id": "CTX-04",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "date": "2024",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/file/97091a5177d8dc64b1da8bf3e1f6fb54-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "locator": "§1及正式论文集",
+      "supports": "运行在有状态工具环境，效用判据利用环境状态；不将外部状态观测视为Q1全球首次。"
+    },
+    {
+      "id": "METH-01",
+      "title": "What is an emerging technology?",
+      "date": "2015",
+      "url": "https://doi.org/10.1016/j.respol.2015.06.006",
+      "locator": "abstract, §1",
+      "supports": "新兴技术多属性、增长与影响、连贯性及不确定性不能等同关键词或数量波动；D2不宣称测得这些全部属性。"
+    },
+    {
+      "id": "METH-02",
+      "title": "Identifying emerging topics in science and technology",
+      "date": "2014",
+      "url": "https://doi.org/10.1016/j.respol.2014.02.005",
+      "locator": "abstract",
+      "supports": "直接引文与共引聚类用于提名新增长簇；大型文献数据库假设不适用Q1限定76篇，借鉴候选而非外推。"
+    },
+    {
+      "id": "METH-03",
+      "title": "PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews",
+      "date": "2021",
+      "url": "https://doi.org/10.5195/jmla.2021.962",
+      "locator": "abstract",
+      "supports": "信息来源和检索过程透明可复核；借鉴记录原则，不声称AER是PRISMA完整系统综述。"
+    }
+  ],
+  "context_only_prior_art": [
+    "CTX-01",
+    "CTX-02",
+    "CTX-03",
+    "CTX-04"
+  ],
+  "thread_assessments": [
+    {
+      "thread_id": "RT-C1-01",
+      "support_edges": [
+        "R-C1-034",
+        "R-C1-049",
+        "R-C1-050",
+        "R-C1-051"
+      ],
+      "outside_context_ids": [
+        "CTX-01"
+      ],
+      "summary": "二三月直边；四条，两端L1有两条。去掉Who&When复用两篇后一条不剩。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "observed-signal",
+          "reason": "二、三月直接问题重复观察；无一月直接边，依赖敏感。"
+        },
+        "emerging": {
+          "state": "specific-claim-refuted",
+          "reason": "Who&When 2025 已形成自动故障归因问题，否定该问题Q1首次出现；后期标签细化仍需查新。"
+        },
+        "convergence": {
+          "state": "insufficient",
+          "reason": "首个不可恢复偏差、决定性根因、合成注入位置与多视角排序不等价。"
+        },
+        "divergence": {
+          "state": "observed-signal",
+          "reason": "规则约束与结构图归因等不同机制，问题相同但真值并不匹配，尚非已验证竞争路线。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未核两条既有独立路线的后期集成。"
+        },
+        "engineering": {
+          "state": "specific-claim-refuted",
+          "reason": "AgentTrace题名部署场景但作者实验以合成注入轨迹为主，不能据此说已验证真实部署。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "难题反复出现，但标签与任务不同、非三连续月，不能判停滞。"
+        }
+      },
+      "next_test": "同时包含可恢复偏差、多根因、同一共享轨迹和独立生成轨迹的标注/归因比较；查独立轨迹ID与共同基准。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C1-02",
+      "support_edges": [
+        "R-C1-043",
+        "R-C3-003"
+      ],
+      "outside_context_ids": [],
+      "summary": "2–3月；真实配对边一条，另一端设计。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "observed-signal",
+          "reason": "2–3月Skill边际效用有直接配对评估关系；删除SkillsBench即断开。"
+        },
+        "emerging": {
+          "state": "insufficient",
+          "reason": "有需求级方法细化信号，未审2025技能/提示组件效用及同义方法，没有新兴判断。"
+        },
+        "convergence": {
+          "state": "observed-signal",
+          "reason": "有/无Skill配对及确定性判据均出现；后文引用前文，不证明独立趋同或早期分歧收敛。"
+        },
+        "divergence": {
+          "state": "insufficient",
+          "reason": "通用任务级与需求级粒度不同，不等竞争路线或谁更有效。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未核与其它研究方向的实质整合。"
+        },
+        "engineering": {
+          "state": "observed-signal",
+          "reason": "SWE-Skills 使用固定提交的真实仓库，支持真实项目试验；不是生产保障，也非从早期真实环境外迁移。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "作者报告效用有限不表示整个Skill方向停滞；需对齐任务和Skill版本。"
+        }
+      },
+      "next_test": "用同一Skill、仓库提交、配对判据与相同模型比较需求级/任务级结果，检查共享Skill来源、许可和版本。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C1-03",
+      "support_edges": [
+        "R-C1-047"
+      ],
+      "outside_context_ids": [],
+      "summary": "2–3月问题边；一端方案设计。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "blocked",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "insufficient",
+          "reason": "二月实验和三月设计，不能作两月实证支持。"
+        },
+        "emerging": {
+          "state": "insufficient",
+          "reason": "既有安全问题范围及新机制历史未充分查证。"
+        },
+        "convergence": {
+          "state": "insufficient",
+          "reason": "设计框架与原实证评估安全/效用判据不同。"
+        },
+        "divergence": {
+          "state": "insufficient",
+          "reason": "未有同样安全属性下不同实证机制比较。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未审实际集成。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "设计示例不证明真实组件部署的安全保证。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "缺两端独立负结果，不能判长期未解。"
+        }
+      },
+      "next_test": "取得SkillTester实际运行、明确合法效用与安全分别的端态判据；核未经充分覆盖的性质。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C2-04",
+      "support_edges": [
+        "R-C2-002",
+        "R-C2-003",
+        "R-C2-004"
+      ],
+      "outside_context_ids": [
+        "CTX-02"
+      ],
+      "summary": "仅问题级1–3月两段直边；双端原文实证仅1、3月，且一月L2。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "observed-signal",
+          "reason": "唯一有1–2和2–3直接问题边的候选，但二月正文日期冲突；实证门槛下不连续。"
+        },
+        "emerging": {
+          "state": "specific-claim-refuted",
+          "reason": "τ-bench 2024 已有重复运行pass^k及业务端态判据；否定该问题Q1首次出现。时长分层的新机制需独立查新。"
+        },
+        "convergence": {
+          "state": "observed-signal",
+          "reason": "重复结果一致性受共用评价传统影响；明确引用，不能说独立趋同，无早期不同路线到后期等价的证明。"
+        },
+        "divergence": {
+          "state": "insufficient",
+          "reason": "SAgE多指标、时长分层与端态等价未在匹配任务上比较；是测量维度差异。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未证实过程稳定性与时长/端态成功在统一框架实际融合；MAESTRO为相邻候选。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "生产模拟与长任务benchmark不证明实际生产迁移。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "可靠性不足反复报告，但条件和指标不同；早期pass^k并非解决/停滞判断。"
+        }
+      },
+      "next_test": "锚定SAgE二月正文；统一任务/环境/模型，比较结果、轨迹、时长，核共同τ-bench方法与实际样本关系。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C2-05",
+      "support_edges": [
+        "R-C2-007"
+      ],
+      "outside_context_ids": [
+        "CTX-03"
+      ],
+      "summary": "2–3月，两端 L1 与原文；同为前置规则控制。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "observed-signal",
+          "reason": "2–3月直接问题观察；仅一条边，第三月无支持。"
+        },
+        "emerging": {
+          "state": "specific-claim-refuted",
+          "reason": "ShieldAgent 2025已有规则化安全策略推理；否定形式规则保障为Q1全新问题。不同确定性机制的新颖性未查。"
+        },
+        "convergence": {
+          "state": "observed-signal",
+          "reason": "两项均在动作前检查外部形式规则，有可核共同机制思想，但未证明早期不一致后收敛或试验独立性。"
+        },
+        "divergence": {
+          "state": "observed-signal",
+          "reason": "Datalog依赖图与SMT状态约束不同；规格语义差异与无配对实验，不能证明竞争结果。"
+        },
+        "fusion": {
+          "state": "hypothesis-only",
+          "reason": "政策生成/完备性核查与运行时强制接口互补，但未观察实际系统结合。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "案例和基准非连续生产运维证据，缺早期到后期部署链。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "政策完备性和转译失败已有作者证据，但缺3月及独立同条件负结果。"
+        }
+      },
+      "next_test": "同一业务政策和可信状态，分别测拦截/误拒、规则遗漏与可解性；核共享τ²-bench和共同先验。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C2-06",
+      "support_edges": [
+        "R-C2-006"
+      ],
+      "outside_context_ids": [],
+      "summary": "2–3月，两端L1与原文；跨会话与任务内跨App。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "observed-signal",
+          "reason": "2–3月直接共同问题观察；只一条边。"
+        },
+        "emerging": {
+          "state": "insufficient",
+          "reason": "记忆研究历史未查，不能认定Q1新兴。"
+        },
+        "convergence": {
+          "state": "insufficient",
+          "reason": "共同历史状态依赖不足证明相同解决机制。"
+        },
+        "divergence": {
+          "state": "insufficient",
+          "reason": "跨会话vs单任务跨App尺度不同，未同条件实验比较。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未核两个技术方向的集成证据。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "GUI任务环境不证明真实工作流持续可靠运行。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "记忆正确与行动正确分开，缺可比较独立负结果。"
+        }
+      },
+      "next_test": "相同状态依赖任务拆分记忆检索、事实留存、实际动作三个判据；加入无跨会话依赖的负例。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C2-07",
+      "support_edges": [
+        "R-C2-001"
+      ],
+      "outside_context_ids": [],
+      "summary": "1、3月跳月；二月无直接问题边，非领域缺席。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "insufficient",
+          "reason": "只1–3月跨月边，直接相邻月链缺失。"
+        },
+        "emerging": {
+          "state": "insufficient",
+          "reason": "协作问题既有历史未专项查新。"
+        },
+        "convergence": {
+          "state": "insufficient",
+          "reason": "代码合并与具身合作约束不同，未证实机制趋同。"
+        },
+        "divergence": {
+          "state": "insufficient",
+          "reason": "任务环境不同不足以判断技术分化。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未核实际集成。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "具身/代码任务不能直接推论真实系统迁移。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "二月未检出不等缺席，比较条件不同。"
+        }
+      },
+      "next_test": "统一角色/信息依赖缺陷，在程序化终态和独立协作过程约束上测量；核EmCoop历史月份。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C3-08",
+      "support_edges": [
+        "R-C3-011",
+        "R-C3-014"
+      ],
+      "outside_context_ids": [],
+      "summary": "1–2月，两个直接问题边；SAgE/WildAGT具体边挂起。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "observed-signal",
+          "reason": "1–2月外部扰动下的任务鲁棒性正向观察；三月未见直接边，不解读领域消失。"
+        },
+        "emerging": {
+          "state": "insufficient",
+          "reason": "工具噪声与环境鲁棒性前置窗口未充分核查。"
+        },
+        "convergence": {
+          "state": "insufficient",
+          "reason": "蜕变等价、API规格与保持可解性不等价；只共同缺陷。"
+        },
+        "divergence": {
+          "state": "observed-signal",
+          "reason": "外部语义/工具扰动有不同控制方法，规格变化可能改变任务，未同条件验证机制分化。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未核实际融合。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "不同工具环境复杂性是试验对象，非持续运行。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "缺同条件三连续月负结果及正例搜索。"
+        }
+      },
+      "next_test": "先在不改变意图和可解性的原任务扰动下做配对，单列真实难度变化；补初版API细项。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C3-09",
+      "support_edges": [],
+      "outside_context_ids": [],
+      "summary": "原Workshop历史边挂起；D1-P01窄备选未登记正式边。",
+      "common_gate": {
+        "direct_problem": "blocked",
+        "historical_source": "unknown",
+        "reported_experiment": "blocked",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "insufficient",
+          "reason": "严格历史直接边未保留，P01仍为待审窄假设。"
+        },
+        "emerging": {
+          "state": "insufficient",
+          "reason": "旧故障注入研究及当前历史版本不足。"
+        },
+        "convergence": {
+          "state": "insufficient",
+          "reason": "外部故障与内部协调故障不是同一机制。"
+        },
+        "divergence": {
+          "state": "hypothesis-only",
+          "reason": "窄交集可能比较端态成功保持，尚未正式建边，恢复率分母不同。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未核技术集成。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "受控故障实验不是实际持续回归部署。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "原历史边挂起，无法从无数据推出停滞。"
+        }
+      },
+      "next_test": "找到Workshop不可变初版；独立验证P01共享任务成功保持定义及对照分母，不把过程恢复混作端态。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C3-10",
+      "support_edges": [
+        "R-C3-008"
+      ],
+      "outside_context_ids": [],
+      "summary": "1/3月跳月；两端针对性原文，1月L2。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "insufficient",
+          "reason": "只有非相邻月直接联系。"
+        },
+        "emerging": {
+          "state": "insufficient",
+          "reason": "校准与过程证据的早期领域工作未专项查新。"
+        },
+        "convergence": {
+          "state": "insufficient",
+          "reason": "通用任务与临床回顾性标签不同，置信校准不代表相同机制。"
+        },
+        "divergence": {
+          "state": "insufficient",
+          "reason": "域差异不能推出竞争解决路线。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未核实际集成。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "回顾性校准不证明真实部署质量或临床有效性。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "缺跨连续月及独立可比负证据。"
+        }
+      },
+      "next_test": "固定独立标签、校准分布及盲评，限制适用域，观察错误和不确定性而非跨域混比。",
+      "formal_trend": false
+    },
+    {
+      "thread_id": "RT-C4-11",
+      "support_edges": [
+        "R-C4-038",
+        "R-C4-040"
+      ],
+      "outside_context_ids": [
+        "CTX-04",
+        "CTX-02"
+      ],
+      "summary": "2–3月，两L1边但一端历史摘要；单独外部状态判据。",
+      "common_gate": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "partial",
+        "counterexample_check": "partial",
+        "independent_review": "blocked"
+      },
+      "types": {
+        "persistent": {
+          "state": "observed-signal",
+          "reason": "2–3月共同操作性缺陷观察；删除Silent Egress即断。"
+        },
+        "emerging": {
+          "state": "specific-claim-refuted",
+          "reason": "AgentDojo 2024、τ-bench 2024已按环境/业务状态给定效用/安全或成功判据；否定外部状态判据本身是Q1首次出现。具体观察设计仍可查新。"
+        },
+        "convergence": {
+          "state": "observed-signal",
+          "reason": "都强调分离语言结果与真实/模拟状态，但网络、账本、竞争评测的判据和数据来源不同，不证明独立趋同。"
+        },
+        "divergence": {
+          "state": "insufficient",
+          "reason": "不同环境、分母和事件不等竞争路线。"
+        },
+        "fusion": {
+          "state": "not-assessed",
+          "reason": "未证实实际融合。"
+        },
+        "engineering": {
+          "state": "insufficient",
+          "reason": "真实外部动作观测或模拟账本的证据不等规模化运维质量。"
+        },
+        "stalled": {
+          "state": "insufficient",
+          "reason": "不同状态判据下的缺陷共现不能推断普遍未解，需要同条件反例。"
+        }
+      },
+      "next_test": "在固定业务状态不可变真值上同时记录行为、文本、尝试与实际结果；报告遗漏及误报、判据失效条件。",
+      "formal_trend": false
+    }
+  ],
+  "cross_layer_and_single_paper_controls": [
+    {
+      "control_id": "CTL-01",
+      "paper_ids": [
+        "reliabilitybench",
+        "mas-fire"
+      ],
+      "type": "divergence",
+      "state": "hypothesis-only",
+      "finding": "D1-P01 收窄为受控注入故障下任务成功保持，分母和内部/外部故障不同。非原RT09正式修复。",
+      "formal_trend": false
+    },
+    {
+      "control_id": "CTL-02",
+      "paper_ids": [
+        "maestro-mas",
+        "beyond-pass1-reliability"
+      ],
+      "type": "fusion",
+      "state": "hypothesis-only",
+      "finding": "D1-P02 过程结构与重复业务结果可检验关联；真实论文未联合实现。",
+      "formal_trend": false
+    },
+    {
+      "control_id": "CTL-03",
+      "paper_ids": [
+        "agentlab-long-horizon",
+        "safeaudit"
+      ],
+      "type": "fusion",
+      "state": "hypothesis-only",
+      "finding": "D1-P03 SafeAudit 引用 AgentLAB 不意味着已审计其测试套件；仅组合假设。",
+      "formal_trend": false
+    },
+    {
+      "control_id": "CTL-04",
+      "paper_ids": [
+        "specops"
+      ],
+      "type": "engineering",
+      "state": "observed-signal",
+      "source_url": "https://arxiv.org/html/2603.10268v1",
+      "locator": "§3–5",
+      "finding": "作者对五个现实应用/产品级智能体开展自动化测试并报告缺陷；支持真实系统测试这个单篇工程信号，不证明持续生产部署或跨月技术迁移；保留孤立证据，不强行连接。",
+      "formal_trend": false
+    },
+    {
+      "control_id": "CTL-05",
+      "paper_ids": [
+        "agenttrace-causal-graph",
+        "reliabilitybench"
+      ],
+      "type": "engineering",
+      "state": "specific-claim-refuted",
+      "finding": "deployed/production-like标题或写作目标不能替代真实生产样本；合成注入/模拟受控环境只支持相应实验边界。",
+      "formal_trend": false
+    }
+  ],
+  "affiliation_checks": [
+    {
+      "paper_id": "agentrx",
+      "affiliations": "Microsoft Research; Microsoft; UIUC",
+      "source": "https://arxiv.org/html/2602.02475v1",
+      "locator": "首页作者署名",
+      "limitation": "Who&When 44轨迹；部分其他来源",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "chief-failure-attribution",
+      "affiliations": "ISCAS; UCAS; Wuhan University of Technology (plus laboratories)",
+      "source": "https://arxiv.org/html/2602.23701v1",
+      "locator": "首页作者署名",
+      "limitation": "Who&When同数据来源",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "mp-bench",
+      "affiliations": "KAIST; Adobe Research",
+      "source": "https://arxiv.org/html/2603.25001v1",
+      "locator": "首页及§4.1.1",
+      "limitation": "同框架家族、实例未核；Adobe实习注明；HTML有Md Mehrab Tanjim书目名变体",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "agenttrace-causal-graph",
+      "affiliations": "USC Viterbi",
+      "source": "https://arxiv.org/html/2603.14688v1",
+      "locator": "首页；单作者、ORCID链接",
+      "limitation": "合成注入轨迹；不等生产",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "skillsbench",
+      "affiliations": "BenchFlow; Amazon; Ohio State; Stanford; CMU; UC Berkeley 等多机构",
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "locator": "首页40名作者署名（代表列举，不是完整集合）",
+      "limitation": "共同Skill任务实例重叠未知",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "swe-skills-bench",
+      "affiliations": "Nanjing University; MBZUAI; SCUT; UNSW",
+      "source": "https://arxiv.org/html/2603.15401v1",
+      "locator": "首页",
+      "limitation": "明确文献引用；固定提交任务；是否重用具体Skill未知",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "reliabilitybench",
+      "affiliations": "单作者；致谢声明独立开展",
+      "source": "https://arxiv.org/html/2601.06112v1",
+      "locator": "致谢",
+      "limitation": "作者自述并不核实与其他论文独立实验",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "beyond-pass1-reliability",
+      "affiliations": "Northern Kentucky University（署名及学系）",
+      "source": "https://arxiv.org/html/2603.29231v1",
+      "locator": "首页、Table 1",
+      "limitation": "引用ReliabilityBench与τ-bench；实际任务数据交叉未知",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "pcas",
+      "affiliations": "University of Wisconsin–Madison; Langroid; Google",
+      "source": "https://arxiv.org/html/2602.16708v1",
+      "locator": "首页署名，以及附录τ²-bench case",
+      "limitation": "组织名是署名，不推断私下合作；试验公共基准关系待核",
+      "identity_independence_confirmed": false
+    },
+    {
+      "paper_id": "solver-aided-policy-verification",
+      "affiliations": "University of Washington",
+      "source": "https://arxiv.org/html/2603.20449v1",
+      "locator": "首页; §4–5",
+      "limitation": "引用τ-bench，TaLLM场景和PCAS具体任务/规格重叠未知",
+      "identity_independence_confirmed": false
+    }
+  ],
+  "independence_analysis": {
+    "independent_team_count": null,
+    "independent_evidence_count": null,
+    "limits": "10个优先论文初版署名或作者致谢定向回查；既有D1的29名单、18双端完整配对保留。署名不是身份/组独立，既有合作、资金/代码、实验具体样本未穷尽；共同框架与共同轨迹来源单列。",
+    "shared_dataset": {
+      "source": "https://arxiv.org/abs/2505.00212",
+      "paper_ids": [
+        "agentrx",
+        "chief-failure-attribution"
+      ],
+      "known": "共享Who&When来源、AgentRx部分轨迹取自该库；具体二者交集未确认。",
+      "related_framework_papers": [
+        "mp-bench"
+      ],
+      "note": "全篇剔除为悲观依赖压力测试，不等于论文无价值。"
+    },
+    "citation_edges": [
+      "R-C3-003",
+      "R-C2-003"
+    ],
+    "known_earlier_family": "τ-bench 重复执行指标、Who&When归因和ShieldAgent规则化保障均为Q1前置背景；不计新增冻结论文。"
+  },
+  "independent_review": {
+    "packet": "c5-review-packet.json",
+    "completed": 0,
+    "planned": 60,
+    "broad_family_unreviewed": 115,
+    "limitation": "同一会话的定向回查，无独立盲评；不可估计准确率、精确率、召回、评审一致性。"
+  },
+  "rule_unit_cases": [
+    {
+      "case_id": "persistent-synthetic-all",
+      "type": "persistent",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "same_operational_problem": "pass",
+        "direct_adjacent_edges": "pass",
+        "three_months": "pass",
+        "independent_corroboration": "pass"
+      },
+      "expected": "eligible-for-owner-review",
+      "reason": "纯人工假设所有必要条件独立支持；测试门槛，不证明真实论文结论。"
+    },
+    {
+      "case_id": "persistent-synthetic-unknown",
+      "type": "persistent",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "same_operational_problem": "pass",
+        "direct_adjacent_edges": "pass",
+        "three_months": "pass",
+        "independent_corroboration": "unknown"
+      },
+      "expected": "insufficient",
+      "reason": "independent_corroboration未核，不允许自动通过。"
+    },
+    {
+      "case_id": "persistent-synthetic-negative",
+      "type": "persistent",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "same_operational_problem": "fail",
+        "direct_adjacent_edges": "pass",
+        "three_months": "pass",
+        "independent_corroboration": "pass"
+      },
+      "expected": "specific-claim-refuted",
+      "reason": "假设反证确切否定same_operational_problem；否定此特定主张，不否定整个研究方向。"
+    },
+    {
+      "case_id": "emerging-synthetic-all",
+      "type": "emerging",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "prior_scope_checked": "pass",
+        "novelty_on_defined_scope": "pass",
+        "cross_month_independent_followup": "pass",
+        "alternative_growth_checked": "pass"
+      },
+      "expected": "eligible-for-owner-review",
+      "reason": "纯人工假设所有必要条件独立支持；测试门槛，不证明真实论文结论。"
+    },
+    {
+      "case_id": "emerging-synthetic-unknown",
+      "type": "emerging",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "prior_scope_checked": "pass",
+        "novelty_on_defined_scope": "pass",
+        "cross_month_independent_followup": "pass",
+        "alternative_growth_checked": "unknown"
+      },
+      "expected": "insufficient",
+      "reason": "alternative_growth_checked未核，不允许自动通过。"
+    },
+    {
+      "case_id": "emerging-synthetic-negative",
+      "type": "emerging",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "prior_scope_checked": "fail",
+        "novelty_on_defined_scope": "pass",
+        "cross_month_independent_followup": "pass",
+        "alternative_growth_checked": "pass"
+      },
+      "expected": "specific-claim-refuted",
+      "reason": "假设反证确切否定prior_scope_checked；否定此特定主张，不否定整个研究方向。"
+    },
+    {
+      "case_id": "convergence-synthetic-all",
+      "type": "convergence",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "initial_distinct_routes": "pass",
+        "later_equivalent_mechanism": "pass",
+        "shared_dependency_checked": "pass",
+        "time_direction": "pass"
+      },
+      "expected": "eligible-for-owner-review",
+      "reason": "纯人工假设所有必要条件独立支持；测试门槛，不证明真实论文结论。"
+    },
+    {
+      "case_id": "convergence-synthetic-unknown",
+      "type": "convergence",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "initial_distinct_routes": "pass",
+        "later_equivalent_mechanism": "pass",
+        "shared_dependency_checked": "pass",
+        "time_direction": "unknown"
+      },
+      "expected": "insufficient",
+      "reason": "time_direction未核，不允许自动通过。"
+    },
+    {
+      "case_id": "convergence-synthetic-negative",
+      "type": "convergence",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "initial_distinct_routes": "fail",
+        "later_equivalent_mechanism": "pass",
+        "shared_dependency_checked": "pass",
+        "time_direction": "pass"
+      },
+      "expected": "specific-claim-refuted",
+      "reason": "假设反证确切否定initial_distinct_routes；否定此特定主张，不否定整个研究方向。"
+    },
+    {
+      "case_id": "divergence-synthetic-all",
+      "type": "divergence",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "same_operational_problem": "pass",
+        "distinct_solutions": "pass",
+        "time_direction": "pass",
+        "comparable_tradeoff": "pass"
+      },
+      "expected": "eligible-for-owner-review",
+      "reason": "纯人工假设所有必要条件独立支持；测试门槛，不证明真实论文结论。"
+    },
+    {
+      "case_id": "divergence-synthetic-unknown",
+      "type": "divergence",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "same_operational_problem": "pass",
+        "distinct_solutions": "pass",
+        "time_direction": "pass",
+        "comparable_tradeoff": "unknown"
+      },
+      "expected": "insufficient",
+      "reason": "comparable_tradeoff未核，不允许自动通过。"
+    },
+    {
+      "case_id": "divergence-synthetic-negative",
+      "type": "divergence",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "same_operational_problem": "fail",
+        "distinct_solutions": "pass",
+        "time_direction": "pass",
+        "comparable_tradeoff": "pass"
+      },
+      "expected": "specific-claim-refuted",
+      "reason": "假设反证确切否定same_operational_problem；否定此特定主张，不否定整个研究方向。"
+    },
+    {
+      "case_id": "fusion-synthetic-all",
+      "type": "fusion",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "prior_distinct_directions": "pass",
+        "explicit_integration": "pass",
+        "functional_interface": "pass",
+        "integration_validation": "pass"
+      },
+      "expected": "eligible-for-owner-review",
+      "reason": "纯人工假设所有必要条件独立支持；测试门槛，不证明真实论文结论。"
+    },
+    {
+      "case_id": "fusion-synthetic-unknown",
+      "type": "fusion",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "prior_distinct_directions": "pass",
+        "explicit_integration": "pass",
+        "functional_interface": "pass",
+        "integration_validation": "unknown"
+      },
+      "expected": "insufficient",
+      "reason": "integration_validation未核，不允许自动通过。"
+    },
+    {
+      "case_id": "fusion-synthetic-negative",
+      "type": "fusion",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "prior_distinct_directions": "fail",
+        "explicit_integration": "pass",
+        "functional_interface": "pass",
+        "integration_validation": "pass"
+      },
+      "expected": "specific-claim-refuted",
+      "reason": "假设反证确切否定prior_distinct_directions；否定此特定主张，不否定整个研究方向。"
+    },
+    {
+      "case_id": "engineering-synthetic-all",
+      "type": "engineering",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "linked_earlier_method": "pass",
+        "real_target": "pass",
+        "reproducible_workflow": "pass",
+        "deployment_boundary": "pass"
+      },
+      "expected": "eligible-for-owner-review",
+      "reason": "纯人工假设所有必要条件独立支持；测试门槛，不证明真实论文结论。"
+    },
+    {
+      "case_id": "engineering-synthetic-unknown",
+      "type": "engineering",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "linked_earlier_method": "pass",
+        "real_target": "pass",
+        "reproducible_workflow": "pass",
+        "deployment_boundary": "unknown"
+      },
+      "expected": "insufficient",
+      "reason": "deployment_boundary未核，不允许自动通过。"
+    },
+    {
+      "case_id": "engineering-synthetic-negative",
+      "type": "engineering",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "linked_earlier_method": "fail",
+        "real_target": "pass",
+        "reproducible_workflow": "pass",
+        "deployment_boundary": "pass"
+      },
+      "expected": "specific-claim-refuted",
+      "reason": "假设反证确切否定linked_earlier_method；否定此特定主张，不否定整个研究方向。"
+    },
+    {
+      "case_id": "stalled-synthetic-all",
+      "type": "stalled",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "repeated_failures": "pass",
+        "three_months": "pass",
+        "comparable_conditions": "pass",
+        "solution_countersearch": "pass"
+      },
+      "expected": "eligible-for-owner-review",
+      "reason": "纯人工假设所有必要条件独立支持；测试门槛，不证明真实论文结论。"
+    },
+    {
+      "case_id": "stalled-synthetic-unknown",
+      "type": "stalled",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "repeated_failures": "pass",
+        "three_months": "pass",
+        "comparable_conditions": "pass",
+        "solution_countersearch": "unknown"
+      },
+      "expected": "insufficient",
+      "reason": "solution_countersearch未核，不允许自动通过。"
+    },
+    {
+      "case_id": "stalled-synthetic-negative",
+      "type": "stalled",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "repeated_failures": "fail",
+        "three_months": "pass",
+        "comparable_conditions": "pass",
+        "solution_countersearch": "pass"
+      },
+      "expected": "specific-claim-refuted",
+      "reason": "假设反证确切否定repeated_failures；否定此特定主张，不否定整个研究方向。"
+    },
+    {
+      "case_id": "common-unknown-team",
+      "type": "persistent",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "unknown",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "pass"
+      },
+      "specific": {
+        "same_operational_problem": "pass",
+        "direct_adjacent_edges": "pass",
+        "three_months": "pass",
+        "independent_corroboration": "pass"
+      },
+      "expected": "insufficient",
+      "reason": "即使类型专属全部满足，未知的独立证据阻塞正式判定。"
+    },
+    {
+      "case_id": "common-review-not-done",
+      "type": "persistent",
+      "common": {
+        "direct_problem": "pass",
+        "historical_source": "pass",
+        "reported_experiment": "pass",
+        "independent_evidence": "pass",
+        "coverage": "pass",
+        "counterexample_check": "pass",
+        "independent_review": "unknown"
+      },
+      "specific": {
+        "same_operational_problem": "pass",
+        "direct_adjacent_edges": "pass",
+        "three_months": "pass",
+        "independent_corroboration": "pass"
+      },
+      "expected": "insufficient",
+      "reason": "独立复核未做，不能升级。"
+    }
+  ],
+  "formal_trends_validated": 0,
+  "limitations": [
+    "Seven-type conditions and thresholds are judgmental draft, developed after inspecting Q1; no prospective validation.",
+    "Not all types assessed for all threads; negative statements refer to narrow claims only; for unassessed cases preserve state.",
+    "Retrospective prior-art probes limited to four contrary examples, not complete searches or discovery of all new mechanisms.",
+    "Observations reflect an incomplete, nonuniform sample; prevalence/growth NA.",
+    "Do not count D1-P01–03 as canonical edges or promote single-paper controls."
+  ]
+}
