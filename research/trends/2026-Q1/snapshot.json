@@ -1,0 +1,652 @@
+{
+  "version": 1,
+  "state": "frozen-limited-coverage",
+  "created": "2026-12-19",
+  "source_commit": "ac4bc2d7be7854db51240278e1e1bc46b65c53ad",
+  "observed_main": "9107df0c6bb557f9edbd0ccd46566967ac04a3ff",
+  "selection_rule": "Frozen monthly screening records with decision L1 or L2; identity is catalog_id; no later revisions or L3/pending/excluded added.",
+  "source_blobs": {
+    "AGENTS.md": "7527ce80206c019e62963e0cf421a4a262dfae48",
+    "README.md": "23d85bf01092067041d443deae32f14607622c07",
+    "docs/data/catalog.json": "209b1d57356ba4aba409eee8b765daf5d8656d78",
+    "research/DATA.md": "1749fee8af956854cd78ef9e1ff18d91a3bbd3a5",
+    "research/MONTHLY-PROTOCOL.md": "d504a2eff1a37ed4f15c17857d94c1f02630f7e7",
+    "research/PROTOCOL.md": "cfe7351900735c58d217540f35c8ffeaf846fb0a",
+    "research/SCOPE.md": "fd87048f521b9b828decc7c18d55c7882a6ee728",
+    "research/monthly/2026-01/analysis.md": "2804a33e9baf302d81c00dbb2b3181d991ebf36e",
+    "research/monthly/2026-01/opportunities.md": "8be51ad0cf7fb9c9f7a1b4b9b3f6a32b0b4fc200",
+    "research/monthly/2026-01/screening.json": "a3c15d492dfaf5cea355d90741f48ba3f84049ad",
+    "research/monthly/2026-01/search-log.md": "e9212985e5911e2d4b34711138f12c96e8e50353",
+    "research/monthly/2026-02/analysis.md": "a9a1e3b4125a3c0aa27aaa2415de6cbfce0b3bd4",
+    "research/monthly/2026-02/opportunities.md": "656a524b72dd9332ce4d8e8644f126104a01f00c",
+    "research/monthly/2026-02/screening.json": "a979f6a62ae2bec3a267dece6e1afb2407fb809c",
+    "research/monthly/2026-02/search-log.md": "dd4a98c26193d550df702d299be253fb537f7f54",
+    "research/monthly/2026-03/analysis.md": "307d4998e439816feba3d0f597f5d2db4967b417",
+    "research/monthly/2026-03/opportunities.md": "4f0c2b01fe64e9341ce39797cb79a42ea3cf2a56",
+    "research/monthly/2026-03/screening.json": "cea7e2bf86bc6b829abbfec8c0d0d24903cb8bfd",
+    "research/monthly/2026-03/search-log.md": "4567bac85c7c09403183cec9a3d17c983a0066d4",
+    "research/reports/2026-01-monthly.md": "b2dd74446c1aaae0b5a5fab6188fa33d9e494f89",
+    "research/reports/2026-02-monthly.md": "ab6818c62fe8db62c2d34fa73ca1ac2f8a2cd62b",
+    "research/reports/2026-03-monthly.md": "e45a39eedecd9807bb49770ccd815376ca0d39a7"
+  },
+  "counts": {
+    "total": 76,
+    "L1": 50,
+    "L2": 26,
+    "months": {
+      "2026-01": 19,
+      "2026-02": 22,
+      "2026-03": 35
+    }
+  },
+  "papers": [
+    {
+      "catalog_id": "agentic-confidence",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.15778",
+      "doi": null
+    },
+    {
+      "catalog_id": "lost-in-simulation",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.17087",
+      "doi": null
+    },
+    {
+      "catalog_id": "cooperbench",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.13295",
+      "doi": null
+    },
+    {
+      "catalog_id": "agentic-uq",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.15703",
+      "doi": null
+    },
+    {
+      "catalog_id": "maestro-mas",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.00481",
+      "doi": null
+    },
+    {
+      "catalog_id": "wildagteval",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.00268",
+      "doi": "10.18653/2026.emnlp-main.1965"
+    },
+    {
+      "catalog_id": "reliabilitybench",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.06112",
+      "doi": null
+    },
+    {
+      "catalog_id": "when-agents-fail-to-act",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.16280",
+      "doi": "10.1109/ICAIBD69640.2026.11637248"
+    },
+    {
+      "catalog_id": "safepro",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.06663",
+      "doi": null
+    },
+    {
+      "catalog_id": "aema",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.11903",
+      "doi": null
+    },
+    {
+      "catalog_id": "beyond-success-rate",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01-27",
+      "arxiv": null,
+      "doi": null
+    },
+    {
+      "catalog_id": "certifying-agent-risks",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01-27",
+      "arxiv": null,
+      "doi": null
+    },
+    {
+      "catalog_id": "trustbench-runtime",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01-27",
+      "arxiv": "2603.09157",
+      "doi": null
+    },
+    {
+      "catalog_id": "tool-hallucination-representations",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.05214",
+      "doi": null
+    },
+    {
+      "catalog_id": "gaming-the-judge",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.14691",
+      "doi": "10.18653/2026.findings-emnlp.1636"
+    },
+    {
+      "catalog_id": "dfah-replayable-financial",
+      "month": "2026-01",
+      "decision": "L1",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.15322",
+      "doi": null
+    },
+    {
+      "catalog_id": "trajectory-guard",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01",
+      "arxiv": "2601.00516",
+      "doi": null
+    },
+    {
+      "catalog_id": "intentguard",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01-27",
+      "arxiv": null,
+      "doi": null
+    },
+    {
+      "catalog_id": "agenttrace-observability",
+      "month": "2026-01",
+      "decision": "L2",
+      "first_public_date": "2026-01-27",
+      "arxiv": "2602.10133",
+      "doi": null
+    },
+    {
+      "catalog_id": "agentrx",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.02475",
+      "doi": null
+    },
+    {
+      "catalog_id": "reliability",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.16666",
+      "doi": null
+    },
+    {
+      "catalog_id": "agent-noise-bench",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.11348",
+      "doi": null
+    },
+    {
+      "catalog_id": "cam-causal-analysis",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.02138",
+      "doi": "10.1145/3832238"
+    },
+    {
+      "catalog_id": "ama-bench",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.22769",
+      "doi": null
+    },
+    {
+      "catalog_id": "wink-recovery",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.17037",
+      "doi": "10.1145/3805760.3814911"
+    },
+    {
+      "catalog_id": "memoryarena",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.16313",
+      "doi": null
+    },
+    {
+      "catalog_id": "loca-bench",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.07962",
+      "doi": null
+    },
+    {
+      "catalog_id": "mas-fire",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.19843",
+      "doi": null
+    },
+    {
+      "catalog_id": "chief-failure-attribution",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.23701",
+      "doi": null
+    },
+    {
+      "catalog_id": "pcas",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.16708",
+      "doi": null
+    },
+    {
+      "catalog_id": "dills-diagnosis",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.05446",
+      "doi": "10.1145/3772318.3790815"
+    },
+    {
+      "catalog_id": "general-agentbench",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.18998",
+      "doi": null
+    },
+    {
+      "catalog_id": "canonical-path-deviation",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.19008",
+      "doi": null
+    },
+    {
+      "catalog_id": "skillsbench",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02-10",
+      "arxiv": "2602.12670",
+      "doi": null
+    },
+    {
+      "catalog_id": "agentdyn",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.03117",
+      "doi": null
+    },
+    {
+      "catalog_id": "agentpi-landscape",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.10453",
+      "doi": null
+    },
+    {
+      "catalog_id": "skill-inject",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.20156",
+      "doi": null
+    },
+    {
+      "catalog_id": "silent-egress",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.22450",
+      "doi": null
+    },
+    {
+      "catalog_id": "mas-prove",
+      "month": "2026-02",
+      "decision": "L2",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.03053",
+      "doi": null
+    },
+    {
+      "catalog_id": "mt-agentrisk-toolshield",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.13379",
+      "doi": null
+    },
+    {
+      "catalog_id": "agentlab-long-horizon",
+      "month": "2026-02",
+      "decision": "L1",
+      "first_public_date": "2026-02",
+      "arxiv": "2602.16901",
+      "doi": null
+    },
+    {
+      "catalog_id": "reward-hacking-agents",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.11337",
+      "doi": "10.1109/ICDEW71238.2026.00009"
+    },
+    {
+      "catalog_id": "ipi-public-competition",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.15714",
+      "doi": null
+    },
+    {
+      "catalog_id": "coop2",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.00349",
+      "doi": null
+    },
+    {
+      "catalog_id": "specops",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.10268",
+      "doi": "10.1145/3744916.3787778"
+    },
+    {
+      "catalog_id": "agentfixer",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.29848",
+      "doi": "10.1145/3786167.3788427"
+    },
+    {
+      "catalog_id": "swe-milestone",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.13428",
+      "doi": null
+    },
+    {
+      "catalog_id": "agentpex",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.23806",
+      "doi": "10.1145/3786335.3813153"
+    },
+    {
+      "catalog_id": "researchenvbench",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.06739",
+      "doi": "10.24963/ijcai.2026/48"
+    },
+    {
+      "catalog_id": "swe-abs",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.00520",
+      "doi": null
+    },
+    {
+      "catalog_id": "swe-skills-bench",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.15401",
+      "doi": null
+    },
+    {
+      "catalog_id": "beyond-pass1-reliability",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.29231",
+      "doi": null
+    },
+    {
+      "catalog_id": "safeaudit",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.18245",
+      "doi": "10.18653/2026.emnlp-main.73"
+    },
+    {
+      "catalog_id": "tool-affordance-safety",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.20320",
+      "doi": "10.1109/ICECET65726.2026.11632769"
+    },
+    {
+      "catalog_id": "mp-bench",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.25001",
+      "doi": null
+    },
+    {
+      "catalog_id": "skilltester",
+      "month": "2026-03",
+      "decision": "L2",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.28815",
+      "doi": null
+    },
+    {
+      "catalog_id": "agenttrace-causal-graph",
+      "month": "2026-03",
+      "decision": "L2",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.14688",
+      "doi": null
+    },
+    {
+      "catalog_id": "trajeval-coherence-collapse",
+      "month": "2026-03",
+      "decision": "L2",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.24631",
+      "doi": null
+    },
+    {
+      "catalog_id": "verigrey",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.17639",
+      "doi": null
+    },
+    {
+      "catalog_id": "chainfuzzer",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.12614",
+      "doi": null
+    },
+    {
+      "catalog_id": "trace-based-assurance",
+      "month": "2026-03",
+      "decision": "L2",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.18096",
+      "doi": "10.5220/0014840300004015"
+    },
+    {
+      "catalog_id": "efficient-agent-benchmarking",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.23749",
+      "doi": null
+    },
+    {
+      "catalog_id": "agentassay",
+      "month": "2026-03",
+      "decision": "L2",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.02601",
+      "doi": null
+    },
+    {
+      "catalog_id": "solver-aided-policy-verification",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.20449",
+      "doi": null
+    },
+    {
+      "catalog_id": "procedure-aware-eval",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.03116",
+      "doi": null
+    },
+    {
+      "catalog_id": "agentprocessbench",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.14465",
+      "doi": null
+    },
+    {
+      "catalog_id": "eager-failure-management",
+      "month": "2026-03",
+      "decision": "L2",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.21522",
+      "doi": null
+    },
+    {
+      "catalog_id": "cloud-opsbench",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.00468",
+      "doi": null
+    },
+    {
+      "catalog_id": "enterpriseops-gym",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.13594",
+      "doi": null
+    },
+    {
+      "catalog_id": "tau-knowledge",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.04370",
+      "doi": null
+    },
+    {
+      "catalog_id": "glean-verification",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.02798",
+      "doi": null
+    },
+    {
+      "catalog_id": "vision2web",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.26648",
+      "doi": null
+    },
+    {
+      "catalog_id": "can-ai-agents-agree",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.01213",
+      "doi": null
+    },
+    {
+      "catalog_id": "androtmem",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.18429",
+      "doi": null
+    },
+    {
+      "catalog_id": "astra-bench",
+      "month": "2026-03",
+      "decision": "L1",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.01357",
+      "doi": null
+    },
+    {
+      "catalog_id": "graph-self-healing-tool-routing",
+      "month": "2026-03",
+      "decision": "L2",
+      "first_public_date": "2026-03",
+      "arxiv": "2603.01548",
+      "doi": null
+    }
+  ]
+}
