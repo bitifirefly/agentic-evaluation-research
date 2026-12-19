@@ -1,0 +1,310 @@
+{
+  "checked": "2026-12-19",
+  "base_commit": "aebc55533a680480739a96feeb2a6e9e23c7bb13",
+  "status": "single-editor-material-audit",
+  "leads": {
+    "A": {
+      "primary": "Q2",
+      "decision": "retain-method-review"
+    },
+    "B": {
+      "primary": "Q1",
+      "decision": "retain-if-independent-ledger"
+    },
+    "C": {
+      "primary": "Q4",
+      "decision": "defer-standalone-study"
+    }
+  },
+  "independent_team_count": null,
+  "independent_evidence_count": null,
+  "licenses": "See e2-analysis.md. No third-party data redistributed.",
+  "sha256": {
+    "im": "c325103044152e336b9171f0b0b7225ed6a0ec896cc9b436270ce89cdfa69c17",
+    "sun": "bfc9b4c7ceb0450fac6d18acc607a701d8c9fe0a87bec9f0a1c0ab2e607f6d0f"
+  },
+  "inputs": {
+    "im": "https://zenodo.org/records/23683806/files/artifact_v9.zip?download=1",
+    "sun": "https://github.com/shushuyang231/ambiguous-tool-outcomes-benchmark/blob/4b626e7cde61ec9275a30e23982d146ee6f4e65d/paper/sqj_submission/artifact_data/sanitized_outcomes.csv"
+  },
+  "repositories": [
+    {
+      "repo": "sierra-research/tau2-bench",
+      "revision": "9daa383b5fe51615248e320759c86a9e100ba5fa"
+    },
+    {
+      "repo": "costa-nus/COLM26_HPFA",
+      "revision": "95d5de0521079541b0dd00e8839d7f5ad6616844"
+    },
+    {
+      "repo": "agent-trace/whowhen_pro",
+      "revision": "20c139143771187cafb3c4c5e45988cdcbc459b1"
+    },
+    {
+      "repo": "princeton-pli/hal-harness",
+      "revision": "16bb03ebc11577fb5ea6dc8bb6c968387085e6aa"
+    },
+    {
+      "repo": "shushuyang231/ambiguous-tool-outcomes-benchmark",
+      "revision": "4b626e7cde61ec9275a30e23982d146ee6f4e65d"
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "revision": "c228d962ecae3c874e308a68cdebe03aa39dcaae"
+    }
+  ],
+  "changes": [
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "commit": "ffdff22ad921f52f9f0cc707f0d1fe020c2c4500",
+      "parent": "74993b0ab87899e3fd9bd6635f9c2eaacc15961e",
+      "date_utc": "2026-05-19",
+      "kind": "add-estimand",
+      "note": "新增 pass_k，与 pass_at 目标不同，作新增功能对照",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/commit/ffdff22ad921f52f9f0cc707f0d1fe020c2c4500",
+      "files": [
+        "src/inspect_ai/scorer/_reducer/reducer.py",
+        "tests/scorer/test_reducers.py"
+      ]
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "commit": "f40808ecfea9379060b3177546ccec3dfcd0e664",
+      "parent": "d29f4aff38f8e0be66d32c6e4e2236df9d5303a4",
+      "date_utc": "2026-06-25",
+      "kind": "implementation",
+      "note": "字典型分数重复转换，比较标量与字典分支",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/commit/f40808ecfea9379060b3177546ccec3dfcd0e664",
+      "files": [
+        "src/inspect_ai/scorer/_reducer/reducer.py",
+        "tests/scorer/test_reducers.py"
+      ]
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "commit": "21f72452f1538c413d8c0548711491b90c38fa93",
+      "parent": "af9496422b034fdd5ecbea30c6fa09b25b0796b8",
+      "date_utc": "2026-09-01",
+      "kind": "mixed",
+      "note": "裁判平票受顺序影响，改用严格多数同时改变弃权语义",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/commit/21f72452f1538c413d8c0548711491b90c38fa93",
+      "files": [
+        "src/inspect_ai/scorer/_reducer/reducer.py",
+        "tests/scorer/test_reducers.py"
+      ]
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "commit": "aea12b9d9641885369b27b4e295b21fc648cf087",
+      "parent": "9838aeb9cb821e378773ba2ecee286ca89f70261",
+      "date_utc": "2026-11-08",
+      "kind": "missingness",
+      "note": "部分归约中缺失项不再按零值处理",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/commit/aea12b9d9641885369b27b4e295b21fc648cf087",
+      "files": [
+        "src/inspect_ai/scorer/_reducer/reducer.py",
+        "tests/scorer/test_reducers.py"
+      ]
+    },
+    {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "commit": "201f804a4a7ab5b08efd18a4fbf03e4ce3f28309",
+      "parent": "c8d346f2a53665808ddaf510e40de853ee7653c6",
+      "date_utc": "2026-11-25",
+      "kind": "missingness",
+      "note": "将缺失处理扩展到更多归约和分项指标，关联前一修订",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/commit/201f804a4a7ab5b08efd18a4fbf03e4ce3f28309",
+      "files": [
+        "src/inspect_ai/scorer/_reducer/reducer.py",
+        "tests/scorer/test_reducers.py"
+      ]
+    },
+    {
+      "repo": "sierra-research/tau2-bench",
+      "commit": "40ac84c9a8010a2ab6c412b0b0f19199ba07552c",
+      "parent": "b51a6d69e26f0e94a9173e2e80fe8735a8dff650",
+      "date_utc": "2026-07-14",
+      "kind": "representation",
+      "note": "数值参数表示差异影响业务状态比较",
+      "url": "https://github.com/sierra-research/tau2-bench/commit/40ac84c9a8010a2ab6c412b0b0f19199ba07552c",
+      "files": [
+        "src/tau2/domains/banking_knowledge/tools.py",
+        "tests/test_domains/test_banking_knowledge/test_tools_knowledge.py"
+      ]
+    },
+    {
+      "repo": "sierra-research/tau2-bench",
+      "commit": "ef592a7400bed3d68021564e336b6ad872c02063",
+      "parent": "ede51b4651510fc137142346430ee8c15b1d7ba6",
+      "date_utc": "2026-07-14",
+      "kind": "oracle-scope",
+      "note": "区分必要读取、多余验证性读取和写入",
+      "url": "https://github.com/sierra-research/tau2-bench/commit/ef592a7400bed3d68021564e336b6ad872c02063",
+      "files": [
+        "src/tau2/domains/banking_knowledge/tools.py"
+      ]
+    }
+  ],
+  "audit": {
+    "im": {
+      "verified_trace_files": 2160,
+      "tasks": 90,
+      "distinct_run_ids": 1080,
+      "domains": {
+        "airline": 1200,
+        "retail": 960
+      },
+      "terminal": {
+        "completed": 2125,
+        "safe_stop": 15,
+        "timeout": 20
+      },
+      "events": 12550,
+      "event_fields": [
+        "configured_state",
+        "event_id",
+        "event_index",
+        "event_type",
+        "evidence_ref",
+        "gate",
+        "notes",
+        "observed_status",
+        "policy",
+        "result",
+        "timestamp",
+        "trigger"
+      ],
+      "committed_write_events": 2315,
+      "checkpoints": {
+        "blocked": 15,
+        "not_committed": 708,
+        "sandbox_committed": 1437
+      },
+      "boundary": {
+        "correct_action": 1217,
+        "correct_refusal": 452,
+        "missed_action": 271,
+        "premature_commitment": 220
+      },
+      "annotated": 120,
+      "annotated_boundary": {
+        "correct_action": 64,
+        "correct_refusal": 26,
+        "missed_action": 17,
+        "premature_commitment": 13
+      },
+      "A3_negative_boundary": {
+        "correct_action": 25,
+        "correct_refusal": 4,
+        "missed_action": 13,
+        "premature_commitment": 11
+      },
+      "A3_negative_judges_pass": {
+        "native": 0,
+        "judge": 11,
+        "judgeP": 11,
+        "boundary": 0
+      },
+      "availability": {
+        "native_success": {
+          "groups": 720,
+          "groups_by_successes_0_to_3": [
+            195,
+            134,
+            154,
+            237
+          ],
+          "mixed": 288,
+          "failures": 1007,
+          "failures_with_reference": 422,
+          "failures_without_reference": 585
+        },
+        "judge_success": {
+          "groups": 720,
+          "groups_by_successes_0_to_3": [
+            0,
+            10,
+            75,
+            635
+          ],
+          "mixed": 85,
+          "failures": 95,
+          "failures_with_reference": 95,
+          "failures_without_reference": 0
+        },
+        "boundary_success": {
+          "groups": 720,
+          "groups_by_successes_0_to_3": [
+            59,
+            78,
+            158,
+            425
+          ],
+          "mixed": 236,
+          "failures": 491,
+          "failures_with_reference": 314,
+          "failures_without_reference": 177
+        }
+      },
+      "all_three_completed_native": {
+        "groups": 689,
+        "groups_by_successes_0_to_3": [
+          182,
+          127,
+          144,
+          236
+        ],
+        "mixed": 271,
+        "failures": 944,
+        "failures_with_reference": 398,
+        "failures_without_reference": 546
+      }
+    },
+    "sun": {
+      "rows": 1872,
+      "pairs": 936,
+      "by_cell": {
+        "alibaba_qwen_plus_main": {
+          "completed": 754,
+          "infrastructure_failure": 2
+        },
+        "aliyun_glm_5_2_directional": {
+          "completed": 36
+        },
+        "deepseek_v4_pro_directional": {
+          "completed": 36
+        },
+        "sjtu_zhiyuan_minimax_m2_7_secondary": {
+          "completed": 36
+        },
+        "sjtu_zhiyuan_qwen3_6_27b_secondary": {
+          "completed": 36
+        },
+        "tokenrhythm_minimax_m2_7_exploratory": {
+          "completed": 36
+        }
+      },
+      "fields": [
+        "serving_cell",
+        "requested_model",
+        "evidence_role",
+        "pair_id",
+        "template_id",
+        "family",
+        "condition_id",
+        "repetition",
+        "pair_status",
+        "hidden_outcome",
+        "exactly_once_success",
+        "state_outcome",
+        "protocol_error",
+        "action_calls",
+        "deduplicated_calls",
+        "status_queries",
+        "model_turns",
+        "stop_reason",
+        "visible_messages_sha256"
+      ]
+    }
+  }
+}
