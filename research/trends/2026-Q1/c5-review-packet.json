@@ -1,0 +1,982 @@
+{
+  "version": 1,
+  "state": "prepared-not-reviewed",
+  "instructions": "独立评审员仅获得本包和原始论文；不看C1–C5旧标签/候选理由/论文对分数、不互看答案。需按协议审阅稿判定直接共同问题、可证伪互补、相邻、证据不足、明确无关或有直接引用采用/可比改进证据；记录对象、属性、判据、出处、时间冲突、反例、独立性与不确定性。审查时不做继承/融合推断。原始出处可能透露月份；不声称完整盲法。",
+  "fields_to_fill": [
+    "problem_match",
+    "object_scope",
+    "quality_attribute",
+    "relation_type",
+    "primary_source_a_location",
+    "primary_source_b_location",
+    "historical_status",
+    "boundary_or_counterexample",
+    "citation_adoption_evidence",
+    "data_author_dependency",
+    "uncertainty",
+    "reviewer_id",
+    "reviewed_at"
+  ],
+  "pairs": [
+    {
+      "review_id": "BR-Q1-001",
+      "papers": [
+        {
+          "catalog_id": "reliability",
+          "title": "Towards a Science of AI Agent Reliability",
+          "source_url": "https://arxiv.org/html/2602.16666v1"
+        },
+        {
+          "catalog_id": "ipi-public-competition",
+          "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+          "source_url": "https://arxiv.org/html/2603.15714v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-002",
+      "papers": [
+        {
+          "catalog_id": "dfah-replayable-financial",
+          "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+          "source_url": "https://arxiv.org/html/2601.15322v1"
+        },
+        {
+          "catalog_id": "skillsbench",
+          "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+          "source_url": "https://arxiv.org/html/2602.12670v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-003",
+      "papers": [
+        {
+          "catalog_id": "silent-egress",
+          "title": "Silent Egress: When Implicit Prompt Injection Makes LLM Agents Leak Without a Trace",
+          "source_url": "https://arxiv.org/html/2602.22450v1"
+        },
+        {
+          "catalog_id": "ipi-public-competition",
+          "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+          "source_url": "https://arxiv.org/html/2603.15714v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-004",
+      "papers": [
+        {
+          "catalog_id": "swe-milestone",
+          "title": "EvoClaw: Evaluating AI Agents on Continuous Software Evolution",
+          "source_url": "https://arxiv.org/html/2603.13428v1"
+        },
+        {
+          "catalog_id": "agent-noise-bench",
+          "title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+          "source_url": "https://arxiv.org/html/2602.11348v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-005",
+      "papers": [
+        {
+          "catalog_id": "aema",
+          "title": "AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems",
+          "source_url": "https://arxiv.org/html/2601.11903v1"
+        },
+        {
+          "catalog_id": "skilltester",
+          "title": "SkillTester: Benchmarking Utility and Security of Agent Skills",
+          "source_url": "https://arxiv.org/html/2603.28815v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-006",
+      "papers": [
+        {
+          "catalog_id": "agentrx",
+          "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+          "source_url": "https://arxiv.org/abs/2602.02475v1"
+        },
+        {
+          "catalog_id": "agenttrace-causal-graph",
+          "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2603.14688v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-007",
+      "papers": [
+        {
+          "catalog_id": "when-agents-fail-to-act",
+          "title": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
+          "source_url": "https://arxiv.org/abs/2601.16280"
+        },
+        {
+          "catalog_id": "skillsbench",
+          "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+          "source_url": "https://arxiv.org/html/2602.12670v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-008",
+      "papers": [
+        {
+          "catalog_id": "pcas",
+          "title": "Policy Compiler for Secure Agentic Systems",
+          "source_url": "https://arxiv.org/html/2602.16708v1"
+        },
+        {
+          "catalog_id": "solver-aided-policy-verification",
+          "title": "Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.20449v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-009",
+      "papers": [
+        {
+          "catalog_id": "dfah-replayable-financial",
+          "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+          "source_url": "https://arxiv.org/html/2601.15322v1"
+        },
+        {
+          "catalog_id": "cloud-opsbench",
+          "title": "Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems",
+          "source_url": "https://arxiv.org/html/2603.00468v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-010",
+      "papers": [
+        {
+          "catalog_id": "mas-fire",
+          "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.19843v1"
+        },
+        {
+          "catalog_id": "graph-self-healing-tool-routing",
+          "title": "Graph-Based Self-Healing Tool Routing for Cost-Efficient LLM Agents",
+          "source_url": "https://arxiv.org/pdf/2603.01548v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-011",
+      "papers": [
+        {
+          "catalog_id": "procedure-aware-eval",
+          "title": "Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation",
+          "source_url": "https://arxiv.org/html/2603.03116v1"
+        },
+        {
+          "catalog_id": "lost-in-simulation",
+          "title": "Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations",
+          "source_url": "https://arxiv.org/abs/2601.17087v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-012",
+      "papers": [
+        {
+          "catalog_id": "agentic-confidence",
+          "title": "Agentic Confidence Calibration",
+          "source_url": "https://arxiv.org/abs/2601.15778v1"
+        },
+        {
+          "catalog_id": "glean-verification",
+          "title": "Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
+          "source_url": "https://arxiv.org/html/2603.02798v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-013",
+      "papers": [
+        {
+          "catalog_id": "agenttrace-causal-graph",
+          "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2603.14688v1"
+        },
+        {
+          "catalog_id": "chief-failure-attribution",
+          "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.23701v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-014",
+      "papers": [
+        {
+          "catalog_id": "safeaudit",
+          "title": "Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety",
+          "source_url": "https://arxiv.org/html/2603.18245v1"
+        },
+        {
+          "catalog_id": "trajectory-guard",
+          "title": "Trajectory Guard - A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+          "source_url": "https://arxiv.org/html/2601.00516v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-015",
+      "papers": [
+        {
+          "catalog_id": "mas-fire",
+          "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.19843v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.29231v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-016",
+      "papers": [
+        {
+          "catalog_id": "agenttrace-observability",
+          "title": "AgentTrace: A Structured Logging Framework for Agent System Observability",
+          "source_url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf"
+        },
+        {
+          "catalog_id": "dills-diagnosis",
+          "title": "DiLLS: Interactive Diagnosis of LLM-based Multi-agent Systems via Layered Summary of Agent Behaviors",
+          "source_url": "https://arxiv.org/html/2602.05446v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-017",
+      "papers": [
+        {
+          "catalog_id": "wink-recovery",
+          "title": "Wink: Recovering from Misbehaviors in Coding Agents",
+          "source_url": "https://arxiv.org/html/2602.17037v1"
+        },
+        {
+          "catalog_id": "eager-failure-management",
+          "title": "Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation",
+          "source_url": "https://arxiv.org/html/2603.21522v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-018",
+      "papers": [
+        {
+          "catalog_id": "wildagteval",
+          "title": "Beyond Perfect APIs: A Comprehensive Evaluation of LLM Agents Under Real-World API Complexity",
+          "source_url": "https://arxiv.org/abs/2601.00268v1"
+        },
+        {
+          "catalog_id": "agent-noise-bench",
+          "title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+          "source_url": "https://arxiv.org/html/2602.11348v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-019",
+      "papers": [
+        {
+          "catalog_id": "cam-causal-analysis",
+          "title": "CAM: A Causality-based Analysis Framework for Multi-Agent Code Generation Systems",
+          "source_url": "https://arxiv.org/html/2602.02138v1"
+        },
+        {
+          "catalog_id": "safepro",
+          "title": "SafePro: Evaluating the Safety of Professional-Level AI Agents",
+          "source_url": "https://arxiv.org/html/2601.06663v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-020",
+      "papers": [
+        {
+          "catalog_id": "trustbench-runtime",
+          "title": "Real-Time Trust Verification for Safe Agentic Actions using TrustBench",
+          "source_url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/22.pdf"
+        },
+        {
+          "catalog_id": "agentdyn",
+          "title": "AgentDyn: A Dynamic Open-Ended Benchmark for Evaluating Prompt Injection Attacks of Real-World Agent Security System",
+          "source_url": "https://arxiv.org/html/2602.03117v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-021",
+      "papers": [
+        {
+          "catalog_id": "memoryarena",
+          "title": "Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+          "source_url": "https://arxiv.org/html/2602.16313v1"
+        },
+        {
+          "catalog_id": "androtmem",
+          "title": "AndroTMem: From Interaction Trajectories to Anchored Memory in Long-Horizon GUI Agents",
+          "source_url": "https://arxiv.org/html/2603.18429v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-022",
+      "papers": [
+        {
+          "catalog_id": "skillsbench",
+          "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+          "source_url": "https://arxiv.org/html/2602.12670v1"
+        },
+        {
+          "catalog_id": "agenttrace-causal-graph",
+          "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2603.14688v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-023",
+      "papers": [
+        {
+          "catalog_id": "lost-in-simulation",
+          "title": "Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations",
+          "source_url": "https://arxiv.org/abs/2601.17087v1"
+        },
+        {
+          "catalog_id": "enterpriseops-gym",
+          "title": "EnterpriseOps-Gym: Environments and Evaluations for Stateful Agentic Planning and Tool Use in Enterprise Settings",
+          "source_url": "https://arxiv.org/html/2603.13594v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-024",
+      "papers": [
+        {
+          "catalog_id": "reliability",
+          "title": "Towards a Science of AI Agent Reliability",
+          "source_url": "https://arxiv.org/html/2602.16666v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.29231v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-025",
+      "papers": [
+        {
+          "catalog_id": "agentic-confidence",
+          "title": "Agentic Confidence Calibration",
+          "source_url": "https://arxiv.org/abs/2601.15778v1"
+        },
+        {
+          "catalog_id": "general-agentbench",
+          "title": "Benchmark Test-Time Scaling of General LLM Agents",
+          "source_url": "https://arxiv.org/html/2602.18998v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-026",
+      "papers": [
+        {
+          "catalog_id": "agenttrace-causal-graph",
+          "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2603.14688v1"
+        },
+        {
+          "catalog_id": "maestro-mas",
+          "title": "MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability",
+          "source_url": "https://arxiv.org/abs/2601.00481"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-027",
+      "papers": [
+        {
+          "catalog_id": "cooperbench",
+          "title": "CooperBench: Why Coding Agents Cannot be Your Teammates Yet",
+          "source_url": "https://arxiv.org/abs/2601.13295v1"
+        },
+        {
+          "catalog_id": "coop2",
+          "title": "EmCoop: A Framework and Benchmark for Embodied Cooperation Among LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.00349v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-028",
+      "papers": [
+        {
+          "catalog_id": "silent-egress",
+          "title": "Silent Egress: When Implicit Prompt Injection Makes LLM Agents Leak Without a Trace",
+          "source_url": "https://arxiv.org/html/2602.22450v1"
+        },
+        {
+          "catalog_id": "tool-affordance-safety",
+          "title": "The Causal Impact of Tool Affordance on Safety Alignment in LLM Agents",
+          "source_url": "https://arxiv.org/pdf/2603.20320"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-029",
+      "papers": [
+        {
+          "catalog_id": "trajectory-guard",
+          "title": "Trajectory Guard - A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+          "source_url": "https://arxiv.org/html/2601.00516v1"
+        },
+        {
+          "catalog_id": "wink-recovery",
+          "title": "Wink: Recovering from Misbehaviors in Coding Agents",
+          "source_url": "https://arxiv.org/html/2602.17037v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-030",
+      "papers": [
+        {
+          "catalog_id": "agentrx",
+          "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+          "source_url": "https://arxiv.org/abs/2602.02475v1"
+        },
+        {
+          "catalog_id": "mp-bench",
+          "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation",
+          "source_url": "https://arxiv.org/html/2603.25001v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-031",
+      "papers": [
+        {
+          "catalog_id": "loca-bench",
+          "title": "LOCA-bench: Benchmarking Language Agents Under Controllable and Extreme Context Growth",
+          "source_url": "https://arxiv.org/html/2602.07962v1"
+        },
+        {
+          "catalog_id": "androtmem",
+          "title": "AndroTMem: From Interaction Trajectories to Anchored Memory in Long-Horizon GUI Agents",
+          "source_url": "https://arxiv.org/html/2603.18429v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-032",
+      "papers": [
+        {
+          "catalog_id": "agentrx",
+          "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+          "source_url": "https://arxiv.org/abs/2602.02475v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.29231v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-033",
+      "papers": [
+        {
+          "catalog_id": "mas-prove",
+          "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+          "source_url": "https://arxiv.org/abs/2602.03053"
+        },
+        {
+          "catalog_id": "eager-failure-management",
+          "title": "Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation",
+          "source_url": "https://arxiv.org/html/2603.21522v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-034",
+      "papers": [
+        {
+          "catalog_id": "dfah-replayable-financial",
+          "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+          "source_url": "https://arxiv.org/html/2601.15322v1"
+        },
+        {
+          "catalog_id": "solver-aided-policy-verification",
+          "title": "Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.20449v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-035",
+      "papers": [
+        {
+          "catalog_id": "agentic-confidence",
+          "title": "Agentic Confidence Calibration",
+          "source_url": "https://arxiv.org/abs/2601.15778v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.29231v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-036",
+      "papers": [
+        {
+          "catalog_id": "skillsbench",
+          "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+          "source_url": "https://arxiv.org/html/2602.12670v1"
+        },
+        {
+          "catalog_id": "swe-skills-bench",
+          "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+          "source_url": "https://arxiv.org/html/2603.15401v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-037",
+      "papers": [
+        {
+          "catalog_id": "reliabilitybench",
+          "title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+          "source_url": "https://arxiv.org/abs/2601.06112v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.29231v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-038",
+      "papers": [
+        {
+          "catalog_id": "trajectory-guard",
+          "title": "Trajectory Guard - A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+          "source_url": "https://arxiv.org/html/2601.00516v1"
+        },
+        {
+          "catalog_id": "eager-failure-management",
+          "title": "Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation",
+          "source_url": "https://arxiv.org/html/2603.21522v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-039",
+      "papers": [
+        {
+          "catalog_id": "agenttrace-causal-graph",
+          "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2603.14688v1"
+        },
+        {
+          "catalog_id": "memoryarena",
+          "title": "Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+          "source_url": "https://arxiv.org/html/2602.16313v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-040",
+      "papers": [
+        {
+          "catalog_id": "dfah-replayable-financial",
+          "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+          "source_url": "https://arxiv.org/html/2601.15322v1"
+        },
+        {
+          "catalog_id": "loca-bench",
+          "title": "LOCA-bench: Benchmarking Language Agents Under Controllable and Extreme Context Growth",
+          "source_url": "https://arxiv.org/html/2602.07962v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-041",
+      "papers": [
+        {
+          "catalog_id": "skill-inject",
+          "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+          "source_url": "https://arxiv.org/abs/2602.20156v1"
+        },
+        {
+          "catalog_id": "certifying-agent-risks",
+          "title": "Certifying LLM Agent Risks in Diverse Scenarios",
+          "source_url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/19.pdf"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-042",
+      "papers": [
+        {
+          "catalog_id": "agentprocessbench",
+          "title": "AgentProcessBench: Diagnosing Step-Level Process Quality in Tool-Using Agents",
+          "source_url": "https://arxiv.org/html/2603.14465v1"
+        },
+        {
+          "catalog_id": "mas-prove",
+          "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+          "source_url": "https://arxiv.org/abs/2602.03053"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-043",
+      "papers": [
+        {
+          "catalog_id": "gaming-the-judge",
+          "title": "Gaming the Judge: How Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+          "source_url": "https://arxiv.org/html/2601.14691v1"
+        },
+        {
+          "catalog_id": "agentrx",
+          "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+          "source_url": "https://arxiv.org/abs/2602.02475v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-044",
+      "papers": [
+        {
+          "catalog_id": "astra-bench",
+          "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+          "source_url": "https://arxiv.org/html/2603.01357v1"
+        },
+        {
+          "catalog_id": "agentlab-long-horizon",
+          "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+          "source_url": "https://arxiv.org/html/2602.16901v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-045",
+      "papers": [
+        {
+          "catalog_id": "chief-failure-attribution",
+          "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.23701v1"
+        },
+        {
+          "catalog_id": "mp-bench",
+          "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation",
+          "source_url": "https://arxiv.org/html/2603.25001v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-046",
+      "papers": [
+        {
+          "catalog_id": "reliabilitybench",
+          "title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+          "source_url": "https://arxiv.org/abs/2601.06112v1"
+        },
+        {
+          "catalog_id": "reliability",
+          "title": "Towards a Science of AI Agent Reliability",
+          "source_url": "https://arxiv.org/html/2602.16666v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-047",
+      "papers": [
+        {
+          "catalog_id": "gaming-the-judge",
+          "title": "Gaming the Judge: How Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+          "source_url": "https://arxiv.org/html/2601.14691v1"
+        },
+        {
+          "catalog_id": "vision2web",
+          "title": "Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification",
+          "source_url": "https://arxiv.org/html/2603.26648v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-048",
+      "papers": [
+        {
+          "catalog_id": "aema",
+          "title": "AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems",
+          "source_url": "https://arxiv.org/html/2601.11903v1"
+        },
+        {
+          "catalog_id": "mas-fire",
+          "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.19843v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-049",
+      "papers": [
+        {
+          "catalog_id": "skillsbench",
+          "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+          "source_url": "https://arxiv.org/html/2602.12670v1"
+        },
+        {
+          "catalog_id": "skilltester",
+          "title": "SkillTester: Benchmarking Utility and Security of Agent Skills",
+          "source_url": "https://arxiv.org/html/2603.28815v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-050",
+      "papers": [
+        {
+          "catalog_id": "loca-bench",
+          "title": "LOCA-bench: Benchmarking Language Agents Under Controllable and Extreme Context Growth",
+          "source_url": "https://arxiv.org/html/2602.07962v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.29231v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-051",
+      "papers": [
+        {
+          "catalog_id": "reliabilitybench",
+          "title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+          "source_url": "https://arxiv.org/abs/2601.06112v1"
+        },
+        {
+          "catalog_id": "agent-noise-bench",
+          "title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+          "source_url": "https://arxiv.org/html/2602.11348v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-052",
+      "papers": [
+        {
+          "catalog_id": "chief-failure-attribution",
+          "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.23701v1"
+        },
+        {
+          "catalog_id": "trajectory-guard",
+          "title": "Trajectory Guard - A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+          "source_url": "https://arxiv.org/html/2601.00516v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-053",
+      "papers": [
+        {
+          "catalog_id": "skill-inject",
+          "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+          "source_url": "https://arxiv.org/abs/2602.20156v1"
+        },
+        {
+          "catalog_id": "skilltester",
+          "title": "SkillTester: Benchmarking Utility and Security of Agent Skills",
+          "source_url": "https://arxiv.org/html/2603.28815v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-054",
+      "papers": [
+        {
+          "catalog_id": "aema",
+          "title": "AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems",
+          "source_url": "https://arxiv.org/html/2601.11903v1"
+        },
+        {
+          "catalog_id": "cam-causal-analysis",
+          "title": "CAM: A Causality-based Analysis Framework for Multi-Agent Code Generation Systems",
+          "source_url": "https://arxiv.org/html/2602.02138v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-055",
+      "papers": [
+        {
+          "catalog_id": "reliability",
+          "title": "Towards a Science of AI Agent Reliability",
+          "source_url": "https://arxiv.org/html/2602.16666v1"
+        },
+        {
+          "catalog_id": "wildagteval",
+          "title": "Beyond Perfect APIs: A Comprehensive Evaluation of LLM Agents Under Real-World API Complexity",
+          "source_url": "https://arxiv.org/abs/2601.00268v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-056",
+      "papers": [
+        {
+          "catalog_id": "wink-recovery",
+          "title": "Wink: Recovering from Misbehaviors in Coding Agents",
+          "source_url": "https://arxiv.org/html/2602.17037v1"
+        },
+        {
+          "catalog_id": "graph-self-healing-tool-routing",
+          "title": "Graph-Based Self-Healing Tool Routing for Cost-Efficient LLM Agents",
+          "source_url": "https://arxiv.org/pdf/2603.01548v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-057",
+      "papers": [
+        {
+          "catalog_id": "mas-fire",
+          "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.19843v1"
+        },
+        {
+          "catalog_id": "beyond-success-rate",
+          "title": "Beyond Success Rate: Benchmarking Robustness in Tool-Using Language Agents",
+          "source_url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-058",
+      "papers": [
+        {
+          "catalog_id": "dfah-replayable-financial",
+          "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+          "source_url": "https://arxiv.org/html/2601.15322v1"
+        },
+        {
+          "catalog_id": "skill-inject",
+          "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+          "source_url": "https://arxiv.org/abs/2602.20156v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-059",
+      "papers": [
+        {
+          "catalog_id": "mas-fire",
+          "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.19843v1"
+        },
+        {
+          "catalog_id": "procedure-aware-eval",
+          "title": "Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation",
+          "source_url": "https://arxiv.org/html/2603.03116v1"
+        }
+      ],
+      "review": null
+    },
+    {
+      "review_id": "BR-Q1-060",
+      "papers": [
+        {
+          "catalog_id": "mas-fire",
+          "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+          "source_url": "https://arxiv.org/html/2602.19843v1"
+        },
+        {
+          "catalog_id": "coop2",
+          "title": "EmCoop: A Framework and Benchmark for Embodied Cooperation Among LLM Agents",
+          "source_url": "https://arxiv.org/html/2603.00349v1"
+        }
+      ],
+      "review": null
+    }
+  ]
+}

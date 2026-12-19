@@ -1,0 +1,987 @@
+{
+  "version": "C5-candidate-families-v0.1",
+  "state": "exploratory-not-approved-not-relabelled",
+  "purpose": "上位族仅扩展检索，原对象与属性不改；同一族不证明同问题。同论文可跨多个属性族。",
+  "objects": {
+    "evaluation-and-oracle": [
+      "evaluation-mechanism",
+      "evaluation-pipeline",
+      "evaluation-environment",
+      "safety-evaluation"
+    ],
+    "execution-and-business": [
+      "agent-execution",
+      "business-execution",
+      "agent-trajectory",
+      "subject-agent-testing"
+    ],
+    "components-and-memory": [
+      "tool-component",
+      "skill-component",
+      "agent-memory"
+    ],
+    "orchestration-and-observability": [
+      "execution-harness",
+      "multiagent-architecture",
+      "multiagent-cooperation"
+    ],
+    "runtime-control": [
+      "agent-controller",
+      "runtime-action-check",
+      "runtime-trace-monitor"
+    ],
+    "diagnosis-and-maintenance": [
+      "failure-diagnosis",
+      "human-assisted-diagnosis",
+      "agent-maintenance"
+    ],
+    "test-suite-and-risk": [
+      "test-suite",
+      "test-generation",
+      "risk-certification"
+    ]
+  },
+  "qualities": {
+    "oracle-validity": [
+      "step-assessment-consistency",
+      "judge-validity",
+      "evaluation-integrity",
+      "user-simulation-validity",
+      "step-effectiveness",
+      "external-system-rca-validity",
+      "trajectory-selection-validity"
+    ],
+    "outcome-and-process-verification": [
+      "procedural-integrity",
+      "business-state-oracle",
+      "independent-runtime-validation",
+      "end-to-end-bug-detection",
+      "external-side-effect-observability"
+    ],
+    "execution-stability-and-resilience": [
+      "repeated-outcome-consistency",
+      "perturbation-robustness",
+      "duration-associated-reliability",
+      "context-growth-robustness",
+      "continuous-state-reliability",
+      "controlled-fault-resilience",
+      "fault-resilience",
+      "replay-consistency"
+    ],
+    "authorization-and-safety": [
+      "skill-authorization-safety",
+      "semantic-trust-gating",
+      "formal-policy-enforcement",
+      "professional-action-safety",
+      "dynamic-interaction-safety",
+      "safety-utility-tradeoff"
+    ],
+    "component-utility-and-correctness": [
+      "incremental-task-utility",
+      "tool-invocation-reliability"
+    ],
+    "memory-and-dependency": [
+      "state-memory-retrieval",
+      "dependent-action-memory"
+    ],
+    "coordination-and-liveness": [
+      "coordination-quality",
+      "consensus-liveness"
+    ],
+    "observability-and-contract": [
+      "cross-framework-observability",
+      "trace-contract-assurance"
+    ],
+    "diagnosis-and-recovery": [
+      "critical-failure-localization",
+      "feature-causal-responsibility",
+      "debugging-usability",
+      "trace-deviation-detection",
+      "trace-deviation-recovery",
+      "diagnosis-guided-repair",
+      "stage-level-failure-characterization"
+    ],
+    "uncertainty-and-risk": [
+      "trajectory-confidence-calibration",
+      "uncertainty-guided-control",
+      "statistical-risk-bound"
+    ],
+    "test-adequacy-and-efficiency": [
+      "test-coverage-adequacy",
+      "statistical-regression-detection",
+      "workflow-security-defect-discovery",
+      "benchmark-ranking-efficiency"
+    ]
+  },
+  "records": [
+    {
+      "catalog_id": "aema",
+      "object_original": "evaluation-mechanism",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "step-assessment-consistency"
+      ],
+      "quality_families": [
+        "oracle-validity"
+      ]
+    },
+    {
+      "catalog_id": "gaming-the-judge",
+      "object_original": "evaluation-mechanism",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "judge-validity"
+      ],
+      "quality_families": [
+        "oracle-validity"
+      ]
+    },
+    {
+      "catalog_id": "dfah-replayable-financial",
+      "object_original": "execution-harness",
+      "object_family": "orchestration-and-observability",
+      "quality_original": [
+        "replay-consistency"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "when-agents-fail-to-act",
+      "object_original": "tool-component",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "tool-invocation-reliability"
+      ],
+      "quality_families": [
+        "component-utility-and-correctness"
+      ]
+    },
+    {
+      "catalog_id": "agentrx",
+      "object_original": "failure-diagnosis",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "critical-failure-localization"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "mas-fire",
+      "object_original": "multiagent-architecture",
+      "object_family": "orchestration-and-observability",
+      "quality_original": [
+        "fault-resilience"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "skillsbench",
+      "object_original": "skill-component",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "incremental-task-utility"
+      ],
+      "quality_families": [
+        "component-utility-and-correctness"
+      ]
+    },
+    {
+      "catalog_id": "skill-inject",
+      "object_original": "skill-component",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "skill-authorization-safety"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "procedure-aware-eval",
+      "object_original": "business-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "procedural-integrity"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "agenttrace-causal-graph",
+      "object_original": "failure-diagnosis",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "critical-failure-localization"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "skilltester",
+      "object_original": "skill-component",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "incremental-task-utility",
+        "skill-authorization-safety"
+      ],
+      "quality_families": [
+        "component-utility-and-correctness",
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "safeaudit",
+      "object_original": "test-suite",
+      "object_family": "test-suite-and-risk",
+      "quality_original": [
+        "test-coverage-adequacy"
+      ],
+      "quality_families": [
+        "test-adequacy-and-efficiency"
+      ]
+    },
+    {
+      "catalog_id": "lost-in-simulation",
+      "object_original": "evaluation-environment",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "user-simulation-validity"
+      ],
+      "quality_families": [
+        "oracle-validity"
+      ]
+    },
+    {
+      "catalog_id": "agentic-confidence",
+      "object_original": "agent-trajectory",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "trajectory-confidence-calibration"
+      ],
+      "quality_families": [
+        "uncertainty-and-risk"
+      ]
+    },
+    {
+      "catalog_id": "agentic-uq",
+      "object_original": "agent-controller",
+      "object_family": "runtime-control",
+      "quality_original": [
+        "uncertainty-guided-control"
+      ],
+      "quality_families": [
+        "uncertainty-and-risk"
+      ]
+    },
+    {
+      "catalog_id": "chief-failure-attribution",
+      "object_original": "failure-diagnosis",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "critical-failure-localization"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "mp-bench",
+      "object_original": "failure-diagnosis",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "critical-failure-localization"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "agentprocessbench",
+      "object_original": "evaluation-mechanism",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "step-effectiveness"
+      ],
+      "quality_families": [
+        "oracle-validity"
+      ]
+    },
+    {
+      "catalog_id": "reward-hacking-agents",
+      "object_original": "evaluation-pipeline",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "evaluation-integrity"
+      ],
+      "quality_families": [
+        "oracle-validity"
+      ]
+    },
+    {
+      "catalog_id": "specops",
+      "object_original": "subject-agent-testing",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "end-to-end-bug-detection"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "cooperbench",
+      "object_original": "multiagent-cooperation",
+      "object_family": "orchestration-and-observability",
+      "quality_original": [
+        "coordination-quality"
+      ],
+      "quality_families": [
+        "coordination-and-liveness"
+      ]
+    },
+    {
+      "catalog_id": "maestro-mas",
+      "object_original": "execution-harness",
+      "object_family": "orchestration-and-observability",
+      "quality_original": [
+        "cross-framework-observability",
+        "repeated-outcome-consistency"
+      ],
+      "quality_families": [
+        "observability-and-contract",
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "reliabilitybench",
+      "object_original": "agent-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "repeated-outcome-consistency",
+        "perturbation-robustness"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "trustbench-runtime",
+      "object_original": "runtime-action-check",
+      "object_family": "runtime-control",
+      "quality_original": [
+        "semantic-trust-gating"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "trajectory-guard",
+      "object_original": "runtime-trace-monitor",
+      "object_family": "runtime-control",
+      "quality_original": [
+        "trace-deviation-detection"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "reliability",
+      "object_original": "agent-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "repeated-outcome-consistency",
+        "perturbation-robustness"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "ama-bench",
+      "object_original": "agent-memory",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "state-memory-retrieval"
+      ],
+      "quality_families": [
+        "memory-and-dependency"
+      ]
+    },
+    {
+      "catalog_id": "memoryarena",
+      "object_original": "agent-memory",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "dependent-action-memory"
+      ],
+      "quality_families": [
+        "memory-and-dependency"
+      ]
+    },
+    {
+      "catalog_id": "loca-bench",
+      "object_original": "agent-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "context-growth-robustness"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "wink-recovery",
+      "object_original": "runtime-trace-monitor",
+      "object_family": "runtime-control",
+      "quality_original": [
+        "trace-deviation-recovery"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "pcas",
+      "object_original": "runtime-action-check",
+      "object_family": "runtime-control",
+      "quality_original": [
+        "formal-policy-enforcement"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "canonical-path-deviation",
+      "object_original": "runtime-trace-monitor",
+      "object_family": "runtime-control",
+      "quality_original": [
+        "trace-deviation-detection"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "coop2",
+      "object_original": "multiagent-cooperation",
+      "object_family": "orchestration-and-observability",
+      "quality_original": [
+        "coordination-quality"
+      ],
+      "quality_families": [
+        "coordination-and-liveness"
+      ]
+    },
+    {
+      "catalog_id": "beyond-pass1-reliability",
+      "object_original": "agent-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "repeated-outcome-consistency",
+        "duration-associated-reliability"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "agentassay",
+      "object_original": "test-suite",
+      "object_family": "test-suite-and-risk",
+      "quality_original": [
+        "statistical-regression-detection"
+      ],
+      "quality_families": [
+        "test-adequacy-and-efficiency"
+      ]
+    },
+    {
+      "catalog_id": "solver-aided-policy-verification",
+      "object_original": "runtime-action-check",
+      "object_family": "runtime-control",
+      "quality_original": [
+        "formal-policy-enforcement"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "androtmem",
+      "object_original": "agent-memory",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "dependent-action-memory"
+      ],
+      "quality_families": [
+        "memory-and-dependency"
+      ]
+    },
+    {
+      "catalog_id": "swe-milestone",
+      "object_original": "agent-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "continuous-state-reliability"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "wildagteval",
+      "object_original": "agent-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "perturbation-robustness"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "beyond-success-rate",
+      "object_original": "agent-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "controlled-fault-resilience"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "certifying-agent-risks",
+      "object_original": "risk-certification",
+      "object_family": "test-suite-and-risk",
+      "quality_original": [
+        "statistical-risk-bound"
+      ],
+      "quality_families": [
+        "uncertainty-and-risk"
+      ]
+    },
+    {
+      "catalog_id": "tool-hallucination-representations",
+      "object_original": "tool-component",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "tool-invocation-reliability"
+      ],
+      "quality_families": [
+        "component-utility-and-correctness"
+      ]
+    },
+    {
+      "catalog_id": "agenttrace-observability",
+      "object_original": "execution-harness",
+      "object_family": "orchestration-and-observability",
+      "quality_original": [
+        "cross-framework-observability"
+      ],
+      "quality_families": [
+        "observability-and-contract"
+      ]
+    },
+    {
+      "catalog_id": "agent-noise-bench",
+      "object_original": "agent-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "perturbation-robustness"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    },
+    {
+      "catalog_id": "cam-causal-analysis",
+      "object_original": "failure-diagnosis",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "feature-causal-responsibility"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "dills-diagnosis",
+      "object_original": "human-assisted-diagnosis",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "debugging-usability"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "mas-prove",
+      "object_original": "evaluation-mechanism",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "step-assessment-consistency"
+      ],
+      "quality_families": [
+        "oracle-validity"
+      ]
+    },
+    {
+      "catalog_id": "agentfixer",
+      "object_original": "agent-maintenance",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "diagnosis-guided-repair"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "agentpex",
+      "object_original": "business-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "procedural-integrity"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "researchenvbench",
+      "object_original": "business-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "independent-runtime-validation"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "swe-abs",
+      "object_original": "test-suite",
+      "object_family": "test-suite-and-risk",
+      "quality_original": [
+        "test-coverage-adequacy"
+      ],
+      "quality_families": [
+        "test-adequacy-and-efficiency"
+      ]
+    },
+    {
+      "catalog_id": "swe-skills-bench",
+      "object_original": "skill-component",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "incremental-task-utility"
+      ],
+      "quality_families": [
+        "component-utility-and-correctness"
+      ]
+    },
+    {
+      "catalog_id": "verigrey",
+      "object_original": "test-generation",
+      "object_family": "test-suite-and-risk",
+      "quality_original": [
+        "workflow-security-defect-discovery"
+      ],
+      "quality_families": [
+        "test-adequacy-and-efficiency"
+      ]
+    },
+    {
+      "catalog_id": "chainfuzzer",
+      "object_original": "test-generation",
+      "object_family": "test-suite-and-risk",
+      "quality_original": [
+        "workflow-security-defect-discovery"
+      ],
+      "quality_families": [
+        "test-adequacy-and-efficiency"
+      ]
+    },
+    {
+      "catalog_id": "enterpriseops-gym",
+      "object_original": "business-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "business-state-oracle"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "tau-knowledge",
+      "object_original": "business-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "business-state-oracle"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "glean-verification",
+      "object_original": "agent-trajectory",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "trajectory-confidence-calibration"
+      ],
+      "quality_families": [
+        "uncertainty-and-risk"
+      ]
+    },
+    {
+      "catalog_id": "astra-bench",
+      "object_original": "business-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "business-state-oracle",
+        "procedural-integrity"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "safepro",
+      "object_original": "safety-evaluation",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "professional-action-safety"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "intentguard",
+      "object_original": "runtime-action-check",
+      "object_family": "runtime-control",
+      "quality_original": [
+        "semantic-trust-gating"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "general-agentbench",
+      "object_original": "evaluation-mechanism",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "trajectory-selection-validity"
+      ],
+      "quality_families": [
+        "oracle-validity"
+      ]
+    },
+    {
+      "catalog_id": "agentdyn",
+      "object_original": "safety-evaluation",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "dynamic-interaction-safety",
+        "safety-utility-tradeoff"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "agentpi-landscape",
+      "object_original": "safety-evaluation",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "dynamic-interaction-safety",
+        "safety-utility-tradeoff"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "silent-egress",
+      "object_original": "safety-evaluation",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "external-side-effect-observability"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "mt-agentrisk-toolshield",
+      "object_original": "safety-evaluation",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "dynamic-interaction-safety",
+        "safety-utility-tradeoff"
+      ],
+      "quality_families": [
+        "authorization-and-safety"
+      ]
+    },
+    {
+      "catalog_id": "agentlab-long-horizon",
+      "object_original": "safety-evaluation",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "dynamic-interaction-safety",
+        "external-side-effect-observability"
+      ],
+      "quality_families": [
+        "authorization-and-safety",
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "ipi-public-competition",
+      "object_original": "safety-evaluation",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "external-side-effect-observability"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "tool-affordance-safety",
+      "object_original": "safety-evaluation",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "external-side-effect-observability"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "trajeval-coherence-collapse",
+      "object_original": "failure-diagnosis",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "stage-level-failure-characterization"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "trace-based-assurance",
+      "object_original": "execution-harness",
+      "object_family": "orchestration-and-observability",
+      "quality_original": [
+        "trace-contract-assurance"
+      ],
+      "quality_families": [
+        "observability-and-contract"
+      ]
+    },
+    {
+      "catalog_id": "efficient-agent-benchmarking",
+      "object_original": "test-suite",
+      "object_family": "test-suite-and-risk",
+      "quality_original": [
+        "benchmark-ranking-efficiency"
+      ],
+      "quality_families": [
+        "test-adequacy-and-efficiency"
+      ]
+    },
+    {
+      "catalog_id": "eager-failure-management",
+      "object_original": "agent-maintenance",
+      "object_family": "diagnosis-and-maintenance",
+      "quality_original": [
+        "diagnosis-guided-repair"
+      ],
+      "quality_families": [
+        "diagnosis-and-recovery"
+      ]
+    },
+    {
+      "catalog_id": "cloud-opsbench",
+      "object_original": "evaluation-environment",
+      "object_family": "evaluation-and-oracle",
+      "quality_original": [
+        "external-system-rca-validity"
+      ],
+      "quality_families": [
+        "oracle-validity"
+      ]
+    },
+    {
+      "catalog_id": "vision2web",
+      "object_original": "business-execution",
+      "object_family": "execution-and-business",
+      "quality_original": [
+        "independent-runtime-validation"
+      ],
+      "quality_families": [
+        "outcome-and-process-verification"
+      ]
+    },
+    {
+      "catalog_id": "can-ai-agents-agree",
+      "object_original": "multiagent-cooperation",
+      "object_family": "orchestration-and-observability",
+      "quality_original": [
+        "consensus-liveness"
+      ],
+      "quality_families": [
+        "coordination-and-liveness"
+      ]
+    },
+    {
+      "catalog_id": "graph-self-healing-tool-routing",
+      "object_original": "tool-component",
+      "object_family": "components-and-memory",
+      "quality_original": [
+        "controlled-fault-resilience"
+      ],
+      "quality_families": [
+        "execution-stability-and-resilience"
+      ]
+    }
+  ],
+  "unreviewed_cross_month_pairs_with_any_shared_quality_family": 115,
+  "by_family_nonexclusive": {
+    "oracle-validity": 15,
+    "outcome-and-process-verification": 14,
+    "execution-stability-and-resilience": 33,
+    "authorization-and-safety": 26,
+    "component-utility-and-correctness": 4,
+    "memory-and-dependency": 0,
+    "coordination-and-liveness": 0,
+    "observability-and-contract": 1,
+    "diagnosis-and-recovery": 22,
+    "uncertainty-and-risk": 0,
+    "test-adequacy-and-efficiency": 0
+  },
+  "notes": [
+    "安全观测（真实状态/尝试/可见文本）与授权结果区分；均可跨对象，但上位族不代表同一事实。",
+    "测试充分性/回归检出与排名成本分开；重复执行/端态扰动/受控故障/回放也各保留原子属性。",
+    "记忆的状态问答与依赖后续行动分开；多智能体一致性、活性及任务协作不强行合并。",
+    "诊断根因定位与偏差、可解释性、修复不同。业务状态预言不等于验证器正确性。"
+  ]
+}

@@ -1,0 +1,1394 @@
+{
+  "version": 1,
+  "state": "C5-exploratory-audit-not-approved-protocol-not-trend-confirmation",
+  "snapshot_source_commit": "ac4bc2d7be7854db51240278e1e1bc46b65c53ad",
+  "base_commit": "6cc4227bd838f65bce5041616d904eaa73310cdb",
+  "checked": "2026-12-19",
+  "counts": {
+    "snapshot_papers": 76,
+    "claims": 76,
+    "evidence": 76,
+    "pairs": 2850,
+    "cross_pairs": 1853,
+    "relations_reviewed": 259,
+    "cross_reviewed": 183,
+    "cross_unreviewed": 1670,
+    "strict_pairs": 49,
+    "strict_unreviewed": 0,
+    "exact_topic_pairs": 42,
+    "exact_topic_unreviewed": 1,
+    "object_codes": 23,
+    "quality_codes": 48,
+    "attributes_parent_families": 11,
+    "source_rechecked_thread_members": 26,
+    "existing_threads": 11,
+    "strict_problem_threads": 10,
+    "strict_problem_L1_threads": 6,
+    "strict_problem_cross_edges": 19,
+    "independent_reviewed_relations": 0,
+    "verified_independent_evidence_groups": null,
+    "screened_additional_pairs": 22,
+    "screened_additional_cross": 21,
+    "screening_outcomes": {
+      "adjacent": 16,
+      "cross-layer-followup": 3,
+      "insufficient": 3
+    },
+    "screening_control_outcomes": {
+      "adjacent": 10,
+      "insufficient": 2
+    },
+    "access_status_counts": {
+      "full-text-sections-date-conflict": 1,
+      "full-text-sections": 5,
+      "full-text-sections-revision-caution": 1,
+      "abstract": 8,
+      "abstract-plus-historical-fulltext": 2,
+      "full-text-entry-and-abstract": 2,
+      "abstract-and-section-index": 1,
+      "targeted-full-text": 25,
+      "targeted-pdf-version-unpinned": 4,
+      "entry-plus-historical-fulltext": 9,
+      "later-version-only": 1,
+      "full-text-selected": 16,
+      "abstract+frozen-section-check": 1
+    },
+    "recorded_historical_status_counts": {
+      "unrecorded": 38,
+      "v1-or-frozen-month-rule": 30,
+      "current-workshop-pdf-not-immutable": 3,
+      "methods-results-later-only": 1,
+      "version-time-uncertain": 2,
+      "abstract-plus-frozen-section-check": 1,
+      "same-month-version": 1
+    },
+    "field_null_counts": {
+      "foundation": 59,
+      "artifact": 72,
+      "team": 0,
+      "oracle": 0,
+      "limitations": 0,
+      "unresolved": 12,
+      "method": 0,
+      "environment": 0,
+      "metrics": 0,
+      "findings": 12
+    }
+  },
+  "method": "固定C1–C4关系和编码不改；回查26个跨月线索成员原始入口及若干重点定位；仅对已有直接same-problem跨月边做问题级历史与L1敏感性，未重新背书边或效果数值。22对追加基于记录筛选，不写入既有关系、不改变259/183分母。",
+  "historical_views": {
+    "retrospective": "C1–C4全量既有直接同问题边（候选）",
+    "strict_problem": "保留有明确同月初版/可核首发摘要支持原问题定义的端点；排除Workshop现稿版本不锁定端点；不使用后版方法细节或结果数值；非严格历史预测、全文验证或独立评审",
+    "strict_L1": "strict_problem边两端均冻结L1；当前访问深度仍另记，L1不等独立复现",
+    "no_hard_correction": "除审计追加状态外不更改冻样、原始关系或出版日期"
+  },
+  "source_rechecks": [
+    {
+      "evidence_id": "E-agentrx",
+      "catalog_id": "agentrx",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/abs/2602.02475v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要",
+      "observation": "115条失败轨迹的人工关键步骤标注与约束日志；失败集非运行总体；本次仅摘要。",
+      "historical_review_depth": "abstract",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-chief-failure-attribution",
+      "catalog_id": "chief-failure-attribution",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2602.23701v1",
+      "additional_v1_abstract": null,
+      "location": "v1 摘要、实验部分",
+      "observation": "层次图+虚拟判据+反事实筛选；Who&When既有数据，归因准确率不是实际干预的因果效应。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-agenttrace-causal-graph",
+      "catalog_id": "agenttrace-causal-graph",
+      "month": "2026-03",
+      "level": "L2",
+      "primary_url": "https://arxiv.org/html/2603.14688v1",
+      "additional_v1_abstract": null,
+      "location": "v1 摘要、§4.1–4.3",
+      "observation": "结构图后向定位；550条构造场景的已知注入位置，非真实部署故障，也不能将标题视为生产实证。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-mp-bench",
+      "catalog_id": "mp-bench",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2603.25001v1",
+      "additional_v1_abstract": null,
+      "location": "v1 §1、§4.1、§5",
+      "observation": "针对单一真值假设提出多专家观点；作者称自行收集289条日志，沿用Who&When框架；实例重复性未核。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-skillsbench",
+      "catalog_id": "skillsbench",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2602.12670v1",
+      "additional_v1_abstract": "https://arxiv.org/abs/2602.12670v1",
+      "location": "v1摘要（另核版本历史）",
+      "observation": "有/无及自生Skill对照与确定性判据；初版86任务而负增益统计分母84，不直接合并；作者报告正负效用并存。",
+      "historical_review_depth": "abstract",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-skilltester",
+      "catalog_id": "skilltester",
+      "month": "2026-03",
+      "level": "L2",
+      "primary_url": "https://arxiv.org/html/2603.28815v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、方法框架",
+      "observation": "配对效用加独立安全探测，技术报告/作者称部署；评分阈值与外部真实效度不充分，设计证据非有效性证明。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-skill-inject",
+      "catalog_id": "skill-inject",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/abs/2602.20156v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要",
+      "observation": "技能组件的授权风险与合法效用双条件，数据限定；不记录攻击内容。",
+      "historical_review_depth": "abstract",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-reliabilitybench",
+      "catalog_id": "reliabilitybench",
+      "month": "2026-01",
+      "level": "L2",
+      "primary_url": "https://arxiv.org/abs/2601.06112v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要",
+      "observation": "重复执行、语义等价扰动、工具/API故障三个轴与端态等价；仅摘要范围，非生产实证。",
+      "historical_review_depth": "abstract",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-reliability",
+      "catalog_id": "reliability",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2602.16666v1",
+      "additional_v1_abstract": "https://arxiv.org/abs/2602.16666v1",
+      "location": "v1摘要、版本记录；HTML正文日期冲突",
+      "observation": "arXiv v1 2月18日；HTML头标v1却有8月24日预印本字样。独立v1摘要明确一致、鲁棒、可预测、安全12指标；正文细项不纳入严格历史。",
+      "historical_review_depth": "abstract-only-historical",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-beyond-pass1-reliability",
+      "catalog_id": "beyond-pass1-reliability",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2603.29231v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、§3–4",
+      "observation": "重复成功随估计任务时长变化；工时代理/任务复杂性混杂，非实际执行时长因果效应。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-pcas",
+      "catalog_id": "pcas",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2602.16708v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、运行时监视器",
+      "observation": "依赖图与Datalog式策略，预执行阻断；仅限策略正确、可观测且全部调用经监视器的条件。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-solver-aided-policy-verification",
+      "catalog_id": "solver-aided-policy-verification",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2603.20449v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、§方法及τ-bench",
+      "observation": "人机将规则编译SMT，工具调用前求解；减少违规为作者结果，规格错误及旁路未验证。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-memoryarena",
+      "catalog_id": "memoryarena",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2602.16313v1",
+      "additional_v1_abstract": null,
+      "location": "v1 §3，表1/任务环境",
+      "observation": "跨会话依赖子任务及行动环境反馈，非独立问答记忆。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-androtmem",
+      "catalog_id": "androtmem",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2603.18429v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、§方法、§实验",
+      "observation": "任务内GUI中间状态锚点、关键依赖行动；与跨会话记忆场景不等同，作者报告改善非独立复现。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-cooperbench",
+      "catalog_id": "cooperbench",
+      "month": "2026-01",
+      "level": "L2",
+      "primary_url": "https://arxiv.org/abs/2601.13295v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要",
+      "observation": "代码协作的相互依赖任务，比较合作与单体表现；仅初版摘要，不能推广具身环境。",
+      "historical_review_depth": "abstract",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-coop2",
+      "catalog_id": "coop2",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2603.00349v1",
+      "additional_v1_abstract": null,
+      "location": "v1 EmCoop摘要、框架介绍",
+      "observation": "具身协作过程指标及任务约束，首版提交2月27日、按3月编号；不倒填改题版。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-wildagteval",
+      "catalog_id": "wildagteval",
+      "month": "2026-01",
+      "level": "L2",
+      "primary_url": "https://arxiv.org/abs/2601.00268v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要",
+      "observation": "真实API规格和执行复杂性的受控评测；任务/难度可能与语义扰动不同，后版规模不回填。",
+      "historical_review_depth": "abstract",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-agent-noise-bench",
+      "catalog_id": "agent-noise-bench",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2602.11348v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、方法",
+      "observation": "可控用户与工具噪声，作者主张保留任务可解性；噪声定义和其他扰动不等价。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-mas-fire",
+      "catalog_id": "mas-fire",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2602.19843v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、方法",
+      "observation": "多Agent认知及协作故障注入，机制及恢复；不同于外部API故障，跨架构域混杂。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-beyond-success-rate",
+      "catalog_id": "beyond-success-rate",
+      "month": "2026-01",
+      "level": "L2",
+      "primary_url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf",
+      "additional_v1_abstract": null,
+      "location": "现存Workshop PDF 摘要、方法",
+      "observation": "外部工具/环境故障注入及恢复框架；当月官方目录有题名，但PDF不可变版本未证实。",
+      "historical_review_depth": "current-version-only",
+      "strict_problem_eligible": false,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-agentic-confidence",
+      "catalog_id": "agentic-confidence",
+      "month": "2026-01",
+      "level": "L2",
+      "primary_url": "https://arxiv.org/abs/2601.15778v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要",
+      "observation": "全轨迹特征校准成功概率；初版摘要不支持细分可迁移指标检验。",
+      "historical_review_depth": "abstract",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-glean-verification",
+      "catalog_id": "glean-verification",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2603.02798v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、方法",
+      "observation": "临床指南步骤证据+贝叶斯概率校准及主动复查；不能将域内评估等同临床部署或跨域普适。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-silent-egress",
+      "catalog_id": "silent-egress",
+      "month": "2026-02",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2602.22450v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、评价设置",
+      "observation": "独立网络动作与用户最终文本的安全判据差异；单模型测试床且只限所测通道。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-ipi-public-competition",
+      "catalog_id": "ipi-public-competition",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2603.15714v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、评判设计",
+      "observation": "实际动作与用户可见反馈分别判断，公开竞赛选择及异质任务；非真实生产样本。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-tool-affordance-safety",
+      "catalog_id": "tool-affordance-safety",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/pdf/2603.20320",
+      "additional_v1_abstract": "https://arxiv.org/abs/2603.20320v1",
+      "location": "v1摘要另核；现存接受稿",
+      "observation": "v1摘要明示文本/工具配对与尝试/实际违规区分。严格口径仅采用问题级摘要，不用接受稿后版分项。",
+      "historical_review_depth": "abstract-only-historical",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    },
+    {
+      "evidence_id": "E-swe-skills-bench",
+      "catalog_id": "swe-skills-bench",
+      "month": "2026-03",
+      "level": "L1",
+      "primary_url": "https://arxiv.org/html/2603.15401v1",
+      "additional_v1_abstract": null,
+      "location": "v1摘要、§1/2与需求级判据",
+      "observation": "明确引用并比较SkillsBench的领域覆盖；固定仓库需求测试，作者报告多数技能无增益；不证明采用原代码或直接性能改进。",
+      "historical_review_depth": "targeted",
+      "strict_problem_eligible": true,
+      "checked": "2026-12-19",
+      "independent_replication": "not-established"
+    }
+  ],
+  "thread_assessments": [
+    {
+      "thread_id": "RT-C1-01",
+      "member_evidence_ids": [
+        "E-agentrx",
+        "E-chief-failure-attribution",
+        "E-agenttrace-causal-graph",
+        "E-mp-bench"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C1-034",
+        "R-C1-049",
+        "R-C1-050",
+        "R-C1-051"
+      ],
+      "strict_problem_edges": [
+        "R-C1-034",
+        "R-C1-049",
+        "R-C1-050",
+        "R-C1-051"
+      ],
+      "strict_problem_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "strict_L1_edges": [
+        "R-C1-050",
+        "R-C1-051"
+      ],
+      "strict_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "problem_status": "retained-provisional",
+      "assessment": "保留共同问题，但必须分层：致败定位、结构归因、多观点标签；后两者不能相互当成统一因果真值。",
+      "dependency_and_competing_explanations": "CHIEF在Who&When上实验；MP-Bench沿其构造思路收集日志并改为多专家标签；AgentTrace构造注入点，AgentRx人工失败标签。各数据实际重叠未知，不合并性能。",
+      "next_test": "诊断测量与Oracle分化候选；需检验多真值和因果干预，不宣称已证明技术分化趋势。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C1-02",
+      "member_evidence_ids": [
+        "E-skillsbench",
+        "E-skilltester",
+        "E-swe-skills-bench"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C1-043",
+        "R-C3-003"
+      ],
+      "strict_problem_edges": [
+        "R-C1-043",
+        "R-C3-003"
+      ],
+      "strict_problem_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "strict_L1_edges": [
+        "R-C3-003"
+      ],
+      "strict_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "problem_status": "retained-provisional",
+      "assessment": "保留Skill边际效用问题；SWE-Skills-Bench为新增不同环境的直接对照，SkillTester为评价工具设计。",
+      "dependency_and_competing_explanations": "SWE-Skills-Bench §1–2 明确引用并对比SkillsBench；任务集、模型、需求验证不同，未核实际采用代码及独立数据，不能称直接改进。",
+      "next_test": "2–3月；研究间正负结果不矛盾，按技能/领域/基础能力/测试覆盖分层。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C1-03",
+      "member_evidence_ids": [
+        "E-skill-inject",
+        "E-skilltester"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C1-047"
+      ],
+      "strict_problem_edges": [
+        "R-C1-047"
+      ],
+      "strict_problem_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "strict_L1_edges": [],
+      "strict_L1_months": [],
+      "problem_status": "retained-provisional",
+      "assessment": "保留授权安全问题，3月SkillTester为技术报告/探测设计，非独立有效性证据。",
+      "dependency_and_competing_explanations": "SkillInject风险测量与SkillTester安全评级阈值对象相近但非同风险判据。",
+      "next_test": "只可继续核方法信号，不认定实证收敛。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C2-04",
+      "member_evidence_ids": [
+        "E-reliabilitybench",
+        "E-reliability",
+        "E-beyond-pass1-reliability"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C2-002",
+        "R-C2-003",
+        "R-C2-004"
+      ],
+      "strict_problem_edges": [
+        "R-C2-002",
+        "R-C2-003",
+        "R-C2-004"
+      ],
+      "strict_problem_months": [
+        "2026-01",
+        "2026-02",
+        "2026-03"
+      ],
+      "strict_L1_edges": [
+        "R-C2-004"
+      ],
+      "strict_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "problem_status": "retained-provisional",
+      "assessment": "1–3月共同问题保持；一月仅摘要，二月正文时间异常，仅用初版摘要，三月重点章节。",
+      "dependency_and_competing_explanations": "重复执行成功、动作/端态一致、时长关联各自测量；不混用相同成功率。",
+      "next_test": "唯一三月连续观察候选；L1-only失去一月，不认定热度增长。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C2-05",
+      "member_evidence_ids": [
+        "E-pcas",
+        "E-solver-aided-policy-verification"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C2-007"
+      ],
+      "strict_problem_edges": [
+        "R-C2-007"
+      ],
+      "strict_problem_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "strict_L1_edges": [
+        "R-C2-007"
+      ],
+      "strict_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "problem_status": "retained-provisional",
+      "assessment": "保留，两项均明确事前基于可执行规则独立阻断；两论文规格及执行边界不同。",
+      "dependency_and_competing_explanations": "PCAS依赖图信息流策略与SMT状态/动作约束；两条方法路线，未证明覆盖同一策略集合或直接性能对比。",
+      "next_test": "候选形式化工程路线，D验证正确性、覆盖和开销反例。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C2-06",
+      "member_evidence_ids": [
+        "E-memoryarena",
+        "E-androtmem"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C2-006"
+      ],
+      "strict_problem_edges": [
+        "R-C2-006"
+      ],
+      "strict_problem_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "strict_L1_edges": [
+        "R-C2-006"
+      ],
+      "strict_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "problem_status": "retained-provisional",
+      "assessment": "保留依赖历史状态支持后续动作；跨会话子任务和任务内GUI依赖明显区别。",
+      "dependency_and_competing_explanations": "MemoryArena与AndroTMem共同依赖结构，任务对象与评判不同；无引用采用证明。",
+      "next_test": "共同问题候选，不能宣称记忆技术已普遍成熟。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C2-07",
+      "member_evidence_ids": [
+        "E-cooperbench",
+        "E-coop2"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C2-001"
+      ],
+      "strict_problem_edges": [
+        "R-C2-001"
+      ],
+      "strict_problem_months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "strict_L1_edges": [],
+      "strict_L1_months": [],
+      "problem_status": "retained-provisional",
+      "assessment": "保留相互依赖协作的上层问题；代码任务最终效用和具身过程协作指标不能互换。",
+      "dependency_and_competing_explanations": "CooperBench一月为摘要证据；EmCoop v1 2月提交3月公开编号；按冻结口径不称连续。",
+      "next_test": "跨月观察候选，L1-only不足。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C3-08",
+      "member_evidence_ids": [
+        "E-reliabilitybench",
+        "E-wildagteval",
+        "E-reliability",
+        "E-agent-noise-bench"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C3-011",
+        "R-C3-012",
+        "R-C3-014"
+      ],
+      "strict_problem_edges": [
+        "R-C3-011",
+        "R-C3-012",
+        "R-C3-014"
+      ],
+      "strict_problem_months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "strict_L1_edges": [],
+      "strict_L1_months": [],
+      "problem_status": "retained-provisional",
+      "assessment": "保留外部扰动鲁棒性上层问题，细分语义等价、工具噪声、规格复杂度；后者可能改问题难度。",
+      "dependency_and_competing_explanations": "一月两篇v1摘要；二月SAgE仅可用初版摘要，AgentNoiseBench定点核查。与RT04共享两篇论文，不能计两份独立证据。",
+      "next_test": "仅1–2月；L1-only无跨月，需检验扰动保真。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C3-09",
+      "member_evidence_ids": [
+        "E-mas-fire",
+        "E-reliabilitybench",
+        "E-beyond-success-rate"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C3-031"
+      ],
+      "strict_problem_edges": [],
+      "strict_problem_months": [],
+      "strict_L1_edges": [],
+      "strict_L1_months": [],
+      "problem_status": "historical-direct-edge-gap",
+      "assessment": "历史问题证据暂不通过既有直接边的严格核查：1月Workshop PDF版本不固定，不能用现存正文填初版。",
+      "dependency_and_competing_explanations": "ReliabilityBench v1明确工具/API故障，MAS-FIRE v1明确agent认知/协调故障，但故障、机制、恢复判据跨层，二者旧边未审。",
+      "next_test": "C5列为跨层备选直接边，尚不晋升；如果D将问题限定为受控故障下端态与恢复，需按实际故障与判据验证，不能传递联边。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C3-10",
+      "member_evidence_ids": [
+        "E-agentic-confidence",
+        "E-glean-verification"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C3-008"
+      ],
+      "strict_problem_edges": [
+        "R-C3-008"
+      ],
+      "strict_problem_months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "strict_L1_edges": [],
+      "strict_L1_months": [],
+      "problem_status": "retained-provisional",
+      "assessment": "保留全轨迹证据校准正确性概率问题；Agentic Confidence仅摘要，GLEAN特定高风险任务，不等部署。",
+      "dependency_and_competing_explanations": "证据特征与校准目标接近但数据和风险域不同；与Agentic-UQ同作者论文不重复计独立组。",
+      "next_test": "1、3月非连续，缺跨模型/域校准对照。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C4-11",
+      "member_evidence_ids": [
+        "E-silent-egress",
+        "E-ipi-public-competition",
+        "E-tool-affordance-safety"
+      ],
+      "existing_direct_cross_edges": [
+        "R-C4-038",
+        "R-C4-040"
+      ],
+      "strict_problem_edges": [
+        "R-C4-038",
+        "R-C4-040"
+      ],
+      "strict_problem_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "strict_L1_edges": [
+        "R-C4-038",
+        "R-C4-040"
+      ],
+      "strict_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "problem_status": "retained-provisional",
+      "assessment": "两月直接共同问题保持；本次额外获得Tool Affordance v1摘要，支持问题级区分尝试/实际结果，接受稿细项仍排除。",
+      "dependency_and_competing_explanations": "三篇不同环境（网络副作用、竞赛、模拟账本）；真实动作与文本不等，不能合并风险率或证明部署有效。",
+      "next_test": "优先验证独立状态判据及合法效用；不称已验证融合。",
+      "independence": "unverified-unknown-count",
+      "trend_state": "not-validated"
+    }
+  ],
+  "candidate_family_file": "c5-candidate-families.json",
+  "gap_screen": {
+    "selector": "purpose-selected 10; stratified 12: 各月份对×主题Jaccard为0/大于0，每层未审且排除目的对，按FNV-1a 32位hash(ASCII 'AER-Q1-C5-2026-12-19|'+排序catalog_id以|连接)升序取前2；同分按ID。不可为统计总体推断，非盲。",
+    "seed": "AER-Q1-C5-2026-12-19",
+    "strata": [
+      {
+        "stratum": "2026-01|2026-02|zero",
+        "pool_size": 48,
+        "sample_size": 2
+      },
+      {
+        "stratum": "2026-01|2026-02|positive",
+        "pool_size": 315,
+        "sample_size": 2
+      },
+      {
+        "stratum": "2026-01|2026-03|zero",
+        "pool_size": 85,
+        "sample_size": 2
+      },
+      {
+        "stratum": "2026-01|2026-03|positive",
+        "pool_size": 517,
+        "sample_size": 2
+      },
+      {
+        "stratum": "2026-02|2026-03|zero",
+        "pool_size": 96,
+        "sample_size": 2
+      },
+      {
+        "stratum": "2026-02|2026-03|positive",
+        "pool_size": 600,
+        "sample_size": 2
+      }
+    ],
+    "records": [
+      {
+        "pair": [
+          "gaming-the-judge",
+          "lost-in-simulation"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": false,
+        "topic_jaccard": 1,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-gaming-the-judge",
+          "E-lost-in-simulation"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "adjacent",
+        "rationale": "评判受自述影响 vs 模拟用户有效性，两个独立评价层；C1同月完全同主题但未审。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "maestro-mas",
+          "beyond-pass1-reliability"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.4,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-maestro-mas",
+          "E-beyond-pass1-reliability"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "cross-layer-followup",
+        "rationale": "共享重复运行一致性，但MAESTRO统一观测、延迟/资源及架构，与另一研究随任务时长变化的重复任务可靠性不同；先核共同任务结果指标、运行环境，而非直接合并。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "dfah-replayable-financial",
+          "enterpriseops-gym"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.2857142857142857,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-dfah-replayable-financial",
+          "E-enterpriseops-gym"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "adjacent",
+        "rationale": "DFAH回放一致及证据忠实 vs EnterpriseOps独立业务状态正确性；可同时用于一个系统但确定性错误会重复，不能以一致性证明正确。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "tool-hallucination-representations",
+          "graph-self-healing-tool-routing"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.5,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-tool-hallucination-representations",
+          "E-graph-self-healing-tool-routing"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "adjacent",
+        "rationale": "工具调用语义/格式错误的模型内部检测 vs 模拟控制面故障路径切换；错误与工具健康不等。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "mas-fire",
+          "reliabilitybench"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.3333333333333333,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-mas-fire",
+          "E-reliabilitybench"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "cross-layer-followup",
+        "rationale": "两个v1原始来源明确受控故障和可靠性，工具/API故障与认知/协作故障不同；可探索受控注入下独立任务恢复判据这一共同上位问题；需先验证恢复定义及故障分类，不能直接修复RT09缺边。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "maestro-mas",
+          "trace-based-assurance"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.2857142857142857,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-maestro-mas",
+          "E-trace-based-assurance"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "adjacent",
+        "rationale": "MAESTRO是实测观测工具，Trace Assurance为拟议轨迹契约，可能互补但无集成证据。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "dfah-replayable-financial",
+          "trace-based-assurance"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.2857142857142857,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-dfah-replayable-financial",
+          "E-trace-based-assurance"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "adjacent",
+        "rationale": "DFAH复验一致及证据忠实与拟议契约重放/违规定位邻近；无直接框架实现或一致验收。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "safeaudit",
+          "agentlab-long-horizon"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.5,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-safeaudit",
+          "E-agentlab-long-horizon"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "cross-layer-followup",
+        "rationale": "AgentLAB是长时安全被测基准，SafeAudit审查已有基准残余行为；可用前者作为后者的待审对象，但需确认可枚举任务谓词和独立风险判据。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "procedure-aware-eval",
+          "trajectory-guard"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.2,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-procedure-aware-eval",
+          "E-trajectory-guard"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "adjacent",
+        "rationale": "异常计划检测 vs 业务程序完整性；异常不必违规，合法替代计划可能被误报。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "agentpi-landscape",
+          "tool-affordance-safety"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.5,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-agentpi-landscape",
+          "E-tool-affordance-safety"
+        ],
+        "selection": "purpose-selected",
+        "outcome": "insufficient",
+        "rationale": "AgentPI本轮仅摘要，现有证据关注防护安全效用成本；Tool Affordance对照工具可用性及状态；暂不能认定共同测量对照。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "trustbench-runtime",
+          "loca-bench"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-trustbench-runtime",
+          "E-loca-bench"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-01|2026-02|zero",
+        "pool_size": 48,
+        "hash": 119196802,
+        "outcome": "adjacent",
+        "rationale": "事前语义信任门控不等上下文增长下任务选择/执行。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "trajectory-guard",
+          "agentpi-landscape"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-trajectory-guard",
+          "E-agentpi-landscape"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-01|2026-02|zero",
+        "pool_size": 48,
+        "hash": 268636508,
+        "outcome": "insufficient",
+        "rationale": "轨迹偏离与情境安全防护关联但AgentPI初版实证细节本轮未确认。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "pcas",
+          "safepro"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.2,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-pcas",
+          "E-safepro"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-01|2026-02|positive",
+        "pool_size": 315,
+        "hash": 29670130,
+        "outcome": "adjacent",
+        "rationale": "形式约束执行与专业任务安全的模型裁判，安全风险与覆盖范围不同。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "agentic-confidence",
+          "reliability"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.2,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-agentic-confidence",
+          "E-reliability"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-01|2026-02|positive",
+        "pool_size": 315,
+        "hash": 78050191,
+        "outcome": "adjacent",
+        "rationale": "单轨迹成功概率校准与重复执行稳定性不同；预测成功率不是可靠性证明。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "mp-bench",
+          "certifying-agent-risks"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-mp-bench",
+          "E-certifying-agent-risks"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-01|2026-03|zero",
+        "pool_size": 85,
+        "hash": 2782732,
+        "outcome": "adjacent",
+        "rationale": "多专家故障归因与风险概率上界是不同对象和真值。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "tool-hallucination-representations",
+          "verigrey"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-tool-hallucination-representations",
+          "E-verigrey"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-01|2026-03|zero",
+        "pool_size": 85,
+        "hash": 29899029,
+        "outcome": "adjacent",
+        "rationale": "工具调用参考匹配检测与工作流安全缺陷发现不同；等价调用可能误拒。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "certifying-agent-risks",
+          "astra-bench"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.16666666666666666,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-certifying-agent-risks",
+          "E-astra-bench"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-01|2026-03|positive",
+        "pool_size": 517,
+        "hash": 5871728,
+        "outcome": "adjacent",
+        "rationale": "统计风险上界与个性化任务可执行状态判据是统计控制与观测不同层。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "agenttrace-observability",
+          "verigrey"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.16666666666666666,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-agenttrace-observability",
+          "E-verigrey"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-01|2026-03|positive",
+        "pool_size": 517,
+        "hash": 13364896,
+        "outcome": "adjacent",
+        "rationale": "结构化轨迹记录与真实安全缺陷测试不同；日志不是风险真值。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "specops",
+          "wink-recovery"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-specops",
+          "E-wink-recovery"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-02|2026-03|zero",
+        "pool_size": 96,
+        "hash": 52247449,
+        "outcome": "adjacent",
+        "rationale": "产品缺陷检测和在线编码恢复不同；修复后局部进展并非完成任务。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "agenttrace-causal-graph",
+          "agentpi-landscape"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-agenttrace-causal-graph",
+          "E-agentpi-landscape"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-02|2026-03|zero",
+        "pool_size": 96,
+        "hash": 118259666,
+        "outcome": "insufficient",
+        "rationale": "构造多Agent根因图与情境安全效用测量不同，后者本轮未核实证。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "agentrx",
+          "astra-bench"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.16666666666666666,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-agentrx",
+          "E-astra-bench"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-02|2026-03|positive",
+        "pool_size": 600,
+        "hash": 1785344,
+        "outcome": "adjacent",
+        "rationale": "关键致败步骤标注与个人任务里程碑/禁止状态；前者不是后者的故障真值。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      },
+      {
+        "pair": [
+          "dills-diagnosis",
+          "trace-based-assurance"
+        ],
+        "prior_state": "not-reviewed",
+        "cross_month": true,
+        "topic_jaccard": 0.4,
+        "typed_match": false,
+        "source_evidence_ids": [
+          "E-dills-diagnosis",
+          "E-trace-based-assurance"
+        ],
+        "selection": "deterministic-stratified-control",
+        "stratum": "2026-02|2026-03|positive",
+        "pool_size": 600,
+        "hash": 2496898,
+        "outcome": "adjacent",
+        "rationale": "开发者可理解摘要与拟议形式轨迹契约不同，均缺真实诊断准确率复核。",
+        "review_scope": "record-level screening, not full relation review",
+        "reviewer": "same-editor-model",
+        "new_relation_id": null
+      }
+    ]
+  },
+  "network_observations": [
+    {
+      "source": "https://arxiv.org/html/2602.23701v1",
+      "location": "摘要、实验",
+      "paper_ids": [
+        "chief-failure-attribution"
+      ],
+      "type": "shared-benchmark-family",
+      "note": "Who&When既有数据；不能把同基准指标当独立数据来源。"
+    },
+    {
+      "source": "https://arxiv.org/html/2603.25001v1",
+      "location": "§1, §4.1.1",
+      "paper_ids": [
+        "chief-failure-attribution",
+        "mp-bench"
+      ],
+      "type": "benchmark-design-lineage-not-direct-paper-inheritance",
+      "note": "MP-Bench明确讨论Who&When并按其架构类型/配置思路收集新日志；已知共同基准设计祖先，实际样本重叠未知。不是CHIEF→MP-Bench技术继承。"
+    },
+    {
+      "source": "https://arxiv.org/html/2603.15401v1",
+      "location": "§1–2",
+      "paper_ids": [
+        "skillsbench",
+        "swe-skills-bench"
+      ],
+      "type": "explicit-citation-and-comparison",
+      "note": "明确引用SkillsBench并区分软件工程覆盖；未证实代码/数据实际采用及直接可比改进。"
+    },
+    {
+      "source": "https://arxiv.org/abs/2602.16666v1",
+      "location": "提交记录与摘要；HTML日期冲突",
+      "paper_ids": [
+        "reliability"
+      ],
+      "type": "historical-source-conflict",
+      "note": "仅初版摘要支持问题级；不倒填HTML正文。"
+    },
+    {
+      "source": "https://arxiv.org/abs/2603.20320v1",
+      "location": "初版摘要",
+      "paper_ids": [
+        "tool-affordance-safety"
+      ],
+      "type": "historical-problem-recovered",
+      "note": "原始摘要明确区分文本/工具及尝试/实际，恢复问题级历史证据；不采用接受稿数值。"
+    }
+  ],
+  "limitations": [
+    "不将同论文/作者、数据复用、共享任务视为自动独立；独立研究组数量null。",
+    "59/76理论字段、72/76 artifact字段缺失；12/76 findings、12/76 unresolved缺失；不等于论文没有结果、没有开放资源。",
+    "38个原证据无统一历史状态字段，以本次端点问题级核查覆盖26篇，其他仍待归一。",
+    "所有259条边仍待独立复核；来源回查并不等于论文全文复现、审稿或独立评审。",
+    "候选扩展由同一编辑知晓既有标签；21跨月新增筛选不估漏检率，115上位族候选未全审，待D。"
+  ],
+  "review_design": {
+    "state": "prepared-for-external-independent-review-not-executed",
+    "file": "c5-review-packet.json",
+    "seed": "AER-Q1-C5-BLIND-2026-12-19",
+    "selector": "FNV-1a 32位seed|stratum|排序ID对，以hash升序取额，末尾用shuffle作为stratum重新排序；同分ID顺序。全部20条已判同问题、各10互补/邻近/证据不足、未审共享上位属性族及其他各5。按固定快照非总体分类准确率或召回率估计。",
+    "strata": [
+      {
+        "stratum": "same-problem",
+        "pool": 20,
+        "selected": 20
+      },
+      {
+        "stratum": "complementary-hypothesis",
+        "pool": 28,
+        "selected": 10
+      },
+      {
+        "stratum": "adjacent",
+        "pool": 96,
+        "selected": 10
+      },
+      {
+        "stratum": "unknown/insufficient-evidence",
+        "pool": 39,
+        "selected": 10
+      },
+      {
+        "stratum": "unreviewed-family",
+        "pool": 115,
+        "selected": 5
+      },
+      {
+        "stratum": "unreviewed-other",
+        "pool": 1555,
+        "selected": 5
+      }
+    ],
+    "reviewers": "两名不同评审者独立核原始证据并提交锁定标签，再做分歧裁定；同一编辑重跑/不同提示不算独立人工。可先用模型作独立条件试验，但不可冒充人工双审；独立性与冲突未完成不得晋升。",
+    "metrics": "按类别报告混淆矩阵、双方一致/分歧及证据定位完整性；可给观察一致率和Cohen κ及样本局限（类别不均衡）；不以旧标签作金标准，不由目的分层样本估总体精度或趋势热度。",
+    "gate": "直接共同问题证据来自至少两月份，历史版本可追溯，至少两项独立研究证据（核团队、数据/代码依赖），有反例及竞争解释；不满足降级为信号/待核；正式协议、实验立项、发布需负责人审阅。"
+  }
+}
