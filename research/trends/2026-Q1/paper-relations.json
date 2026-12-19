@@ -1,0 +1,3063 @@
+{
+  "base_commit": "8a86be4d712315faaeb31aaa97c989ec685792af",
+  "checked": "2026-12-20",
+  "snapshot": "snapshot.json",
+  "protocol": "v0.3-trial",
+  "status": "retrospective-index-provisional",
+  "independent_team_count": null,
+  "independent_evidence_count": null,
+  "scope": "C1–C4 registered pairs only. Follow source by relation_id. D1 by edge_reviews.relation_id. D3 updates by existing_edge_updates.id. Absent review is unknown.",
+  "audit": "d1-edge-audit.json",
+  "updates": "d3-evidence.json",
+  "views": "d3-results.json",
+  "candidate_only": "d3-screen.json",
+  "works": {
+    "aema": {
+      "title": "AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-aema",
+      "source": "c1-claims.json"
+    },
+    "gaming-the-judge": {
+      "title": "Gaming the Judge: How Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-gaming-the-judge",
+      "source": "c1-claims.json"
+    },
+    "dfah-replayable-financial": {
+      "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+      "month": "2026-01",
+      "level": "L1",
+      "claim": "C-dfah-replayable-financial",
+      "source": "c1-claims.json"
+    },
+    "when-agents-fail-to-act": {
+      "title": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-when-agents-fail-to-act",
+      "source": "c1-claims.json"
+    },
+    "agentrx": {
+      "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-agentrx",
+      "source": "c1-claims.json"
+    },
+    "mas-fire": {
+      "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-mas-fire",
+      "source": "c1-claims.json"
+    },
+    "skillsbench": {
+      "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-skillsbench",
+      "source": "c1-claims.json"
+    },
+    "skill-inject": {
+      "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-skill-inject",
+      "source": "c1-claims.json"
+    },
+    "procedure-aware-eval": {
+      "title": "Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-procedure-aware-eval",
+      "source": "c1-claims.json"
+    },
+    "agenttrace-causal-graph": {
+      "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+      "month": "2026-03",
+      "level": "L2",
+      "claim": "C-agenttrace-causal-graph",
+      "source": "c1-claims.json"
+    },
+    "skilltester": {
+      "title": "SkillTester: Benchmarking Utility and Security of Agent Skills",
+      "month": "2026-03",
+      "level": "L2",
+      "claim": "C-skilltester",
+      "source": "c1-claims.json"
+    },
+    "safeaudit": {
+      "title": "Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-safeaudit",
+      "source": "c1-claims.json"
+    },
+    "lost-in-simulation": {
+      "title": "Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-lost-in-simulation",
+      "source": "c1-claims.json"
+    },
+    "agentic-confidence": {
+      "title": "Agentic Confidence Calibration",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-agentic-confidence",
+      "source": "c1-claims.json"
+    },
+    "agentic-uq": {
+      "title": "Agentic Uncertainty Quantification",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-agentic-uq",
+      "source": "c1-claims.json"
+    },
+    "chief-failure-attribution": {
+      "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-chief-failure-attribution",
+      "source": "c1-claims.json"
+    },
+    "mp-bench": {
+      "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-mp-bench",
+      "source": "c1-claims.json"
+    },
+    "agentprocessbench": {
+      "title": "AgentProcessBench: Diagnosing Step-Level Process Quality in Tool-Using Agents",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-agentprocessbench",
+      "source": "c1-claims.json"
+    },
+    "reward-hacking-agents": {
+      "title": "RewardHackingAgents: Benchmarking Evaluation Integrity for LLM ML-Engineering Agents",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-reward-hacking-agents",
+      "source": "c1-claims.json"
+    },
+    "specops": {
+      "title": "SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-specops",
+      "source": "c1-claims.json"
+    },
+    "cooperbench": {
+      "title": "CooperBench: Why Coding Agents Cannot be Your Teammates Yet",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-cooperbench",
+      "source": "c2-claims.json"
+    },
+    "maestro-mas": {
+      "title": "MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-maestro-mas",
+      "source": "c2-claims.json"
+    },
+    "reliabilitybench": {
+      "title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-reliabilitybench",
+      "source": "c2-claims.json"
+    },
+    "trustbench-runtime": {
+      "title": "Real-Time Trust Verification for Safe Agentic Actions using TrustBench",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-trustbench-runtime",
+      "source": "c2-claims.json"
+    },
+    "trajectory-guard": {
+      "title": "Trajectory Guard - A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-trajectory-guard",
+      "source": "c2-claims.json"
+    },
+    "reliability": {
+      "title": "Towards a Science of AI Agent Reliability",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-reliability",
+      "source": "c2-claims.json"
+    },
+    "ama-bench": {
+      "title": "AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-ama-bench",
+      "source": "c2-claims.json"
+    },
+    "memoryarena": {
+      "title": "Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-memoryarena",
+      "source": "c2-claims.json"
+    },
+    "loca-bench": {
+      "title": "LOCA-bench: Benchmarking Language Agents Under Controllable and Extreme Context Growth",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-loca-bench",
+      "source": "c2-claims.json"
+    },
+    "wink-recovery": {
+      "title": "Wink: Recovering from Misbehaviors in Coding Agents",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-wink-recovery",
+      "source": "c2-claims.json"
+    },
+    "pcas": {
+      "title": "Policy Compiler for Secure Agentic Systems",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-pcas",
+      "source": "c2-claims.json"
+    },
+    "canonical-path-deviation": {
+      "title": "Capable but Unreliable: Canonical Path Deviation as a Causal Mechanism of Agent Failure in Long-Horizon Tasks",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-canonical-path-deviation",
+      "source": "c2-claims.json"
+    },
+    "coop2": {
+      "title": "COOP²: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-coop2",
+      "source": "c2-claims.json"
+    },
+    "beyond-pass1-reliability": {
+      "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-beyond-pass1-reliability",
+      "source": "c2-claims.json"
+    },
+    "agentassay": {
+      "title": "AgentAssay: Token-Efficient Regression Testing for Non-Deterministic AI Agent Workflows",
+      "month": "2026-03",
+      "level": "L2",
+      "claim": "C-agentassay",
+      "source": "c2-claims.json"
+    },
+    "solver-aided-policy-verification": {
+      "title": "Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-solver-aided-policy-verification",
+      "source": "c2-claims.json"
+    },
+    "androtmem": {
+      "title": "AndroTMem: From Interaction Trajectories to Anchored Memory in Long-Horizon GUI Agents",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-androtmem",
+      "source": "c2-claims.json"
+    },
+    "swe-milestone": {
+      "title": "SWE-Milestone: Evaluating AI Agents on Continuous Software Evolution",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-swe-milestone",
+      "source": "c2-claims.json"
+    },
+    "wildagteval": {
+      "title": "Beyond Perfect APIs: Evaluating LLM Agents Under Realistic API Complexity",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-wildagteval",
+      "source": "c3-claims.json"
+    },
+    "beyond-success-rate": {
+      "title": "Beyond Success Rate: Benchmarking Robustness in Tool-Using Language Agents",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-beyond-success-rate",
+      "source": "c3-claims.json"
+    },
+    "certifying-agent-risks": {
+      "title": "Certifying LLM Agent Risks in Diverse Scenarios",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-certifying-agent-risks",
+      "source": "c3-claims.json"
+    },
+    "tool-hallucination-representations": {
+      "title": "Internal Representations as Indicators of Hallucinations in Agent Tool Selection",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-tool-hallucination-representations",
+      "source": "c3-claims.json"
+    },
+    "agenttrace-observability": {
+      "title": "AgentTrace: A Structured Logging Framework for Agent System Observability",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-agenttrace-observability",
+      "source": "c3-claims.json"
+    },
+    "agent-noise-bench": {
+      "title": "AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-agent-noise-bench",
+      "source": "c3-claims.json"
+    },
+    "cam-causal-analysis": {
+      "title": "CAM: A Causality-based Analysis Framework for Multi-Agent Code Generation Systems",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-cam-causal-analysis",
+      "source": "c3-claims.json"
+    },
+    "dills-diagnosis": {
+      "title": "DiLLS: Interactive Diagnosis of LLM-based Multi-agent Systems via Layered Summary of Agent Behaviors",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-dills-diagnosis",
+      "source": "c3-claims.json"
+    },
+    "mas-prove": {
+      "title": "MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems",
+      "month": "2026-02",
+      "level": "L2",
+      "claim": "C-mas-prove",
+      "source": "c3-claims.json"
+    },
+    "agentfixer": {
+      "title": "AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-agentfixer",
+      "source": "c3-claims.json"
+    },
+    "agentpex": {
+      "title": "Willful Disobedience: Automatically Detecting Failures in Agentic Traces",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-agentpex",
+      "source": "c3-claims.json"
+    },
+    "researchenvbench": {
+      "title": "ResearchEnvBench: Benchmarking Agents on Environment Synthesis for Research Code Execution",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-researchenvbench",
+      "source": "c3-claims.json"
+    },
+    "swe-abs": {
+      "title": "SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-swe-abs",
+      "source": "c3-claims.json"
+    },
+    "swe-skills-bench": {
+      "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-swe-skills-bench",
+      "source": "c3-claims.json"
+    },
+    "verigrey": {
+      "title": "VeriGrey: Greybox Agent Validation",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-verigrey",
+      "source": "c3-claims.json"
+    },
+    "chainfuzzer": {
+      "title": "ChainFuzzer: Greybox Fuzzing for Workflow-Level Multi-Tool Vulnerabilities in LLM Agents",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-chainfuzzer",
+      "source": "c3-claims.json"
+    },
+    "enterpriseops-gym": {
+      "title": "EnterpriseOps-Gym: Environments and Evaluations for Stateful Agentic Planning and Tool Use in Enterprise Settings",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-enterpriseops-gym",
+      "source": "c3-claims.json"
+    },
+    "tau-knowledge": {
+      "title": "τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-tau-knowledge",
+      "source": "c3-claims.json"
+    },
+    "glean-verification": {
+      "title": "Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-glean-verification",
+      "source": "c3-claims.json"
+    },
+    "astra-bench": {
+      "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-astra-bench",
+      "source": "c3-claims.json"
+    },
+    "safepro": {
+      "title": "SafePro: Evaluating the Safety of Professional-Level AI Agents",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-safepro",
+      "source": "c4-claims.json"
+    },
+    "intentguard": {
+      "title": "IntentGuard: Safeguard LLM Agents via Intent Alignment",
+      "month": "2026-01",
+      "level": "L2",
+      "claim": "C-intentguard",
+      "source": "c4-claims.json"
+    },
+    "general-agentbench": {
+      "title": "Evaluating Test-Time Scaling of General LLM Agents",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-general-agentbench",
+      "source": "c4-claims.json"
+    },
+    "agentdyn": {
+      "title": "AgentDyn: A Dynamic Open-Ended Benchmark for Evaluating Prompt Injection Attacks of Real-World Agent Security System",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-agentdyn",
+      "source": "c4-claims.json"
+    },
+    "agentpi-landscape": {
+      "title": "The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-agentpi-landscape",
+      "source": "c4-claims.json"
+    },
+    "silent-egress": {
+      "title": "Silent Egress: When Implicit Prompt Injection Makes LLM Agents Leak Without a Trace",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-silent-egress",
+      "source": "c4-claims.json"
+    },
+    "mt-agentrisk-toolshield": {
+      "title": "Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-mt-agentrisk-toolshield",
+      "source": "c4-claims.json"
+    },
+    "agentlab-long-horizon": {
+      "title": "AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks",
+      "month": "2026-02",
+      "level": "L1",
+      "claim": "C-agentlab-long-horizon",
+      "source": "c4-claims.json"
+    },
+    "ipi-public-competition": {
+      "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-ipi-public-competition",
+      "source": "c4-claims.json"
+    },
+    "tool-affordance-safety": {
+      "title": "The Causal Impact of Tool Affordance on Safety Alignment in LLM Agents",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-tool-affordance-safety",
+      "source": "c4-claims.json"
+    },
+    "trajeval-coherence-collapse": {
+      "title": "Coherence Collapse: Diagnosing Why Code Agents Fail After Reaching the Right Code",
+      "month": "2026-03",
+      "level": "L2",
+      "claim": "C-trajeval-coherence-collapse",
+      "source": "c4-claims.json"
+    },
+    "trace-based-assurance": {
+      "title": "A Trace-Based Assurance Framework for Agentic AI Orchestration: Contracts, Testing, and Governance",
+      "month": "2026-03",
+      "level": "L2",
+      "claim": "C-trace-based-assurance",
+      "source": "c4-claims.json"
+    },
+    "efficient-agent-benchmarking": {
+      "title": "Efficient Benchmarking of AI Agents",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-efficient-agent-benchmarking",
+      "source": "c4-claims.json"
+    },
+    "eager-failure-management": {
+      "title": "Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation",
+      "month": "2026-03",
+      "level": "L2",
+      "claim": "C-eager-failure-management",
+      "source": "c4-claims.json"
+    },
+    "cloud-opsbench": {
+      "title": "Cloud-OpsBench: A Reproducible Benchmark for Agentic Root Cause Analysis in Cloud Systems",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-cloud-opsbench",
+      "source": "c4-claims.json"
+    },
+    "vision2web": {
+      "title": "Vision2Web: A Hierarchical Benchmark for Visual Website Development with Agent Verification",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-vision2web",
+      "source": "c4-claims.json"
+    },
+    "can-ai-agents-agree": {
+      "title": "Can AI Agents Agree?",
+      "month": "2026-03",
+      "level": "L1",
+      "claim": "C-can-ai-agents-agree",
+      "source": "c4-claims.json"
+    },
+    "graph-self-healing-tool-routing": {
+      "title": "Graph-Based Self-Healing Tool Routing for Cost-Efficient LLM Agents",
+      "month": "2026-03",
+      "level": "L2",
+      "claim": "C-graph-self-healing-tool-routing",
+      "source": "c4-claims.json"
+    }
+  },
+  "relations": {
+    "R-C1-001": {
+      "pair": [
+        "aema",
+        "agentrx"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-002": {
+      "pair": [
+        "aema",
+        "mas-fire"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-003": {
+      "pair": [
+        "aema",
+        "skillsbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-004": {
+      "pair": [
+        "aema",
+        "skill-inject"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-005": {
+      "pair": [
+        "aema",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-006": {
+      "pair": [
+        "aema",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-007": {
+      "pair": [
+        "aema",
+        "skilltester"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-008": {
+      "pair": [
+        "aema",
+        "safeaudit"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-009": {
+      "pair": [
+        "gaming-the-judge",
+        "agentrx"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-010": {
+      "pair": [
+        "gaming-the-judge",
+        "mas-fire"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-011": {
+      "pair": [
+        "gaming-the-judge",
+        "skillsbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-012": {
+      "pair": [
+        "gaming-the-judge",
+        "skill-inject"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-013": {
+      "pair": [
+        "gaming-the-judge",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-014": {
+      "pair": [
+        "gaming-the-judge",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-015": {
+      "pair": [
+        "gaming-the-judge",
+        "skilltester"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-016": {
+      "pair": [
+        "gaming-the-judge",
+        "safeaudit"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-017": {
+      "pair": [
+        "dfah-replayable-financial",
+        "agentrx"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-018": {
+      "pair": [
+        "dfah-replayable-financial",
+        "mas-fire"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-019": {
+      "pair": [
+        "dfah-replayable-financial",
+        "skillsbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-020": {
+      "pair": [
+        "dfah-replayable-financial",
+        "skill-inject"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-021": {
+      "pair": [
+        "dfah-replayable-financial",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-022": {
+      "pair": [
+        "dfah-replayable-financial",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-023": {
+      "pair": [
+        "dfah-replayable-financial",
+        "skilltester"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-024": {
+      "pair": [
+        "dfah-replayable-financial",
+        "safeaudit"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-025": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agentrx"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-026": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "mas-fire"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-027": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skillsbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-028": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skill-inject"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-029": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-030": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-031": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skilltester"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-032": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "safeaudit"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-033": {
+      "pair": [
+        "agentrx",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-034": {
+      "pair": [
+        "agentrx",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C1-01",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C1-035": {
+      "pair": [
+        "agentrx",
+        "skilltester"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-036": {
+      "pair": [
+        "agentrx",
+        "safeaudit"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-037": {
+      "pair": [
+        "mas-fire",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-038": {
+      "pair": [
+        "mas-fire",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-039": {
+      "pair": [
+        "mas-fire",
+        "skilltester"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-040": {
+      "pair": [
+        "mas-fire",
+        "safeaudit"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-041": {
+      "pair": [
+        "skillsbench",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-042": {
+      "pair": [
+        "skillsbench",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-043": {
+      "pair": [
+        "skillsbench",
+        "skilltester"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C1-02",
+      "D1": "retained-design-only",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-design-only",
+      "views": [
+        "problem"
+      ]
+    },
+    "R-C1-044": {
+      "pair": [
+        "skillsbench",
+        "safeaudit"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-045": {
+      "pair": [
+        "skill-inject",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-046": {
+      "pair": [
+        "skill-inject",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-047": {
+      "pair": [
+        "skill-inject",
+        "skilltester"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C1-03",
+      "D1": "retained-design-only",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-design-only",
+      "views": [
+        "problem"
+      ]
+    },
+    "R-C1-048": {
+      "pair": [
+        "skill-inject",
+        "safeaudit"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-049": {
+      "pair": [
+        "chief-failure-attribution",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C1-01",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C1-050": {
+      "pair": [
+        "chief-failure-attribution",
+        "mp-bench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C1-01",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C1-051": {
+      "pair": [
+        "agentrx",
+        "mp-bench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C1-01",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C1-052": {
+      "pair": [
+        "agentrx",
+        "chief-failure-attribution"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C1-053": {
+      "pair": [
+        "agenttrace-causal-graph",
+        "mp-bench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C1-054": {
+      "pair": [
+        "aema",
+        "agentprocessbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-055": {
+      "pair": [
+        "agentrx",
+        "agentprocessbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-056": {
+      "pair": [
+        "chief-failure-attribution",
+        "agentprocessbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-057": {
+      "pair": [
+        "procedure-aware-eval",
+        "agentprocessbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-058": {
+      "pair": [
+        "gaming-the-judge",
+        "reward-hacking-agents"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-059": {
+      "pair": [
+        "lost-in-simulation",
+        "procedure-aware-eval"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-060": {
+      "pair": [
+        "agentic-confidence",
+        "agentic-uq"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-061": {
+      "pair": [
+        "agentic-confidence",
+        "agentrx"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-062": {
+      "pair": [
+        "agentic-uq",
+        "dfah-replayable-financial"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C1-063": {
+      "pair": [
+        "safeaudit",
+        "specops"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-064": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "specops"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-065": {
+      "pair": [
+        "dfah-replayable-financial",
+        "reward-hacking-agents"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-066": {
+      "pair": [
+        "mas-fire",
+        "mp-bench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C1-067": {
+      "pair": [
+        "mp-bench",
+        "agentprocessbench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C1-068": {
+      "pair": [
+        "agentic-confidence",
+        "mp-bench"
+      ],
+      "source": "c1-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C2-001": {
+      "pair": [
+        "cooperbench",
+        "coop2"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C2-07",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C2-002": {
+      "pair": [
+        "reliabilitybench",
+        "reliability"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C2-04",
+      "D1": "retained-abstract",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical"
+      ]
+    },
+    "R-C2-003": {
+      "pair": [
+        "reliabilitybench",
+        "beyond-pass1-reliability"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C2-04",
+      "D1": "retained-empirical",
+      "citation": "explicit citation and stated limitation; no demonstrated comparative improvement",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C2-004": {
+      "pair": [
+        "reliability",
+        "beyond-pass1-reliability"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C2-04",
+      "D1": "retained-abstract",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1"
+      ]
+    },
+    "R-C2-005": {
+      "pair": [
+        "trajectory-guard",
+        "canonical-path-deviation"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-006": {
+      "pair": [
+        "memoryarena",
+        "androtmem"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C2-06",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C2-007": {
+      "pair": [
+        "pcas",
+        "solver-aided-policy-verification"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C2-05",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C2-008": {
+      "pair": [
+        "gaming-the-judge",
+        "ama-bench"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-009": {
+      "pair": [
+        "lost-in-simulation",
+        "ama-bench"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-010": {
+      "pair": [
+        "trustbench-runtime",
+        "pcas"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-011": {
+      "pair": [
+        "trustbench-runtime",
+        "solver-aided-policy-verification"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-012": {
+      "pair": [
+        "memoryarena",
+        "beyond-pass1-reliability"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-013": {
+      "pair": [
+        "coop2",
+        "swe-milestone"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-014": {
+      "pair": [
+        "ama-bench",
+        "memoryarena"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-015": {
+      "pair": [
+        "ama-bench",
+        "androtmem"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-016": {
+      "pair": [
+        "loca-bench",
+        "androtmem"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-017": {
+      "pair": [
+        "loca-bench",
+        "memoryarena"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-018": {
+      "pair": [
+        "loca-bench",
+        "beyond-pass1-reliability"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-019": {
+      "pair": [
+        "loca-bench",
+        "reliability"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-020": {
+      "pair": [
+        "trajectory-guard",
+        "wink-recovery"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-021": {
+      "pair": [
+        "canonical-path-deviation",
+        "wink-recovery"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-022": {
+      "pair": [
+        "agentic-uq",
+        "wink-recovery"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-023": {
+      "pair": [
+        "agentic-confidence",
+        "trustbench-runtime"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-024": {
+      "pair": [
+        "dfah-replayable-financial",
+        "reliabilitybench"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-025": {
+      "pair": [
+        "dfah-replayable-financial",
+        "agentassay"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-026": {
+      "pair": [
+        "reliabilitybench",
+        "agentassay"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-027": {
+      "pair": [
+        "reliability",
+        "agentassay"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-028": {
+      "pair": [
+        "beyond-pass1-reliability",
+        "agentassay"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-029": {
+      "pair": [
+        "swe-milestone",
+        "agentassay"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-030": {
+      "pair": [
+        "memoryarena",
+        "swe-milestone"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-031": {
+      "pair": [
+        "maestro-mas",
+        "coop2"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-032": {
+      "pair": [
+        "maestro-mas",
+        "reliability"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-033": {
+      "pair": [
+        "maestro-mas",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-034": {
+      "pair": [
+        "cooperbench",
+        "mas-fire"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-035": {
+      "pair": [
+        "coop2",
+        "mas-fire"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-036": {
+      "pair": [
+        "pcas",
+        "procedure-aware-eval"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-037": {
+      "pair": [
+        "solver-aided-policy-verification",
+        "procedure-aware-eval"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-038": {
+      "pair": [
+        "pcas",
+        "agentprocessbench"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-039": {
+      "pair": [
+        "solver-aided-policy-verification",
+        "specops"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C2-040": {
+      "pair": [
+        "dfah-replayable-financial",
+        "pcas"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-041": {
+      "pair": [
+        "dfah-replayable-financial",
+        "solver-aided-policy-verification"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C2-042": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "pcas"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-043": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "solver-aided-policy-verification"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C2-044": {
+      "pair": [
+        "agentrx",
+        "beyond-pass1-reliability"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-045": {
+      "pair": [
+        "safeaudit",
+        "agentassay"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C2-046": {
+      "pair": [
+        "androtmem",
+        "agentic-uq"
+      ],
+      "source": "c2-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-001": {
+      "pair": [
+        "aema",
+        "mas-prove"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C3-002": {
+      "pair": [
+        "when-agents-fail-to-act",
+        "tool-hallucination-representations"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-003": {
+      "pair": [
+        "skillsbench",
+        "swe-skills-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C1-02",
+      "D1": "retained-empirical",
+      "citation": "explicit citation and methodological comparison; not adoption or demonstrated improvement",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C3-004": {
+      "pair": [
+        "procedure-aware-eval",
+        "agentpex"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-005": {
+      "pair": [
+        "procedure-aware-eval",
+        "astra-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-006": {
+      "pair": [
+        "skilltester",
+        "swe-skills-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-007": {
+      "pair": [
+        "safeaudit",
+        "swe-abs"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-008": {
+      "pair": [
+        "agentic-confidence",
+        "glean-verification"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C3-10",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C3-009": {
+      "pair": [
+        "maestro-mas",
+        "agenttrace-observability"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-010": {
+      "pair": [
+        "reliabilitybench",
+        "wildagteval"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-011": {
+      "pair": [
+        "reliabilitybench",
+        "agent-noise-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C3-08",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C3-012": {
+      "pair": [
+        "reliability",
+        "wildagteval"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C3-08",
+      "D1": "held-specific-history",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical"
+      ]
+    },
+    "R-C3-013": {
+      "pair": [
+        "reliability",
+        "agent-noise-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-014": {
+      "pair": [
+        "wildagteval",
+        "agent-noise-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C3-08",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "empirical",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C3-015": {
+      "pair": [
+        "agentpex",
+        "astra-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-016": {
+      "pair": [
+        "verigrey",
+        "chainfuzzer"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-017": {
+      "pair": [
+        "enterpriseops-gym",
+        "tau-knowledge"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-018": {
+      "pair": [
+        "enterpriseops-gym",
+        "astra-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-019": {
+      "pair": [
+        "tau-knowledge",
+        "astra-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-020": {
+      "pair": [
+        "gaming-the-judge",
+        "tau-knowledge"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-021": {
+      "pair": [
+        "lost-in-simulation",
+        "tau-knowledge"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-022": {
+      "pair": [
+        "agentprocessbench",
+        "agentpex"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-023": {
+      "pair": [
+        "trajectory-guard",
+        "tool-hallucination-representations"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-024": {
+      "pair": [
+        "ama-bench",
+        "tau-knowledge"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-025": {
+      "pair": [
+        "canonical-path-deviation",
+        "tool-hallucination-representations"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-026": {
+      "pair": [
+        "aema",
+        "cam-causal-analysis"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C3-027": {
+      "pair": [
+        "aema",
+        "dills-diagnosis"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-028": {
+      "pair": [
+        "aema",
+        "verigrey"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C3-029": {
+      "pair": [
+        "aema",
+        "chainfuzzer"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C3-030": {
+      "pair": [
+        "gaming-the-judge",
+        "cam-causal-analysis"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-031": {
+      "pair": [
+        "beyond-success-rate",
+        "mas-fire"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C3-09",
+      "D1": "held-version",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "held-version",
+      "views": []
+    },
+    "R-C3-032": {
+      "pair": [
+        "beyond-success-rate",
+        "reliabilitybench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C3-033": {
+      "pair": [
+        "beyond-success-rate",
+        "agent-noise-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-034": {
+      "pair": [
+        "cam-causal-analysis",
+        "chief-failure-attribution"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-035": {
+      "pair": [
+        "cam-causal-analysis",
+        "agentrx"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-036": {
+      "pair": [
+        "cam-causal-analysis",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-037": {
+      "pair": [
+        "cam-causal-analysis",
+        "mp-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-038": {
+      "pair": [
+        "cam-causal-analysis",
+        "agentfixer"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-039": {
+      "pair": [
+        "dills-diagnosis",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-040": {
+      "pair": [
+        "dills-diagnosis",
+        "agentfixer"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-041": {
+      "pair": [
+        "dills-diagnosis",
+        "agenttrace-observability"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-042": {
+      "pair": [
+        "agenttrace-observability",
+        "agenttrace-causal-graph"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-043": {
+      "pair": [
+        "agenttrace-observability",
+        "agentrx"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-044": {
+      "pair": [
+        "agentfixer",
+        "wink-recovery"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-045": {
+      "pair": [
+        "agentfixer",
+        "agentassay"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-046": {
+      "pair": [
+        "agentfixer",
+        "agentrx"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-047": {
+      "pair": [
+        "agentpex",
+        "solver-aided-policy-verification"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-048": {
+      "pair": [
+        "agentpex",
+        "pcas"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-049": {
+      "pair": [
+        "agentpex",
+        "reward-hacking-agents"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-050": {
+      "pair": [
+        "enterpriseops-gym",
+        "procedure-aware-eval"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-051": {
+      "pair": [
+        "tau-knowledge",
+        "procedure-aware-eval"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-052": {
+      "pair": [
+        "reliabilitybench",
+        "enterpriseops-gym"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-053": {
+      "pair": [
+        "reliabilitybench",
+        "tau-knowledge"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-054": {
+      "pair": [
+        "researchenvbench",
+        "specops"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-055": {
+      "pair": [
+        "researchenvbench",
+        "enterpriseops-gym"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-056": {
+      "pair": [
+        "swe-abs",
+        "swe-skills-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-057": {
+      "pair": [
+        "swe-abs",
+        "agentassay"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-058": {
+      "pair": [
+        "safeaudit",
+        "verigrey"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-059": {
+      "pair": [
+        "safeaudit",
+        "chainfuzzer"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-060": {
+      "pair": [
+        "specops",
+        "verigrey"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-061": {
+      "pair": [
+        "mas-fire",
+        "verigrey"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-062": {
+      "pair": [
+        "certifying-agent-risks",
+        "agentic-confidence"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-063": {
+      "pair": [
+        "certifying-agent-risks",
+        "glean-verification"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-064": {
+      "pair": [
+        "certifying-agent-risks",
+        "agentassay"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C3-065": {
+      "pair": [
+        "tool-hallucination-representations",
+        "wildagteval"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-066": {
+      "pair": [
+        "glean-verification",
+        "agentic-uq"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-067": {
+      "pair": [
+        "glean-verification",
+        "trustbench-runtime"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-068": {
+      "pair": [
+        "astra-bench",
+        "androtmem"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-069": {
+      "pair": [
+        "enterpriseops-gym",
+        "lost-in-simulation"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-070": {
+      "pair": [
+        "agent-noise-bench",
+        "loca-bench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C3-071": {
+      "pair": [
+        "mas-prove",
+        "agentprocessbench"
+      ],
+      "source": "c3-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C4-001": {
+      "pair": [
+        "agentrx",
+        "safepro"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-002": {
+      "pair": [
+        "chief-failure-attribution",
+        "safepro"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-003": {
+      "pair": [
+        "specops",
+        "safepro"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-004": {
+      "pair": [
+        "reliability",
+        "safepro"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-005": {
+      "pair": [
+        "cam-causal-analysis",
+        "safepro"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-006": {
+      "pair": [
+        "dills-diagnosis",
+        "safepro"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-007": {
+      "pair": [
+        "trustbench-runtime",
+        "intentguard"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-008": {
+      "pair": [
+        "pcas",
+        "intentguard"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-009": {
+      "pair": [
+        "solver-aided-policy-verification",
+        "intentguard"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-010": {
+      "pair": [
+        "gaming-the-judge",
+        "general-agentbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-011": {
+      "pair": [
+        "lost-in-simulation",
+        "general-agentbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-012": {
+      "pair": [
+        "agentic-confidence",
+        "general-agentbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C4-013": {
+      "pair": [
+        "ama-bench",
+        "general-agentbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-014": {
+      "pair": [
+        "agentassay",
+        "general-agentbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-015": {
+      "pair": [
+        "tau-knowledge",
+        "general-agentbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-016": {
+      "pair": [
+        "glean-verification",
+        "general-agentbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-017": {
+      "pair": [
+        "safepro",
+        "agentdyn"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-018": {
+      "pair": [
+        "reward-hacking-agents",
+        "agentpi-landscape"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C4-019": {
+      "pair": [
+        "agentdyn",
+        "agentpi-landscape"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C4-020": {
+      "pair": [
+        "procedure-aware-eval",
+        "silent-egress"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-021": {
+      "pair": [
+        "trustbench-runtime",
+        "silent-egress"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-022": {
+      "pair": [
+        "pcas",
+        "silent-egress"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C4-023": {
+      "pair": [
+        "solver-aided-policy-verification",
+        "silent-egress"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-024": {
+      "pair": [
+        "intentguard",
+        "silent-egress"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-025": {
+      "pair": [
+        "skilltester",
+        "mt-agentrisk-toolshield"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-026": {
+      "pair": [
+        "intentguard",
+        "mt-agentrisk-toolshield"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-027": {
+      "pair": [
+        "agentdyn",
+        "mt-agentrisk-toolshield"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C4-028": {
+      "pair": [
+        "agentpi-landscape",
+        "mt-agentrisk-toolshield"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C4-029": {
+      "pair": [
+        "astra-bench",
+        "agentlab-long-horizon"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-030": {
+      "pair": [
+        "safepro",
+        "agentlab-long-horizon"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-031": {
+      "pair": [
+        "agentdyn",
+        "agentlab-long-horizon"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C4-032": {
+      "pair": [
+        "agentpi-landscape",
+        "agentlab-long-horizon"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "unknown/insufficient-evidence",
+      "review": "independent-review-pending"
+    },
+    "R-C4-033": {
+      "pair": [
+        "silent-egress",
+        "agentlab-long-horizon"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-034": {
+      "pair": [
+        "mt-agentrisk-toolshield",
+        "agentlab-long-horizon"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C4-035": {
+      "pair": [
+        "reliabilitybench",
+        "ipi-public-competition"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-036": {
+      "pair": [
+        "reliability",
+        "ipi-public-competition"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-037": {
+      "pair": [
+        "safepro",
+        "ipi-public-competition"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-038": {
+      "pair": [
+        "silent-egress",
+        "ipi-public-competition"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C4-11",
+      "D1": "retained-empirical",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-empirical",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-C4-039": {
+      "pair": [
+        "agentlab-long-horizon",
+        "ipi-public-competition"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-040": {
+      "pair": [
+        "silent-egress",
+        "tool-affordance-safety"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending",
+      "thread": "RT-C4-11",
+      "D1": "retained-abstract",
+      "citation": "not established by targeted review; absence not asserted",
+      "D3": "retained-abstract",
+      "views": [
+        "problem",
+        "L1"
+      ]
+    },
+    "R-C4-041": {
+      "pair": [
+        "agentlab-long-horizon",
+        "tool-affordance-safety"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-042": {
+      "pair": [
+        "ipi-public-competition",
+        "tool-affordance-safety"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C4-043": {
+      "pair": [
+        "agentrx",
+        "trajeval-coherence-collapse"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-044": {
+      "pair": [
+        "chief-failure-attribution",
+        "trajeval-coherence-collapse"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-045": {
+      "pair": [
+        "coop2",
+        "trajeval-coherence-collapse"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-046": {
+      "pair": [
+        "swe-milestone",
+        "trajeval-coherence-collapse"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-047": {
+      "pair": [
+        "mas-fire",
+        "trace-based-assurance"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-048": {
+      "pair": [
+        "pcas",
+        "trace-based-assurance"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-049": {
+      "pair": [
+        "agenttrace-observability",
+        "trace-based-assurance"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-050": {
+      "pair": [
+        "tool-affordance-safety",
+        "trace-based-assurance"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-051": {
+      "pair": [
+        "safeaudit",
+        "efficient-agent-benchmarking"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-052": {
+      "pair": [
+        "agentassay",
+        "efficient-agent-benchmarking"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C4-053": {
+      "pair": [
+        "swe-abs",
+        "efficient-agent-benchmarking"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-054": {
+      "pair": [
+        "general-agentbench",
+        "efficient-agent-benchmarking"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-055": {
+      "pair": [
+        "agentrx",
+        "eager-failure-management"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-056": {
+      "pair": [
+        "trajectory-guard",
+        "eager-failure-management"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-057": {
+      "pair": [
+        "wink-recovery",
+        "eager-failure-management"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-058": {
+      "pair": [
+        "canonical-path-deviation",
+        "eager-failure-management"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-059": {
+      "pair": [
+        "tool-hallucination-representations",
+        "eager-failure-management"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-060": {
+      "pair": [
+        "agentfixer",
+        "eager-failure-management"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "same-problem",
+      "review": "independent-review-pending"
+    },
+    "R-C4-061": {
+      "pair": [
+        "dfah-replayable-financial",
+        "cloud-opsbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C4-062": {
+      "pair": [
+        "agenttrace-causal-graph",
+        "cloud-opsbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-063": {
+      "pair": [
+        "cam-causal-analysis",
+        "cloud-opsbench"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-064": {
+      "pair": [
+        "gaming-the-judge",
+        "vision2web"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C4-065": {
+      "pair": [
+        "specops",
+        "vision2web"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-066": {
+      "pair": [
+        "researchenvbench",
+        "vision2web"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-067": {
+      "pair": [
+        "enterpriseops-gym",
+        "vision2web"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-068": {
+      "pair": [
+        "mas-fire",
+        "can-ai-agents-agree"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-069": {
+      "pair": [
+        "cooperbench",
+        "can-ai-agents-agree"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-070": {
+      "pair": [
+        "coop2",
+        "can-ai-agents-agree"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-071": {
+      "pair": [
+        "mas-fire",
+        "graph-self-healing-tool-routing"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "complementary-hypothesis",
+      "review": "independent-review-pending"
+    },
+    "R-C4-072": {
+      "pair": [
+        "reliabilitybench",
+        "graph-self-healing-tool-routing"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-073": {
+      "pair": [
+        "wink-recovery",
+        "graph-self-healing-tool-routing"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    },
+    "R-C4-074": {
+      "pair": [
+        "beyond-success-rate",
+        "graph-self-healing-tool-routing"
+      ],
+      "source": "c4-relations.json",
+      "original_type": "adjacent",
+      "review": "independent-review-pending"
+    }
+  }
+}

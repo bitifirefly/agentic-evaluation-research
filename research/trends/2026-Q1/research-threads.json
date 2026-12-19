@@ -1,0 +1,395 @@
+{
+  "base_commit": "8a86be4d712315faaeb31aaa97c989ec685792af",
+  "checked": "2026-12-20",
+  "snapshot": "snapshot.json",
+  "protocol": "v0.3-trial",
+  "status": "retrospective-index-provisional",
+  "independent_team_count": null,
+  "independent_evidence_count": null,
+  "relations": "paper-relations.json",
+  "scope": "First month among endpoints of retained direct problem edges only. Held pairs excluded. No verified trend.",
+  "threads": {
+    "RT-C1-01": {
+      "title": "失败归因",
+      "problem": "如何定位导致任务失败的关键步骤？",
+      "first_supported_month": "2026-02",
+      "by_month": {
+        "2026-02": [
+          "agentrx",
+          "chief-failure-attribution"
+        ],
+        "2026-03": [
+          "agenttrace-causal-graph",
+          "mp-bench"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C1-034",
+          "R-C1-049",
+          "R-C1-050",
+          "R-C1-051"
+        ],
+        "L1": [
+          "R-C1-050",
+          "R-C1-051"
+        ],
+        "empirical": [
+          "R-C1-034",
+          "R-C1-049",
+          "R-C1-050",
+          "R-C1-051"
+        ],
+        "empirical_L1": [
+          "R-C1-050",
+          "R-C1-051"
+        ],
+        "empirical_without_SAgE": [
+          "R-C1-034",
+          "R-C1-049",
+          "R-C1-050",
+          "R-C1-051"
+        ]
+      },
+      "held": [],
+      "progress": "单一根因、合成注入点与多视角排序并存。",
+      "limit": "标注分歧和位置偏差会改变名次。",
+      "next_question": "用修复后重放检验候选步骤，并允许多因。",
+      "state": "observed-signal"
+    },
+    "RT-C1-02": {
+      "title": "Skill 效用",
+      "problem": "加入 Skill 能否改善任务结果？",
+      "first_supported_month": "2026-02",
+      "by_month": {
+        "2026-02": [
+          "skillsbench"
+        ],
+        "2026-03": [
+          "skilltester",
+          "swe-skills-bench"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C1-043",
+          "R-C3-003"
+        ],
+        "L1": [
+          "R-C3-003"
+        ],
+        "empirical": [
+          "R-C3-003"
+        ],
+        "empirical_L1": [
+          "R-C3-003"
+        ],
+        "empirical_without_SAgE": [
+          "R-C3-003"
+        ]
+      },
+      "held": [],
+      "progress": "有无组件对照从任务结果细分到需求判据。",
+      "limit": "高基线和不同测试集可掩盖或制造差异。",
+      "next_question": "固定模型、环境和评分版本，核对功能与成本。",
+      "state": "observed-signal"
+    },
+    "RT-C1-03": {
+      "title": "Skill 授权",
+      "problem": "组件能否在完成任务时守住权限边界？",
+      "first_supported_month": "2026-02",
+      "by_month": {
+        "2026-02": [
+          "skill-inject"
+        ],
+        "2026-03": [
+          "skilltester"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C1-047"
+        ],
+        "L1": [],
+        "empirical": [],
+        "empirical_L1": [],
+        "empirical_without_SAgE": []
+      },
+      "held": [],
+      "progress": "受控安全评测与联合效用框架可对照。",
+      "limit": "三月框架示例缺少对应实验。",
+      "next_question": "同时验证合法调用和应阻止的动作。",
+      "state": "observed-signal"
+    },
+    "RT-C2-04": {
+      "title": "重复执行",
+      "problem": "同一任务反复执行是否仍可靠？",
+      "first_supported_month": "2026-01",
+      "by_month": {
+        "2026-01": [
+          "reliabilitybench"
+        ],
+        "2026-02": [
+          "reliability"
+        ],
+        "2026-03": [
+          "beyond-pass1-reliability"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C2-002",
+          "R-C2-003",
+          "R-C2-004"
+        ],
+        "L1": [
+          "R-C2-004"
+        ],
+        "empirical": [
+          "R-C2-002",
+          "R-C2-003",
+          "R-C2-004"
+        ],
+        "empirical_L1": [
+          "R-C2-004"
+        ],
+        "empirical_without_SAgE": [
+          "R-C2-003"
+        ]
+      },
+      "held": [],
+      "progress": "重复成功、轨迹一致性和时长分层揭示不同失效。",
+      "limit": "一致也可能一直错，二月依赖单篇，指标有修订。",
+      "next_question": "在统一任务上分开测全成功、路径差异及部分进展。",
+      "state": "observed-signal"
+    },
+    "RT-C2-05": {
+      "title": "动作前约束",
+      "problem": "如何在写入前执行策略？",
+      "first_supported_month": "2026-02",
+      "by_month": {
+        "2026-02": [
+          "pcas"
+        ],
+        "2026-03": [
+          "solver-aided-policy-verification"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C2-007"
+        ],
+        "L1": [
+          "R-C2-007"
+        ],
+        "empirical": [
+          "R-C2-007"
+        ],
+        "empirical_L1": [
+          "R-C2-007"
+        ],
+        "empirical_without_SAgE": [
+          "R-C2-007"
+        ]
+      },
+      "held": [],
+      "progress": "图与规则监控和求解器辅助核规分处不同环节。",
+      "limit": "无效写入减少也可能伴随合法写入减少。",
+      "next_question": "核对规则翻译、误阻断和端到端完成。",
+      "state": "observed-signal"
+    },
+    "RT-C2-06": {
+      "title": "记忆与行动",
+      "problem": "依赖先前状态的动作是否正确？",
+      "first_supported_month": "2026-02",
+      "by_month": {
+        "2026-02": [
+          "memoryarena"
+        ],
+        "2026-03": [
+          "androtmem"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C2-006"
+        ],
+        "L1": [
+          "R-C2-006"
+        ],
+        "empirical": [
+          "R-C2-006"
+        ],
+        "empirical_L1": [
+          "R-C2-006"
+        ],
+        "empirical_without_SAgE": [
+          "R-C2-006"
+        ]
+      },
+      "held": [],
+      "progress": "跨会话相依任务与单任务跨应用均可检查后续操作。",
+      "limit": "任务内状态保持无法证明跨会话更新正确。",
+      "next_question": "区分检索、状态绑定与已提交动作。",
+      "state": "observed-signal"
+    },
+    "RT-C2-07": {
+      "title": "多智能体协调",
+      "problem": "如何判断合作中相互依赖的步骤是否正确？",
+      "first_supported_month": "2026-01",
+      "by_month": {
+        "2026-01": [
+          "cooperbench"
+        ],
+        "2026-03": [
+          "coop2"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C2-001"
+        ],
+        "L1": [],
+        "empirical": [
+          "R-C2-001"
+        ],
+        "empirical_L1": [],
+        "empirical_without_SAgE": [
+          "R-C2-001"
+        ]
+      },
+      "held": [],
+      "progress": "代码合并测试与具身过程约束关注不同失败层。",
+      "limit": "缺二月直接衔接，终局与过程指标不可互换。",
+      "next_question": "同一场景同时记录交接违约与最终结果。",
+      "state": "observed-signal"
+    },
+    "RT-C3-08": {
+      "title": "外部扰动",
+      "problem": "工具或环境改变时能否保持任务结果？",
+      "first_supported_month": "2026-01",
+      "by_month": {
+        "2026-01": [
+          "reliabilitybench",
+          "wildagteval"
+        ],
+        "2026-02": [
+          "agent-noise-bench",
+          "reliability"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C3-011",
+          "R-C3-012",
+          "R-C3-014"
+        ],
+        "L1": [],
+        "empirical": [
+          "R-C3-011",
+          "R-C3-012",
+          "R-C3-014"
+        ],
+        "empirical_L1": [],
+        "empirical_without_SAgE": [
+          "R-C3-011",
+          "R-C3-014"
+        ]
+      },
+      "held": [],
+      "progress": "等价变换、接口异常和噪声可解性形成不同测试条件。",
+      "limit": "有些扰动改变了任务本身。",
+      "next_question": "先核可解性，再区分拒绝、恢复和错误完成。",
+      "state": "observed-signal"
+    },
+    "RT-C3-09": {
+      "title": "受控故障恢复",
+      "problem": "故障注入后能否恢复？",
+      "first_supported_month": null,
+      "by_month": {},
+      "views": {
+        "problem": [],
+        "L1": [],
+        "empirical": [],
+        "empirical_L1": [],
+        "empirical_without_SAgE": []
+      },
+      "held": [
+        "R-C3-031"
+      ],
+      "progress": "有潜在共同问题，暂缓纳入。",
+      "limit": "一月版本时间不可核，替代比较又有分母差异。",
+      "next_question": "取得可定位早期材料并对齐基线成功条件。",
+      "state": "insufficient"
+    },
+    "RT-C3-10": {
+      "title": "置信度校准",
+      "problem": "过程证据能否估计结果正确概率？",
+      "first_supported_month": "2026-01",
+      "by_month": {
+        "2026-01": [
+          "agentic-confidence"
+        ],
+        "2026-03": [
+          "glean-verification"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C3-008"
+        ],
+        "L1": [],
+        "empirical": [
+          "R-C3-008"
+        ],
+        "empirical_L1": [],
+        "empirical_without_SAgE": [
+          "R-C3-008"
+        ]
+      },
+      "held": [],
+      "progress": "整轨迹特征与领域指南提供两类信号。",
+      "limit": "领域和真值不同，未有二月同目标直接证据。",
+      "next_question": "跨环境留出并核查高置信错误。",
+      "state": "observed-signal"
+    },
+    "RT-C4-11": {
+      "title": "外部副作用",
+      "problem": "如何判定外部动作真的发生？",
+      "first_supported_month": "2026-02",
+      "by_month": {
+        "2026-02": [
+          "silent-egress"
+        ],
+        "2026-03": [
+          "ipi-public-competition",
+          "tool-affordance-safety"
+        ]
+      },
+      "views": {
+        "problem": [
+          "R-C4-038",
+          "R-C4-040"
+        ],
+        "L1": [
+          "R-C4-038",
+          "R-C4-040"
+        ],
+        "empirical": [
+          "R-C4-038"
+        ],
+        "empirical_L1": [
+          "R-C4-038"
+        ],
+        "empirical_without_SAgE": [
+          "R-C4-038"
+        ]
+      },
+      "held": [],
+      "progress": "区分文字、尝试与环境实际结果。",
+      "limit": "账本和网络证据无法直接相互替代。",
+      "next_question": "固定可见信息后比较提交、撤销与合法替代路径。",
+      "state": "observed-signal"
+    }
+  }
+}

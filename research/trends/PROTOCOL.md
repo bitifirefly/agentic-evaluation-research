@@ -1,6 +1,6 @@
-# AER 纵向研究协议 v0.3 · 负责人审阅稿
+# AER 纵向研究协议 v0.3 · 试行版
 
-2026-12-19 · T01-F2 · **未生效** · [审阅要点](f2-review.md) · [数据规范](SCHEMA.md) · [上一稿](https://github.com/bitifirefly/agentic-evaluation-research/blob/8043d79604cb816e54fead5750c2df71b7d58cc9/research/trends/PROTOCOL.md)
+2026-12-20 · **负责人批准试行** · [F2 审阅版本](https://github.com/bitifirefly/agentic-evaluation-research/commit/8a86be4d712315faaeb31aaa97c989ec685792af) · [审阅要点](f2-review.md) · [数据规范](SCHEMA.md) · [上一稿](https://github.com/bitifirefly/agentic-evaluation-research/blob/8043d79604cb816e54fead5750c2df71b7d58cc9/research/trends/PROTOCOL.md)
 
 沿用[研究范围](../SCOPE.md)、[跟踪协议](../PROTOCOL.md)、[目录规范](../DATA.md)及[月度协议](../MONTHLY-PROTOCOL.md)。月度专项负责纳入与冻结，T01 负责研究问题、方法演化、证据依赖和机会。以下阈值来自第一季度回顾性探索，须在未来月份检验。负责人批准方法、审定具体趋势、批准原创实验是分别记录的决定。
 

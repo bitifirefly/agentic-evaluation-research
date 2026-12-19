@@ -1,6 +1,6 @@
-# AER 纵向分析数据规范 v0.3 · 负责人审阅稿
+# AER 纵向分析数据规范 v0.3 · 试行版
 
-2026-12-19 · T01-F2 · **未生效** · [配套协议](PROTOCOL.md) · [上一稿](https://github.com/bitifirefly/agentic-evaluation-research/blob/8043d79604cb816e54fead5750c2df71b7d58cc9/research/trends/SCHEMA.md)
+2026-12-20 · **负责人批准试行** · [F2 审阅版本](https://github.com/bitifirefly/agentic-evaluation-research/commit/8a86be4d712315faaeb31aaa97c989ec685792af) · [配套协议](PROTOCOL.md) · [上一稿](https://github.com/bitifirefly/agentic-evaluation-research/blob/8043d79604cb816e54fead5750c2df71b7d58cc9/research/trends/SCHEMA.md)
 
 以下为新增记录的逻辑字段。可引用既有 JSON、Markdown 段落或固定提交下的表，避免复制目录数据。第一季度保留原文件、ID 和历史取值。未提供的字段不得假定已通过。此稿不要求迁移历史文件或建设新服务。
 
