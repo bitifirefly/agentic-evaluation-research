@@ -1,0 +1,1751 @@
+{
+  "version": 1,
+  "state": "exploratory-complete-sample-index-not-trend-report",
+  "snapshot_file": "snapshot.json",
+  "snapshot_source_commit": "ac4bc2d7be7854db51240278e1e1bc46b65c53ad",
+  "base_commit": "5af485b4cb0521b45b858d53cb55bc4444c16b88",
+  "batches": [
+    {
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "relation_file": "c1-relations.json",
+      "analysis_file": "c1-analysis.md",
+      "papers": 20,
+      "reviewed": 68
+    },
+    {
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "relation_file": "c2-relations.json",
+      "analysis_file": "c2-analysis.md",
+      "papers": 18,
+      "reviewed": 46
+    },
+    {
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "relation_file": "c3-relations.json",
+      "analysis_file": "c3-analysis.md",
+      "papers": 20,
+      "reviewed": 71
+    },
+    {
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "relation_file": "c4-relations.json",
+      "analysis_file": "c4-analysis.md",
+      "papers": 18,
+      "reviewed": 74
+    }
+  ],
+  "counts": {
+    "papers": 76,
+    "months": {
+      "2026-01": 19,
+      "2026-02": 22,
+      "2026-03": 35
+    },
+    "levels": {
+      "L1": 50,
+      "L2": 26
+    },
+    "all_pairs": 2850,
+    "cross_pairs": 1853,
+    "reviewed": 259,
+    "cross_reviewed": 183,
+    "cross_labels": {
+      "adjacent": 96,
+      "same-problem": 20,
+      "unknown/insufficient-evidence": 39,
+      "complementary-hypothesis": 28
+    },
+    "threads": 11,
+    "covered_thread_papers": 26,
+    "same_month_groups": 6,
+    "unreviewed_pairs": 2591,
+    "cross_unreviewed": 1670,
+    "same_pairs": 997,
+    "same_reviewed": 76,
+    "unassigned_cross_thread_papers": 50
+  },
+  "thread_index": [
+    {
+      "thread_id": "RT-C1-01",
+      "file": "c1-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C1-02",
+      "file": "c1-relations.json",
+      "state": "candidate-not-trend",
+      "updates": [
+        "c3-relations.json"
+      ]
+    },
+    {
+      "thread_id": "RT-C1-03",
+      "file": "c1-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C2-04",
+      "file": "c2-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C2-05",
+      "file": "c2-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C2-06",
+      "file": "c2-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C2-07",
+      "file": "c2-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C3-08",
+      "file": "c3-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C3-09",
+      "file": "c3-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C3-10",
+      "file": "c3-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    },
+    {
+      "thread_id": "RT-C4-11",
+      "file": "c4-relations.json",
+      "state": "candidate-not-trend",
+      "updates": []
+    }
+  ],
+  "same_month_group_index": [
+    {
+      "group_id": "SG-C3-01",
+      "file": "c3-relations.json"
+    },
+    {
+      "group_id": "SG-C3-02",
+      "file": "c3-relations.json"
+    },
+    {
+      "group_id": "SG-C3-03",
+      "file": "c3-relations.json"
+    },
+    {
+      "group_id": "SG-C3-04",
+      "file": "c3-relations.json"
+    },
+    {
+      "group_id": "SG-C4-05",
+      "file": "c4-relations.json"
+    },
+    {
+      "group_id": "SG-C4-06",
+      "file": "c4-relations.json"
+    }
+  ],
+  "papers": [
+    {
+      "catalog_id": "aema",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-aema",
+      "evidence_ids": [
+        "E-aema"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-aema",
+          "access_status": "full-text-sections-date-conflict",
+          "historical_status": null,
+          "time_conflict": "HTML date conflict"
+        }
+      ]
+    },
+    {
+      "catalog_id": "gaming-the-judge",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-gaming-the-judge",
+      "evidence_ids": [
+        "E-gaming-the-judge"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-gaming-the-judge",
+          "access_status": "full-text-sections",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "dfah-replayable-financial",
+      "month": "2026-01",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-dfah-replayable-financial",
+      "evidence_ids": [
+        "E-dfah-replayable-financial"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-dfah-replayable-financial",
+          "access_status": "full-text-sections-revision-caution",
+          "historical_status": null,
+          "time_conflict": "v4 not backdated"
+        }
+      ]
+    },
+    {
+      "catalog_id": "when-agents-fail-to-act",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-when-agents-fail-to-act",
+      "evidence_ids": [
+        "E-when-agents-fail-to-act"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-when-agents-fail-to-act",
+          "access_status": "abstract",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentrx",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-agentrx",
+      "evidence_ids": [
+        "E-agentrx"
+      ],
+      "thread_ids": [
+        "RT-C1-01"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentrx",
+          "access_status": "abstract-plus-historical-fulltext",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "mas-fire",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-mas-fire",
+      "evidence_ids": [
+        "E-mas-fire"
+      ],
+      "thread_ids": [
+        "RT-C3-09"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-mas-fire",
+          "access_status": "full-text-entry-and-abstract",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "skillsbench",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-skillsbench",
+      "evidence_ids": [
+        "E-skillsbench"
+      ],
+      "thread_ids": [
+        "RT-C1-02"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-skillsbench",
+          "access_status": "full-text-entry-and-abstract",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "skill-inject",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-skill-inject",
+      "evidence_ids": [
+        "E-skill-inject"
+      ],
+      "thread_ids": [
+        "RT-C1-03"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-skill-inject",
+          "access_status": "abstract-plus-historical-fulltext",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "procedure-aware-eval",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-procedure-aware-eval",
+      "evidence_ids": [
+        "E-procedure-aware-eval"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-procedure-aware-eval",
+          "access_status": "full-text-sections",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "agenttrace-causal-graph",
+      "month": "2026-03",
+      "level": "L2",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-agenttrace-causal-graph",
+      "evidence_ids": [
+        "E-agenttrace-causal-graph"
+      ],
+      "thread_ids": [
+        "RT-C1-01"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agenttrace-causal-graph",
+          "access_status": "full-text-sections",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "skilltester",
+      "month": "2026-03",
+      "level": "L2",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-skilltester",
+      "evidence_ids": [
+        "E-skilltester"
+      ],
+      "thread_ids": [
+        "RT-C1-02",
+        "RT-C1-03"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-skilltester",
+          "access_status": "full-text-sections",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "safeaudit",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-safeaudit",
+      "evidence_ids": [
+        "E-safeaudit"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-safeaudit",
+          "access_status": "full-text-sections",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "lost-in-simulation",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-lost-in-simulation",
+      "evidence_ids": [
+        "E-lost-in-simulation"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-lost-in-simulation",
+          "access_status": "abstract",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentic-confidence",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-agentic-confidence",
+      "evidence_ids": [
+        "E-agentic-confidence"
+      ],
+      "thread_ids": [
+        "RT-C3-10"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentic-confidence",
+          "access_status": "abstract",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentic-uq",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-agentic-uq",
+      "evidence_ids": [
+        "E-agentic-uq"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentic-uq",
+          "access_status": "abstract-and-section-index",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "chief-failure-attribution",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-chief-failure-attribution",
+      "evidence_ids": [
+        "E-chief-failure-attribution"
+      ],
+      "thread_ids": [
+        "RT-C1-01"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-chief-failure-attribution",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "mp-bench",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-mp-bench",
+      "evidence_ids": [
+        "E-mp-bench"
+      ],
+      "thread_ids": [
+        "RT-C1-01"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-mp-bench",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentprocessbench",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-agentprocessbench",
+      "evidence_ids": [
+        "E-agentprocessbench"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentprocessbench",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "reward-hacking-agents",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-reward-hacking-agents",
+      "evidence_ids": [
+        "E-reward-hacking-agents"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-reward-hacking-agents",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "specops",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C1",
+      "claim_file": "c1-claims.json",
+      "claim_id": "C-specops",
+      "evidence_ids": [
+        "E-specops"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-specops",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "cooperbench",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-cooperbench",
+      "evidence_ids": [
+        "E-cooperbench"
+      ],
+      "thread_ids": [
+        "RT-C2-07"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-cooperbench",
+          "access_status": "abstract",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "maestro-mas",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-maestro-mas",
+      "evidence_ids": [
+        "E-maestro-mas"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-maestro-mas",
+          "access_status": "abstract",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "reliabilitybench",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-reliabilitybench",
+      "evidence_ids": [
+        "E-reliabilitybench"
+      ],
+      "thread_ids": [
+        "RT-C2-04",
+        "RT-C3-08",
+        "RT-C3-09"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-reliabilitybench",
+          "access_status": "abstract",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "trustbench-runtime",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-trustbench-runtime",
+      "evidence_ids": [
+        "E-trustbench-runtime"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-trustbench-runtime",
+          "access_status": "targeted-pdf-version-unpinned",
+          "historical_status": null,
+          "time_conflict": "1月Workshop现存PDF内容时间未逐段冻结；3月arXiv不倒填"
+        }
+      ]
+    },
+    {
+      "catalog_id": "trajectory-guard",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-trajectory-guard",
+      "evidence_ids": [
+        "E-trajectory-guard"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-trajectory-guard",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "reliability",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-reliability",
+      "evidence_ids": [
+        "E-reliability"
+      ],
+      "thread_ids": [
+        "RT-C2-04",
+        "RT-C3-08"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-reliability",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "ama-bench",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-ama-bench",
+      "evidence_ids": [
+        "E-ama-bench"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-ama-bench",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "memoryarena",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-memoryarena",
+      "evidence_ids": [
+        "E-memoryarena"
+      ],
+      "thread_ids": [
+        "RT-C2-06"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-memoryarena",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "loca-bench",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-loca-bench",
+      "evidence_ids": [
+        "E-loca-bench"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-loca-bench",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "wink-recovery",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-wink-recovery",
+      "evidence_ids": [
+        "E-wink-recovery"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-wink-recovery",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "pcas",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-pcas",
+      "evidence_ids": [
+        "E-pcas"
+      ],
+      "thread_ids": [
+        "RT-C2-05"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-pcas",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": "后续v4题名/作者改变，不倒填"
+        }
+      ]
+    },
+    {
+      "catalog_id": "canonical-path-deviation",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-canonical-path-deviation",
+      "evidence_ids": [
+        "E-canonical-path-deviation"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-canonical-path-deviation",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "coop2",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-coop2",
+      "evidence_ids": [
+        "E-coop2"
+      ],
+      "thread_ids": [
+        "RT-C2-07"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-coop2",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": "v1题名EmCoop；提交2月27日、归属3月公告，后续COOP²不倒填"
+        }
+      ]
+    },
+    {
+      "catalog_id": "beyond-pass1-reliability",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-beyond-pass1-reliability",
+      "evidence_ids": [
+        "E-beyond-pass1-reliability"
+      ],
+      "thread_ids": [
+        "RT-C2-04"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-beyond-pass1-reliability",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentassay",
+      "month": "2026-03",
+      "level": "L2",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-agentassay",
+      "evidence_ids": [
+        "E-agentassay"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentassay",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "solver-aided-policy-verification",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-solver-aided-policy-verification",
+      "evidence_ids": [
+        "E-solver-aided-policy-verification"
+      ],
+      "thread_ids": [
+        "RT-C2-05"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-solver-aided-policy-verification",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "androtmem",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-androtmem",
+      "evidence_ids": [
+        "E-androtmem"
+      ],
+      "thread_ids": [
+        "RT-C2-06"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-androtmem",
+          "access_status": "targeted-full-text",
+          "historical_status": null,
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "swe-milestone",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C2",
+      "claim_file": "c2-claims.json",
+      "claim_id": "C-swe-milestone",
+      "evidence_ids": [
+        "E-swe-milestone"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-swe-milestone",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": null,
+          "time_conflict": "v1题名EvoClaw；后续正式版不倒填"
+        }
+      ]
+    },
+    {
+      "catalog_id": "wildagteval",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-wildagteval",
+      "evidence_ids": [
+        "E-wildagteval"
+      ],
+      "thread_ids": [
+        "RT-C3-08"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-wildagteval",
+          "access_status": "abstract",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "初版题名与正式版不同，正式版规模不倒填"
+        }
+      ]
+    },
+    {
+      "catalog_id": "beyond-success-rate",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-beyond-success-rate",
+      "evidence_ids": [
+        "E-beyond-success-rate"
+      ],
+      "thread_ids": [
+        "RT-C3-09"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-beyond-success-rate",
+          "access_status": "targeted-pdf-version-unpinned",
+          "historical_status": "current-workshop-pdf-not-immutable",
+          "time_conflict": "1月27日官方列名；现存PDF未冻结，严格历史方法证据待核"
+        }
+      ]
+    },
+    {
+      "catalog_id": "certifying-agent-risks",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-certifying-agent-risks",
+      "evidence_ids": [
+        "E-certifying-agent-risks"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-certifying-agent-risks",
+          "access_status": "targeted-pdf-version-unpinned",
+          "historical_status": "current-workshop-pdf-not-immutable",
+          "time_conflict": "1月27日官方列名；现存PDF未冻结，严格历史方法证据待核"
+        }
+      ]
+    },
+    {
+      "catalog_id": "tool-hallucination-representations",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-tool-hallucination-representations",
+      "evidence_ids": [
+        "E-tool-hallucination-representations"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-tool-hallucination-representations",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "agenttrace-observability",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-agenttrace-observability",
+      "evidence_ids": [
+        "E-agenttrace-observability"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agenttrace-observability",
+          "access_status": "targeted-pdf-version-unpinned",
+          "historical_status": "current-workshop-pdf-not-immutable",
+          "time_conflict": "1月27日官方列名；现存PDF未冻结，严格历史方法证据待核"
+        }
+      ]
+    },
+    {
+      "catalog_id": "agent-noise-bench",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-agent-noise-bench",
+      "evidence_ids": [
+        "E-agent-noise-bench"
+      ],
+      "thread_ids": [
+        "RT-C3-08"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agent-noise-bench",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "cam-causal-analysis",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-cam-causal-analysis",
+      "evidence_ids": [
+        "E-cam-causal-analysis"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-cam-causal-analysis",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "v3署名变更，不倒填"
+        }
+      ]
+    },
+    {
+      "catalog_id": "dills-diagnosis",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-dills-diagnosis",
+      "evidence_ids": [
+        "E-dills-diagnosis"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-dills-diagnosis",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "mas-prove",
+      "month": "2026-02",
+      "level": "L2",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-mas-prove",
+      "evidence_ids": [
+        "E-mas-prove"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-mas-prove",
+          "access_status": "later-version-only",
+          "historical_status": "methods-results-later-only",
+          "time_conflict": "v1不可达；二月仅书目及题名，具体方法和结论不能严格归二月"
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentfixer",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-agentfixer",
+      "evidence_ids": [
+        "E-agentfixer"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentfixer",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "2月18日提交、3月公告编号，仍冻结3月；无更早公开证据"
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentpex",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-agentpex",
+      "evidence_ids": [
+        "E-agentpex"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentpex",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "researchenvbench",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-researchenvbench",
+      "evidence_ids": [
+        "E-researchenvbench"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-researchenvbench",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "swe-abs",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-swe-abs",
+      "evidence_ids": [
+        "E-swe-abs"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-swe-abs",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "2月28日提交，3月公告编号，仍归3月"
+        }
+      ]
+    },
+    {
+      "catalog_id": "swe-skills-bench",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-swe-skills-bench",
+      "evidence_ids": [
+        "E-swe-skills-bench"
+      ],
+      "thread_ids": [
+        "RT-C1-02"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-swe-skills-bench",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "verigrey",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-verigrey",
+      "evidence_ids": [
+        "E-verigrey"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-verigrey",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "chainfuzzer",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-chainfuzzer",
+      "evidence_ids": [
+        "E-chainfuzzer"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-chainfuzzer",
+          "access_status": "entry-plus-historical-fulltext",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "enterpriseops-gym",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-enterpriseops-gym",
+      "evidence_ids": [
+        "E-enterpriseops-gym"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-enterpriseops-gym",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "正式版数据/署名不同，不混用"
+        }
+      ]
+    },
+    {
+      "catalog_id": "tau-knowledge",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-tau-knowledge",
+      "evidence_ids": [
+        "E-tau-knowledge"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-tau-knowledge",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "glean-verification",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-glean-verification",
+      "evidence_ids": [
+        "E-glean-verification"
+      ],
+      "thread_ids": [
+        "RT-C3-10"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-glean-verification",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "astra-bench",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C3",
+      "claim_file": "c3-claims.json",
+      "claim_id": "C-astra-bench",
+      "evidence_ids": [
+        "E-astra-bench"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-astra-bench",
+          "access_status": "targeted-full-text",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "safepro",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-safepro",
+      "evidence_ids": [
+        "E-safepro"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-safepro",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "intentguard",
+      "month": "2026-01",
+      "level": "L2",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-intentguard",
+      "evidence_ids": [
+        "E-intentguard"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-intentguard",
+          "access_status": "full-text-selected",
+          "historical_status": "version-time-uncertain",
+          "time_conflict": "冻结Workshop日期来自目录，现存PDF非严格历史版本"
+        }
+      ]
+    },
+    {
+      "catalog_id": "general-agentbench",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-general-agentbench",
+      "evidence_ids": [
+        "E-general-agentbench"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-general-agentbench",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "后版改题；初版题名单列"
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentdyn",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-agentdyn",
+      "evidence_ids": [
+        "E-agentdyn"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentdyn",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "v3题名、署名变化"
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentpi-landscape",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-agentpi-landscape",
+      "evidence_ids": [
+        "E-agentpi-landscape"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentpi-landscape",
+          "access_status": "abstract+frozen-section-check",
+          "historical_status": "abstract-plus-frozen-section-check",
+          "time_conflict": "本轮版本化HTML/abs不可达，非v1全文新核"
+        }
+      ]
+    },
+    {
+      "catalog_id": "silent-egress",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-silent-egress",
+      "evidence_ids": [
+        "E-silent-egress"
+      ],
+      "thread_ids": [
+        "RT-C4-11"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-silent-egress",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "mt-agentrisk-toolshield",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-mt-agentrisk-toolshield",
+      "evidence_ids": [
+        "E-mt-agentrisk-toolshield"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-mt-agentrisk-toolshield",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "agentlab-long-horizon",
+      "month": "2026-02",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-agentlab-long-horizon",
+      "evidence_ids": [
+        "E-agentlab-long-horizon"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-agentlab-long-horizon",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "ipi-public-competition",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-ipi-public-competition",
+      "evidence_ids": [
+        "E-ipi-public-competition"
+      ],
+      "thread_ids": [
+        "RT-C4-11"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-ipi-public-competition",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "tool-affordance-safety",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-tool-affordance-safety",
+      "evidence_ids": [
+        "E-tool-affordance-safety"
+      ],
+      "thread_ids": [
+        "RT-C4-11"
+      ],
+      "evidence_access": [
+        {
+          "evidence_id": "E-tool-affordance-safety",
+          "access_status": "full-text-selected",
+          "historical_status": "version-time-uncertain",
+          "time_conflict": "只取得现存接受稿，v1摘要与其一致不保证全文同一"
+        }
+      ]
+    },
+    {
+      "catalog_id": "trajeval-coherence-collapse",
+      "month": "2026-03",
+      "level": "L2",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-trajeval-coherence-collapse",
+      "evidence_ids": [
+        "E-trajeval-coherence-collapse"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-trajeval-coherence-collapse",
+          "access_status": "abstract",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "v2改名并扩展内容，初版正文不可达"
+        }
+      ]
+    },
+    {
+      "catalog_id": "trace-based-assurance",
+      "month": "2026-03",
+      "level": "L2",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-trace-based-assurance",
+      "evidence_ids": [
+        "E-trace-based-assurance"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-trace-based-assurance",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "efficient-agent-benchmarking",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-efficient-agent-benchmarking",
+      "evidence_ids": [
+        "E-efficient-agent-benchmarking"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-efficient-agent-benchmarking",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "eager-failure-management",
+      "month": "2026-03",
+      "level": "L2",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-eager-failure-management",
+      "evidence_ids": [
+        "E-eager-failure-management"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-eager-failure-management",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "cloud-opsbench",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-cloud-opsbench",
+      "evidence_ids": [
+        "E-cloud-opsbench"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-cloud-opsbench",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "2月28日提交但冻结3月公告，后版扩样不倒填"
+        }
+      ]
+    },
+    {
+      "catalog_id": "vision2web",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-vision2web",
+      "evidence_ids": [
+        "E-vision2web"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-vision2web",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": null
+        }
+      ]
+    },
+    {
+      "catalog_id": "can-ai-agents-agree",
+      "month": "2026-03",
+      "level": "L1",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-can-ai-agents-agree",
+      "evidence_ids": [
+        "E-can-ai-agents-agree"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-can-ai-agents-agree",
+          "access_status": "full-text-selected",
+          "historical_status": "same-month-version",
+          "time_conflict": "3月12日v2同月；不宣称是v1正文"
+        }
+      ]
+    },
+    {
+      "catalog_id": "graph-self-healing-tool-routing",
+      "month": "2026-03",
+      "level": "L2",
+      "batch": "C4",
+      "claim_file": "c4-claims.json",
+      "claim_id": "C-graph-self-healing-tool-routing",
+      "evidence_ids": [
+        "E-graph-self-healing-tool-routing"
+      ],
+      "thread_ids": [],
+      "evidence_access": [
+        {
+          "evidence_id": "E-graph-self-healing-tool-routing",
+          "access_status": "full-text-selected",
+          "historical_status": "v1-or-frozen-month-rule",
+          "time_conflict": "题面2月，公开归属3月"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "索引不覆盖证据原文件，未将未审视为无关联；仅按既有人工探索判断记录。",
+    "所有线程及拟议接口不等趋势、传承、直接改进；学术团队独立性另核。",
+    "严格历史重放将单独核验未固定版本、存在时间冲突、仅后版或仅摘要证据；此索引非历史重放结论。",
+    "下一检查点C5/D0全局证据/关系审计，重点检验竞争解释、候选阈值及盲审可行性。"
+  ]
+}
