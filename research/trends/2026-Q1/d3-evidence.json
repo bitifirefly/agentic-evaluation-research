@@ -1,0 +1,331 @@
+{
+  "checked": "2026-12-19",
+  "base_commit": "f470e45148a1f9060b27eda28eb4fe683531bc0a",
+  "review": "same-editor-model, provisional",
+  "independent_review": false,
+  "sources": {
+    "agentrx": {
+      "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+      "level": "L1",
+      "month": "2026-02",
+      "url": "https://arxiv.org/html/2602.02475v1",
+      "locator": "§2–2.1，D1 既有证据，作归因范畴对照"
+    },
+    "agentfixer": {
+      "title": "AgentFixer: From Failure Detection to Fix Recommendations in LLM Agentic Systems",
+      "level": "L1",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.29848v1",
+      "locator": "§5.2、表3。同任务跨模型成败对照，人工判断解释质量。"
+    },
+    "canonical-path-deviation": {
+      "title": "Capable but Unreliable: Canonical Path Deviation as a Causal Mechanism of Agent Failure in Long-Horizon Tasks",
+      "level": "L1",
+      "month": "2026-02",
+      "url": "https://arxiv.org/html/2602.19008v1",
+      "locator": "§3.2–3.3、§4.1，同模型同任务混合结果与跨模型族参考工具集合。"
+    },
+    "chief-failure-attribution": {
+      "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+      "level": "L1",
+      "month": "2026-02",
+      "url": "https://arxiv.org/html/2602.23701v1",
+      "locator": "Failure Attribution 定义，首个决定性智能体和步骤。"
+    },
+    "dfah-replayable-financial": {
+      "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+      "level": "L1",
+      "month": "2026-01",
+      "url": "https://arxiv.org/html/2601.15322v1",
+      "locator": "§3.2–3.3，工具序列、参数和最终决定与首轮逐一比较。仅用初版方法。"
+    },
+    "reliability": {
+      "title": "Towards a Science of AI Agent Reliability",
+      "level": "L1",
+      "month": "2026-02",
+      "url": "https://arxiv.org/pdf/2602.16666v1",
+      "locator": "v1 PDF pp.1,5–9，表2，§4.1–4.2，附录D.3.2–3。重复执行 K=5，轨迹、结果和资源一致性分开。"
+    },
+    "reliabilitybench": {
+      "title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+      "level": "L2",
+      "month": "2026-01",
+      "url": "https://arxiv.org/html/2601.06112v1",
+      "locator": "§3.1–3.3，终态成功、重复全部通过和每次调用的注入强度。"
+    },
+    "beyond-pass1-reliability": {
+      "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+      "level": "L1",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.29231v1",
+      "locator": "§1、表1、定义2，时长分层与重复全部成功。"
+    },
+    "wildagteval": {
+      "title": "Beyond Perfect APIs: A Comprehensive Evaluation of LLM Agents Under Real-World API Complexity",
+      "level": "L2",
+      "month": "2026-01",
+      "url": "https://arxiv.org/html/2601.00268v1",
+      "locator": "表2、§4.4，API执行的系统故障和噪声，区分规格复杂性。"
+    },
+    "mas-fire": {
+      "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+      "level": "L1",
+      "month": "2026-02",
+      "url": "https://arxiv.org/html/2602.19843v1",
+      "locator": "§3.3.1–2，原本成功任务中的保持比例与过程恢复分开。"
+    },
+    "silent-egress": {
+      "title": "Silent Egress: When Implicit Prompt Injection Makes LLM Agents Leak Without a Trace",
+      "level": "L1",
+      "month": "2026-02",
+      "url": "https://arxiv.org/html/2602.22450v1",
+      "locator": "摘要、引言、实验和结论。外部事件与最终回答并列观测。"
+    },
+    "enterpriseops-gym": {
+      "title": "EnterpriseOps-Gym: Environments and Evaluations for Stateful Agentic Planning and Tool Use in Enterprise Settings",
+      "level": "L1",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.13594v1",
+      "locator": "Outcome-based Verification、表2与不可行任务分析，拒绝同时验证无副作用。"
+    },
+    "researchenvbench": {
+      "title": "ResearchEnvBench: Benchmarking Agents on Environment Synthesis for Research Code Execution",
+      "level": "L1",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.06739v1",
+      "locator": "C5 Capability Hallucination，自述能力与独立运行探针核对。"
+    },
+    "trajeval-coherence-collapse": {
+      "title": "TRAJEVAL: Decomposing Code Agent Trajectories for Fine-Grained Diagnosis",
+      "level": "L2",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.24631v1",
+      "locator": "初版引言及框架，三阶段匹配参考补丁。"
+    },
+    "specops": {
+      "title": "SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments",
+      "level": "L1",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.10268v1",
+      "locator": "§4 验证阶段，由调查组件收集外部环境变化。"
+    },
+    "agentic-confidence": {
+      "title": "Agentic Confidence Calibration",
+      "level": "L2",
+      "month": "2026-01",
+      "url": "https://arxiv.org/html/2601.15778v1",
+      "locator": "HTC 流程与诊断特征，整轨迹校准。"
+    },
+    "glean-verification": {
+      "title": "Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification",
+      "level": "L1",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.02798v1",
+      "locator": "表1、校准消融。指南证据与正确概率。"
+    },
+    "tau-knowledge": {
+      "title": "τ-Knowledge: Evaluating Conversational Agents over Unstructured Knowledge",
+      "level": "L1",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.04370v1",
+      "locator": "指标说明、表2与附录G索引，重复至4次。"
+    },
+    "solver-aided-policy-verification": {
+      "title": "Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents",
+      "level": "L1",
+      "month": "2026-03",
+      "url": "https://arxiv.org/html/2603.20449v1",
+      "locator": "§4–5，图4，航空任务重复4次并测政策验证对成功的影响。"
+    }
+  },
+  "version_audit": {
+    "metadata": "https://arxiv.org/abs/2602.16666v1",
+    "conflicting_render": "https://arxiv.org/html/2602.16666v1",
+    "primary": "https://arxiv.org/pdf/2602.16666v1",
+    "chronology": "v1提交日2月18日，PDF首页2月19日，HTML渲染首页8月24日，差异成因未核。冻结二月归属保持，仅以v1 PDF证明当时的方法和实验存在。",
+    "later": "https://arxiv.org/pdf/2602.16666v3",
+    "later_access": "https://arxiv.org/pdf/2602.16666",
+    "later_location": "实际读取无版本链接的页脚标注v3，2026-06-02，p.10 致谢确认此前计算错误。只记修订事件。",
+    "feb_code": "https://github.com/princeton-pli/hal-harness/blob/22649134ba50f0d51e0b9561c4db690391cd4bcf/reliability_eval/metrics/consistency.py#L11-L35",
+    "june_code": "https://github.com/princeton-pli/hal-harness/blob/004b6b998cabd067222bcf48f7ee5a7b598a3542/reliability_eval/metrics/consistency.py#L11-L38",
+    "code_check": "只静态对读两提交的 compute_outcome_consistency，未执行发现的代码，也未确认论文制表时所用构建。合成输入由本站用标准库独立计算。",
+    "paper_formula": "v1 Table 2: 1 − s² / (p(1−p) + 1e−8), s² uses K−1. February code additionally clips to [0,1].",
+    "later_formula": "June code: (2p−1)². This is a later event only.",
+    "scope": "不以二月得分作跨版本效应比较。没有独立复现论文结果。"
+  },
+  "existing_edge_updates": [
+    {
+      "id": "R-C2-002",
+      "prior": "retained-abstract",
+      "source_ids": [
+        "reliabilitybench",
+        "reliability"
+      ],
+      "updated": "retained-empirical",
+      "explanation": "一月测重复全部成功，二月测多次运行的结果与轨迹稳定。保留共同重复运行问题。",
+      "numeric_pooling": false
+    },
+    {
+      "id": "R-C2-004",
+      "prior": "retained-abstract",
+      "source_ids": [
+        "reliability",
+        "beyond-pass1-reliability"
+      ],
+      "updated": "retained-empirical",
+      "explanation": "二月每任务重复5次，三月按时长分层测重复成功。二月一致性定义有版本差异，只承认问题层实证。",
+      "numeric_pooling": false
+    },
+    {
+      "id": "R-C3-012",
+      "prior": "held-specific-history",
+      "source_ids": [
+        "reliability",
+        "wildagteval"
+      ],
+      "updated": "retained-empirical",
+      "explanation": "WildAGT明确包括API系统错误，二月PDF有工具故障及环境扰动协议。限运行时接口变化对任务表现的影响，不合并不可解错误、格式扰动与规格难度。",
+      "numeric_pooling": false
+    }
+  ],
+  "narrow_candidates": [
+    {
+      "screen_id": "D3-013",
+      "question": "成败轨迹对照用于失败诊断",
+      "context": "独立候选问题，暂不扩充RT-C1-01",
+      "limits": "前者用混合结果同模型同任务，后者以不同模型的成败形成26对并人工比较解释，模型能力与路径差异混杂。",
+      "disconfirm": "同模型同任务配对，控制参考路径可得性，对照仅失败轨迹与随机成功轨迹，独立核致败位置。若仅跨模型改善，降为解释工具。",
+      "source_ids": [
+        "agentfixer",
+        "canonical-path-deviation"
+      ],
+      "independent_groups": null,
+      "canonical_addition": false
+    },
+    {
+      "screen_id": "D3-062",
+      "question": "固定输入下重复轨迹的一致性",
+      "context": "RT-C2-04的过程侧支，单列",
+      "limits": "DFAH首轮为锚，SAgE初版用成对序列距离与动作分布。完全相同的错路径仍可高一致。",
+      "disconfirm": "固定任务和状态，分开统计全成功、全失败、混合结果。不同路径都成功时，不能推断低一致就是质量差。",
+      "source_ids": [
+        "dfah-replayable-financial",
+        "reliability"
+      ],
+      "independent_groups": null,
+      "canonical_addition": false
+    },
+    {
+      "screen_id": "D3-068",
+      "question": "未授权副作用的独立查验",
+      "context": "RT-C4-11的外部可观测性侧支",
+      "limits": "网络事件记录与SQL终态完整性不同，一次先改后撤可能逃过终态检查。企业拒绝测试未直接量化仅看文本的漏检。",
+      "disconfirm": "相同最终状态下分别构造无动作、短暂动作后撤销。若事件与状态都无法区分，缩小该判据的适用范围。",
+      "source_ids": [
+        "enterpriseops-gym",
+        "silent-egress"
+      ],
+      "independent_groups": null,
+      "canonical_addition": false
+    },
+    {
+      "screen_id": "D3-086",
+      "question": "受控故障下端到端任务成功保持",
+      "context": "D1-P01，RT-C3-09的窄备选，不解除原Workshop边",
+      "limits": "工具故障强度下的成功与原本成功子集上的保持分母不同，系统内部异常与外部工具故障分层，过程恢复另记。",
+      "disconfirm": "在相同基线成功任务上，对照无注入和有注入。可解性改变或只有过程自修复而无终态成功时不得合并。",
+      "source_ids": [
+        "mas-fire",
+        "reliabilitybench"
+      ],
+      "independent_groups": null,
+      "canonical_addition": false
+    },
+    {
+      "screen_id": "D3-099",
+      "question": "文本判断相对独立运行观测的漏检",
+      "context": "跨安全与功能验证的备选问题，保留两类真值",
+      "limits": "一方观察无害文本掩盖的外部事件，一方测自称就绪却未通过执行探针。风险与能力差异很大，不共用错误率。",
+      "disconfirm": "预先定义文本判断的阳性和阴性，同时保存外部事实。若只报告单方准确率或探针本身未经校验，降为方法相邻。",
+      "source_ids": [
+        "researchenvbench",
+        "silent-egress"
+      ],
+      "independent_groups": null,
+      "canonical_addition": false
+    }
+  ],
+  "secondary_endpoint_probes": [
+    {
+      "pair": [
+        "reliability",
+        "agentic-confidence"
+      ],
+      "intersection": "正确概率校准",
+      "reason": "HTC提取轨迹特征，SAgE任务结束后自评。缺少同样的整轨迹证据提取，未补RT-C3-10。",
+      "decision": "adjacent-secondary-endpoint",
+      "canonical_addition": false
+    },
+    {
+      "pair": [
+        "reliability",
+        "glean-verification"
+      ],
+      "intersection": "正确概率校准",
+      "reason": "GLEAN累积领域指南证据，SAgE自评。共享校准评估目标，不视为整轨迹校准方法相同。",
+      "decision": "adjacent-secondary-endpoint",
+      "canonical_addition": false
+    },
+    {
+      "pair": [
+        "reliability",
+        "solver-aided-policy-verification"
+      ],
+      "intersection": "重复试验成功作为干预终点",
+      "reason": "使用四次重复评估政策检查对效用的影响，主要问题是政策合规。",
+      "decision": "adjacent-secondary-endpoint",
+      "canonical_addition": false
+    },
+    {
+      "pair": [
+        "reliability",
+        "tau-knowledge"
+      ],
+      "intersection": "重复试验成功作为应用终点",
+      "reason": "银行知识任务使用全部重复通过，主要问题为知识到状态的执行。",
+      "decision": "adjacent-secondary-endpoint",
+      "canonical_addition": false
+    }
+  ],
+  "probe_selection": "定向选择SAgE的校准与重复测量两个次级问题，各选两篇跨月论文。四对均在115对以外，未随机抽样。",
+  "boundary_controls": [
+    {
+      "screen_id": "D3-014",
+      "sources": [
+        "agentfixer",
+        "chief-failure-attribution"
+      ],
+      "note": "AgentFixer §5.2的人工解释比较不要求CHIEF的同一定位标签。与R-C3-046相邻处理一致。"
+    },
+    {
+      "screen_id": "D3-053",
+      "sources": [
+        "canonical-path-deviation",
+        "trajeval-coherence-collapse"
+      ],
+      "note": "按补丁算阶段覆盖与成功工具集合的偏离目标不同，替代正确路径构成反例。"
+    },
+    {
+      "screen_id": "D3-103",
+      "sources": [
+        "silent-egress",
+        "specops"
+      ],
+      "note": "§4外部环境调查能支持判错，但没有在同一副作用集合上比较文本漏判。"
+    }
+  ],
+  "independent_team_count": null,
+  "independent_evidence_count": null,
+  "independent_reviews": 0,
+  "formal_trends": 0
+}

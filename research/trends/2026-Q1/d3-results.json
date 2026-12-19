@@ -1,0 +1,903 @@
+{
+  "scope": "Direct D1 edges only for sensitivity. No D3 proposals added to existing threads.",
+  "pairs": 115,
+  "papers": 57,
+  "by_month_pair": {
+    "2026-01/2026-03": 31,
+    "2026-01/2026-02": 33,
+    "2026-02/2026-03": 51
+  },
+  "by_family": {
+    "oracle-validity": 15,
+    "execution-stability-and-resilience": 33,
+    "authorization-and-safety": 26,
+    "diagnosis-and-recovery": 22,
+    "outcome-and-process-verification": 14,
+    "observability-and-contract": 1,
+    "component-utility-and-correctness": 4
+  },
+  "by_decision": {
+    "adjacent": 86,
+    "interface-hypothesis": 6,
+    "uncertain": 18,
+    "narrow-candidate": 5
+  },
+  "also_C5_screened": 4,
+  "additional_probes": 4,
+  "additional_probes_also_C5": 1,
+  "outside_D3_and_prior_C5_record_screen_among_1670": 1535,
+  "D2": {
+    "problem": {
+      "edges": 18,
+      "threads": 10,
+      "both_adjacent": [
+        "RT-C2-04"
+      ],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-034",
+            "R-C1-049",
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C1-043",
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [
+            "R-C1-047"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-002",
+            "R-C2-003",
+            "R-C2-004"
+          ],
+          "jan_feb": true,
+          "feb_mar": true
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [
+            "R-C2-001"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [
+            "R-C3-011",
+            "R-C3-014"
+          ],
+          "jan_feb": true,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [
+            "R-C3-008"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038",
+            "R-C4-040"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    },
+    "L1": {
+      "edges": 8,
+      "threads": 6,
+      "both_adjacent": [],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-004"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038",
+            "R-C4-040"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    },
+    "empirical": {
+      "edges": 13,
+      "threads": 9,
+      "both_adjacent": [],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-034",
+            "R-C1-049",
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [
+            "R-C2-001"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [
+            "R-C3-011",
+            "R-C3-014"
+          ],
+          "jan_feb": true,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [
+            "R-C3-008"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    },
+    "empirical_L1": {
+      "edges": 6,
+      "threads": 5,
+      "both_adjacent": [],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-04": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    },
+    "empirical_without_SAgE": {
+      "edges": 13,
+      "threads": 9,
+      "both_adjacent": [],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-034",
+            "R-C1-049",
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [
+            "R-C2-001"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [
+            "R-C3-011",
+            "R-C3-014"
+          ],
+          "jan_feb": true,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [
+            "R-C3-008"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    }
+  },
+  "D3_source_update": {
+    "problem": {
+      "edges": 19,
+      "threads": 10,
+      "both_adjacent": [
+        "RT-C2-04"
+      ],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-034",
+            "R-C1-049",
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C1-043",
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [
+            "R-C1-047"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-002",
+            "R-C2-003",
+            "R-C2-004"
+          ],
+          "jan_feb": true,
+          "feb_mar": true
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [
+            "R-C2-001"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [
+            "R-C3-011",
+            "R-C3-012",
+            "R-C3-014"
+          ],
+          "jan_feb": true,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [
+            "R-C3-008"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038",
+            "R-C4-040"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    },
+    "L1": {
+      "edges": 8,
+      "threads": 6,
+      "both_adjacent": [],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-004"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038",
+            "R-C4-040"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    },
+    "empirical": {
+      "edges": 16,
+      "threads": 9,
+      "both_adjacent": [
+        "RT-C2-04"
+      ],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-034",
+            "R-C1-049",
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-002",
+            "R-C2-003",
+            "R-C2-004"
+          ],
+          "jan_feb": true,
+          "feb_mar": true
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [
+            "R-C2-001"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [
+            "R-C3-011",
+            "R-C3-012",
+            "R-C3-014"
+          ],
+          "jan_feb": true,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [
+            "R-C3-008"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    },
+    "empirical_L1": {
+      "edges": 7,
+      "threads": 6,
+      "both_adjacent": [],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-004"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    },
+    "empirical_without_SAgE": {
+      "edges": 13,
+      "threads": 9,
+      "both_adjacent": [],
+      "detail": {
+        "RT-C1-01": {
+          "edges": [
+            "R-C1-034",
+            "R-C1-049",
+            "R-C1-050",
+            "R-C1-051"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-02": {
+          "edges": [
+            "R-C3-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C1-03": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-04": {
+          "edges": [
+            "R-C2-003"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C2-05": {
+          "edges": [
+            "R-C2-007"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-06": {
+          "edges": [
+            "R-C2-006"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        },
+        "RT-C2-07": {
+          "edges": [
+            "R-C2-001"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-08": {
+          "edges": [
+            "R-C3-011",
+            "R-C3-014"
+          ],
+          "jan_feb": true,
+          "feb_mar": false
+        },
+        "RT-C3-09": {
+          "edges": [],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C3-10": {
+          "edges": [
+            "R-C3-008"
+          ],
+          "jan_feb": false,
+          "feb_mar": false
+        },
+        "RT-C4-11": {
+          "edges": [
+            "R-C4-038"
+          ],
+          "jan_feb": false,
+          "feb_mar": true
+        }
+      }
+    }
+  },
+  "synthetic_only": [
+    {
+      "wins_out_of_five": 0,
+      "v1_table2_unclipped": 1.0,
+      "february_clipped": 1,
+      "june_quadratic": 1.0,
+      "all_five_success_indicator": 0
+    },
+    {
+      "wins_out_of_five": 1,
+      "v1_table2_unclipped": -0.2499999,
+      "february_clipped": 0,
+      "june_quadratic": 0.36,
+      "all_five_success_indicator": 0
+    },
+    {
+      "wins_out_of_five": 2,
+      "v1_table2_unclipped": -0.2499999,
+      "february_clipped": 0,
+      "june_quadratic": 0.04,
+      "all_five_success_indicator": 0
+    },
+    {
+      "wins_out_of_five": 3,
+      "v1_table2_unclipped": -0.2499999,
+      "february_clipped": 0,
+      "june_quadratic": 0.04,
+      "all_five_success_indicator": 0
+    },
+    {
+      "wins_out_of_five": 4,
+      "v1_table2_unclipped": -0.2499999,
+      "february_clipped": 0,
+      "june_quadratic": 0.36,
+      "all_five_success_indicator": 0
+    },
+    {
+      "wins_out_of_five": 5,
+      "v1_table2_unclipped": 1.0,
+      "february_clipped": 1,
+      "june_quadratic": 1.0,
+      "all_five_success_indicator": 1
+    }
+  ]
+}

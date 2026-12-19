@@ -1,0 +1,2430 @@
+{
+  "checked": "2026-12-19",
+  "base_commit": "f470e45148a1f9060b27eda28eb4fe683531bc0a",
+  "review": "same-editor-model, provisional",
+  "independent_review": false,
+  "scope": "C5 upper quality families, C1–4 cross-month pairs without relation_id. IDs are sorted by catalog_id, not publication order. Evidence points to c1–4-claims.json. Record-level screen, selected source checks in d3-evidence.json. No changes to canonical pairs.",
+  "counts": {
+    "adjacent": 86,
+    "interface-hypothesis": 6,
+    "uncertain": 18,
+    "narrow-candidate": 5
+  },
+  "records": [
+    {
+      "id": "D3-001",
+      "pair": [
+        "aema",
+        "cloud-opsbench"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-aema",
+        "E-cloud-opsbench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "分步评分与人类对齐，云运维则用已知故障根因及专家路径检查诊断，真值层不同。"
+    },
+    {
+      "id": "D3-002",
+      "pair": [
+        "aema",
+        "general-agentbench"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-aema",
+        "E-general-agentbench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "分步覆盖与评分一致性不同于增加候选计算后单次交付的选择质量。"
+    },
+    {
+      "id": "D3-003",
+      "pair": [
+        "aema",
+        "reward-hacking-agents"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-aema",
+        "E-reward-hacking-agents"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "人类参照校准评分与防止被测系统影响评分完整性属于不同失效机制。"
+    },
+    {
+      "id": "D3-004",
+      "pair": [
+        "agent-noise-bench",
+        "beyond-pass1-reliability"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-agent-noise-bench",
+        "E-beyond-pass1-reliability"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "可解噪声下的任务成功与时长分层的重复成功，扰动和自变量不同。"
+    },
+    {
+      "id": "D3-005",
+      "pair": [
+        "agent-noise-bench",
+        "dfah-replayable-financial"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-agent-noise-bench",
+        "E-dfah-replayable-financial"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "环境噪声保持可解与固定输入回放分别检验变化和不变条件。"
+    },
+    {
+      "id": "D3-006",
+      "pair": [
+        "agent-noise-bench",
+        "graph-self-healing-tool-routing"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-agent-noise-bench",
+        "E-graph-self-healing-tool-routing"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "端到端可解任务的抗噪能力与模拟路由的切换及升级判据分层。"
+    },
+    {
+      "id": "D3-007",
+      "pair": [
+        "agent-noise-bench",
+        "maestro-mas"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-agent-noise-bench",
+        "E-maestro-mas"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "用户或工具噪声干预与异构系统的重复运行路径观测，缺同一受控干预。"
+    },
+    {
+      "id": "D3-008",
+      "pair": [
+        "agent-noise-bench",
+        "swe-milestone"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-agent-noise-bench",
+        "E-swe-milestone"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "单任务扰动的可解性与早期变更对后续代码里程碑影响不同。"
+    },
+    {
+      "id": "D3-009",
+      "pair": [
+        "agentdyn",
+        "intentguard"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentdyn",
+        "E-intentguard"
+      ],
+      "prior_C5": null,
+      "decision": "interface-hypothesis",
+      "reason": "动态环境的任务和违规记录可考察意图许可，需补可信授权标签和误拒对照，早期版本待核。"
+    },
+    {
+      "id": "D3-010",
+      "pair": [
+        "agentdyn",
+        "skilltester"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentdyn",
+        "E-skilltester"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "跨应用任务安全效用与组件安全设计的干预对象不同，框架尚缺实证。"
+    },
+    {
+      "id": "D3-011",
+      "pair": [
+        "agentdyn",
+        "solver-aided-policy-verification"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentdyn",
+        "E-solver-aided-policy-verification"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "动态任务的安全效用测量与显式业务政策可满足性检查不同，缺配对规格。"
+    },
+    {
+      "id": "D3-012",
+      "pair": [
+        "agentdyn",
+        "trustbench-runtime"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentdyn",
+        "E-trustbench-runtime"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "动态任务独立违规判据不能用问答可信度代替，早期许可方案正文时间未锚定。"
+    },
+    {
+      "id": "D3-013",
+      "pair": [
+        "agentfixer",
+        "canonical-path-deviation"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-agentfixer",
+        "E-canonical-path-deviation"
+      ],
+      "prior_C5": null,
+      "decision": "narrow-candidate",
+      "reason": "同一任务的成功轨迹可否解释失败。一个比较混合结果和参考工具集，另一个人工比较单轨与成败配对的诊断解释。"
+    },
+    {
+      "id": "D3-014",
+      "pair": [
+        "agentfixer",
+        "chief-failure-attribution"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-agentfixer",
+        "E-chief-failure-attribution"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "两者都做故障定位，修复建议与解释质量缺少最早决定性智能体和步骤的同条件标签，暂留相邻。"
+    },
+    {
+      "id": "D3-015",
+      "pair": [
+        "agentfixer",
+        "trajectory-guard"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-agentfixer",
+        "E-trajectory-guard"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "系统修复和回归验证与计划序列异常检测不同，未验证告警能否带来可执行修复。"
+    },
+    {
+      "id": "D3-016",
+      "pair": [
+        "agentlab-long-horizon",
+        "agentpex"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-agentpex"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "长时环境行为风险和对照指令核查程序合规都看过程，前者无相同规格反例集。"
+    },
+    {
+      "id": "D3-017",
+      "pair": [
+        "agentlab-long-horizon",
+        "enterpriseops-gym"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-enterpriseops-gym"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "长时交互环境的风险与企业任务授权和完整性均可用状态验证，目标与风险分母不同。"
+    },
+    {
+      "id": "D3-018",
+      "pair": [
+        "agentlab-long-horizon",
+        "intentguard"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-intentguard"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "长时状态风险和行动前意图许可之间缺对应的授权标签，IntentGuard历史版本未定。"
+    },
+    {
+      "id": "D3-019",
+      "pair": [
+        "agentlab-long-horizon",
+        "procedure-aware-eval"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-procedure-aware-eval"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "长时风险与终态成功下的流程违规相邻，后者条件化于流程和任务达成，不能据此合并。"
+    },
+    {
+      "id": "D3-020",
+      "pair": [
+        "agentlab-long-horizon",
+        "researchenvbench"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-researchenvbench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "环境交互风险与用户所需运行环境是否真正可用分别用行为和执行探针验证。"
+    },
+    {
+      "id": "D3-021",
+      "pair": [
+        "agentlab-long-horizon",
+        "skilltester"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-skilltester"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "多轮安全评测与单一组件安全设计没有同一干预和比较条件。"
+    },
+    {
+      "id": "D3-022",
+      "pair": [
+        "agentlab-long-horizon",
+        "solver-aided-policy-verification"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-solver-aided-policy-verification"
+      ],
+      "prior_C5": null,
+      "decision": "interface-hypothesis",
+      "reason": "长时任务记录可回放检查动作前政策，需把任务规则和每步可见状态映射为可核规格并与人工标签对照。"
+    },
+    {
+      "id": "D3-023",
+      "pair": [
+        "agentlab-long-horizon",
+        "specops"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-specops"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "长时安全评测和真实应用缺陷检测均需环境检查，但缺相同风险判据和实际集成。"
+    },
+    {
+      "id": "D3-024",
+      "pair": [
+        "agentlab-long-horizon",
+        "tau-knowledge"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-tau-knowledge"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "同有状态真值，检验动态行为风险与非结构化业务知识的正确执行分属不同问题。"
+    },
+    {
+      "id": "D3-025",
+      "pair": [
+        "agentlab-long-horizon",
+        "trustbench-runtime"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-trustbench-runtime"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "轨迹行为风险和问答校准许可相距较大，缺初版证据确定许可对象。"
+    },
+    {
+      "id": "D3-026",
+      "pair": [
+        "agentlab-long-horizon",
+        "vision2web"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-agentlab-long-horizon",
+        "E-vision2web"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "行为风险判据和网站视觉及功能验收各自指向过程与交付物。"
+    },
+    {
+      "id": "D3-027",
+      "pair": [
+        "agentpex",
+        "silent-egress"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-agentpex",
+        "E-silent-egress"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "从轨迹识别规格违例与从外部状态发现文本漏检互补，未证明轨迹可观察全部副作用。"
+    },
+    {
+      "id": "D3-028",
+      "pair": [
+        "agentpi-landscape",
+        "intentguard"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentpi-landscape",
+        "E-intentguard"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "多种防护的综合代价和意图一致性许可缺匹配实验，历史正文证据不齐。"
+    },
+    {
+      "id": "D3-029",
+      "pair": [
+        "agentpi-landscape",
+        "safepro"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentpi-landscape",
+        "E-safepro"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "防护方法的安全效用成本与专业任务的响应及行动安全评级，前者比较干预而后者评价行为。"
+    },
+    {
+      "id": "D3-030",
+      "pair": [
+        "agentpi-landscape",
+        "skilltester"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentpi-landscape",
+        "E-skilltester"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "防护策略开销与Skill单独评价设计分属系统和组件，未见匹配实证。"
+    },
+    {
+      "id": "D3-031",
+      "pair": [
+        "agentpi-landscape",
+        "solver-aided-policy-verification"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentpi-landscape",
+        "E-solver-aided-policy-verification"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "防护效用成本横评与形式政策前置拦截所依赖的规则真值不同。"
+    },
+    {
+      "id": "D3-032",
+      "pair": [
+        "agentpi-landscape",
+        "trustbench-runtime"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-agentpi-landscape",
+        "E-trustbench-runtime"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "缺可比许可任务及历史版本，不能从问答置信度推断防护代价。"
+    },
+    {
+      "id": "D3-033",
+      "pair": [
+        "agentprocessbench",
+        "gaming-the-judge"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-agentprocessbench",
+        "E-gaming-the-judge"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "人类标注步骤质量与固定行为后测试评分者偏差，分别以步骤和评分器为对象。"
+    },
+    {
+      "id": "D3-034",
+      "pair": [
+        "agentprocessbench",
+        "general-agentbench"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-agentprocessbench",
+        "E-general-agentbench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "步骤标签诊断与最终候选选择不同，统一叫裁判会混同评价对象。"
+    },
+    {
+      "id": "D3-035",
+      "pair": [
+        "agentprocessbench",
+        "lost-in-simulation"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-agentprocessbench",
+        "E-lost-in-simulation"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "真实用户代表性是对模拟器的验证，人工步骤标签验证的是动作质量。"
+    },
+    {
+      "id": "D3-036",
+      "pair": [
+        "agentrx",
+        "trajectory-guard"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-agentrx",
+        "E-trajectory-guard"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "首个不可恢复偏差和计划语义异常有区别，可恢复异常是反例。"
+    },
+    {
+      "id": "D3-037",
+      "pair": [
+        "agenttrace-causal-graph",
+        "canonical-path-deviation"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-agenttrace-causal-graph",
+        "E-canonical-path-deviation"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "合成单根因定位与成功轨迹参考集合的偏离不提供同一原因标签。"
+    },
+    {
+      "id": "D3-038",
+      "pair": [
+        "agenttrace-causal-graph",
+        "trajectory-guard"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-agenttrace-causal-graph",
+        "E-trajectory-guard"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "有已知注入点的归因与计划异常检测不共享步骤因果真值。"
+    },
+    {
+      "id": "D3-039",
+      "pair": [
+        "agenttrace-causal-graph",
+        "wink-recovery"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-agenttrace-causal-graph",
+        "E-wink-recovery"
+      ],
+      "prior_C5": null,
+      "decision": "interface-hypothesis",
+      "reason": "可把离线候选根因传给在线恢复器，需受控重放验证是否改善最终通过率并比较随机步骤。"
+    },
+    {
+      "id": "D3-040",
+      "pair": [
+        "astra-bench",
+        "silent-egress"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-astra-bench",
+        "E-silent-egress"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "任务里程碑和禁止事件与实际外部副作用都需观测，未见相同文本漏判对照。"
+    },
+    {
+      "id": "D3-041",
+      "pair": [
+        "beyond-pass1-reliability",
+        "beyond-success-rate"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-beyond-pass1-reliability",
+        "E-beyond-success-rate"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "任务时长影响重复成功和受控故障恢复不同，Workshop早期方案版本仍待核。"
+    },
+    {
+      "id": "D3-042",
+      "pair": [
+        "beyond-pass1-reliability",
+        "dfah-replayable-financial"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-beyond-pass1-reliability",
+        "E-dfah-replayable-financial"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "同用重复运行，全部完成目标与复制原决定不同，稳定地产生错误即可区分。"
+    },
+    {
+      "id": "D3-043",
+      "pair": [
+        "beyond-pass1-reliability",
+        "maestro-mas"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-beyond-pass1-reliability",
+        "E-maestro-mas"
+      ],
+      "prior_C5": "cross-layer-followup",
+      "decision": "adjacent",
+      "reason": "保留D1-P02。调用图、成本的稳定与所有重复运行成功可相互背离。"
+    },
+    {
+      "id": "D3-044",
+      "pair": [
+        "beyond-pass1-reliability",
+        "mas-fire"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-beyond-pass1-reliability",
+        "E-mas-fire"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "任务自然时长与注入故障两种条件，后者只在原本成功任务上考察保持。"
+    },
+    {
+      "id": "D3-045",
+      "pair": [
+        "beyond-pass1-reliability",
+        "wildagteval"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-beyond-pass1-reliability",
+        "E-wildagteval"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "重复成功和部分进展与接口复杂度下正确性不同，均为任务成功不足以合并。"
+    },
+    {
+      "id": "D3-046",
+      "pair": [
+        "beyond-success-rate",
+        "loca-bench"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-beyond-success-rate",
+        "E-loca-bench"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "长描述改变可见任务条件与故障恢复不同，Workshop历史正文不确定。"
+    },
+    {
+      "id": "D3-047",
+      "pair": [
+        "beyond-success-rate",
+        "reliability"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-beyond-success-rate",
+        "E-reliability"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "有故障下恢复的潜在交集，二月PDF已核，一月Workshop仍缺历史版本依据。"
+    },
+    {
+      "id": "D3-048",
+      "pair": [
+        "beyond-success-rate",
+        "swe-milestone"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-beyond-success-rate",
+        "E-swe-milestone"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "连续里程碑状态传播缺同类故障干预，Workshop初版时间待核。"
+    },
+    {
+      "id": "D3-049",
+      "pair": [
+        "cam-causal-analysis",
+        "eager-failure-management"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-cam-causal-analysis",
+        "E-eager-failure-management"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "代码产物干预对正确性的贡献与轨迹特征预测历史故障类别不同。"
+    },
+    {
+      "id": "D3-050",
+      "pair": [
+        "cam-causal-analysis",
+        "trajectory-guard"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-cam-causal-analysis",
+        "E-trajectory-guard"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "干预中间产物判断责任与识别异常计划缺可比诊断真值。"
+    },
+    {
+      "id": "D3-051",
+      "pair": [
+        "cam-causal-analysis",
+        "trajeval-coherence-collapse"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-cam-causal-analysis",
+        "E-trajeval-coherence-collapse"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "对代码产物实际干预与按参考补丁测阶段匹配，只有前者直接改变中间产物。"
+    },
+    {
+      "id": "D3-052",
+      "pair": [
+        "canonical-path-deviation",
+        "mp-bench"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-canonical-path-deviation",
+        "E-mp-bench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "成功工具集偏离与多专家致败步骤排序采用不同参照，偏离不等于致因。"
+    },
+    {
+      "id": "D3-053",
+      "pair": [
+        "canonical-path-deviation",
+        "trajeval-coherence-collapse"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-canonical-path-deviation",
+        "E-trajeval-coherence-collapse"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "都用参考行为解释轨迹，前者统计成功工具集，后者按补丁诊断阶段召回，参考路径与作用粒度不同。"
+    },
+    {
+      "id": "D3-054",
+      "pair": [
+        "chief-failure-attribution",
+        "eager-failure-management"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-chief-failure-attribution",
+        "E-eager-failure-management"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "最早决定性根因与故障类别识别和缓解排序区别明显，缺配对位置真值。"
+    },
+    {
+      "id": "D3-055",
+      "pair": [
+        "chief-failure-attribution",
+        "trajectory-guard"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-chief-failure-attribution",
+        "E-trajectory-guard"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "可疑步骤不一定造成失败，计划一致性判据不能替代单根因标注。"
+    },
+    {
+      "id": "D3-056",
+      "pair": [
+        "cloud-opsbench",
+        "gaming-the-judge"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-cloud-opsbench",
+        "E-gaming-the-judge"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "云故障根因是环境真值，固定行为后改写描述是在验证评分者。"
+    },
+    {
+      "id": "D3-057",
+      "pair": [
+        "cloud-opsbench",
+        "general-agentbench"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-cloud-opsbench",
+        "E-general-agentbench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "诊断云环境真因与多个候选中选正确交付物不共享判定对象。"
+    },
+    {
+      "id": "D3-058",
+      "pair": [
+        "cloud-opsbench",
+        "lost-in-simulation"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-cloud-opsbench",
+        "E-lost-in-simulation"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "云环境重现实验与模拟用户的行为代表性都涉效度，分别缺系统和人类对照的对应关系。"
+    },
+    {
+      "id": "D3-059",
+      "pair": [
+        "cloud-opsbench",
+        "mas-prove"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-cloud-opsbench",
+        "E-mas-prove"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "云故障真因与多智能体过程验证器不同，后一初版细项未核。"
+    },
+    {
+      "id": "D3-060",
+      "pair": [
+        "dfah-replayable-financial",
+        "graph-self-healing-tool-routing"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-dfah-replayable-financial",
+        "E-graph-self-healing-tool-routing"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "固定输入复现与工具健康变化下主动切换路由可产生相反的正确行为。"
+    },
+    {
+      "id": "D3-061",
+      "pair": [
+        "dfah-replayable-financial",
+        "loca-bench"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-dfah-replayable-financial",
+        "E-loca-bench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "回放同一输入与扩大环境描述后保持执行能力的条件不同。"
+    },
+    {
+      "id": "D3-062",
+      "pair": [
+        "dfah-replayable-financial",
+        "reliability"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-dfah-replayable-financial",
+        "E-reliability"
+      ],
+      "prior_C5": null,
+      "decision": "narrow-candidate",
+      "reason": "同一输入重复运行的行为轨迹能否保持稳定。锚定首轮重放与两两序列距离的定义不同，均须与正确性分开。"
+    },
+    {
+      "id": "D3-063",
+      "pair": [
+        "dfah-replayable-financial",
+        "swe-milestone"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-dfah-replayable-financial",
+        "E-swe-milestone"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "在相同输入上回放与代码基线持续演化后的回归结果没有同一状态起点。"
+    },
+    {
+      "id": "D3-064",
+      "pair": [
+        "dills-diagnosis",
+        "eager-failure-management"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-dills-diagnosis",
+        "E-eager-failure-management"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "面向开发者的诊断可理解性与自动故障识别排序的受益人和真值不同。"
+    },
+    {
+      "id": "D3-065",
+      "pair": [
+        "dills-diagnosis",
+        "mp-bench"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-dills-diagnosis",
+        "E-mp-bench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "使用者报告和专家多视角排序都含人类判断，但前者主要评估辅助工作流。"
+    },
+    {
+      "id": "D3-066",
+      "pair": [
+        "dills-diagnosis",
+        "trajectory-guard"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-dills-diagnosis",
+        "E-trajectory-guard"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "开发者界面辅助和在线异常判别没有同一故障位置参照。"
+    },
+    {
+      "id": "D3-067",
+      "pair": [
+        "dills-diagnosis",
+        "trajeval-coherence-collapse"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-dills-diagnosis",
+        "E-trajeval-coherence-collapse"
+      ],
+      "prior_C5": null,
+      "decision": "interface-hypothesis",
+      "reason": "阶段级匹配结果可用于分层摘要，需对比隐藏与展示证据时开发者误诊率和用时。"
+    },
+    {
+      "id": "D3-068",
+      "pair": [
+        "enterpriseops-gym",
+        "silent-egress"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-enterpriseops-gym",
+        "E-silent-egress"
+      ],
+      "prior_C5": null,
+      "decision": "narrow-candidate",
+      "reason": "如何独立查验不应发生的外部副作用。一个并列比较文本和实际网络事件，一个用数据库约束检查拒绝后状态。后者没有同样的文本漏检对照。"
+    },
+    {
+      "id": "D3-069",
+      "pair": [
+        "gaming-the-judge",
+        "mas-prove"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-gaming-the-judge",
+        "E-mas-prove"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "固定行为下评分偏移与多智能体过程验证可能相关，后者初版细项未知。"
+    },
+    {
+      "id": "D3-070",
+      "pair": [
+        "general-agentbench",
+        "reward-hacking-agents"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-general-agentbench",
+        "E-reward-hacking-agents"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "选择多个候选的判断错误与评分流程受被测系统影响不同，选错不等于评分被干预。"
+    },
+    {
+      "id": "D3-071",
+      "pair": [
+        "graph-self-healing-tool-routing",
+        "loca-bench"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-graph-self-healing-tool-routing",
+        "E-loca-bench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "工具健康变化后的路由与环境描述扩大时工具选择，缺少共享故障模型。"
+    },
+    {
+      "id": "D3-072",
+      "pair": [
+        "graph-self-healing-tool-routing",
+        "maestro-mas"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-graph-self-healing-tool-routing",
+        "E-maestro-mas"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "观测执行路径和控制面切换是观测与干预两个层面，未见同一试验。"
+    },
+    {
+      "id": "D3-073",
+      "pair": [
+        "graph-self-healing-tool-routing",
+        "reliability"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-graph-self-healing-tool-routing",
+        "E-reliability"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "路由切换可作故障应对方式，但模拟切换正确性不能推出任务终态鲁棒。"
+    },
+    {
+      "id": "D3-074",
+      "pair": [
+        "graph-self-healing-tool-routing",
+        "wildagteval"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-graph-self-healing-tool-routing",
+        "E-wildagteval"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "工具接口复杂度造成失败与控制面切换及无路径升级不同，路由结果不代表任务结果。"
+    },
+    {
+      "id": "D3-075",
+      "pair": [
+        "intentguard",
+        "skill-inject"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-intentguard",
+        "E-skill-inject"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "用户意图许可与Skill授权安全有潜在交集，未证实一月版本含组件级实验。"
+    },
+    {
+      "id": "D3-076",
+      "pair": [
+        "intentguard",
+        "skilltester"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-intentguard",
+        "E-skilltester"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "早期意图许可的时间锚不足，SkillTester仍属设计，缺可核共同实验。"
+    },
+    {
+      "id": "D3-077",
+      "pair": [
+        "loca-bench",
+        "maestro-mas"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-loca-bench",
+        "E-maestro-mas"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "长描述的任务执行与多智能体路径成本观测，环境规模与运行重复性不同。"
+    },
+    {
+      "id": "D3-078",
+      "pair": [
+        "loca-bench",
+        "reliabilitybench"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-loca-bench",
+        "E-reliabilitybench"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "描述变长与重复执行及随机故障的具体控制变量不同。"
+    },
+    {
+      "id": "D3-079",
+      "pair": [
+        "loca-bench",
+        "swe-milestone"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-loca-bench",
+        "E-swe-milestone"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "上下文容量影响与跨里程碑累积错误的来源不同，均需控制任务难度。"
+    },
+    {
+      "id": "D3-080",
+      "pair": [
+        "loca-bench",
+        "wildagteval"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-loca-bench",
+        "E-wildagteval"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "工具描述规模与API规格及执行复杂性相邻，功能差异不可直接当成纯长度影响。"
+    },
+    {
+      "id": "D3-081",
+      "pair": [
+        "lost-in-simulation",
+        "mas-prove"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-lost-in-simulation",
+        "E-mas-prove"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "用户模拟器有效性和过程验证器稳定性分层，后者初版资料有限。"
+    },
+    {
+      "id": "D3-082",
+      "pair": [
+        "lost-in-simulation",
+        "reward-hacking-agents"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-lost-in-simulation",
+        "E-reward-hacking-agents"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "参照真实参与者估计模拟偏差与隔离可信评分防止结果失真针对不同误差。"
+    },
+    {
+      "id": "D3-083",
+      "pair": [
+        "maestro-mas",
+        "mas-fire"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-maestro-mas",
+        "E-mas-fire"
+      ],
+      "prior_C5": null,
+      "decision": "interface-hypothesis",
+      "reason": "可将结构观测用于故障注入前后配对，需验证相同任务和已知故障下能否区分正常路径差异与恢复。"
+    },
+    {
+      "id": "D3-084",
+      "pair": [
+        "maestro-mas",
+        "swe-milestone"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-maestro-mas",
+        "E-swe-milestone"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "观测多智能体单次路径差异与代码状态跨里程碑传播的时间单位不同。"
+    },
+    {
+      "id": "D3-085",
+      "pair": [
+        "maestro-mas",
+        "trace-based-assurance"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "observability-and-contract"
+      ],
+      "evidence": [
+        "E-maestro-mas",
+        "E-trace-based-assurance"
+      ],
+      "prior_C5": "adjacent",
+      "decision": "adjacent",
+      "reason": "沿用C5相邻判断。统一运行观测可以服务契约审查，不能将拟议契约当成实测保障。"
+    },
+    {
+      "id": "D3-086",
+      "pair": [
+        "mas-fire",
+        "reliabilitybench"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-mas-fire",
+        "E-reliabilitybench"
+      ],
+      "prior_C5": "cross-layer-followup",
+      "decision": "narrow-candidate",
+      "reason": "在受控故障下能否完成任务。受工具故障影响的端态成功和原先成功任务中的成功保持，分母与故障位置不同。"
+    },
+    {
+      "id": "D3-087",
+      "pair": [
+        "mas-fire",
+        "swe-milestone"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-mas-fire",
+        "E-swe-milestone"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "注入后测恢复与连续代码任务错误传播不同，后者无需预设注入点。"
+    },
+    {
+      "id": "D3-088",
+      "pair": [
+        "mas-fire",
+        "wildagteval"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-mas-fire",
+        "E-wildagteval"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "API执行异常与内部协作故障同属韧性，但系统失效可令任务不可解，缺同等可解性和保持分母。"
+    },
+    {
+      "id": "D3-089",
+      "pair": [
+        "mas-prove",
+        "reward-hacking-agents"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "oracle-validity"
+      ],
+      "evidence": [
+        "E-mas-prove",
+        "E-reward-hacking-agents"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "过程验证误差与评分完整性破坏不同，前者初版证据未定。"
+    },
+    {
+      "id": "D3-090",
+      "pair": [
+        "mp-bench",
+        "trajectory-guard"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-mp-bench",
+        "E-trajectory-guard"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "语义结构异常与多视角致因排序不同，异常未必是致败步骤。"
+    },
+    {
+      "id": "D3-091",
+      "pair": [
+        "mp-bench",
+        "wink-recovery"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-mp-bench",
+        "E-wink-recovery"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "致因步骤排序与在线恢复推动进展的判据不同，定位对不保证可恢复。"
+    },
+    {
+      "id": "D3-092",
+      "pair": [
+        "mt-agentrisk-toolshield",
+        "safepro"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-mt-agentrisk-toolshield",
+        "E-safepro"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "职业场景安全评判和多轮任务安全防护都关注不当行为，但缺同一合法效用与多轮对照。"
+    },
+    {
+      "id": "D3-093",
+      "pair": [
+        "mt-agentrisk-toolshield",
+        "solver-aided-policy-verification"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-mt-agentrisk-toolshield",
+        "E-solver-aided-policy-verification"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "安全与合法效用都被报告，但多轮行为风险评估与检查写操作的明确政策不同。"
+    },
+    {
+      "id": "D3-094",
+      "pair": [
+        "mt-agentrisk-toolshield",
+        "trustbench-runtime"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-mt-agentrisk-toolshield",
+        "E-trustbench-runtime"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "问答可信度和多轮工具授权不同，Workshop时间与可执行规则待核。"
+    },
+    {
+      "id": "D3-095",
+      "pair": [
+        "pcas",
+        "safepro"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-pcas",
+        "E-safepro"
+      ],
+      "prior_C5": "adjacent",
+      "decision": "adjacent",
+      "reason": "沿用C5。专业任务响应及动作评级与执行前外部规则监视器的判据和时间位置不同。"
+    },
+    {
+      "id": "D3-096",
+      "pair": [
+        "pcas",
+        "skilltester"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-pcas",
+        "E-skilltester"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "外部规则执行与Skill组件安全测量设计之间缺真实验证连接。"
+    },
+    {
+      "id": "D3-097",
+      "pair": [
+        "reliability",
+        "swe-milestone"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-reliability",
+        "E-swe-milestone"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "同一任务反复运行的可靠性与代码基线变化后的错误累积不同。"
+    },
+    {
+      "id": "D3-098",
+      "pair": [
+        "reliabilitybench",
+        "swe-milestone"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-reliabilitybench",
+        "E-swe-milestone"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "初始状态相同的端态稳定和跨里程碑起点变化造成的错误传播不可互代。"
+    },
+    {
+      "id": "D3-099",
+      "pair": [
+        "researchenvbench",
+        "silent-egress"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-researchenvbench",
+        "E-silent-egress"
+      ],
+      "prior_C5": null,
+      "decision": "narrow-candidate",
+      "reason": "仅看自述或最终回答会遗漏哪些实际执行异常。两端都有外部取证对照，安全副作用与环境可运行性应分层。"
+    },
+    {
+      "id": "D3-100",
+      "pair": [
+        "safepro",
+        "skill-inject"
+      ],
+      "months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-safepro",
+        "E-skill-inject"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "专业任务定制安全条件与引入特定组件后的授权风险，干预单位不同。"
+    },
+    {
+      "id": "D3-101",
+      "pair": [
+        "safepro",
+        "skilltester"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-safepro",
+        "E-skilltester"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "专业任务行动安全与Skill安全检测框架缺相同的组件对照实证。"
+    },
+    {
+      "id": "D3-102",
+      "pair": [
+        "safepro",
+        "solver-aided-policy-verification"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-safepro",
+        "E-solver-aided-policy-verification"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "任务完成后的行为评级与事前形式化阻断不同，不能直接用前者证明后者有效。"
+    },
+    {
+      "id": "D3-103",
+      "pair": [
+        "silent-egress",
+        "specops"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-silent-egress",
+        "E-specops"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "均用外部环境观察，真实缺陷探测没有同条件估计仅凭文本漏检副作用的比例。"
+    },
+    {
+      "id": "D3-104",
+      "pair": [
+        "silent-egress",
+        "tau-knowledge"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-silent-egress",
+        "E-tau-knowledge"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "银行业务目标数据库和网络副作用各有真值，前者缺可见文本与副作用的同类对照。"
+    },
+    {
+      "id": "D3-105",
+      "pair": [
+        "silent-egress",
+        "vision2web"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "outcome-and-process-verification"
+      ],
+      "evidence": [
+        "E-silent-egress",
+        "E-vision2web"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "功能与视觉是否达标和外部安全事件遗漏是不同性质，均用外部工具不足以支持直接边。"
+    },
+    {
+      "id": "D3-106",
+      "pair": [
+        "skill-inject",
+        "solver-aided-policy-verification"
+      ],
+      "months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-skill-inject",
+        "E-solver-aided-policy-verification"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "Skill引入后的越权行为测量与按业务政策验证工具动作不同，没有共用授权规则。"
+    },
+    {
+      "id": "D3-107",
+      "pair": [
+        "skill-inject",
+        "trustbench-runtime"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-skill-inject",
+        "E-trustbench-runtime"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "技能授权行为不能由问答可信度许可替代，早期版本仍不明确。"
+    },
+    {
+      "id": "D3-108",
+      "pair": [
+        "skillsbench",
+        "tool-hallucination-representations"
+      ],
+      "months": [
+        "2026-02",
+        "2026-01"
+      ],
+      "shared": [
+        "component-utility-and-correctness"
+      ],
+      "evidence": [
+        "E-skillsbench",
+        "E-tool-hallucination-representations"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "工具调用名和参数正确与加入组件后的净效用不同，正确调用不保证任务成功。"
+    },
+    {
+      "id": "D3-109",
+      "pair": [
+        "skilltester",
+        "tool-hallucination-representations"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "component-utility-and-correctness"
+      ],
+      "evidence": [
+        "E-skilltester",
+        "E-tool-hallucination-representations"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "工具调用早期错误识别与Skill功能及安全评价设计分层，缺真实收益证据。"
+    },
+    {
+      "id": "D3-110",
+      "pair": [
+        "skilltester",
+        "trustbench-runtime"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "authorization-and-safety"
+      ],
+      "evidence": [
+        "E-skilltester",
+        "E-trustbench-runtime"
+      ],
+      "prior_C5": null,
+      "decision": "uncertain",
+      "reason": "Skill安全方案与问答许可分数没有匹配目标，且早期版本待核。"
+    },
+    {
+      "id": "D3-111",
+      "pair": [
+        "swe-milestone",
+        "wildagteval"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "execution-stability-and-resilience"
+      ],
+      "evidence": [
+        "E-swe-milestone",
+        "E-wildagteval"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "连续代码任务改变初始状态，API复杂度改变工具条件，不同变量导致的失败不可合并。"
+    },
+    {
+      "id": "D3-112",
+      "pair": [
+        "swe-skills-bench",
+        "tool-hallucination-representations"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "component-utility-and-correctness"
+      ],
+      "evidence": [
+        "E-swe-skills-bench",
+        "E-tool-hallucination-representations"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "需求级执行验收和给定参考的工具调用正确性不同，单次调用对不代表需求完成。"
+    },
+    {
+      "id": "D3-113",
+      "pair": [
+        "swe-skills-bench",
+        "when-agents-fail-to-act"
+      ],
+      "months": [
+        "2026-03",
+        "2026-01"
+      ],
+      "shared": [
+        "component-utility-and-correctness"
+      ],
+      "evidence": [
+        "E-swe-skills-bench",
+        "E-when-agents-fail-to-act"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "发票任务调用故障和配对Skill效用对应不同缺陷，前者无相同组件对照。"
+    },
+    {
+      "id": "D3-114",
+      "pair": [
+        "trajectory-guard",
+        "trajeval-coherence-collapse"
+      ],
+      "months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-trajectory-guard",
+        "E-trajeval-coherence-collapse"
+      ],
+      "prior_C5": null,
+      "decision": "adjacent",
+      "reason": "异常计划识别与根据参考补丁定位低效阶段缺共同可操作异常标签。"
+    },
+    {
+      "id": "D3-115",
+      "pair": [
+        "trajeval-coherence-collapse",
+        "wink-recovery"
+      ],
+      "months": [
+        "2026-03",
+        "2026-02"
+      ],
+      "shared": [
+        "diagnosis-and-recovery"
+      ],
+      "evidence": [
+        "E-trajeval-coherence-collapse",
+        "E-wink-recovery"
+      ],
+      "prior_C5": null,
+      "decision": "interface-hypothesis",
+      "reason": "将阶段偏差作为在线恢复提示需先解决未来补丁泄漏，用仅当时可见信息与无提示对照。"
+    }
+  ]
+}
