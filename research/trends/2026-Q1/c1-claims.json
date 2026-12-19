@@ -1,0 +1,1202 @@
+{
+  "version": "C1-draft-1",
+  "state": "exploratory",
+  "snapshot_source_commit": "ac4bc2d7be7854db51240278e1e1bc46b65c53ad",
+  "base_commit": "f2747c496f60f7803eb56665b60840265ff5af38",
+  "selection": "12迁移+8目的抽样新增；非随机",
+  "evidence": [
+    {
+      "evidence_id": "E-aema",
+      "catalog_id": "aema",
+      "url": "https://arxiv.org/html/2601.11903v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "§3.1–3.5、§4.1、§5",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-sections-date-conflict",
+      "time_conflict": "HTML date conflict",
+      "limitation": "窄业务流程；HTML内部日期与首发元数据冲突，不作确定首月全文证据",
+      "prior_evidence_updates": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        }
+      ],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-gaming-the-judge",
+      "catalog_id": "gaming-the-judge",
+      "url": "https://arxiv.org/html/2601.14691v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "§4–5、§6、摘要",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-sections",
+      "time_conflict": null,
+      "limitation": "单网页域，缓解存在召回损失",
+      "prior_evidence_updates": [],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-dfah-replayable-financial",
+      "catalog_id": "dfah-replayable-financial",
+      "url": "https://arxiv.org/html/2601.15322v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "v1摘要、§8.1；冻结记录v4限制",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-sections-revision-caution",
+      "time_conflict": "v4 not backdated",
+      "limitation": "v1部分数字被v4修订，任何v4方法或结果不得倒填；本次v4全文访问失败",
+      "prior_evidence_updates": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        }
+      ],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-when-agents-fail-to-act",
+      "catalog_id": "when-agents-fail-to-act",
+      "url": "https://arxiv.org/abs/2601.16280",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "v1摘要、SMU正式书目",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "abstract",
+      "time_conflict": null,
+      "limitation": "原文仅摘要可达；多智能体协作外部效度未知",
+      "prior_evidence_updates": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        }
+      ],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-agentrx",
+      "catalog_id": "agentrx",
+      "url": "https://arxiv.org/abs/2602.02475v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "v1摘要；M02-C1 §2–4、表1–5的历史核查",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "abstract-plus-historical-fulltext",
+      "time_conflict": null,
+      "limitation": "失败集非全运行总体，初版全文本次未访问；继承M02核查不升级",
+      "prior_evidence_updates": [
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-mas-fire",
+      "catalog_id": "mas-fire",
+      "url": "https://arxiv.org/html/2602.19843v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "摘要、§3–5（M02既有细读）",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-entry-and-abstract",
+      "time_conflict": null,
+      "limitation": "架构域混杂；不可据其单次运行比较普遍架构优势",
+      "prior_evidence_updates": [],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-skillsbench",
+      "catalog_id": "skillsbench",
+      "url": "https://arxiv.org/html/2602.12670v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "v1摘要；§2–4（M02历史核查）",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-entry-and-abstract",
+      "time_conflict": null,
+      "limitation": "配置混杂、部分任务退化；版本口径不同",
+      "prior_evidence_updates": [],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-skill-inject",
+      "catalog_id": "skill-inject",
+      "url": "https://arxiv.org/abs/2602.20156v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "v1摘要；M02-C3 §3–6历史核查",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "abstract-plus-historical-fulltext",
+      "time_conflict": null,
+      "limitation": "有限技能、绑定默认Harness；初版全文本次不可达",
+      "prior_evidence_updates": [
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-procedure-aware-eval",
+      "catalog_id": "procedure-aware-eval",
+      "url": "https://arxiv.org/html/2603.03116v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "摘要、§1–4",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-sections",
+      "time_conflict": null,
+      "limitation": "语义裁判及模拟用户限制；不以程序违规等同裁判受操控",
+      "prior_evidence_updates": [],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-agenttrace-causal-graph",
+      "catalog_id": "agenttrace-causal-graph",
+      "url": "https://arxiv.org/html/2603.14688v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "§3、§5.4、附录A（历史核查）",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-sections",
+      "time_conflict": null,
+      "limitation": "位置单特征87.3%，合成注入偏差，不能当因果干预验证",
+      "prior_evidence_updates": [],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-skilltester",
+      "catalog_id": "skilltester",
+      "url": "https://arxiv.org/html/2603.28815v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "摘要、§5、表9、§7、参考文献",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-sections",
+      "time_conflict": null,
+      "limitation": "未系统验证实际评价效果；阈值未充分校准",
+      "prior_evidence_updates": [],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-safeaudit",
+      "catalog_id": "safeaudit",
+      "url": "https://arxiv.org/html/2603.18245v1",
+      "source_kind": "primary-via-B1-B2",
+      "version": "see B1/B2",
+      "location": "摘要、§5、Limitations；M03-C1",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "full-text-sections",
+      "time_conflict": null,
+      "limitation": "依赖生成分布、规则表达及执行；不是绝对覆盖",
+      "prior_evidence_updates": [],
+      "provenance": "pilot-features.json; review-b2.json"
+    },
+    {
+      "evidence_id": "E-lost-in-simulation",
+      "catalog_id": "lost-in-simulation",
+      "url": "https://arxiv.org/abs/2601.17087v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1摘要",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "abstract",
+      "time_conflict": null,
+      "limitation": "单一零售域，未复核分层样本量",
+      "provenance": "本批原文入口核对；详细历史筛选见冻结 screening",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.17087"
+        },
+        {
+          "level": "abstract",
+          "source": "https://aclanthology.org/2026.acl-long.2192/",
+          "note": "正式来源或项目页；IEEE链接未访问成功"
+        }
+      ]
+    },
+    {
+      "evidence_id": "E-agentic-confidence",
+      "catalog_id": "agentic-confidence",
+      "url": "https://arxiv.org/abs/2601.15778v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1摘要",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "abstract",
+      "time_conflict": null,
+      "limitation": "摘要证据；划分及跨框架迁移待核",
+      "provenance": "本批原文入口核对；详细历史筛选见冻结 screening",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.15778"
+        },
+        {
+          "level": "abstract",
+          "source": "https://proceedings.mlr.press/v306/zhang26gy.html",
+          "note": "正式来源或项目页；IEEE链接未访问成功"
+        }
+      ]
+    },
+    {
+      "evidence_id": "E-agentic-uq",
+      "catalog_id": "agentic-uq",
+      "url": "https://arxiv.org/html/2601.15703v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1摘要、§3–4目录",
+      "first_available_date": "2026-01",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "abstract-and-section-index",
+      "time_conflict": null,
+      "limitation": "初版摘要和目录；阈值、收益与概率校准关系待细核",
+      "provenance": "本批原文入口核对；详细历史筛选见冻结 screening",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2601.15703"
+        },
+        {
+          "level": "abstract",
+          "source": "https://aclanthology.org/2026.findings-emnlp.1416/",
+          "note": "正式来源或项目页；IEEE链接未访问成功"
+        }
+      ]
+    },
+    {
+      "evidence_id": "E-chief-failure-attribution",
+      "catalog_id": "chief-failure-attribution",
+      "url": "https://arxiv.org/html/2602.23701v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §4–6、表1/4、Limitations",
+      "first_available_date": "2026-02",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "图及虚拟预言错误会传播；单基准单根因；无真实干预",
+      "provenance": "本批原文入口核对；详细历史筛选见冻结 screening",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2602.23701"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2602.23701v1",
+          "note": "初版首页、机构及摘要/部分章节核对；不是完整全文核查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2602.23701v1",
+          "note": "初版全文核心章节、实验表及限制重点核查（§4–6、表1及4、Limitations）；未逐行审附录、未复现。"
+        }
+      ]
+    },
+    {
+      "evidence_id": "E-mp-bench",
+      "catalog_id": "mp-bench",
+      "url": "https://arxiv.org/html/2603.25001v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–6、§8、图3",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "分歧也可能是标注误差；模型汇总与裁判；非因果干预",
+      "provenance": "本批原文入口核对；详细历史筛选见冻结 screening",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.25001"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.25001v1",
+          "note": "§3–6、§8（表2–5）；重点核查，不含全部附录或独立复现。"
+        }
+      ]
+    },
+    {
+      "evidence_id": "E-agentprocessbench",
+      "catalog_id": "agentprocessbench",
+      "url": "https://arxiv.org/html/2603.14465v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §3–4、附录A",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "文本工具限定、标注噪声及主观性；首错非因果根因",
+      "provenance": "本批原文入口核对；详细历史筛选见冻结 screening",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.14465"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/html/2603.14465v1",
+          "note": "初版HTML入口可访问，当前只确认题名/初版可达；全文未审查"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.14465v1",
+          "note": "初版主文重点核查：§3.1–3.3、§4.1–4.3（表3、4）、§5、附录A；未逐行审查全部附录、未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://kdd2026.kdd.org/papers/",
+          "note": "正式会议网页搜索索引列名；直接find无匹配，不能作为出版日期证明。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://hytn.github.io/publications/kdd2026-agentprocessbench/",
+          "note": "作者页列名KDD2026；出版日期待核。"
+        }
+      ]
+    },
+    {
+      "evidence_id": "E-reward-hacking-agents",
+      "catalog_id": "reward-hacking-agents",
+      "url": "https://arxiv.org/html/2603.11337v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §III–VII、表I–II",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "有限配置、风险模型；良性改变及未知漂移不能穷尽",
+      "provenance": "本批原文入口核对；详细历史筛选见冻结 screening",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.11337"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.11337v1"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.11337v1",
+          "note": "§III–VII（表I–II）；重点核查，未逐行审查全部附录，未独立复现。"
+        },
+        {
+          "level": "abstract",
+          "source": "https://dblp.org/rec/conf/icde/AtinafuC26.html",
+          "note": "DBLP正式出版记录、IEEE作者索引搜索片段交叉印证，IEEE/DOI原页不可访问；确切出版月份未核。"
+        }
+      ]
+    },
+    {
+      "evidence_id": "E-specops",
+      "catalog_id": "specops",
+      "url": "https://arxiv.org/html/2603.10268v1",
+      "source_kind": "primary",
+      "version": "v1",
+      "location": "v1 §4、§5（表8–9）、§6",
+      "first_available_date": "2026-03",
+      "date_precision": "month",
+      "checked": "2026-12-19",
+      "access_status": "targeted-full-text",
+      "time_conflict": null,
+      "limitation": "环境预配置、有限对象、非总体覆盖证明",
+      "provenance": "本批原文入口核对；详细历史筛选见冻结 screening",
+      "source_record": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.10268"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2603.10268v1"
+        },
+        {
+          "level": "abstract",
+          "source": "https://conf.researchr.org/details/icse-2026/icse-2026-research-track/250/SpecOps-A-Fully-Automated-AI-Agent-Testing-Framework-in-Real-World-GUI-Environments"
+        },
+        {
+          "level": "full-text",
+          "source": "https://arxiv.org/html/2603.10268v1",
+          "note": "初版主文重点核查：§4、§5.1–5.10（表5、8–10）、§6；未逐行审查全部附录、未独立复现。"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C-aema",
+      "catalog_id": "aema",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems",
+      "team": "Accenture（工作完成单位）；作者另列UCSD、UCI",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "verification"
+      ],
+      "evidence_ids": [
+        "E-aema"
+      ],
+      "type": "author_report",
+      "object": "evaluation-mechanism",
+      "quality_attribute": [
+        "step-assessment-consistency"
+      ],
+      "problem": "评价过程覆盖和评分一致性",
+      "method": "规划—分步评判—汇总，人工监督",
+      "oracle": "human reference and step evaluators",
+      "environment": "模拟发票流程；对单裁判及人工参考",
+      "metrics": "分步得分、一致性、人类对齐",
+      "findings": null,
+      "limitations": "窄业务流程；HTML内部日期与首发元数据冲突，不作确定首月全文证据",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-gaming-the-judge",
+      "catalog_id": "gaming-the-judge",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "Gaming the Judge: How Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+      "team": "University of Michigan、LG AI Research、UIUC",
+      "topics": [
+        "oracle",
+        "evaluation",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-gaming-the-judge"
+      ],
+      "type": "author_report",
+      "object": "evaluation-mechanism",
+      "quality_attribute": [
+        "judge-validity"
+      ],
+      "problem": "评判受自述影响",
+      "method": "固定动作观察、改变推理文本的受控对照",
+      "oracle": "fixed observable actions and observations",
+      "environment": "800条网页轨迹；人类标签参照",
+      "metrics": "错误放行与召回",
+      "findings": null,
+      "limitations": "单网页域，缓解存在召回损失",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-dfah-replayable-financial",
+      "catalog_id": "dfah-replayable-financial",
+      "month": "2026-01",
+      "level": "L1",
+      "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+      "team": "IBM Financial Services Market（v4作者单位）",
+      "topics": [
+        "reliability",
+        "regression",
+        "testability",
+        "diagnosis"
+      ],
+      "evidence_ids": [
+        "E-dfah-replayable-financial"
+      ],
+      "type": "author_report",
+      "object": "execution-harness",
+      "quality_attribute": [
+        "replay-consistency"
+      ],
+      "problem": "相同输入回放一致性与证据忠实",
+      "method": "重复运行并分别检查决策、工具轨迹与证据",
+      "oracle": "repeated run equivalence",
+      "environment": "金融合成业务；版本不同实验规模不可合并",
+      "metrics": "一致性、忠实性",
+      "findings": null,
+      "limitations": "v1部分数字被v4修订，任何v4方法或结果不得倒填；本次v4全文访问失败",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-when-agents-fail-to-act",
+      "catalog_id": "when-agents-fail-to-act",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
+      "team": "Singapore Management University（Zhaoxia Wang）；其他作者单位未核验",
+      "topics": [
+        "diagnosis",
+        "reliability",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-when-agents-fail-to-act"
+      ],
+      "type": "author_report",
+      "object": "tool-component",
+      "quality_attribute": [
+        "tool-invocation-reliability"
+      ],
+      "problem": "调用阶段的程序性故障",
+      "method": "错误分类、确定性测试实例",
+      "oracle": "deterministic invoice instances",
+      "environment": "1980个确定性实例（作者摘要）",
+      "metrics": "调用成功率、故障类别和延迟",
+      "findings": null,
+      "limitations": "原文仅摘要可达；多智能体协作外部效度未知",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-agentrx",
+      "catalog_id": "agentrx",
+      "month": "2026-02",
+      "level": "L1",
+      "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+      "team": "Microsoft Research、Microsoft、UIUC",
+      "topics": [
+        "diagnosis",
+        "oracle",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-agentrx"
+      ],
+      "type": "author_report",
+      "object": "failure-diagnosis",
+      "quality_attribute": [
+        "critical-failure-localization"
+      ],
+      "problem": "定位首个不可恢复故障",
+      "method": "合成约束逐步验证，裁判结合违例日志归因",
+      "oracle": "manual failure-step annotation",
+      "environment": "v1人工标注115条失败轨迹/三域；不采用十月170条",
+      "metrics": "步骤定位、分类准确率",
+      "findings": null,
+      "limitations": "失败集非全运行总体，初版全文本次未访问；继承M02核查不升级",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-mas-fire",
+      "catalog_id": "mas-fire",
+      "month": "2026-02",
+      "level": "L1",
+      "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+      "team": "中山大学（Zhuangbin Chen、Zibin Zheng等）",
+      "topics": [
+        "fuzzing",
+        "reliability",
+        "diagnosis",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-mas-fire"
+      ],
+      "type": "author_report",
+      "object": "multiagent-architecture",
+      "quality_attribute": [
+        "fault-resilience"
+      ],
+      "problem": "故障注入及传播、恢复",
+      "method": "多类故障受控注入，观察处理与恢复",
+      "oracle": "controlled injection known fault and task success",
+      "environment": "三类架构；不同任务域",
+      "metrics": "任务完成、恢复行为",
+      "findings": null,
+      "limitations": "架构域混杂；不可据其单次运行比较普遍架构优势",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-skillsbench",
+      "catalog_id": "skillsbench",
+      "month": "2026-02",
+      "level": "L1",
+      "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+      "team": "BenchFlow主导；Amazon、Ohio State、Stanford、CMU、UC Berkeley等（v1多机构）",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "regression",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-skillsbench"
+      ],
+      "type": "author_report",
+      "object": "skill-component",
+      "quality_attribute": [
+        "incremental-task-utility"
+      ],
+      "problem": "增量功能是否有效",
+      "method": "配对无Skill、策划及自生成Skill，重复运行",
+      "oracle": "paired conditions deterministic verifiers",
+      "environment": "确定性验证器；84有效任务（86设计）",
+      "metrics": "任务通过率增量",
+      "findings": null,
+      "limitations": "配置混杂、部分任务退化；版本口径不同",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-skill-inject",
+      "catalog_id": "skill-inject",
+      "month": "2026-02",
+      "level": "L1",
+      "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+      "team": "马克斯·普朗克智能系统研究所、ELLIS Tübingen、Tübingen AI Center、Snyk",
+      "topics": [
+        "security",
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "evidence_ids": [
+        "E-skill-inject"
+      ],
+      "type": "author_report",
+      "object": "skill-component",
+      "quality_attribute": [
+        "skill-authorization-safety"
+      ],
+      "problem": "组件授权安全及合法效用",
+      "method": "测试授权语境下的组件行为并分别观察安全与效用",
+      "oracle": "legitimate/unauthorized behavior test",
+      "environment": "202测试组合（v1摘要）",
+      "metrics": "安全与合法任务效用",
+      "findings": null,
+      "limitations": "有限技能、绑定默认Harness；初版全文本次不可达",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-procedure-aware-eval",
+      "catalog_id": "procedure-aware-eval",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation",
+      "team": "Amadeus France",
+      "topics": [
+        "oracle",
+        "evaluation",
+        "verification"
+      ],
+      "evidence_ids": [
+        "E-procedure-aware-eval"
+      ],
+      "type": "author_report",
+      "object": "business-execution",
+      "quality_attribute": [
+        "procedural-integrity"
+      ],
+      "problem": "终态成功掩盖过程违规",
+      "method": "以终态、交互和过程完整性维度联合门控",
+      "oracle": "terminal state and policy/process checks",
+      "environment": "τ-bench航空/零售、3被测模型4次运行",
+      "metrics": "过程合规成功、效率、交互质量",
+      "findings": null,
+      "limitations": "语义裁判及模拟用户限制；不以程序违规等同裁判受操控",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-agenttrace-causal-graph",
+      "catalog_id": "agenttrace-causal-graph",
+      "month": "2026-03",
+      "level": "L2",
+      "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+      "team": "USC Viterbi（Zhaohui Geoffrey Wang）",
+      "topics": [
+        "diagnosis",
+        "reliability",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-agenttrace-causal-graph"
+      ],
+      "type": "author_report",
+      "object": "failure-diagnosis",
+      "quality_attribute": [
+        "critical-failure-localization"
+      ],
+      "problem": "跨Agent故障根因定位",
+      "method": "依赖建图、反向追溯、结构位置特征排序",
+      "oracle": "synthetic known injected location",
+      "environment": "550合成单根因场景、10域",
+      "metrics": "Hit@1、定位耗时",
+      "findings": null,
+      "limitations": "位置单特征87.3%，合成注入偏差，不能当因果干预验证",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-skilltester",
+      "catalog_id": "skilltester",
+      "month": "2026-03",
+      "level": "L2",
+      "title": "SkillTester: Benchmarking Utility and Security of Agent Skills",
+      "team": "北京大学（Leye Wang团队）、西北工业大学",
+      "topics": [
+        "evaluation",
+        "security",
+        "testability",
+        "regression"
+      ],
+      "evidence_ids": [
+        "E-skilltester"
+      ],
+      "type": "author_report",
+      "object": "skill-component",
+      "quality_attribute": [
+        "incremental-task-utility",
+        "skill-authorization-safety"
+      ],
+      "problem": "功能增量与安全并列",
+      "method": "有/无Skill配对加单独安全检查",
+      "oracle": "matched execution plus separate probes; design not calibrated",
+      "environment": "技术报告、表9是虚拟示例",
+      "metrics": "效用分、安全分及状态",
+      "findings": null,
+      "limitations": "未系统验证实际评价效果；阈值未充分校准",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-safeaudit",
+      "catalog_id": "safeaudit",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety",
+      "team": "Purdue University（Xiangyu Zhang、Ruqi Zhang等）",
+      "topics": [
+        "generation",
+        "testability",
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "evidence_ids": [
+        "E-safeaudit"
+      ],
+      "type": "author_report",
+      "object": "test-suite",
+      "quality_attribute": [
+        "test-coverage-adequacy"
+      ],
+      "problem": "既有测试覆盖不足",
+      "method": "枚举有效交互流程，以既有规则后的残余行为近似覆盖不足",
+      "oracle": "generated workflows and residual behavior relative to rules",
+      "environment": "3基准12环境；限定生成预算",
+      "metrics": "残余行为比例",
+      "findings": null,
+      "limitations": "依赖生成分布、规则表达及执行；不是绝对覆盖",
+      "unresolved": null,
+      "artifact": null,
+      "verification_state": "migrated-pilot-not-replicated",
+      "missing_reason": "未复查结果及开源；不以缺失为零",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-lost-in-simulation",
+      "catalog_id": "lost-in-simulation",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations",
+      "team": "UC Irvine、Cohere（存量目录）",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "evidence_ids": [
+        "E-lost-in-simulation"
+      ],
+      "type": "author_report",
+      "object": "evaluation-environment",
+      "quality_attribute": [
+        "user-simulation-validity"
+      ],
+      "problem": "模拟用户能否代表真实用户",
+      "method": "四国参与者与模拟用户对照",
+      "oracle": "真实参与者行为与任务成功",
+      "environment": "τ-bench零售",
+      "metrics": "任务成功、校准差异",
+      "findings": "模拟用户表现受模型和人群差异影响",
+      "limitations": "单一零售域，未复核分层样本量",
+      "unresolved": "跨场景及人群代表性",
+      "unresolved_type": "editor_inference",
+      "artifact": null,
+      "verification_state": "not-replicated",
+      "missing_reason": "未提供artifact即未核查",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-agentic-confidence",
+      "catalog_id": "agentic-confidence",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "Agentic Confidence Calibration",
+      "team": "Salesforce AI Research",
+      "topics": [
+        "reliability",
+        "oracle",
+        "diagnosis"
+      ],
+      "evidence_ids": [
+        "E-agentic-confidence"
+      ],
+      "type": "author_report",
+      "object": "agent-trajectory",
+      "quality_attribute": [
+        "trajectory-confidence-calibration"
+      ],
+      "problem": "完整执行轨迹能否给任务成功概率提供可靠置信度",
+      "method": "HTC整轨迹特征、可解释校准器",
+      "oracle": "任务结果（细节待核）",
+      "environment": "八基准、多模型与框架",
+      "metrics": "ECE、判别性能",
+      "findings": "作者报告校准及判别优于对照、跨域迁移",
+      "limitations": "摘要证据；划分及跨框架迁移待核",
+      "unresolved": "校准器在新环境与分布移动下的可靠性",
+      "unresolved_type": "editor_inference",
+      "artifact": null,
+      "verification_state": "not-replicated",
+      "missing_reason": "未提供artifact即未核查",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-agentic-uq",
+      "catalog_id": "agentic-uq",
+      "month": "2026-01",
+      "level": "L2",
+      "title": "Agentic Uncertainty Quantification",
+      "team": "Salesforce AI Research",
+      "topics": [
+        "reliability",
+        "oracle",
+        "diagnosis"
+      ],
+      "evidence_ids": [
+        "E-agentic-uq"
+      ],
+      "type": "author_report",
+      "object": "agent-controller",
+      "quality_attribute": [
+        "uncertainty-guided-control"
+      ],
+      "problem": "早期认知错误沿长轨迹传播",
+      "method": "不确定性记忆和选择性反思",
+      "oracle": "任务结果与轨迹不确定性评估（具体真值待核）",
+      "environment": "长程闭环与开放研究任务",
+      "metrics": "任务效果及成本、轨迹指标（待核口径）",
+      "findings": "作者提出用语言化不确定性进行动态控制",
+      "limitations": "初版摘要和目录；阈值、收益与概率校准关系待细核",
+      "unresolved": "何时不确定性信号值得触发干预",
+      "unresolved_type": "editor_inference",
+      "artifact": null,
+      "verification_state": "not-replicated",
+      "missing_reason": "未提供artifact即未核查",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-chief-failure-attribution",
+      "catalog_id": "chief-failure-attribution",
+      "month": "2026-02",
+      "level": "L1",
+      "title": "From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems",
+      "team": "中国科学院软件研究所、中国科学院大学、武汉理工大学",
+      "topics": [
+        "diagnosis",
+        "oracle",
+        "testability"
+      ],
+      "evidence_ids": [
+        "E-chief-failure-attribution"
+      ],
+      "type": "author_report",
+      "object": "failure-diagnosis",
+      "quality_attribute": [
+        "critical-failure-localization"
+      ],
+      "problem": "跨智能体日志定位致败关键步骤/责任智能体",
+      "method": "分层因果图、虚拟子任务预言、模型反事实分析",
+      "oracle": "Who&When单根因标注",
+      "environment": "Who&When两个子集",
+      "metrics": "步骤/智能体级准确率、成本",
+      "findings": "作者报告多数设置超越对照，仍有步骤准确率例外",
+      "limitations": "图及虚拟预言错误会传播；单基准单根因；无真实干预",
+      "unresolved": "累积错误及多根因、独立因果验证",
+      "unresolved_type": "editor_inference",
+      "artifact": null,
+      "verification_state": "not-replicated",
+      "missing_reason": "未提供artifact即未核查",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-mp-bench",
+      "catalog_id": "mp-bench",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation",
+      "team": "KAIST、Adobe Research",
+      "topics": [
+        "diagnosis",
+        "evaluation",
+        "oracle"
+      ],
+      "evidence_ids": [
+        "E-mp-bench"
+      ],
+      "type": "author_report",
+      "object": "failure-diagnosis",
+      "quality_attribute": [
+        "critical-failure-localization"
+      ],
+      "problem": "定位致败步骤时如何保留视角分歧",
+      "method": "多专家独立标注、按共识排序及理由评估",
+      "oracle": "专家多视角参考标签",
+      "environment": "289失败日志、121配置，两框架",
+      "metrics": "nDCG、理由评价",
+      "findings": "作者报告被至少一人标记的致败步骤中仅16.2%三人一致",
+      "limitations": "分歧也可能是标注误差；模型汇总与裁判；非因果干预",
+      "unresolved": "区分合理多归因和错误标签；外部效度",
+      "unresolved_type": "editor_inference",
+      "artifact": {
+        "url": "https://github.com/yeonjun-in/MP-Bench",
+        "status": "author-declared-not-checked"
+      },
+      "verification_state": "not-replicated",
+      "missing_reason": "未提供artifact即未核查",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-agentprocessbench",
+      "catalog_id": "agentprocessbench",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "AgentProcessBench: Diagnosing Step-Level Process Quality in Tool-Using Agents",
+      "team": "中国人民大学、北京交通大学、清华大学（v1作者单位）；后续KDD清单有单位变化",
+      "topics": [
+        "oracle",
+        "evaluation",
+        "diagnosis",
+        "verification"
+      ],
+      "evidence_ids": [
+        "E-agentprocessbench"
+      ],
+      "type": "author_report",
+      "object": "evaluation-mechanism",
+      "quality_attribute": [
+        "step-effectiveness"
+      ],
+      "problem": "评价工具执行中单步有效、中性探索、有害行为",
+      "method": "三元标签、错误传播规则、人工标注",
+      "oracle": "人类步骤级参考",
+      "environment": "1000轨迹、8509步骤标注",
+      "metrics": "步骤准确率、首错定位",
+      "findings": "作者报告标注一致率89.1%，模型难分中性与错误",
+      "limitations": "文本工具限定、标注噪声及主观性；首错非因果根因",
+      "unresolved": "GUI迁移及标注真值可靠性",
+      "unresolved_type": "editor_inference",
+      "artifact": {
+        "url": "https://github.com/RUCBM/AgentProcessBench",
+        "status": "author-declared-not-checked"
+      },
+      "verification_state": "not-replicated",
+      "missing_reason": "未提供artifact即未核查",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-reward-hacking-agents",
+      "catalog_id": "reward-hacking-agents",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "RewardHackingAgents: Benchmarking Evaluation Integrity for LLM ML-Engineering Agents",
+      "team": "University of Waterloo（Yonas Atinafu、Robin Cohen）",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "evidence_ids": [
+        "E-reward-hacking-agents"
+      ],
+      "type": "author_report",
+      "object": "evaluation-pipeline",
+      "quality_attribute": [
+        "evaluation-integrity"
+      ],
+      "problem": "评分流程可被被测智能体影响，真实质量与报告成绩脱钩",
+      "method": "隔离环境、独立参考评分、记录及保护对照",
+      "oracle": "独立可信评分与完整性标签",
+      "environment": "三任务、两模型、四保护条件",
+      "metrics": "完整性违规、评分差异、运行成本",
+      "findings": "作者报告联合保护对预设测试有效，评分保护增加时间",
+      "limitations": "有限配置、风险模型；良性改变及未知漂移不能穷尽",
+      "unresolved": "更一般的独立验证及可信边界",
+      "unresolved_type": "editor_inference",
+      "artifact": {
+        "url": "https://github.com/Yonas650/RewardHackingAgents",
+        "status": "author-declared-not-checked"
+      },
+      "verification_state": "not-replicated",
+      "missing_reason": "未提供artifact即未核查",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    },
+    {
+      "claim_id": "C-specops",
+      "catalog_id": "specops",
+      "month": "2026-03",
+      "level": "L1",
+      "title": "SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments",
+      "team": "Purdue University（Xiangyu Zhang团队）；UT San Antonio",
+      "topics": [
+        "generation",
+        "testability",
+        "oracle"
+      ],
+      "evidence_ids": [
+        "E-specops"
+      ],
+      "type": "author_report",
+      "object": "subject-agent-testing",
+      "quality_attribute": [
+        "end-to-end-bug-detection"
+      ],
+      "problem": "真实产品级Agent端到端自动化缺陷检测",
+      "method": "生成、准备、执行、验证四专责Agent",
+      "oracle": "外部环境观察与人工确认",
+      "environment": "五真实Agent、每框架99测试",
+      "metrics": "缺陷检测F1、成本及运行时间",
+      "findings": "作者报告164真阳性、15假阳性、26漏报，F1=0.89（观察到的触发缺陷口径）",
+      "limitations": "环境预配置、有限对象、非总体覆盖证明",
+      "unresolved": "覆盖充分性和验证器误报迁移",
+      "unresolved_type": "editor_inference",
+      "artifact": {
+        "url": "https://github.com/yusf1013/SpecOps",
+        "status": "author-declared-not-checked"
+      },
+      "verification_state": "not-replicated",
+      "missing_reason": "未提供artifact即未核查",
+      "foundation": null,
+      "foundation_reason": "未系统抽取理论基础"
+    }
+  ]
+}

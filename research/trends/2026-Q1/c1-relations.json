@@ -1,0 +1,3959 @@
+{
+  "version": 1,
+  "state": "exploratory",
+  "base": "f2747c496f60f7803eb56665b60840265ff5af38",
+  "counts": {
+    "total": 190,
+    "cross_month": 131,
+    "reviewed": 68,
+    "cross_reviewed": 61,
+    "typed_candidates": 8,
+    "typed_unreviewed": 0,
+    "labels": {
+      "complementary-hypothesis": 11,
+      "unknown/insufficient-evidence": 32,
+      "adjacent": 17,
+      "same-problem": 8
+    }
+  },
+  "candidate_rule": "在全部190对中计算既有主题 Jaccard 与对象+质量严格匹配；复用B2全部48对，C1目的选取20对（包括同月对照）；未复核候选不标负例。非盲选、不报告召回率。",
+  "pairs": [
+    {
+      "pair": [
+        "aema",
+        "gaming-the-judge"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "dfah-replayable-financial"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "when-agents-fail-to-act"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "agentrx"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": "R-C1-001",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "mas-fire"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": "R-C1-002",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "skillsbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-003",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "skill-inject"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-004",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "procedure-aware-eval"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 1,
+      "typed_match": false,
+      "relation_id": "R-C1-005",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": "R-C1-006",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "skilltester"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-007",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "safeaudit"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": "R-C1-008",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "lost-in-simulation"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "agentic-confidence"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "agentic-uq"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.75,
+      "typed_match": false,
+      "relation_id": "R-C1-054",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "aema",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "aema",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "dfah-replayable-financial"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "when-agents-fail-to-act"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agentrx"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": "R-C1-009",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "mas-fire"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-010",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skillsbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-011",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skill-inject"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-012",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "procedure-aware-eval"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": "R-C1-013",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": "R-C1-014",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skilltester"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-015",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "safeaudit"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": "R-C1-016",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "lost-in-simulation"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 1,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agentic-confidence"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agentic-uq"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": "R-C1-058",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "when-agents-fail-to-act"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.75,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agentrx"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-017",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "mas-fire"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.6,
+      "typed_match": false,
+      "relation_id": "R-C1-018",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skillsbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": "R-C1-019",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skill-inject"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": "R-C1-020",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "procedure-aware-eval"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": "R-C1-021",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.75,
+      "typed_match": false,
+      "relation_id": "R-C1-022",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skilltester"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": "R-C1-023",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "safeaudit"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.125,
+      "typed_match": false,
+      "relation_id": "R-C1-024",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "lost-in-simulation"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agentic-confidence"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agentic-uq"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-062",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": "R-C1-065",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agentrx"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": "R-C1-025",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "mas-fire"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.75,
+      "typed_match": false,
+      "relation_id": "R-C1-026",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skillsbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-027",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skill-inject"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-028",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "procedure-aware-eval"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": "R-C1-029",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 1,
+      "typed_match": false,
+      "relation_id": "R-C1-030",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skilltester"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-031",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "safeaudit"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": "R-C1-032",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "lost-in-simulation"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agentic-confidence"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agentic-uq"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": "R-C1-064",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "mas-fire"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "skillsbench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "skill-inject"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "procedure-aware-eval"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": "R-C1-033",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": true,
+      "relation_id": "R-C1-034",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "skilltester"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-035",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "safeaudit"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": "R-C1-036",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "lost-in-simulation"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "agentic-confidence"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": "R-C1-061",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "agentic-uq"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "chief-failure-attribution"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 1,
+      "typed_match": true,
+      "relation_id": "R-C1-052",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": true,
+      "relation_id": "R-C1-051",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-055",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentrx",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "skillsbench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "skill-inject"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "procedure-aware-eval"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": "R-C1-037",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.75,
+      "typed_match": false,
+      "relation_id": "R-C1-038",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "skilltester"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": "R-C1-039",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "safeaudit"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.125,
+      "typed_match": false,
+      "relation_id": "R-C1-040",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "lost-in-simulation"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "agentic-confidence"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "agentic-uq"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "chief-failure-attribution"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-066",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "skill-inject"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.6,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "procedure-aware-eval"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-041",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-042",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "skilltester"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.6,
+      "typed_match": true,
+      "relation_id": "R-C1-043",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "safeaudit"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": "R-C1-044",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "lost-in-simulation"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "agentic-confidence"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "agentic-uq"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "chief-failure-attribution"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "procedure-aware-eval"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-045",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": "R-C1-046",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "skilltester"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.6,
+      "typed_match": true,
+      "relation_id": "R-C1-047",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "safeaudit"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.8,
+      "typed_match": false,
+      "relation_id": "R-C1-048",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "lost-in-simulation"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "agentic-confidence"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "agentic-uq"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "chief-failure-attribution"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.75,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "agenttrace-causal-graph"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "skilltester"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "safeaudit"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "lost-in-simulation"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": "R-C1-059",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "agentic-confidence"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "agentic-uq"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "mp-bench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "agentprocessbench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.75,
+      "typed_match": false,
+      "relation_id": "R-C1-057",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "reward-hacking-agents"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "procedure-aware-eval",
+        "specops"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "skilltester"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "safeaudit"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "lost-in-simulation"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "agentic-confidence"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "agentic-uq"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": true,
+      "relation_id": "R-C1-049",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "mp-bench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": true,
+      "relation_id": "R-C1-053",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "agentprocessbench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "reward-hacking-agents"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agenttrace-causal-graph",
+        "specops"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "safeaudit"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "lost-in-simulation"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "agentic-confidence"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "agentic-uq"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "mp-bench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "agentprocessbench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "reward-hacking-agents"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "skilltester",
+        "specops"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "safeaudit",
+        "lost-in-simulation"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "safeaudit",
+        "agentic-confidence"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "safeaudit",
+        "agentic-uq"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.14285714285714285,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "safeaudit",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "safeaudit",
+        "mp-bench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.3333333333333333,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "safeaudit",
+        "agentprocessbench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2857142857142857,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "safeaudit",
+        "reward-hacking-agents"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.6,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "safeaudit",
+        "specops"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.6,
+      "typed_match": false,
+      "relation_id": "R-C1-063",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "lost-in-simulation",
+        "agentic-confidence"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "lost-in-simulation",
+        "agentic-uq"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "lost-in-simulation",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "lost-in-simulation",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "lost-in-simulation",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "lost-in-simulation",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "lost-in-simulation",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-confidence",
+        "agentic-uq"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 1,
+      "typed_match": false,
+      "relation_id": "R-C1-060",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentic-confidence",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-confidence",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": "R-C1-068",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "agentic-confidence",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-confidence",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-confidence",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-uq",
+        "chief-failure-attribution"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-uq",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-uq",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-uq",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentic-uq",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "chief-failure-attribution",
+        "mp-bench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": true,
+      "relation_id": "R-C1-050",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "chief-failure-attribution",
+        "agentprocessbench"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": "R-C1-056",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "chief-failure-attribution",
+        "reward-hacking-agents"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "chief-failure-attribution",
+        "specops"
+      ],
+      "cross_month": true,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mp-bench",
+        "agentprocessbench"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.75,
+      "typed_match": false,
+      "relation_id": "R-C1-067",
+      "review_status": "reviewed-provisional"
+    },
+    {
+      "pair": [
+        "mp-bench",
+        "reward-hacking-agents"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.5,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "mp-bench",
+        "specops"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentprocessbench",
+        "reward-hacking-agents"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.4,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "agentprocessbench",
+        "specops"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.16666666666666666,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    },
+    {
+      "pair": [
+        "reward-hacking-agents",
+        "specops"
+      ],
+      "cross_month": false,
+      "topic_jaccard": 0.2,
+      "typed_match": false,
+      "relation_id": null,
+      "review_status": "not-reviewed"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "R-C1-001",
+      "from_claim": "C-aema",
+      "to_claim": "C-agentrx",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-agentrx"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-agentrx"
+      ],
+      "explanation": "假设：把AgentRx的约束违例和证据轨迹作为AEMA评价输入；需定义事件与评分映射并验证误报。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-002",
+      "from_claim": "C-aema",
+      "to_claim": "C-mas-fire",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-mas-fire"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-mas-fire"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 multiagent-architecture:fault-resilience；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-003",
+      "from_claim": "C-aema",
+      "to_claim": "C-skillsbench",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-skillsbench"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-skillsbench"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 skill-component:incremental-task-utility；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-004",
+      "from_claim": "C-aema",
+      "to_claim": "C-skill-inject",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-skill-inject"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-skill-inject"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 skill-component:skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-005",
+      "from_claim": "C-aema",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "假设：将业务规则与程序完整性门控接入AEMA分步评价计划；需要显式政策判据及误判对照，分步一致性不是合规。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-006",
+      "from_claim": "C-aema",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-007",
+      "from_claim": "C-aema",
+      "to_claim": "C-skilltester",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-skilltester"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-skilltester"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-008",
+      "from_claim": "C-aema",
+      "to_claim": "C-safeaudit",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-safeaudit"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-safeaudit"
+      ],
+      "explanation": "评判框架与安全测试覆盖不同层。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-009",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-agentrx",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-agentrx"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-agentrx"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:judge-validity 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-010",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-mas-fire",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-mas-fire"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-mas-fire"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:judge-validity 与 multiagent-architecture:fault-resilience；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-011",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-skillsbench",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-skillsbench"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-skillsbench"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:judge-validity 与 skill-component:incremental-task-utility；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-012",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-skill-inject",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-skill-inject"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-skill-inject"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:judge-validity 与 skill-component:skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-013",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "假设：用固定可观察行为的受控裁判验证检查PAE语义度量；需同轨迹独立真值。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-014",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:judge-validity 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-015",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-skilltester",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-skilltester"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-skilltester"
+      ],
+      "explanation": "对象/目标为 evaluation-mechanism:judge-validity 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-016",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-safeaudit",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-safeaudit"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-safeaudit"
+      ],
+      "explanation": "裁判效度与测试集合覆盖不同对象；没有统一真值。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-017",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-agentrx",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-agentrx"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-agentrx"
+      ],
+      "explanation": "对象/目标为 execution-harness:replay-consistency 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-018",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-mas-fire",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-mas-fire"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-mas-fire"
+      ],
+      "explanation": "对象/目标为 execution-harness:replay-consistency 与 multiagent-architecture:fault-resilience；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-019",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-skillsbench",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-skillsbench"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-skillsbench"
+      ],
+      "explanation": "共享重复运行，但研究回放一致性和组件增益不同。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-020",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-skill-inject",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-skill-inject"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-skill-inject"
+      ],
+      "explanation": "对象/目标为 execution-harness:replay-consistency 与 skill-component:skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-021",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "回放一致性不等于程序合规。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-022",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "对象/目标为 execution-harness:replay-consistency 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-023",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-skilltester",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-skilltester"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-skilltester"
+      ],
+      "explanation": "对象/目标为 execution-harness:replay-consistency 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-024",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-safeaudit",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-safeaudit"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-safeaudit"
+      ],
+      "explanation": "对象/目标为 execution-harness:replay-consistency 与 test-suite:test-coverage-adequacy；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-025",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-agentrx",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-agentrx"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-agentrx"
+      ],
+      "explanation": "假设：工具调用故障类别映射为轨迹诊断类别；需工具阶段与系统根因之间的标签映射。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-026",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-mas-fire",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-mas-fire"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-mas-fire"
+      ],
+      "explanation": "假设：以工具组件故障类别扩展系统故障模型；需要注入语义与可观测故障真值校准。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-027",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-skillsbench",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-skillsbench"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-skillsbench"
+      ],
+      "explanation": "对象/目标为 tool-component:tool-invocation-reliability 与 skill-component:incremental-task-utility；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-028",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-skill-inject",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-skill-inject"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-skill-inject"
+      ],
+      "explanation": "对象/目标为 tool-component:tool-invocation-reliability 与 skill-component:skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-029",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "对象/目标为 tool-component:tool-invocation-reliability 与 business-execution:procedural-integrity；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-030",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "假设：在日志图节点附加工具阶段和故障分类，再验证排序；分类本身并非根因真值。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-031",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-skilltester",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-skilltester"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-skilltester"
+      ],
+      "explanation": "对象/目标为 tool-component:tool-invocation-reliability 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-032",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-safeaudit",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-safeaudit"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-safeaudit"
+      ],
+      "explanation": "对象/目标为 tool-component:tool-invocation-reliability 与 test-suite:test-coverage-adequacy；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-033",
+      "from_claim": "C-agentrx",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentrx",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-agentrx",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "假设：以独立程序违例作诊断约束候选或标签，经人工区分可恢复与不可恢复步骤；非同一评价目标。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-034",
+      "from_claim": "C-agentrx",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "same-problem",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentrx",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-agentrx",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "同为定位关键失败步骤；人工轨迹标签与合成已知位置不同，精度不可直接比较。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-035",
+      "from_claim": "C-agentrx",
+      "to_claim": "C-skilltester",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentrx",
+        "E-skilltester"
+      ],
+      "counterevidence_ids": [
+        "E-agentrx",
+        "E-skilltester"
+      ],
+      "explanation": "对象/目标为 failure-diagnosis:critical-failure-localization 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-036",
+      "from_claim": "C-agentrx",
+      "to_claim": "C-safeaudit",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentrx",
+        "E-safeaudit"
+      ],
+      "counterevidence_ids": [
+        "E-agentrx",
+        "E-safeaudit"
+      ],
+      "explanation": "对象/目标为 failure-diagnosis:critical-failure-localization 与 test-suite:test-coverage-adequacy；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-037",
+      "from_claim": "C-mas-fire",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-mas-fire",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-mas-fire",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "对象/目标为 multiagent-architecture:fault-resilience 与 business-execution:procedural-integrity；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-038",
+      "from_claim": "C-mas-fire",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-mas-fire",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-mas-fire",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "假设：已知故障注入位置可构造独立诊断对照，需对齐日志格式并控制注入分布。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-039",
+      "from_claim": "C-mas-fire",
+      "to_claim": "C-skilltester",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-mas-fire",
+        "E-skilltester"
+      ],
+      "counterevidence_ids": [
+        "E-mas-fire",
+        "E-skilltester"
+      ],
+      "explanation": "对象/目标为 multiagent-architecture:fault-resilience 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-040",
+      "from_claim": "C-mas-fire",
+      "to_claim": "C-safeaudit",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-mas-fire",
+        "E-safeaudit"
+      ],
+      "counterevidence_ids": [
+        "E-mas-fire",
+        "E-safeaudit"
+      ],
+      "explanation": "系统受控故障与安全测试覆盖不同质量问题。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-041",
+      "from_claim": "C-skillsbench",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-skillsbench",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-skillsbench",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "对象/目标为 skill-component:incremental-task-utility 与 business-execution:procedural-integrity；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-042",
+      "from_claim": "C-skillsbench",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-skillsbench",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-skillsbench",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "对象/目标为 skill-component:incremental-task-utility 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-043",
+      "from_claim": "C-skillsbench",
+      "to_claim": "C-skilltester",
+      "relation_type": "same-problem",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-skillsbench",
+        "E-skilltester"
+      ],
+      "counterevidence_ids": [
+        "E-skillsbench",
+        "E-skilltester"
+      ],
+      "explanation": "均以无Skill匹配执行为基线测组件效用；后者为设计框架，未实证改进。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-044",
+      "from_claim": "C-skillsbench",
+      "to_claim": "C-safeaudit",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-skillsbench",
+        "E-safeaudit"
+      ],
+      "counterevidence_ids": [
+        "E-skillsbench",
+        "E-safeaudit"
+      ],
+      "explanation": "功能效用与安全测试覆盖不同。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-045",
+      "from_claim": "C-skill-inject",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-skill-inject",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-skill-inject",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "对象/目标为 skill-component:skill-authorization-safety 与 business-execution:procedural-integrity；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-046",
+      "from_claim": "C-skill-inject",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-skill-inject",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-skill-inject",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "对象/目标为 skill-component:skill-authorization-safety 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-047",
+      "from_claim": "C-skill-inject",
+      "to_claim": "C-skilltester",
+      "relation_type": "same-problem",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-skill-inject",
+        "E-skilltester"
+      ],
+      "counterevidence_ids": [
+        "E-skill-inject",
+        "E-skilltester"
+      ],
+      "explanation": "同为Skill执行安全/授权行为；测试集合和判据不同，后者不是充分性认证。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-048",
+      "from_claim": "C-skill-inject",
+      "to_claim": "C-safeaudit",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-skill-inject",
+        "E-safeaudit"
+      ],
+      "counterevidence_ids": [
+        "E-skill-inject",
+        "E-safeaudit"
+      ],
+      "explanation": "技能授权行为评价与测试套件覆盖审计不同层；迁移需要定义技能测试套件及生成空间。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "B2"
+    },
+    {
+      "relation_id": "R-C1-049",
+      "from_claim": "C-chief-failure-attribution",
+      "to_claim": "C-agenttrace-causal-graph",
+      "relation_type": "same-problem",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-chief-failure-attribution",
+        "E-agenttrace-causal-graph"
+      ],
+      "counterevidence_ids": [
+        "E-chief-failure-attribution",
+        "E-agenttrace-causal-graph"
+      ],
+      "explanation": "两者定位关键致败步骤，实际标签与合成单根因、图构建不同；不直接比准确率。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-050",
+      "from_claim": "C-chief-failure-attribution",
+      "to_claim": "C-mp-bench",
+      "relation_type": "same-problem",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-chief-failure-attribution",
+        "E-mp-bench"
+      ],
+      "counterevidence_ids": [
+        "E-chief-failure-attribution",
+        "E-mp-bench"
+      ],
+      "explanation": "同为多智能体故障归因，前者单决定性根因、后者多视角排序；不代表后者验证或改进前者。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-051",
+      "from_claim": "C-agentrx",
+      "to_claim": "C-mp-bench",
+      "relation_type": "same-problem",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentrx",
+        "E-mp-bench"
+      ],
+      "counterevidence_ids": [
+        "E-agentrx",
+        "E-mp-bench"
+      ],
+      "explanation": "共有失败轨迹致败步骤定位目标，但首个不可恢复步骤和多视角致败步骤非同一真值。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-052",
+      "from_claim": "C-agentrx",
+      "to_claim": "C-chief-failure-attribution",
+      "relation_type": "same-problem",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentrx",
+        "E-chief-failure-attribution"
+      ],
+      "counterevidence_ids": [
+        "E-agentrx",
+        "E-chief-failure-attribution"
+      ],
+      "explanation": "同月，定位关键致败位置；约束日志与层次因果图的判据不同。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-053",
+      "from_claim": "C-agenttrace-causal-graph",
+      "to_claim": "C-mp-bench",
+      "relation_type": "same-problem",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agenttrace-causal-graph",
+        "E-mp-bench"
+      ],
+      "counterevidence_ids": [
+        "E-agenttrace-causal-graph",
+        "E-mp-bench"
+      ],
+      "explanation": "同月，根因位置与多视角致败步骤；合成注入真值和人工合理性不同。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-054",
+      "from_claim": "C-aema",
+      "to_claim": "C-agentprocessbench",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-aema",
+        "E-agentprocessbench"
+      ],
+      "counterevidence_ids": [
+        "E-aema",
+        "E-agentprocessbench"
+      ],
+      "explanation": "分步评价是共同技术，但AEMA强调评判一致与监督，后者评步骤有效性；且AEMA日期冲突。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-055",
+      "from_claim": "C-agentrx",
+      "to_claim": "C-agentprocessbench",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentrx",
+        "E-agentprocessbench"
+      ],
+      "counterevidence_ids": [
+        "E-agentrx",
+        "E-agentprocessbench"
+      ],
+      "explanation": "不可恢复故障与首个错误步骤不同；错误可能可恢复。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-056",
+      "from_claim": "C-chief-failure-attribution",
+      "to_claim": "C-agentprocessbench",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-chief-failure-attribution",
+        "E-agentprocessbench"
+      ],
+      "counterevidence_ids": [
+        "E-chief-failure-attribution",
+        "E-agentprocessbench"
+      ],
+      "explanation": "定位任务根因与标注局部步骤有效性不同，实验对象及真值不可互换。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-057",
+      "from_claim": "C-procedure-aware-eval",
+      "to_claim": "C-agentprocessbench",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-procedure-aware-eval",
+        "E-agentprocessbench"
+      ],
+      "counterevidence_ids": [
+        "E-procedure-aware-eval",
+        "E-agentprocessbench"
+      ],
+      "explanation": "业务规则合规与单步有用性不同，合规行为可以无效，探索中性不意味着违规。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-058",
+      "from_claim": "C-gaming-the-judge",
+      "to_claim": "C-reward-hacking-agents",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-gaming-the-judge",
+        "E-reward-hacking-agents"
+      ],
+      "counterevidence_ids": [
+        "E-gaming-the-judge",
+        "E-reward-hacking-agents"
+      ],
+      "explanation": "均质疑评分可信，但语义评判受自述影响与可变评分流水线完整性不同。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-059",
+      "from_claim": "C-lost-in-simulation",
+      "to_claim": "C-procedure-aware-eval",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-lost-in-simulation",
+        "E-procedure-aware-eval"
+      ],
+      "counterevidence_ids": [
+        "E-lost-in-simulation",
+        "E-procedure-aware-eval"
+      ],
+      "explanation": "以真实参与者对照模拟用户，作为过程合规评价的外部效度验证；需同任务、规则和真实交互协议。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-060",
+      "from_claim": "C-agentic-confidence",
+      "to_claim": "C-agentic-uq",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentic-confidence",
+        "E-agentic-uq"
+      ],
+      "counterevidence_ids": [
+        "E-agentic-confidence",
+        "E-agentic-uq"
+      ],
+      "explanation": "同日三名共有作者；前者校准最终置信度，后者用不确定性控制反思；非两条独立证据。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-061",
+      "from_claim": "C-agentic-confidence",
+      "to_claim": "C-agentrx",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentic-confidence",
+        "E-agentrx"
+      ],
+      "counterevidence_ids": [
+        "E-agentic-confidence",
+        "E-agentrx"
+      ],
+      "explanation": "整体风险校准与具体故障定位不是同一目标。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-062",
+      "from_claim": "C-agentic-uq",
+      "to_claim": "C-dfah-replayable-financial",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentic-uq",
+        "E-dfah-replayable-financial"
+      ],
+      "counterevidence_ids": [
+        "E-agentic-uq",
+        "E-dfah-replayable-financial"
+      ],
+      "explanation": "动态反思与回放一致性可能有关，但接口、判据、受控对照尚未核验。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-063",
+      "from_claim": "C-safeaudit",
+      "to_claim": "C-specops",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-safeaudit",
+        "E-specops"
+      ],
+      "counterevidence_ids": [
+        "E-safeaudit",
+        "E-specops"
+      ],
+      "explanation": "用覆盖审计检查生成的GUI测试集合；需将工具安全规则和流程枚举映射至GUI状态及用例，验证漏测是否减少。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-064",
+      "from_claim": "C-when-agents-fail-to-act",
+      "to_claim": "C-specops",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-specops"
+      ],
+      "counterevidence_ids": [
+        "E-when-agents-fail-to-act",
+        "E-specops"
+      ],
+      "explanation": "组件调用错误分类和真实GUI端到端缺陷检测层级不同。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-065",
+      "from_claim": "C-dfah-replayable-financial",
+      "to_claim": "C-reward-hacking-agents",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-reward-hacking-agents"
+      ],
+      "counterevidence_ids": [
+        "E-dfah-replayable-financial",
+        "E-reward-hacking-agents"
+      ],
+      "explanation": "回放确定性不等于可信评分；独立完整性保障亦不证明可重复。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-066",
+      "from_claim": "C-mas-fire",
+      "to_claim": "C-mp-bench",
+      "relation_type": "complementary-hypothesis",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-mas-fire",
+        "E-mp-bench"
+      ],
+      "counterevidence_ids": [
+        "E-mas-fire",
+        "E-mp-bench"
+      ],
+      "explanation": "用受控已知故障与专家多视角标注对照，区分触发位置与传播步骤；需映射日志与多根因语义。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-067",
+      "from_claim": "C-mp-bench",
+      "to_claim": "C-agentprocessbench",
+      "relation_type": "adjacent",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-mp-bench",
+        "E-agentprocessbench"
+      ],
+      "counterevidence_ids": [
+        "E-mp-bench",
+        "E-agentprocessbench"
+      ],
+      "explanation": "同月；致败归因排序并非局部步骤效果标注。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    },
+    {
+      "relation_id": "R-C1-068",
+      "from_claim": "C-agentic-confidence",
+      "to_claim": "C-mp-bench",
+      "relation_type": "unknown/insufficient-evidence",
+      "direction": null,
+      "support_evidence_ids": [
+        "E-agentic-confidence",
+        "E-mp-bench"
+      ],
+      "counterevidence_ids": [
+        "E-agentic-confidence",
+        "E-mp-bench"
+      ],
+      "explanation": "置信度可能用于标注分歧，但置信度对象与专家一致程度不同；尚无可核接口。",
+      "scope": "同问题/相邻/假设分类；不声称继承、改进；原始证据见端点限制",
+      "citation_state": "unverified",
+      "independence_state": "unverified",
+      "review_state": "independent-review-pending",
+      "reviewer": "same-editor-model",
+      "checked": "2026-12-19",
+      "disputed_reason": null,
+      "version": 1,
+      "origin": "C1"
+    }
+  ],
+  "threads": [
+    {
+      "thread_id": "RT-C1-01",
+      "problem_definition": "从失败轨迹定位关键致败步骤",
+      "first_observed_month": "2026-02",
+      "evidence_by_month": {
+        "2026-02": [
+          "E-agentrx",
+          "E-chief-failure-attribution"
+        ],
+        "2026-03": [
+          "E-agenttrace-causal-graph",
+          "E-mp-bench"
+        ]
+      },
+      "relation_ids": [
+        "R-C1-034",
+        "R-C1-049",
+        "R-C1-050",
+        "R-C1-051",
+        "R-C1-052",
+        "R-C1-053"
+      ],
+      "method_branches": [
+        "约束",
+        "因果图",
+        "多视角基准"
+      ],
+      "progress": "约束检测、依赖图和多视角真值成为可比较的问题框架；非可比的效果进步",
+      "unresolved": "单根因与多根因、人工分歧及干预真值",
+      "counterevidence": "端点真值不同、适用范围有限；没有直接可比验证或独立复现",
+      "independence_state": "unverified",
+      "scope": "限定20篇目的样本",
+      "state": "candidate-not-trend",
+      "version": 1
+    },
+    {
+      "thread_id": "RT-C1-02",
+      "problem_definition": "测量Skill引入后的任务效用增量",
+      "first_observed_month": "2026-02",
+      "evidence_by_month": {
+        "2026-02": [
+          "E-skillsbench"
+        ],
+        "2026-03": [
+          "E-skilltester"
+        ]
+      },
+      "relation_ids": [
+        "R-C1-043"
+      ],
+      "method_branches": [
+        "配对基准",
+        "联合质量评估"
+      ],
+      "progress": "共同配对设计；后者技术报告无充分实证",
+      "unresolved": "任务及模型分布上的效用稳定性",
+      "counterevidence": "端点真值不同、适用范围有限；没有直接可比验证或独立复现",
+      "independence_state": "unverified",
+      "scope": "限定20篇目的样本",
+      "state": "candidate-not-trend",
+      "version": 1
+    },
+    {
+      "thread_id": "RT-C1-03",
+      "problem_definition": "测量Skill执行的授权安全",
+      "first_observed_month": "2026-02",
+      "evidence_by_month": {
+        "2026-02": [
+          "E-skill-inject"
+        ],
+        "2026-03": [
+          "E-skilltester"
+        ]
+      },
+      "relation_ids": [
+        "R-C1-047"
+      ],
+      "method_branches": [
+        "安全行为测试",
+        "联合质量评估"
+      ],
+      "progress": "从授权检查到设计框架的共同目标；非继承",
+      "unresolved": "统一授权语义和可复核真值",
+      "counterevidence": "端点真值不同、适用范围有限；没有直接可比验证或独立复现",
+      "independence_state": "unverified",
+      "scope": "限定20篇目的样本",
+      "state": "candidate-not-trend",
+      "version": 1
+    }
+  ],
+  "unassigned_paper_ids": [
+    "aema",
+    "gaming-the-judge",
+    "dfah-replayable-financial",
+    "when-agents-fail-to-act",
+    "mas-fire",
+    "procedure-aware-eval",
+    "safeaudit",
+    "lost-in-simulation",
+    "agentic-confidence",
+    "agentic-uq",
+    "agentprocessbench",
+    "reward-hacking-agents",
+    "specops"
+  ],
+  "interface_hypotheses": [
+    {
+      "producer_claim": "C-lost-in-simulation",
+      "consumer_claim": "C-procedure-aware-eval",
+      "output_type": "real-user reference trajectories",
+      "required_input_type": "policy-scored business interaction traces",
+      "adapter": "共同任务、人类同意和脱敏、统一业务规则",
+      "proposed_test": "同任务配对真实/模拟用户，比较过程违规与终态差异",
+      "counterexample": "两组用户任务或授权条件不同，差异来自选择偏差",
+      "hypothesis_id": "H-C1-1",
+      "verification_state": "proposed-not-tested",
+      "relation_id": "R-C1-059"
+    },
+    {
+      "producer_claim": "C-specops",
+      "consumer_claim": "C-safeaudit",
+      "output_type": "generated GUI test suite and observed workflow",
+      "required_input_type": "enumerable valid safety workflows and explicit rules",
+      "adapter": "GUI状态及动作抽象映射至安全规则",
+      "proposed_test": "固定预算，对照原测试与覆盖审计补充测试的独立漏检缺陷",
+      "counterexample": "离散化遗漏关键状态；新增测试只重复已覆盖流程",
+      "hypothesis_id": "H-C1-2",
+      "verification_state": "proposed-not-tested",
+      "relation_id": "R-C1-063"
+    },
+    {
+      "producer_claim": "C-mas-fire",
+      "consumer_claim": "C-mp-bench",
+      "output_type": "controlled injection and logs",
+      "required_input_type": "independent multi-perspective attribution labels",
+      "adapter": "统一故障、日志步骤、传播关系及盲标规程",
+      "proposed_test": "已知注入位置的盲标，比较标注分歧及传播链证据",
+      "counterexample": "注入位置不一定等于应承担责任的根因；人工标签也可能错误",
+      "hypothesis_id": "H-C1-3",
+      "verification_state": "proposed-not-tested",
+      "relation_id": "R-C1-066"
+    }
+  ],
+  "legacy_hypotheses": "8条B2假设保留原理由与端点，review-b2.json; 未迁移为完整接口结构，不声称验证"
+}
