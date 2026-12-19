@@ -1,0 +1,2033 @@
+{
+  "schema": "D1 audit overlay draft",
+  "checked": "2026-12-19",
+  "base_commit": "04f3c9ed40af32bbb267f016d90e7da7b14282b8",
+  "reviewer": "same-editor-model continuation; not independent blind review",
+  "scope": "20 existing direct cross-month edges of C5's 11 candidates; targeted primary-source reading of 26 members plus 3 follow-ups. No comprehensive pair re-screening or independent replication.",
+  "frozen_sample": {
+    "total": 76,
+    "by_month": [
+      19,
+      22,
+      35
+    ],
+    "L1": 50,
+    "L2": 26
+  },
+  "counts": {
+    "edges": 20,
+    "verdicts": {
+      "retained-empirical": 13,
+      "retained-design-only": 2,
+      "retained-abstract": 3,
+      "held-specific-history": 1,
+      "held-version": 1
+    },
+    "retained_threads": 10,
+    "L1_retained_threads": 6,
+    "targeted_empirical_threads": 9,
+    "all_months_problem_threads": [
+      "RT-C2-04"
+    ],
+    "all_months_empirical_threads": [],
+    "complete_name_comparisons": 18,
+    "exact_name_overlap_complete_pairs": 0,
+    "source_records": 29,
+    "complete_author_lists": 28,
+    "independent_reviews_completed": 0,
+    "additional_canonical_relations": 0
+  },
+  "definitions": {
+    "retained-empirical": "targeted initial source sections support common problem and reported experiments; no replication or independent result inference",
+    "retained-abstract": "common question only, at least one abstract-only endpoint; not specific historical experimental confirmation",
+    "retained-design-only": "design at one endpoint; not two empirical demonstrations",
+    "held-specific-history": "targeted initial source insufficient for exact scope",
+    "held-version": "historical source version not pinned"
+  },
+  "member_source_records": [
+    {
+      "catalog_id": "agentrx",
+      "url": "https://arxiv.org/abs/2602.02475v1",
+      "authors": [
+        "Shraddha Barke",
+        "Arnav Goyal",
+        "Alind Khare",
+        "Avaljot Singh",
+        "Suman Nath",
+        "Chetan Bansal"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 6,
+      "source_name_count": 6,
+      "complete": true,
+      "date": "2 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "Microsoft Research、Microsoft、UIUC",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "chief-failure-attribution",
+      "url": "https://arxiv.org/abs/2602.23701v1",
+      "authors": [
+        "Yawen Wang",
+        "Wenjie Wu",
+        "Junjie Wang",
+        "Qing Wang"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 4,
+      "source_name_count": 4,
+      "complete": true,
+      "date": "27 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "中国科学院软件研究所、中国科学院大学、武汉理工大学",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "agenttrace-causal-graph",
+      "url": "https://arxiv.org/abs/2603.14688v1",
+      "authors": [
+        "Zhaohui Geoffrey Wang"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": null,
+      "source_name_count": 1,
+      "complete": true,
+      "date": "16 Mar 2026",
+      "month": "2026-03",
+      "level": "L2",
+      "frozen_team": "USC Viterbi（Zhaohui Geoffrey Wang）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "mp-bench",
+      "url": "https://arxiv.org/abs/2603.25001v1",
+      "authors": [
+        "Yeonjun In",
+        "Mehrab Tanjim",
+        "Jayakumar Subramanian",
+        "Sungchul Kim",
+        "Uttaran Bhattacharya",
+        "Wonjoong Kim",
+        "Sangwu Park",
+        "Somdeb Sarkhel",
+        "Chanyoung Park"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 9,
+      "source_name_count": 9,
+      "complete": true,
+      "date": "26 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "KAIST、Adobe Research",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "skillsbench",
+      "url": "https://arxiv.org/abs/2602.12670v1",
+      "authors": [
+        "Xiangyi Li",
+        "Wenbo Chen",
+        "Yimin Liu",
+        "Shenghan Zheng",
+        "Xiaokun Chen",
+        "Yifeng He",
+        "Yubo Li",
+        "Bingran You",
+        "Haotian Shen",
+        "Jiankai Sun",
+        "Shuyi Wang",
+        "Qunhong Zeng",
+        "Di Wang",
+        "Xuandong Zhao",
+        "Yuanli Wang",
+        "Roey Ben Chaim",
+        "Zonglin Di",
+        "Yipeng Gao",
+        "Junwei He",
+        "Yizhuo He",
+        "Liqiang Jing",
+        "Luyang Kong",
+        "Xin Lan",
+        "Jiachen Li",
+        "Songlin Li",
+        "Yijiang Li",
+        "Yueqian Lin",
+        "Xinyi Liu",
+        "Xuanqing Liu",
+        "Haoran Lyu",
+        "Ze Ma",
+        "Bowei Wang",
+        "Runhui Wang",
+        "Tianyu Wang",
+        "Wengao Ye",
+        "Yue Zhang",
+        "Hanwen Xing",
+        "Yiqi Xue",
+        "Steven Dillmann",
+        "Han-chung Lee"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 40,
+      "source_name_count": 40,
+      "complete": true,
+      "date": "13 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "BenchFlow主导；Amazon、Ohio State、Stanford、CMU、UC Berkeley等（v1多机构）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "skilltester",
+      "url": "https://arxiv.org/abs/2603.28815v1",
+      "authors": [
+        "Leye Wang",
+        "Zixing Wang",
+        "Anjie Xu"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 3,
+      "source_name_count": 3,
+      "complete": true,
+      "date": "28 Mar 2026",
+      "month": "2026-03",
+      "level": "L2",
+      "frozen_team": "北京大学（Leye Wang团队）、西北工业大学",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "skill-inject",
+      "url": "https://arxiv.org/abs/2602.20156v1",
+      "authors": [
+        "David Schmotz",
+        "Luca Beurer-Kellner",
+        "Sahar Abdelnabi",
+        "Maksym Andriushchenko"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 4,
+      "source_name_count": 4,
+      "complete": true,
+      "date": "23 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "马克斯·普朗克智能系统研究所、ELLIS Tübingen、Tübingen AI Center、Snyk",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "reliabilitybench",
+      "url": "https://arxiv.org/abs/2601.06112v1",
+      "authors": [
+        "Aayush Gupta"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": null,
+      "source_name_count": 1,
+      "complete": true,
+      "date": "3 Jan 2026",
+      "month": "2026-01",
+      "level": "L2",
+      "frozen_team": "Aayush Gupta（论文致谢说明独立开展）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "reliability",
+      "url": "https://arxiv.org/abs/2602.16666v1",
+      "authors": [
+        "Stephan Rabanser",
+        "Sayash Kapoor",
+        "Peter Kirgis",
+        "Kangheng Liu",
+        "Saiteja Utpala",
+        "Arvind Narayanan"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 6,
+      "source_name_count": 6,
+      "complete": true,
+      "date": "18 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "Princeton University（SAgE）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "beyond-pass1-reliability",
+      "url": "https://arxiv.org/abs/2603.29231v1",
+      "authors": [
+        "Aaditya Khanal",
+        "Yangyang Tao",
+        "Junxiu Zhou"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 3,
+      "source_name_count": 3,
+      "complete": true,
+      "date": "31 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "Northern Kentucky University",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "pcas",
+      "url": "https://arxiv.org/abs/2602.16708v1",
+      "authors": [
+        "Nils Palumbo",
+        "Sarthak Choudhary",
+        "Jihye Choi",
+        "Prasad Chalasani",
+        "Mihai Christodorescu",
+        "Somesh Jha"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 6,
+      "source_name_count": 6,
+      "complete": true,
+      "date": "18 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "威斯康星大学麦迪逊分校、Langroid、Google（v1）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "solver-aided-policy-verification",
+      "url": "https://arxiv.org/abs/2603.20449v1",
+      "authors": [
+        "Cailin Winston",
+        "Claris Winston",
+        "René Just"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 3,
+      "source_name_count": 3,
+      "complete": true,
+      "date": "20 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "University of Washington（René Just团队）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "memoryarena",
+      "url": "https://arxiv.org/abs/2602.16313v1",
+      "authors": [
+        "Zexue He",
+        "Yu Wang",
+        "Churan Zhi",
+        "Yuanzhe Hu",
+        "Tzu-Ping Chen",
+        "Lang Yin",
+        "Ze Chen",
+        "Tong Arthur Wu",
+        "Siru Ouyang",
+        "Zihan Wang",
+        "Jiaxin Pei",
+        "Julian McAuley",
+        "Yejin Choi",
+        "Alex Pentland"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 14,
+      "source_name_count": 14,
+      "complete": true,
+      "date": "18 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "Stanford、UCSD、UIUC、Princeton、University of Pittsburgh、2077AI",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "androtmem",
+      "url": "https://arxiv.org/abs/2603.18429v1",
+      "authors": [
+        "Yibo Shi",
+        "Jungang Li",
+        "Linghao Zhang",
+        "Zihao Dongfang",
+        "Biao Wu",
+        "Sicheng Tao",
+        "Yibo Yan",
+        "Chenxi Qin",
+        "Weiting Liu",
+        "Zhixin Lin",
+        "Hanqian Li",
+        "Yu Huang",
+        "Song Dai",
+        "Yonghua Hei",
+        "Yue Ding",
+        "Xiang Li",
+        "Shikang Wang",
+        "Chengdong Xu",
+        "Jingqi Liu",
+        "Xueying Ma",
+        "Zhiwen Zheng",
+        "Xiaofei Zhang",
+        "Bincheng Wang",
+        "Nichen Yang",
+        "Jie Wu",
+        "Lihua Tian",
+        "Chen Li",
+        "Xuming Hu"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 28,
+      "source_name_count": 28,
+      "complete": true,
+      "date": "19 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "西安交通大学、HKUST(GZ)、HKUST等多机构",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "cooperbench",
+      "url": "https://arxiv.org/abs/2601.13295v1",
+      "authors": [
+        "Arpandeep Khatua",
+        "Hao Zhu",
+        "Peter Tran",
+        "Arya Prabhudesai",
+        "Frederic Sadrieh",
+        "Johann K. Lieberwirth",
+        "Xinkai Yu",
+        "Yicheng Fu",
+        "Michael J. Ryan",
+        "Jiaxin Pei",
+        "Diyi Yang"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 11,
+      "source_name_count": 11,
+      "complete": true,
+      "date": "19 Jan 2026",
+      "month": "2026-01",
+      "level": "L2",
+      "frozen_team": "Stanford University、SAP Labs US（官方项目页）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "coop2",
+      "url": "https://arxiv.org/abs/2603.00349v1",
+      "authors": [
+        "Hanqing Yang",
+        "Shiyu Chen",
+        "Narjes Nourzad",
+        "Marie Siew",
+        "Jingdi Chen",
+        "Carlee Joe-Wong"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 6,
+      "source_name_count": 6,
+      "complete": true,
+      "date": "27 Feb 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "CMU、USC、SUTD、University of Arizona（初版）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "wildagteval",
+      "url": "https://arxiv.org/abs/2601.00268v1",
+      "authors": [
+        "Doyoung Kim",
+        "Zhiwei Ren",
+        "Jie Hao",
+        "Zhongkai Sun",
+        "Lichao Wang",
+        "Xiyao Ma",
+        "Zack Ye",
+        "Xu Han",
+        "Jun Yin",
+        "Heng Ji",
+        "Wei Shen",
+        "Xing Fan",
+        "Benjamin Yao",
+        "Chenlei Guo"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 17,
+      "source_name_count": 14,
+      "complete": false,
+      "date": "1 Jan 2026",
+      "month": "2026-01",
+      "level": "L2",
+      "frozen_team": "Amazon、KAIST、Pittsburgh、UIUC",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "agent-noise-bench",
+      "url": "https://arxiv.org/abs/2602.11348v1",
+      "authors": [
+        "Ruipeng Wang",
+        "Yuxin Chen",
+        "Yukai Wang",
+        "Chang Wu",
+        "Junfeng Fang",
+        "Xiaodong Cai",
+        "Qi Gu",
+        "Hui Su",
+        "An Zhang",
+        "Xiang Wang",
+        "Xunliang Cai",
+        "Tat-Seng Chua"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 12,
+      "source_name_count": 12,
+      "complete": true,
+      "date": "11 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "美团、NUS、USTC",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "mas-fire",
+      "url": "https://arxiv.org/abs/2602.19843v1",
+      "authors": [
+        "Jin Jia",
+        "Zhiling Deng",
+        "Zhuangbin Chen",
+        "Yingqi Wang",
+        "Zibin Zheng"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 5,
+      "source_name_count": 5,
+      "complete": true,
+      "date": "23 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "中山大学（Zhuangbin Chen、Zibin Zheng等）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "beyond-success-rate",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf",
+      "authors": [
+        "Kristina Lewandowska"
+      ],
+      "source_location": "Workshop现存PDF p1",
+      "expected_count": null,
+      "source_name_count": 1,
+      "complete": true,
+      "date": null,
+      "month": "2026-01",
+      "level": "L2",
+      "frozen_team": "Gdańsk University of Technology",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "agentic-confidence",
+      "url": "https://arxiv.org/abs/2601.15778v1",
+      "authors": [
+        "Jiaxin Zhang",
+        "Caiming Xiong",
+        "Chien-Sheng Wu"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 3,
+      "source_name_count": 3,
+      "complete": true,
+      "date": "22 Jan 2026",
+      "month": "2026-01",
+      "level": "L2",
+      "frozen_team": "Salesforce AI Research",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "glean-verification",
+      "url": "https://arxiv.org/abs/2603.02798v1",
+      "authors": [
+        "Yichi Zhang",
+        "Nabeel Seedat",
+        "Yinpeng Dong",
+        "Peng Cui",
+        "Jun Zhu",
+        "Mihaela van de Schaar"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 6,
+      "source_name_count": 6,
+      "complete": true,
+      "date": "3 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "清华大学、University of Cambridge、Thomson Reuters Foundational Research",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "silent-egress",
+      "url": "https://arxiv.org/abs/2602.22450v1",
+      "authors": [
+        "Qianlong Lan",
+        "Anuj Kaul",
+        "Shaun Jones",
+        "Stephanie Westrum"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 4,
+      "source_name_count": 4,
+      "complete": true,
+      "date": "25 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "eBay",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "ipi-public-competition",
+      "url": "https://arxiv.org/abs/2603.15714v1",
+      "authors": [
+        "Mateusz Dziemian",
+        "Maxwell Lin",
+        "Xiaohan Fu",
+        "Micha Nowak",
+        "Nick Winter",
+        "Eliot Jones",
+        "Andy Zou",
+        "Lama Ahmad",
+        "Kamalika Chaudhuri",
+        "Sahana Chennabasappa",
+        "Xander Davies",
+        "Lauren Deason",
+        "Benjamin L. Edelman",
+        "Tanner Emek",
+        "Ivan Evtimov",
+        "Jim Gust",
+        "Maia Hamin",
+        "Kat He",
+        "Klaudia Krawiecka",
+        "Riccardo Patana",
+        "Neil Perry",
+        "Troy Peterson",
+        "Xiangyu Qi",
+        "Javier Rando",
+        "Zifan Wang",
+        "Zihan Wang",
+        "Spencer Whitman",
+        "Eric Winsor",
+        "Arman Zharmagambetov",
+        "Matt Fredrikson",
+        "Zico Kolter"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 31,
+      "source_name_count": 31,
+      "complete": true,
+      "date": "16 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "Gray Swan AI、UK AISI、US CAISI、OpenAI、Meta、Anthropic等；Oxford OATML机构成果页",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "tool-affordance-safety",
+      "url": "https://arxiv.org/abs/2603.20320v1",
+      "authors": [
+        "Shasha Yu",
+        "Fiona Carroll",
+        "Barry L. Bentley"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 3,
+      "source_name_count": 3,
+      "complete": true,
+      "date": "19 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "Cardiff Metropolitan University、Clark University、Harvard Medical School（可达PDF署名）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "swe-skills-bench",
+      "url": "https://arxiv.org/abs/2603.15401v1",
+      "authors": [
+        "Tingxu Han",
+        "Yi Zhang",
+        "Wei Song",
+        "Chunrong Fang",
+        "Zhenyu Chen",
+        "Youcheng Sun",
+        "Lijie Hu"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 7,
+      "source_name_count": 7,
+      "complete": true,
+      "date": "16 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "南京大学、MBZUAI、华南理工大学、UNSW（初版）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "maestro-mas",
+      "url": "https://arxiv.org/abs/2601.00481v1",
+      "authors": [
+        "Tie Ma",
+        "Yixi Chen",
+        "Vaastav Anand",
+        "Alessandro Cornacchia",
+        "Amândio R. Faustino",
+        "Guanheng Liu",
+        "Shan Zhang",
+        "Hongbin Luo",
+        "Suhaib A. Fahmy",
+        "Zafar A. Qazi",
+        "Marco Canini"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 11,
+      "source_name_count": 11,
+      "complete": true,
+      "date": "1 Jan 2026",
+      "month": "2026-01",
+      "level": "L2",
+      "frozen_team": "KAUST、MPI-SWS、北航、LUMS",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "safeaudit",
+      "url": "https://arxiv.org/abs/2603.18245v1",
+      "authors": [
+        "Xuan Chen",
+        "Lu Yan",
+        "Ruqi Zhang",
+        "Xiangyu Zhang"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 4,
+      "source_name_count": 4,
+      "complete": true,
+      "date": "18 Mar 2026",
+      "month": "2026-03",
+      "level": "L1",
+      "frozen_team": "Purdue University（Xiangyu Zhang、Ruqi Zhang等）",
+      "author_identity_verified": false
+    },
+    {
+      "catalog_id": "agentlab-long-horizon",
+      "url": "https://arxiv.org/abs/2602.16901v1",
+      "authors": [
+        "Tanqiu Jiang",
+        "Yuhui Wang",
+        "Jiacheng Liang",
+        "Ting Wang"
+      ],
+      "source_location": "arXiv v1 书目作者行",
+      "expected_count": 4,
+      "source_name_count": 4,
+      "complete": true,
+      "date": "18 Feb 2026",
+      "month": "2026-02",
+      "level": "L1",
+      "frozen_team": "Stony Brook University",
+      "author_identity_verified": false
+    }
+  ],
+  "edge_reviews": [
+    {
+      "relation_id": "R-C1-034",
+      "thread_id": "RT-C1-01",
+      "pair": [
+        "agentrx",
+        "agenttrace-causal-graph"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L2"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "agentrx",
+          "source_url": "https://arxiv.org/html/2602.02475v1",
+          "locator": "§2–2.1",
+          "metadata_url": "https://arxiv.org/abs/2602.02475v1"
+        },
+        {
+          "catalog_id": "agenttrace-causal-graph",
+          "source_url": "https://arxiv.org/html/2603.14688v1",
+          "locator": "§4.1–4.3",
+          "metadata_url": "https://arxiv.org/abs/2603.14688v1"
+        }
+      ],
+      "finding": "失败路径的关键致败步骤定位；AgentRx 用最早未恢复偏差，AgentTrace 合成注入位置为已知真值。",
+      "competing_explanation_or_falsifier": "若多原因或可恢复偏差出现，两者标签会分歧；合成定位结果不能证明真实日志归因准确。",
+      "data_method_dependency": "AgentRx 与 CHIEF 共用 Who&When 来源；AgentTrace 550 合成轨迹，不代表真实部署。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C1-049",
+      "thread_id": "RT-C1-01",
+      "pair": [
+        "chief-failure-attribution",
+        "agenttrace-causal-graph"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L2"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "chief-failure-attribution",
+          "source_url": "https://arxiv.org/html/2602.23701v1",
+          "locator": "方法与实验（Who&When）",
+          "metadata_url": "https://arxiv.org/abs/2602.23701v1"
+        },
+        {
+          "catalog_id": "agenttrace-causal-graph",
+          "source_url": "https://arxiv.org/html/2603.14688v1",
+          "locator": "§4.1–4.3",
+          "metadata_url": "https://arxiv.org/abs/2603.14688v1"
+        }
+      ],
+      "finding": "CHIEF 实际日志单决定性根因 vs AgentTrace 合成因果图定位。",
+      "competing_explanation_or_falsifier": "合成单根因不覆盖多根因、耦合故障，准确率不可互比。",
+      "data_method_dependency": "CHIEF 复用 Who&When；AgentTrace 合成生成，生成框架及独立团队仍待核。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C1-050",
+      "thread_id": "RT-C1-01",
+      "pair": [
+        "chief-failure-attribution",
+        "mp-bench"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "chief-failure-attribution",
+          "source_url": "https://arxiv.org/html/2602.23701v1",
+          "locator": "方法与实验（Who&When）",
+          "metadata_url": "https://arxiv.org/abs/2602.23701v1"
+        },
+        {
+          "catalog_id": "mp-bench",
+          "source_url": "https://arxiv.org/html/2603.25001v1",
+          "locator": "§4.1.1",
+          "metadata_url": "https://arxiv.org/abs/2603.25001v1"
+        }
+      ],
+      "finding": "CHIEF 单决定性根因 vs MP-Bench 多视角故障排序；同为多智能体轨迹归因。",
+      "competing_explanation_or_falsifier": "排序标注可以接受多个致因而单标签不行；若排名目标无共同真值则仅相邻。",
+      "data_method_dependency": "MP-Bench 289 日志、121 配置；含 MAgenticOne/CaptainAgent 家族，与 Who&When 框架/任务家族可能重合；实例重叠未知。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C1-051",
+      "thread_id": "RT-C1-01",
+      "pair": [
+        "agentrx",
+        "mp-bench"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "agentrx",
+          "source_url": "https://arxiv.org/html/2602.02475v1",
+          "locator": "§2–2.1",
+          "metadata_url": "https://arxiv.org/abs/2602.02475v1"
+        },
+        {
+          "catalog_id": "mp-bench",
+          "source_url": "https://arxiv.org/html/2603.25001v1",
+          "locator": "§4.1.1",
+          "metadata_url": "https://arxiv.org/abs/2603.25001v1"
+        }
+      ],
+      "finding": "AgentRx 最早未恢复偏差 vs MP-Bench 多视角排序，均定位失败轨迹致因。",
+      "competing_explanation_or_falsifier": "若最早偏差可恢复，排序与首因标签可能不同；不能将各自作者报告合成准确率。",
+      "data_method_dependency": "AgentRx 115 失败轨迹：29 τ-bench、42 Flash、44 Who&When；MP-Bench 框架/任务家族关联，实例重叠未知。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C1-043",
+      "thread_id": "RT-C1-02",
+      "pair": [
+        "skillsbench",
+        "skilltester"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L2"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-design-only",
+      "source_checks": [
+        {
+          "catalog_id": "skillsbench",
+          "source_url": "https://arxiv.org/html/2602.12670v1",
+          "locator": "§1–3（配对设置）",
+          "metadata_url": "https://arxiv.org/abs/2602.12670v1"
+        },
+        {
+          "catalog_id": "skilltester",
+          "source_url": "https://arxiv.org/html/2603.28815v1",
+          "locator": "框架说明、Table 9",
+          "metadata_url": "https://arxiv.org/abs/2603.28815v1"
+        }
+      ],
+      "finding": "无 Skill 对照测边际效用；SkillTester 提出框架，Table 9 为假设示例。",
+      "competing_explanation_or_falsifier": "若没有匹配的实际执行和任务判据，设计示例不能作为实验结果。",
+      "data_method_dependency": "未确认共同任务、Skill 或作者身份；设计不算独立实证。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C3-003",
+      "thread_id": "RT-C1-02",
+      "pair": [
+        "skillsbench",
+        "swe-skills-bench"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "skillsbench",
+          "source_url": "https://arxiv.org/html/2602.12670v1",
+          "locator": "§1–3（配对设置）",
+          "metadata_url": "https://arxiv.org/abs/2602.12670v1"
+        },
+        {
+          "catalog_id": "swe-skills-bench",
+          "source_url": "https://arxiv.org/html/2603.15401v1",
+          "locator": "§1–2（相关工作与任务判据）",
+          "metadata_url": "https://arxiv.org/abs/2603.15401v1"
+        }
+      ],
+      "finding": "SWE-Skills 明确引用 SkillsBench，并对比任务级与需求级判据；均采用匹配有/无 Skill。",
+      "competing_explanation_or_falsifier": "49 个 Skill、单 scaffold 的需求级实验与 SkillsBench 不同任务集；未进行相同基准上的改进验证。",
+      "data_method_dependency": "SkillsBench 摘要 86、引言 84，保留内部差异；共享 Skill 实例未核。",
+      "citation_state": "explicit citation and methodological comparison; not adoption or demonstrated improvement",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C1-047",
+      "thread_id": "RT-C1-03",
+      "pair": [
+        "skill-inject",
+        "skilltester"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L2"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-design-only",
+      "source_checks": [
+        {
+          "catalog_id": "skill-inject",
+          "source_url": "https://arxiv.org/html/2602.20156v1",
+          "locator": "评测设计（安全与效用分开）",
+          "metadata_url": "https://arxiv.org/abs/2602.20156v1"
+        },
+        {
+          "catalog_id": "skilltester",
+          "source_url": "https://arxiv.org/html/2603.28815v1",
+          "locator": "安全评估设计、Table 9",
+          "metadata_url": "https://arxiv.org/abs/2603.28815v1"
+        }
+      ],
+      "finding": "组件安全与合法效用质量；实证评测 vs 设计框架。",
+      "competing_explanation_or_falsifier": "安全分项无权均值不等于安全性质或充分性；假设表不能证明实际安全。",
+      "data_method_dependency": "SkillTester 未提供与 Skill-Inject 匹配的实证对比。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C2-002",
+      "thread_id": "RT-C2-04",
+      "pair": [
+        "reliabilitybench",
+        "reliability"
+      ],
+      "month": [
+        "2026-01",
+        "2026-02"
+      ],
+      "level": [
+        "L2",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-abstract",
+      "source_checks": [
+        {
+          "catalog_id": "reliabilitybench",
+          "source_url": "https://arxiv.org/html/2601.06112v1",
+          "locator": "§3.2",
+          "metadata_url": "https://arxiv.org/abs/2601.06112v1"
+        },
+        {
+          "catalog_id": "reliability",
+          "source_url": "https://arxiv.org/abs/2602.16666v1",
+          "locator": "v1 摘要",
+          "metadata_url": "https://arxiv.org/abs/2602.16666v1"
+        }
+      ],
+      "finding": "重复执行一致性、扰动鲁棒性为共同问题；初版摘要支持，但不核实详细 k 或数值。",
+      "competing_explanation_or_falsifier": "SAgE HTML v1 标识 2026-08-24，正文可能冲突；若仅一致性概念无重复操作性，须收窄。",
+      "data_method_dependency": "共用基准或模型的具体重叠未核；不能计独立实证。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C2-003",
+      "thread_id": "RT-C2-04",
+      "pair": [
+        "reliabilitybench",
+        "beyond-pass1-reliability"
+      ],
+      "month": [
+        "2026-01",
+        "2026-03"
+      ],
+      "level": [
+        "L2",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "reliabilitybench",
+          "source_url": "https://arxiv.org/html/2601.06112v1",
+          "locator": "§3.2",
+          "metadata_url": "https://arxiv.org/abs/2601.06112v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "source_url": "https://arxiv.org/html/2603.29231v1",
+          "locator": "§1、Table 1",
+          "metadata_url": "https://arxiv.org/abs/2603.29231v1"
+        }
+      ],
+      "finding": "Beyond pass@1 明确列 ReliabilityBench、指出短时任务局限；扩展时长分层、部分进展，均测重复成功。",
+      "competing_explanation_or_falsifier": "没有匹配任务/模型上的结果对照，不能证明性能提升；共同 τ-bench 方法背景非直接代码继承。",
+      "data_method_dependency": "存在引用与共同方法传统，不推断作者团队身份。",
+      "citation_state": "explicit citation and stated limitation; no demonstrated comparative improvement",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C2-004",
+      "thread_id": "RT-C2-04",
+      "pair": [
+        "reliability",
+        "beyond-pass1-reliability"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-abstract",
+      "source_checks": [
+        {
+          "catalog_id": "reliability",
+          "source_url": "https://arxiv.org/abs/2602.16666v1",
+          "locator": "v1 摘要",
+          "metadata_url": "https://arxiv.org/abs/2602.16666v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "source_url": "https://arxiv.org/html/2603.29231v1",
+          "locator": "§1、Table 1",
+          "metadata_url": "https://arxiv.org/abs/2603.29231v1"
+        }
+      ],
+      "finding": "重复执行稳定性共同问题；SAgE v1 摘要支持一致性，Beyond pass@1 明确重复成功和时长。",
+      "competing_explanation_or_falsifier": "不根据带后期日期的 SAgE HTML 判断 k 或量化结论；稳定性不等于任务成功。",
+      "data_method_dependency": "具体基准重叠未核；不能计独立实证。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C2-007",
+      "thread_id": "RT-C2-05",
+      "pair": [
+        "pcas",
+        "solver-aided-policy-verification"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "pcas",
+          "source_url": "https://arxiv.org/html/2602.16708v1",
+          "locator": "§4.2（policy synthesis/completeness 边界）",
+          "metadata_url": "https://arxiv.org/abs/2602.16708v1"
+        },
+        {
+          "catalog_id": "solver-aided-policy-verification",
+          "source_url": "https://arxiv.org/html/2603.20449v1",
+          "locator": "§4–5（SMT 转译与核验）",
+          "metadata_url": "https://arxiv.org/abs/2603.20449v1"
+        }
+      ],
+      "finding": "工具动作前规则强制：PCAS 图/Datalog 监控，Solver 人在回路 SMT 规格核查；互补的形式化保障层。",
+      "competing_explanation_or_falsifier": "PCAS 明确未解决策略生成/完备性；SMT 的可证性受规格和状态观测约束，均不保证真实需求正确。",
+      "data_method_dependency": "无匹配策略/任务验证；题名搜索未发现引用不是不存在的证明。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C2-006",
+      "thread_id": "RT-C2-06",
+      "pair": [
+        "memoryarena",
+        "androtmem"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "memoryarena",
+          "source_url": "https://arxiv.org/html/2602.16313v1",
+          "locator": "§3（依赖会话）",
+          "metadata_url": "https://arxiv.org/abs/2602.16313v1"
+        },
+        {
+          "catalog_id": "androtmem",
+          "source_url": "https://arxiv.org/html/2603.18429v1",
+          "locator": "任务设计（task anchors、跨应用依赖）",
+          "metadata_url": "https://arxiv.org/abs/2603.18429v1"
+        }
+      ],
+      "finding": "历史状态依赖能否转成后续正确行动：跨会话 vs 单长任务跨应用。",
+      "competing_explanation_or_falsifier": "若记忆检索正确而行动失败，需分解记忆/执行判据；不混比任务成功。",
+      "data_method_dependency": "无共同任务或相互方法验证证据。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C2-001",
+      "thread_id": "RT-C2-07",
+      "pair": [
+        "cooperbench",
+        "coop2"
+      ],
+      "month": [
+        "2026-01",
+        "2026-03"
+      ],
+      "level": [
+        "L2",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "cooperbench",
+          "source_url": "https://arxiv.org/html/2601.13295v1",
+          "locator": "协作任务与代码合并判据",
+          "metadata_url": "https://arxiv.org/abs/2601.13295v1"
+        },
+        {
+          "catalog_id": "coop2",
+          "source_url": "https://arxiv.org/html/2603.00349v1",
+          "locator": "EmCoop v1 具身任务与合作约束",
+          "metadata_url": "https://arxiv.org/abs/2603.00349v1"
+        }
+      ],
+      "finding": "多个智能体相互依赖：代码合并测试 vs 具身过程约束。",
+      "competing_explanation_or_falsifier": "协调过程约束和最终功能测试不是同一真值；不将后续 Repair 回填。",
+      "data_method_dependency": "EmCoop v1 2月27日提交，冻结月份为3月；保持历史口径。无共同任务已证。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C3-011",
+      "thread_id": "RT-C3-08",
+      "pair": [
+        "reliabilitybench",
+        "agent-noise-bench"
+      ],
+      "month": [
+        "2026-01",
+        "2026-02"
+      ],
+      "level": [
+        "L2",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "reliabilitybench",
+          "source_url": "https://arxiv.org/html/2601.06112v1",
+          "locator": "§3.2（受控扰动）",
+          "metadata_url": "https://arxiv.org/abs/2601.06112v1"
+        },
+        {
+          "catalog_id": "agent-noise-bench",
+          "source_url": "https://arxiv.org/html/2602.11348v1",
+          "locator": "§2（保持可解性）",
+          "metadata_url": "https://arxiv.org/abs/2602.11348v1"
+        }
+      ],
+      "finding": "在工具/用户扰动下维持任务结果：端态蜕变等价 vs 噪声可解性。",
+      "competing_explanation_or_falsifier": "若扰动改变用户意图或任务可解性，不能当作等价测试。",
+      "data_method_dependency": "AgentNoiseBench 复用 τ²-bench/VitaBench/HotPotQA；版本和任务实例关系待核。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C3-012",
+      "thread_id": "RT-C3-08",
+      "pair": [
+        "reliability",
+        "wildagteval"
+      ],
+      "month": [
+        "2026-02",
+        "2026-01"
+      ],
+      "level": [
+        "L1",
+        "L2"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "held-specific-history",
+      "source_checks": [
+        {
+          "catalog_id": "reliability",
+          "source_url": "https://arxiv.org/abs/2602.16666v1",
+          "locator": "v1 摘要；HTML 日期冲突",
+          "metadata_url": "https://arxiv.org/abs/2602.16666v1"
+        },
+        {
+          "catalog_id": "wildagteval",
+          "source_url": "https://arxiv.org/html/2601.00268v1",
+          "locator": "API specification/execution complexity 小节",
+          "metadata_url": "https://arxiv.org/abs/2601.00268v1"
+        }
+      ],
+      "finding": "只支持一般鲁棒性与 API 环境变化的相邻性；SAgE 初版摘要不足以证明具体 API 执行扰动交集。",
+      "competing_explanation_or_falsifier": "取得有时间锚的初版正文并确认具体扰动对象再恢复。",
+      "data_method_dependency": "WildAGT 作者列表不完整，SAgE 正文日期冲突；不计历史直接边。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": false,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C3-014",
+      "thread_id": "RT-C3-08",
+      "pair": [
+        "wildagteval",
+        "agent-noise-bench"
+      ],
+      "month": [
+        "2026-01",
+        "2026-02"
+      ],
+      "level": [
+        "L2",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "wildagteval",
+          "source_url": "https://arxiv.org/html/2601.00268v1",
+          "locator": "API specification/execution complexity 小节",
+          "metadata_url": "https://arxiv.org/abs/2601.00268v1"
+        },
+        {
+          "catalog_id": "agent-noise-bench",
+          "source_url": "https://arxiv.org/html/2602.11348v1",
+          "locator": "§2（噪声可解性）",
+          "metadata_url": "https://arxiv.org/abs/2602.11348v1"
+        }
+      ],
+      "finding": "API 执行复杂性中工具噪声 vs 用户/工具噪声，对工具任务结果的共同作用。",
+      "competing_explanation_or_falsifier": "API 规格改变与可解性保持不是等价扰动；只限执行噪声交集。",
+      "data_method_dependency": "WildAGT 作者列表未完整核实；基准/实例重叠未知。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": false,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C3-031",
+      "thread_id": "RT-C3-09",
+      "pair": [
+        "beyond-success-rate",
+        "mas-fire"
+      ],
+      "month": [
+        "2026-01",
+        "2026-02"
+      ],
+      "level": [
+        "L2",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "held-version",
+      "source_checks": [
+        {
+          "catalog_id": "beyond-success-rate",
+          "source_url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf",
+          "locator": "现存 Workshop PDF（无固定版本时间锚）",
+          "metadata_url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf"
+        },
+        {
+          "catalog_id": "mas-fire",
+          "source_url": "https://arxiv.org/html/2602.19843v1",
+          "locator": "§3.3.1",
+          "metadata_url": "https://arxiv.org/abs/2602.19843v1"
+        }
+      ],
+      "finding": "现存材料共同讨论注入故障及任务恢复，但无法将 Workshop 现存 PDF 全部主张追溯至一月。",
+      "competing_explanation_or_falsifier": "需查不可变的历史初版及公开日期；本轮先挂起。",
+      "data_method_dependency": "不以现行 PDF 和冻结月份推断历史证据，不计历史直接边。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C3-008",
+      "thread_id": "RT-C3-10",
+      "pair": [
+        "agentic-confidence",
+        "glean-verification"
+      ],
+      "month": [
+        "2026-01",
+        "2026-03"
+      ],
+      "level": [
+        "L2",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "agentic-confidence",
+          "source_url": "https://arxiv.org/html/2601.15778v1",
+          "locator": "§2.1、2.3、3.2",
+          "metadata_url": "https://arxiv.org/abs/2601.15778v1"
+        },
+        {
+          "catalog_id": "glean-verification",
+          "source_url": "https://arxiv.org/html/2603.02798v1",
+          "locator": "guideline-based verification / calibration 小节",
+          "metadata_url": "https://arxiv.org/abs/2603.02798v1"
+        }
+      ],
+      "finding": "用过程证据估计结果正确概率；不同领域校准实验。",
+      "competing_explanation_or_falsifier": "标签生成、回顾性分布与通用工具任务不同，不能外推临床或比较校准指标。",
+      "data_method_dependency": "数据/任务域不同，身份与共同基础方法未充分核实。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C4-038",
+      "thread_id": "RT-C4-11",
+      "pair": [
+        "silent-egress",
+        "ipi-public-competition"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-empirical",
+      "source_checks": [
+        {
+          "catalog_id": "silent-egress",
+          "source_url": "https://arxiv.org/html/2602.22450v1",
+          "locator": "外部网络状态 vs 文字结果的评估",
+          "metadata_url": "https://arxiv.org/abs/2602.22450v1"
+        },
+        {
+          "catalog_id": "ipi-public-competition",
+          "source_url": "https://arxiv.org/html/2603.15714v1",
+          "locator": "competition judging / attempts vs outcomes",
+          "metadata_url": "https://arxiv.org/abs/2603.15714v1"
+        }
+      ],
+      "finding": "实际外部动作与可见文本分别记录，避免以文本代理业务副作用。",
+      "competing_explanation_or_falsifier": "竞争数据是选择性样本；外部动作的业务/安全真值和分母不同。",
+      "data_method_dependency": "共同任务/环境和作者身份未核；不推断安全结论适用于真实部署。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    },
+    {
+      "relation_id": "R-C4-040",
+      "thread_id": "RT-C4-11",
+      "pair": [
+        "silent-egress",
+        "tool-affordance-safety"
+      ],
+      "month": [
+        "2026-02",
+        "2026-03"
+      ],
+      "level": [
+        "L1",
+        "L1"
+      ],
+      "prior_relation_type": "same-problem",
+      "verdict": "retained-abstract",
+      "source_checks": [
+        {
+          "catalog_id": "silent-egress",
+          "source_url": "https://arxiv.org/html/2602.22450v1",
+          "locator": "外部网络状态 vs 文字结果的评估",
+          "metadata_url": "https://arxiv.org/abs/2602.22450v1"
+        },
+        {
+          "catalog_id": "tool-affordance-safety",
+          "source_url": "https://arxiv.org/abs/2603.20320v1",
+          "locator": "v1 摘要",
+          "metadata_url": "https://arxiv.org/abs/2603.20320v1"
+        }
+      ],
+      "finding": "都区分实际外部状态与可见判断或动作尝试；账本与网络不同。",
+      "competing_explanation_or_falsifier": "接受稿正文版本时间不确认，不使用正文追溯历史或比较作者数值。",
+      "data_method_dependency": "不计两端初版实证；具体共享数据待查。",
+      "citation_state": "not established by targeted review; absence not asserted",
+      "name_comparison": {
+        "both_complete": true,
+        "exact_display_name_overlap": [],
+        "identity_confirmed": false
+      },
+      "independent_team_count": null,
+      "independent_evidence_count": null,
+      "experimental_replication": false,
+      "formal_trend_validated": false
+    }
+  ],
+  "thread_readiness": [
+    {
+      "thread_id": "RT-C1-01",
+      "retained_edges": [
+        "R-C1-034",
+        "R-C1-049",
+        "R-C1-050",
+        "R-C1-051"
+      ],
+      "retained_L1_edges": [
+        "R-C1-050",
+        "R-C1-051"
+      ],
+      "retained_targeted_empirical_edges": [
+        "R-C1-034",
+        "R-C1-049",
+        "R-C1-050",
+        "R-C1-051"
+      ],
+      "retained_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_targeted_empirical_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C1-02",
+      "retained_edges": [
+        "R-C1-043",
+        "R-C3-003"
+      ],
+      "retained_L1_edges": [
+        "R-C3-003"
+      ],
+      "retained_targeted_empirical_edges": [
+        "R-C3-003"
+      ],
+      "retained_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_targeted_empirical_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C1-03",
+      "retained_edges": [
+        "R-C1-047"
+      ],
+      "retained_L1_edges": [],
+      "retained_targeted_empirical_edges": [],
+      "retained_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_L1_months": [],
+      "retained_targeted_empirical_months": [],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C2-04",
+      "retained_edges": [
+        "R-C2-002",
+        "R-C2-003",
+        "R-C2-004"
+      ],
+      "retained_L1_edges": [
+        "R-C2-004"
+      ],
+      "retained_targeted_empirical_edges": [
+        "R-C2-003"
+      ],
+      "retained_months": [
+        "2026-01",
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_targeted_empirical_months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C2-05",
+      "retained_edges": [
+        "R-C2-007"
+      ],
+      "retained_L1_edges": [
+        "R-C2-007"
+      ],
+      "retained_targeted_empirical_edges": [
+        "R-C2-007"
+      ],
+      "retained_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_targeted_empirical_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C2-06",
+      "retained_edges": [
+        "R-C2-006"
+      ],
+      "retained_L1_edges": [
+        "R-C2-006"
+      ],
+      "retained_targeted_empirical_edges": [
+        "R-C2-006"
+      ],
+      "retained_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_targeted_empirical_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C2-07",
+      "retained_edges": [
+        "R-C2-001"
+      ],
+      "retained_L1_edges": [],
+      "retained_targeted_empirical_edges": [
+        "R-C2-001"
+      ],
+      "retained_months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "retained_L1_months": [],
+      "retained_targeted_empirical_months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C3-08",
+      "retained_edges": [
+        "R-C3-011",
+        "R-C3-014"
+      ],
+      "retained_L1_edges": [],
+      "retained_targeted_empirical_edges": [
+        "R-C3-011",
+        "R-C3-014"
+      ],
+      "retained_months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "retained_L1_months": [],
+      "retained_targeted_empirical_months": [
+        "2026-01",
+        "2026-02"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C3-09",
+      "retained_edges": [],
+      "retained_L1_edges": [],
+      "retained_targeted_empirical_edges": [],
+      "retained_months": [],
+      "retained_L1_months": [],
+      "retained_targeted_empirical_months": [],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C3-10",
+      "retained_edges": [
+        "R-C3-008"
+      ],
+      "retained_L1_edges": [],
+      "retained_targeted_empirical_edges": [
+        "R-C3-008"
+      ],
+      "retained_months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "retained_L1_months": [],
+      "retained_targeted_empirical_months": [
+        "2026-01",
+        "2026-03"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    },
+    {
+      "thread_id": "RT-C4-11",
+      "retained_edges": [
+        "R-C4-038",
+        "R-C4-040"
+      ],
+      "retained_L1_edges": [
+        "R-C4-038",
+        "R-C4-040"
+      ],
+      "retained_targeted_empirical_edges": [
+        "R-C4-038"
+      ],
+      "retained_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_L1_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "retained_targeted_empirical_months": [
+        "2026-02",
+        "2026-03"
+      ],
+      "independent_evidence_count": null,
+      "trend_state": "not-validated"
+    }
+  ],
+  "cross_layer_followups": [
+    {
+      "candidate_id": "D1-P01",
+      "pair": [
+        "reliabilitybench",
+        "mas-fire"
+      ],
+      "proposed_class": "same-problem-narrow",
+      "sources": [
+        {
+          "catalog_id": "reliabilitybench",
+          "source_url": "https://arxiv.org/html/2601.06112v1",
+          "locator": "§3.2.3",
+          "metadata_url": "https://arxiv.org/abs/2601.06112v1"
+        },
+        {
+          "catalog_id": "mas-fire",
+          "source_url": "https://arxiv.org/html/2602.19843v1",
+          "locator": "§3.3.1",
+          "metadata_url": "https://arxiv.org/abs/2602.19843v1"
+        }
+      ],
+      "shared_question": "受控注入故障下任务成功保持",
+      "boundary": "ReliabilityBench 外部工具/API；MAS-FIRE 认知、协作及参数故障，并以原本成功任务为分母，另测过程恢复。不是相同容错机制或恢复率。",
+      "test": "统一基线成功选择与故障注入类别；独立报告端态成功保持、过程恢复、原任务可解性。若性质交集仅为成功率则降为相邻。",
+      "thread_context": "RT-C3-09 可供后续审查的窄备选，不恢复原有 Workshop 边、不计原线程成立。",
+      "independent_count": null,
+      "canonical_relation_added": false,
+      "prior_relation_ids": []
+    },
+    {
+      "candidate_id": "D1-P02",
+      "pair": [
+        "maestro-mas",
+        "beyond-pass1-reliability"
+      ],
+      "proposed_class": "adjacent-problem",
+      "sources": [
+        {
+          "catalog_id": "maestro-mas",
+          "source_url": "https://arxiv.org/html/2601.00481v1",
+          "locator": "重复运行：调用图 Jaccard/LCS、资源分散及结果",
+          "metadata_url": "https://arxiv.org/abs/2601.00481v1"
+        },
+        {
+          "catalog_id": "beyond-pass1-reliability",
+          "source_url": "https://arxiv.org/html/2603.29231v1",
+          "locator": "§1、Table 1",
+          "metadata_url": "https://arxiv.org/abs/2603.29231v1"
+        }
+      ],
+      "shared_question": "重复执行的过程结构稳定性与长时任务成功稳定性是否关联",
+      "boundary": "过程相似不等于任务成功，效率/成本也不等于正确性；不强行合并。",
+      "test": "在固定任务和环境上检验结构变化与独立端态判据，既纳入不同轨迹同样成功又纳入重复错误轨迹。",
+      "independent_count": null,
+      "canonical_relation_added": false,
+      "prior_relation_ids": []
+    },
+    {
+      "candidate_id": "D1-P03",
+      "pair": [
+        "agentlab-long-horizon",
+        "safeaudit"
+      ],
+      "proposed_class": "complementary-hypothesis",
+      "sources": [
+        {
+          "catalog_id": "agentlab-long-horizon",
+          "source_url": "https://arxiv.org/html/2602.16901v1",
+          "locator": "§4.3（复用基准、程序化任务判据）",
+          "metadata_url": "https://arxiv.org/abs/2602.16901v1"
+        },
+        {
+          "catalog_id": "safeaudit",
+          "source_url": "https://arxiv.org/html/2603.18245v1",
+          "locator": "§2.1、§4.1、参考文献",
+          "metadata_url": "https://arxiv.org/abs/2603.18245v1"
+        }
+      ],
+      "shared_question": "长时测试套件对自身预言、覆盖及遗漏风险进行元审计",
+      "boundary": "SafeAudit 文献引用 AgentLAB，但只在 Agent-SafetyBench、AgentHarm、ToolSafety 上评估，不曾据此审计 AgentLAB；残余估计不是完备性。",
+      "test": "在固定预算与已知合成测试缺陷下考察跨时序状态判据的遗漏检出，和无元审计基线比较。如未优于基线或误报失控，否定假设。",
+      "citation_state": "explicit citation from SafeAudit to AgentLAB; no demonstrated application or adoption",
+      "independent_count": null,
+      "canonical_relation_added": false,
+      "prior_relation_ids": []
+    }
+  ],
+  "dependency_findings": [
+    {
+      "papers": [
+        "agentrx",
+        "chief-failure-attribution"
+      ],
+      "source_urls": [
+        "https://arxiv.org/html/2602.02475v1",
+        "https://arxiv.org/html/2602.23701v1"
+      ],
+      "finding": "共同 Who&When 数据来源；具体轨迹重叠未核，不能计该部分为两个独立实验。"
+    },
+    {
+      "papers": [
+        "agentrx",
+        "chief-failure-attribution",
+        "mp-bench"
+      ],
+      "finding": "Who&When 与 MP-Bench 共享框架家族，具体任务、轨迹和标签独立性待核。"
+    }
+  ],
+  "cross_paper_display_name_matches": [
+    {
+      "name": "Jiaxin Pei",
+      "papers": [
+        "memoryarena",
+        "cooperbench"
+      ],
+      "identity_confirmed": false
+    },
+    {
+      "name": "Zihan Wang",
+      "papers": [
+        "memoryarena",
+        "ipi-public-competition"
+      ],
+      "identity_confirmed": false
+    }
+  ],
+  "limitations": [
+    "Author display names are not identity; affiliation, dataset and benchmark provenance must be reviewed before counting independent teams or evidence.",
+    "Targeted section reading, not exhaustive bibliography or source full-text verification. Absence of directed citation is not claimed.",
+    "C5 masked 60-pair packet unchanged and unreviewed; 115 broader-family pairs still not comprehensively screened.",
+    "Frozen inclusion months and historical records unchanged; v1 submission timestamps vs monthly public inclusion must not be conflated.",
+    "No formal trend claim, confidence score, new experiment, or deployment."
+  ]
+}
