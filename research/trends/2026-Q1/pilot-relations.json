@@ -1,0 +1,941 @@
+{
+  "version": 1,
+  "status": "exploratory-single-editor",
+  "sample": "pilot-features.json",
+  "scope": "48 cross-month unordered pairs; 18 within-month pairs omitted; relation labels are editorial evaluation, not independent truth.",
+  "rule_A": "Jaccard over frozen broad topics; sort desc, then lexicographic pair key",
+  "rule_B": "TF-IDF cosine of retrieved v1 titles and abstract excerpts; English unigram /[a-z][a-z-]{2,}/g lowercased; stopwords listed; sublinear tf=1+ln(n), idf=1+ln((1+12)/(1+df)), L2 normalization; same lexical tie break. Not embeddings; abstract cutoff at first heading/metadata. Source text not archived; score reproduction depends on retrieval version.",
+  "stopwords": [
+    "a",
+    "an",
+    "the",
+    "and",
+    "or",
+    "but",
+    "for",
+    "to",
+    "of",
+    "in",
+    "on",
+    "at",
+    "by",
+    "as",
+    "from",
+    "with",
+    "that",
+    "this",
+    "these",
+    "those",
+    "it",
+    "its",
+    "their",
+    "our",
+    "we",
+    "are",
+    "is",
+    "be",
+    "been",
+    "was",
+    "were",
+    "can",
+    "could",
+    "should",
+    "may",
+    "might",
+    "will",
+    "would",
+    "not",
+    "no",
+    "have",
+    "has",
+    "had",
+    "do",
+    "does",
+    "did",
+    "such",
+    "than",
+    "across",
+    "using",
+    "use",
+    "into",
+    "which",
+    "what",
+    "when",
+    "how",
+    "also",
+    "both",
+    "each",
+    "more",
+    "other",
+    "all",
+    "over",
+    "through",
+    "under"
+  ],
+  "rule_C": "Any shared controlled problem facet (two facets per paper); then distinguish same-problem, complementary, adjacent-not-confirmed, no-direct-relation-observed on review. Do not treat shared facet as confirmed relation.",
+  "label_rule": "Same problem or complementary with explicit rationale considered editorial positive; complement is proposed analytical relationship, not experimentally verified combination. Adjacent or no-direct-relation-observed not positives; the latter is lack of sufficient evidence, not proven unrelated.",
+  "comparison": "k chosen as number of C candidates (10), exploratory equal budget; A Jaccard boundary tie makes 6–7 positives possible. Same editor devised facets and labels, not blind, label leakage probable. No population inference.",
+  "stats": {
+    "total": 48,
+    "reference_positive": 10,
+    "k": 10,
+    "A": {
+      "selected": 10,
+      "positives": 7,
+      "nonpositive": 3,
+      "missed": 3
+    },
+    "B": {
+      "selected": 10,
+      "positives": 5,
+      "nonpositive": 5,
+      "missed": 5
+    },
+    "C": {
+      "selected": 10,
+      "positives": 9,
+      "nonpositive": 1,
+      "missed": 1
+    }
+  },
+  "pairs": [
+    {
+      "pair": [
+        "aema",
+        "agentrx"
+      ],
+      "key": "aema|agentrx",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "complementary",
+      "reason": "分步评价产出和违例定位共享可审计过程判据；目标从质量评估扩展至定位；组合效果未知",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": true,
+      "tag_score": 0.2,
+      "lexical_score": 0.09313593
+    },
+    {
+      "pair": [
+        "aema",
+        "mas-fire"
+      ],
+      "key": "aema|mas-fire",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对多智能体评估器的评价过程覆盖和评分一致性、多智能体架构的故障注入及传播、恢复；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": true,
+      "positive": false,
+      "tag_score": 0,
+      "lexical_score": 0.10105211
+    },
+    {
+      "pair": [
+        "aema",
+        "skillsbench"
+      ],
+      "key": "aema|skillsbench",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对多智能体评估器的评价过程覆盖和评分一致性、Agent Skill的增量功能是否有效；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.4,
+      "lexical_score": 0.02268451
+    },
+    {
+      "pair": [
+        "aema",
+        "skill-inject"
+      ],
+      "key": "aema|skill-inject",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对多智能体评估器的评价过程覆盖和评分一致性、第三方Skill的组件授权安全及合法效用；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.4,
+      "lexical_score": 0.03413538
+    },
+    {
+      "pair": [
+        "aema",
+        "procedure-aware-eval"
+      ],
+      "key": "aema|procedure-aware-eval",
+      "shared_facets": [
+        "process_validity"
+      ],
+      "structured_candidate": true,
+      "editor_label": "same-problem",
+      "reason": "分步过程质量与终态不足；AEMA通用分步评分，PAE业务程序门控，不是直接改进",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": false,
+      "positive": true,
+      "tag_score": 1,
+      "lexical_score": 0.05282621
+    },
+    {
+      "pair": [
+        "aema",
+        "agenttrace-causal-graph"
+      ],
+      "key": "aema|agenttrace-causal-graph",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对多智能体评估器的评价过程覆盖和评分一致性、多智能体日志依赖图的跨Agent故障根因定位；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": true,
+      "positive": false,
+      "tag_score": 0,
+      "lexical_score": 0.12751921
+    },
+    {
+      "pair": [
+        "aema",
+        "skilltester"
+      ],
+      "key": "aema|skilltester",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对多智能体评估器的评价过程覆盖和评分一致性、Agent Skill的功能增量与安全并列；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.03166187
+    },
+    {
+      "pair": [
+        "aema",
+        "safeaudit"
+      ],
+      "key": "aema|safeaudit",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "adjacent-not-confirmed",
+      "reason": "过程评分框架与覆盖审计是不同层次",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.33333333,
+      "lexical_score": 0.08712761
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agentrx"
+      ],
+      "key": "agentrx|gaming-the-judge",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对基于轨迹的模型裁判的评判受自述影响、失败执行轨迹的定位首个不可恢复故障；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.2,
+      "lexical_score": 0.06884408
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "mas-fire"
+      ],
+      "key": "gaming-the-judge|mas-fire",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对基于轨迹的模型裁判的评判受自述影响、多智能体架构的故障注入及传播、恢复；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": true,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.11824339
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skillsbench"
+      ],
+      "key": "gaming-the-judge|skillsbench",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对基于轨迹的模型裁判的评判受自述影响、Agent Skill的增量功能是否有效；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.4,
+      "lexical_score": 0.05108214
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skill-inject"
+      ],
+      "key": "gaming-the-judge|skill-inject",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对基于轨迹的模型裁判的评判受自述影响、第三方Skill的组件授权安全及合法效用；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.4,
+      "lexical_score": 0.06245981
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "procedure-aware-eval"
+      ],
+      "key": "gaming-the-judge|procedure-aware-eval",
+      "shared_facets": [
+        "behavior_evidence"
+      ],
+      "structured_candidate": true,
+      "editor_label": "complementary",
+      "reason": "可观察证据约束裁判 vs 终态与过程完整性联合检查；两类错误不同，可互补，不认定继承",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": true,
+      "tag_score": 0.5,
+      "lexical_score": 0.06282326
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agenttrace-causal-graph"
+      ],
+      "key": "agenttrace-causal-graph|gaming-the-judge",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对基于轨迹的模型裁判的评判受自述影响、多智能体日志依赖图的跨Agent故障根因定位；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.2,
+      "lexical_score": 0.03466971
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skilltester"
+      ],
+      "key": "gaming-the-judge|skilltester",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对基于轨迹的模型裁判的评判受自述影响、Agent Skill的功能增量与安全并列；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.0193696
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "safeaudit"
+      ],
+      "key": "gaming-the-judge|safeaudit",
+      "shared_facets": [
+        "evaluator_validity"
+      ],
+      "structured_candidate": true,
+      "editor_label": "adjacent-not-confirmed",
+      "reason": "都是评测自身质量，但前者是裁判判定效度，后者是工具安全测试覆盖；不能合并为同一问题",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.33333333,
+      "lexical_score": 0.07020236
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agentrx"
+      ],
+      "key": "agentrx|dfah-replayable-financial",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用Harness的相同输入回放一致性与证据忠实、失败执行轨迹的定位首个不可恢复故障；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.4,
+      "lexical_score": 0.05880532
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "mas-fire"
+      ],
+      "key": "dfah-replayable-financial|mas-fire",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用Harness的相同输入回放一致性与证据忠实、多智能体架构的故障注入及传播、恢复；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.6,
+      "lexical_score": 0.04685437
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skillsbench"
+      ],
+      "key": "dfah-replayable-financial|skillsbench",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "adjacent-not-confirmed",
+      "reason": "都有重复运行，但目标分别是回放和组件效用",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.33333333,
+      "lexical_score": 0.04443901
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skill-inject"
+      ],
+      "key": "dfah-replayable-financial|skill-inject",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用Harness的相同输入回放一致性与证据忠实、第三方Skill的组件授权安全及合法效用；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.14285714,
+      "lexical_score": 0.04297432
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "procedure-aware-eval"
+      ],
+      "key": "dfah-replayable-financial|procedure-aware-eval",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "adjacent-not-confirmed",
+      "reason": "重复一致性和程序合规是不同性质，重复错误依然可能合规失败",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0,
+      "lexical_score": 0.0800463
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agenttrace-causal-graph"
+      ],
+      "key": "agenttrace-causal-graph|dfah-replayable-financial",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用Harness的相同输入回放一致性与证据忠实、多智能体日志依赖图的跨Agent故障根因定位；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.75,
+      "lexical_score": 0.03141495
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skilltester"
+      ],
+      "key": "dfah-replayable-financial|skilltester",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用Harness的相同输入回放一致性与证据忠实、Agent Skill的功能增量与安全并列；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.33333333,
+      "lexical_score": 0.01857606
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "safeaudit"
+      ],
+      "key": "dfah-replayable-financial|safeaudit",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用Harness的相同输入回放一致性与证据忠实、工具调用安全测试套件的既有测试覆盖不足；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.125,
+      "lexical_score": 0.0596899
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agentrx"
+      ],
+      "key": "agentrx|when-agents-fail-to-act",
+      "shared_facets": [
+        "fault_localization"
+      ],
+      "structured_candidate": true,
+      "editor_label": "complementary",
+      "reason": "工具阶段错误分类可补充轨迹内关键故障归因，但测试环境与任务不同",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": true,
+      "positive": true,
+      "tag_score": 0.5,
+      "lexical_score": 0.10517885
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "mas-fire"
+      ],
+      "key": "mas-fire|when-agents-fail-to-act",
+      "shared_facets": [
+        "fault_localization",
+        "fault_taxonomy"
+      ],
+      "structured_candidate": true,
+      "editor_label": "complementary",
+      "reason": "调用组件的故障分类与多Agent故障注入 complementary，系统注入覆盖不是工具分类的直接扩展",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": true,
+      "positive": true,
+      "tag_score": 0.75,
+      "lexical_score": 0.11221374
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skillsbench"
+      ],
+      "key": "skillsbench|when-agents-fail-to-act",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用组件的调用阶段的程序性故障、Agent Skill的增量功能是否有效；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.09331824
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skill-inject"
+      ],
+      "key": "skill-inject|when-agents-fail-to-act",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用组件的调用阶段的程序性故障、第三方Skill的组件授权安全及合法效用；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.06491242
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "procedure-aware-eval"
+      ],
+      "key": "procedure-aware-eval|when-agents-fail-to-act",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用组件的调用阶段的程序性故障、业务执行过程的终态成功掩盖过程违规；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": true,
+      "positive": false,
+      "tag_score": 0,
+      "lexical_score": 0.10297693
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agenttrace-causal-graph"
+      ],
+      "key": "agenttrace-causal-graph|when-agents-fail-to-act",
+      "shared_facets": [
+        "fault_localization"
+      ],
+      "structured_candidate": true,
+      "editor_label": "complementary",
+      "reason": "局部工具阶段分类与跨Agent根因追溯；并非共同基准验证",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": true,
+      "positive": true,
+      "tag_score": 1,
+      "lexical_score": 0.1210602
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skilltester"
+      ],
+      "key": "skilltester|when-agents-fail-to-act",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用组件的调用阶段的程序性故障、Agent Skill的功能增量与安全并列；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.04666679
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "safeaudit"
+      ],
+      "key": "safeaudit|when-agents-fail-to-act",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对工具调用组件的调用阶段的程序性故障、工具调用安全测试套件的既有测试覆盖不足；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": true,
+      "positive": false,
+      "tag_score": 0.14285714,
+      "lexical_score": 0.09855724
+    },
+    {
+      "pair": [
+        "agentrx",
+        "procedure-aware-eval"
+      ],
+      "key": "agentrx|procedure-aware-eval",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "adjacent-not-confirmed",
+      "reason": "共享轨迹、政策和步骤证据，但定位首根因与判断程序合规不是同一质量判据；潜在互补待独立验证",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.2,
+      "lexical_score": 0.06491509
+    },
+    {
+      "pair": [
+        "agentrx",
+        "agenttrace-causal-graph"
+      ],
+      "key": "agentrx|agenttrace-causal-graph",
+      "shared_facets": [
+        "fault_localization",
+        "process_evidence"
+      ],
+      "structured_candidate": true,
+      "editor_label": "same-problem",
+      "reason": "均定位关键故障；约束+模型与依赖图回溯不同，任务与基准不同，不比较准确率",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": false,
+      "positive": true,
+      "tag_score": 0.5,
+      "lexical_score": 0.07937834
+    },
+    {
+      "pair": [
+        "agentrx",
+        "skilltester"
+      ],
+      "key": "agentrx|skilltester",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对失败执行轨迹的定位首个不可恢复故障、Agent Skill的功能增量与安全并列；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.03656215
+    },
+    {
+      "pair": [
+        "agentrx",
+        "safeaudit"
+      ],
+      "key": "agentrx|safeaudit",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对失败执行轨迹的定位首个不可恢复故障、工具调用安全测试套件的既有测试覆盖不足；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.33333333,
+      "lexical_score": 0.05433558
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "procedure-aware-eval"
+      ],
+      "key": "mas-fire|procedure-aware-eval",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对多智能体架构的故障注入及传播、恢复、业务执行过程的终态成功掩盖过程违规；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0,
+      "lexical_score": 0.04799783
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "agenttrace-causal-graph"
+      ],
+      "key": "agenttrace-causal-graph|mas-fire",
+      "shared_facets": [
+        "fault_localization"
+      ],
+      "structured_candidate": true,
+      "editor_label": "complementary",
+      "reason": "已知位置的受控注入可用于检验根因排序；注入与定位本身不是同方法",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": true,
+      "positive": true,
+      "tag_score": 0.75,
+      "lexical_score": 0.1083612
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "skilltester"
+      ],
+      "key": "mas-fire|skilltester",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对多智能体架构的故障注入及传播、恢复、Agent Skill的功能增量与安全并列；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.14285714,
+      "lexical_score": 0.01037722
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "safeaudit"
+      ],
+      "key": "mas-fire|safeaudit",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "adjacent-not-confirmed",
+      "reason": "系统故障注入与安全测试规则覆盖是不同测量对象",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.125,
+      "lexical_score": 0.05660082
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "procedure-aware-eval"
+      ],
+      "key": "procedure-aware-eval|skillsbench",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对Agent Skill的增量功能是否有效、业务执行过程的终态成功掩盖过程违规；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.4,
+      "lexical_score": 0.06459119
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "agenttrace-causal-graph"
+      ],
+      "key": "agenttrace-causal-graph|skillsbench",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对Agent Skill的增量功能是否有效、多智能体日志依赖图的跨Agent故障根因定位；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.0468014
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "skilltester"
+      ],
+      "key": "skillsbench|skilltester",
+      "shared_facets": [
+        "skill_utility"
+      ],
+      "structured_candidate": true,
+      "editor_label": "same-problem",
+      "reason": "对照无Skill衡量功能增量；技术报告不是实证提升，参考文献未查得SkillsBench",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": true,
+      "positive": true,
+      "tag_score": 0.6,
+      "lexical_score": 0.09941529
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "safeaudit"
+      ],
+      "key": "safeaudit|skillsbench",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "adjacent-not-confirmed",
+      "reason": "组件效用和安全测试充分性不能合并",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.5,
+      "lexical_score": 0.03374466
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "procedure-aware-eval"
+      ],
+      "key": "procedure-aware-eval|skill-inject",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对第三方Skill的组件授权安全及合法效用、业务执行过程的终态成功掩盖过程违规；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.4,
+      "lexical_score": 0.07235569
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "agenttrace-causal-graph"
+      ],
+      "key": "agenttrace-causal-graph|skill-inject",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "no-direct-relation-observed",
+      "reason": "当前证据分别针对第三方Skill的组件授权安全及合法效用、多智能体日志依赖图的跨Agent故障根因定位；未见足够直接联系，不排除后续证据。",
+      "citation_inheritance": "unverified",
+      "tag_top_k": false,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.16666667,
+      "lexical_score": 0.02660492
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "skilltester"
+      ],
+      "key": "skill-inject|skilltester",
+      "shared_facets": [
+        "skill_security"
+      ],
+      "structured_candidate": true,
+      "editor_label": "same-problem",
+      "reason": "组件安全测试与独立安全维度；SkillTester探针不证明充分性，参考文献未查得Skill-Inject",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": false,
+      "positive": true,
+      "tag_score": 0.6,
+      "lexical_score": 0.0976164
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "safeaudit"
+      ],
+      "key": "safeaudit|skill-inject",
+      "shared_facets": [],
+      "structured_candidate": false,
+      "editor_label": "adjacent-not-confirmed",
+      "reason": "测试安全与测试套件覆盖相关但对象及测度不一；迁移到Skill需新增证据",
+      "citation_inheritance": "unverified",
+      "tag_top_k": true,
+      "lexical_top_k": false,
+      "positive": false,
+      "tag_score": 0.8,
+      "lexical_score": 0.05120683
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "status": "pilot-draft",
+  "frozen_snapshot": "4b9087faf9ea3351d7e386cb509ab77f87049083",
+  "source_path": "research/trends/2026-Q1/snapshot.json",
+  "checked": "2026-12-19",
+  "selection": "Purposeful balanced sample; four per month, mixed L1/L2; not random or representative. Three problem families plus counterexamples, no forced clustering.",
+  "papers": [
+    {
+      "id": "aema",
+      "month": "2026-01",
+      "title": "AEMA: Verifiable Evaluation Framework for Trustworthy and Controlled Agentic LLM Systems",
+      "level": "L2",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "verification"
+      ],
+      "facets": [
+        "process_validity",
+        "assessment_stability"
+      ],
+      "object": "多智能体评估器",
+      "problem": "评价过程覆盖和评分一致性",
+      "method": "规划—分步评判—汇总，人工监督",
+      "experiment": "模拟发票流程；对单裁判及人工参考",
+      "metrics": "分步得分、一致性、人类对齐",
+      "limit": "窄业务流程；HTML内部日期与首发元数据冲突，不作确定首月全文证据",
+      "evidence": {
+        "url": "https://arxiv.org/html/2601.11903v1",
+        "locator": "§3.1–3.5、§4.1、§5",
+        "access": "full-text-sections-date-conflict",
+        "checked": "2026-12-19"
+      },
+      "team": "Accenture（工作完成单位）；作者另列UCSD、UCI",
+      "open_source": null
+    },
+    {
+      "id": "gaming-the-judge",
+      "month": "2026-01",
+      "title": "Gaming the Judge: How Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+      "level": "L2",
+      "topics": [
+        "oracle",
+        "evaluation",
+        "reliability"
+      ],
+      "facets": [
+        "behavior_evidence",
+        "evaluator_validity"
+      ],
+      "object": "基于轨迹的模型裁判",
+      "problem": "评判受自述影响",
+      "method": "固定动作观察、改变推理文本的受控对照",
+      "experiment": "800条网页轨迹；人类标签参照",
+      "metrics": "错误放行与召回",
+      "limit": "单网页域，缓解存在召回损失",
+      "evidence": {
+        "url": "https://arxiv.org/html/2601.14691v1",
+        "locator": "§4–5、§6、摘要",
+        "access": "full-text-sections",
+        "checked": "2026-12-19"
+      },
+      "team": "University of Michigan、LG AI Research、UIUC",
+      "open_source": null
+    },
+    {
+      "id": "dfah-replayable-financial",
+      "month": "2026-01",
+      "title": "Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents",
+      "level": "L1",
+      "topics": [
+        "reliability",
+        "regression",
+        "testability",
+        "diagnosis"
+      ],
+      "facets": [
+        "replay_faithfulness",
+        "assessment_stability"
+      ],
+      "object": "工具调用Harness",
+      "problem": "相同输入回放一致性与证据忠实",
+      "method": "重复运行并分别检查决策、工具轨迹与证据",
+      "experiment": "金融合成业务；版本不同实验规模不可合并",
+      "metrics": "一致性、忠实性",
+      "limit": "v1部分数字被v4修订，任何v4方法或结果不得倒填；本次v4全文访问失败",
+      "evidence": {
+        "url": "https://arxiv.org/html/2601.15322v1",
+        "locator": "v1摘要、§8.1；冻结记录v4限制",
+        "access": "full-text-sections-revision-caution",
+        "checked": "2026-12-19"
+      },
+      "team": "IBM Financial Services Market（v4作者单位）",
+      "open_source": null
+    },
+    {
+      "id": "when-agents-fail-to-act",
+      "month": "2026-01",
+      "title": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
+      "level": "L2",
+      "topics": [
+        "diagnosis",
+        "reliability",
+        "testability"
+      ],
+      "facets": [
+        "fault_localization",
+        "fault_taxonomy"
+      ],
+      "object": "工具调用组件",
+      "problem": "调用阶段的程序性故障",
+      "method": "错误分类、确定性测试实例",
+      "experiment": "1980个确定性实例（作者摘要）",
+      "metrics": "调用成功率、故障类别和延迟",
+      "limit": "原文仅摘要可达；多智能体协作外部效度未知",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2601.16280",
+        "locator": "v1摘要、SMU正式书目",
+        "access": "abstract",
+        "checked": "2026-12-19"
+      },
+      "team": "Singapore Management University（Zhaoxia Wang）；其他作者单位未核验",
+      "open_source": null
+    },
+    {
+      "id": "agentrx",
+      "month": "2026-02",
+      "title": "AgentRx: Diagnosing AI Agent Failures from Execution Trajectories",
+      "level": "L1",
+      "topics": [
+        "diagnosis",
+        "oracle",
+        "testability"
+      ],
+      "facets": [
+        "fault_localization",
+        "process_evidence"
+      ],
+      "object": "失败执行轨迹",
+      "problem": "定位首个不可恢复故障",
+      "method": "合成约束逐步验证，裁判结合违例日志归因",
+      "experiment": "v1人工标注115条失败轨迹/三域；不采用十月170条",
+      "metrics": "步骤定位、分类准确率",
+      "limit": "失败集非全运行总体，初版全文本次未访问；继承M02核查不升级",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2602.02475v1",
+        "locator": "v1摘要；M02-C1 §2–4、表1–5的历史核查",
+        "access": "abstract-plus-historical-fulltext",
+        "checked": "2026-12-19"
+      },
+      "team": "Microsoft Research、Microsoft、UIUC",
+      "open_source": null
+    },
+    {
+      "id": "mas-fire",
+      "month": "2026-02",
+      "title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+      "level": "L1",
+      "topics": [
+        "fuzzing",
+        "reliability",
+        "diagnosis",
+        "testability"
+      ],
+      "facets": [
+        "fault_localization",
+        "fault_taxonomy"
+      ],
+      "object": "多智能体架构",
+      "problem": "故障注入及传播、恢复",
+      "method": "多类故障受控注入，观察处理与恢复",
+      "experiment": "三类架构；不同任务域",
+      "metrics": "任务完成、恢复行为",
+      "limit": "架构域混杂；不可据其单次运行比较普遍架构优势",
+      "evidence": {
+        "url": "https://arxiv.org/html/2602.19843v1",
+        "locator": "摘要、§3–5（M02既有细读）",
+        "access": "full-text-entry-and-abstract",
+        "checked": "2026-12-19"
+      },
+      "team": "中山大学（Zhuangbin Chen、Zibin Zheng等）",
+      "open_source": null
+    },
+    {
+      "id": "skillsbench",
+      "month": "2026-02",
+      "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+      "level": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "regression",
+        "testability"
+      ],
+      "facets": [
+        "skill_utility",
+        "component_regression"
+      ],
+      "object": "Agent Skill",
+      "problem": "增量功能是否有效",
+      "method": "配对无Skill、策划及自生成Skill，重复运行",
+      "experiment": "确定性验证器；84有效任务（86设计）",
+      "metrics": "任务通过率增量",
+      "limit": "配置混杂、部分任务退化；版本口径不同",
+      "evidence": {
+        "url": "https://arxiv.org/html/2602.12670v1",
+        "locator": "v1摘要；§2–4（M02历史核查）",
+        "access": "full-text-entry-and-abstract",
+        "checked": "2026-12-19"
+      },
+      "team": "BenchFlow主导；Amazon、Ohio State、Stanford、CMU、UC Berkeley等（v1多机构）",
+      "open_source": null
+    },
+    {
+      "id": "skill-inject",
+      "month": "2026-02",
+      "title": "Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks",
+      "level": "L1",
+      "topics": [
+        "security",
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "facets": [
+        "skill_security",
+        "authorization"
+      ],
+      "object": "第三方Skill",
+      "problem": "组件授权安全及合法效用",
+      "method": "测试授权语境下的组件行为并分别观察安全与效用",
+      "experiment": "202测试组合（v1摘要）",
+      "metrics": "安全与合法任务效用",
+      "limit": "有限技能、绑定默认Harness；初版全文本次不可达",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2602.20156v1",
+        "locator": "v1摘要；M02-C3 §3–6历史核查",
+        "access": "abstract-plus-historical-fulltext",
+        "checked": "2026-12-19"
+      },
+      "team": "马克斯·普朗克智能系统研究所、ELLIS Tübingen、Tübingen AI Center、Snyk",
+      "open_source": null
+    },
+    {
+      "id": "procedure-aware-eval",
+      "month": "2026-03",
+      "title": "Beyond Task Completion: Revealing Corrupt Success in LLM Agents through Procedure-Aware Evaluation",
+      "level": "L1",
+      "topics": [
+        "oracle",
+        "evaluation",
+        "verification"
+      ],
+      "facets": [
+        "process_validity",
+        "behavior_evidence"
+      ],
+      "object": "业务执行过程",
+      "problem": "终态成功掩盖过程违规",
+      "method": "以终态、交互和过程完整性维度联合门控",
+      "experiment": "τ-bench航空/零售、3被测模型4次运行",
+      "metrics": "过程合规成功、效率、交互质量",
+      "limit": "语义裁判及模拟用户限制；不以程序违规等同裁判受操控",
+      "evidence": {
+        "url": "https://arxiv.org/html/2603.03116v1",
+        "locator": "摘要、§1–4",
+        "access": "full-text-sections",
+        "checked": "2026-12-19"
+      },
+      "team": "Amadeus France",
+      "open_source": null
+    },
+    {
+      "id": "agenttrace-causal-graph",
+      "month": "2026-03",
+      "title": "AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems",
+      "level": "L2",
+      "topics": [
+        "diagnosis",
+        "reliability",
+        "testability"
+      ],
+      "facets": [
+        "fault_localization",
+        "process_evidence"
+      ],
+      "object": "多智能体日志依赖图",
+      "problem": "跨Agent故障根因定位",
+      "method": "依赖建图、反向追溯、结构位置特征排序",
+      "experiment": "550合成单根因场景、10域",
+      "metrics": "Hit@1、定位耗时",
+      "limit": "位置单特征87.3%，合成注入偏差，不能当因果干预验证",
+      "evidence": {
+        "url": "https://arxiv.org/html/2603.14688v1",
+        "locator": "§3、§5.4、附录A（历史核查）",
+        "access": "full-text-sections",
+        "checked": "2026-12-19"
+      },
+      "team": "USC Viterbi（Zhaohui Geoffrey Wang）",
+      "open_source": null
+    },
+    {
+      "id": "skilltester",
+      "month": "2026-03",
+      "title": "SkillTester: Benchmarking Utility and Security of Agent Skills",
+      "level": "L2",
+      "topics": [
+        "evaluation",
+        "security",
+        "testability",
+        "regression"
+      ],
+      "facets": [
+        "skill_utility",
+        "skill_security"
+      ],
+      "object": "Agent Skill",
+      "problem": "功能增量与安全并列",
+      "method": "有/无Skill配对加单独安全检查",
+      "experiment": "技术报告、表9是虚拟示例",
+      "metrics": "效用分、安全分及状态",
+      "limit": "未系统验证实际评价效果；阈值未充分校准",
+      "evidence": {
+        "url": "https://arxiv.org/html/2603.28815v1",
+        "locator": "摘要、§5、表9、§7、参考文献",
+        "access": "full-text-sections",
+        "checked": "2026-12-19"
+      },
+      "team": "北京大学（Leye Wang团队）、西北工业大学",
+      "open_source": null
+    },
+    {
+      "id": "safeaudit",
+      "month": "2026-03",
+      "title": "Who Tests the Testers? Systematic Enumeration and Coverage Audit of LLM Agent Tool Call Safety",
+      "level": "L1",
+      "topics": [
+        "generation",
+        "testability",
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "facets": [
+        "test_coverage",
+        "evaluator_validity"
+      ],
+      "object": "工具调用安全测试套件",
+      "problem": "既有测试覆盖不足",
+      "method": "枚举有效交互流程，以既有规则后的残余行为近似覆盖不足",
+      "experiment": "3基准12环境；限定生成预算",
+      "metrics": "残余行为比例",
+      "limit": "依赖生成分布、规则表达及执行；不是绝对覆盖",
+      "evidence": {
+        "url": "https://arxiv.org/html/2603.18245v1",
+        "locator": "摘要、§5、Limitations；M03-C1",
+        "access": "full-text-sections",
+        "checked": "2026-12-19"
+      },
+      "team": "Purdue University（Xiangyu Zhang、Ruqi Zhang等）",
+      "open_source": null
+    }
+  ]
+}
