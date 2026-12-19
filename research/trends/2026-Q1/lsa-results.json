@@ -1,0 +1,2064 @@
+{
+  "sklearn_version": "1.8.0",
+  "n": 76,
+  "runs": [
+    {
+      "text": "title_only",
+      "dimension": 8,
+      "variance_explained": 0.22358006708067707,
+      "ranking": [
+        {
+          "pair": [
+            "gaming-the-judge",
+            "procedure-aware-eval"
+          ],
+          "score": 0.9766134258111385
+        },
+        {
+          "pair": [
+            "skillsbench",
+            "skilltester"
+          ],
+          "score": 0.9524435282916496
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.8609042037408673
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "safeaudit"
+          ],
+          "score": 0.8202636399065617
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "skilltester"
+          ],
+          "score": 0.7961447051886749
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.7219289018844633
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "safeaudit"
+          ],
+          "score": 0.7145934330007272
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.6535589211466913
+        },
+        {
+          "pair": [
+            "aema",
+            "mas-fire"
+          ],
+          "score": 0.6480972942063912
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "procedure-aware-eval"
+          ],
+          "score": 0.6158455717299313
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "mas-fire"
+          ],
+          "score": 0.5750847277501026
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "safeaudit"
+          ],
+          "score": 0.5429793752273557
+        },
+        {
+          "pair": [
+            "aema",
+            "safeaudit"
+          ],
+          "score": 0.5376548271894855
+        },
+        {
+          "pair": [
+            "aema",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.534426031484963
+        },
+        {
+          "pair": [
+            "aema",
+            "procedure-aware-eval"
+          ],
+          "score": 0.5242788308226279
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.5077826212855272
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "skilltester"
+          ],
+          "score": 0.45768989975997526
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.42176603218854536
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "procedure-aware-eval"
+          ],
+          "score": 0.4211823785532759
+        },
+        {
+          "pair": [
+            "agentrx",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.42091134687075965
+        },
+        {
+          "pair": [
+            "agentrx",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.4202870757672722
+        },
+        {
+          "pair": [
+            "agentrx",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.4188202868771178
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "mas-fire"
+          ],
+          "score": 0.4081080049197468
+        },
+        {
+          "pair": [
+            "agentrx",
+            "safeaudit"
+          ],
+          "score": 0.38082909486205413
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.3727683953241593
+        },
+        {
+          "pair": [
+            "skilltester",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.3678026767426847
+        },
+        {
+          "pair": [
+            "agentrx",
+            "procedure-aware-eval"
+          ],
+          "score": 0.36414570659542855
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skill-inject"
+          ],
+          "score": 0.34045560881204356
+        },
+        {
+          "pair": [
+            "agentrx",
+            "gaming-the-judge"
+          ],
+          "score": 0.2562208599164791
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skillsbench"
+          ],
+          "score": 0.21527054050134867
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skill-inject"
+          ],
+          "score": 0.20802707010279814
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skillsbench"
+          ],
+          "score": 0.20369203941130215
+        },
+        {
+          "pair": [
+            "skillsbench",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.1987277832996907
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skill-inject"
+          ],
+          "score": 0.19078617083646304
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skilltester"
+          ],
+          "score": 0.19065533441313345
+        },
+        {
+          "pair": [
+            "agentrx",
+            "skilltester"
+          ],
+          "score": 0.1850166306267171
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "mas-fire"
+          ],
+          "score": 0.18456506808697537
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skilltester"
+          ],
+          "score": 0.18117903817292555
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skillsbench"
+          ],
+          "score": 0.1468520465488092
+        },
+        {
+          "pair": [
+            "aema",
+            "agentrx"
+          ],
+          "score": 0.14453095947856578
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skillsbench"
+          ],
+          "score": 0.13248740468194886
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skillsbench"
+          ],
+          "score": 0.12641074369949848
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "gaming-the-judge"
+          ],
+          "score": 0.12142220806728164
+        },
+        {
+          "pair": [
+            "aema",
+            "skilltester"
+          ],
+          "score": 0.11177852884763427
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skill-inject"
+          ],
+          "score": 0.07464396660414697
+        },
+        {
+          "pair": [
+            "aema",
+            "skill-inject"
+          ],
+          "score": 0.07058517947360865
+        },
+        {
+          "pair": [
+            "aema",
+            "skillsbench"
+          ],
+          "score": 0.06551043663710811
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skill-inject"
+          ],
+          "score": 0.04928220990798448
+        }
+      ]
+    },
+    {
+      "text": "title_only",
+      "dimension": 16,
+      "variance_explained": 0.3954470750492959,
+      "ranking": [
+        {
+          "pair": [
+            "skillsbench",
+            "skilltester"
+          ],
+          "score": 0.8294830646592283
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.7144712454163946
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "skilltester"
+          ],
+          "score": 0.7097749509492718
+        },
+        {
+          "pair": [
+            "aema",
+            "safeaudit"
+          ],
+          "score": 0.5143122722455401
+        },
+        {
+          "pair": [
+            "aema",
+            "mas-fire"
+          ],
+          "score": 0.49373423528289745
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.47900892962346653
+        },
+        {
+          "pair": [
+            "agentrx",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.4581478371604465
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "procedure-aware-eval"
+          ],
+          "score": 0.45564358003167976
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "procedure-aware-eval"
+          ],
+          "score": 0.44718344738111554
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.4273863723455713
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "mas-fire"
+          ],
+          "score": 0.42333897326436837
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.42142864148584336
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "safeaudit"
+          ],
+          "score": 0.40601178095087054
+        },
+        {
+          "pair": [
+            "aema",
+            "procedure-aware-eval"
+          ],
+          "score": 0.3927190293681244
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "safeaudit"
+          ],
+          "score": 0.3878715652098268
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "procedure-aware-eval"
+          ],
+          "score": 0.3667978333592244
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.3650964260394888
+        },
+        {
+          "pair": [
+            "aema",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.3467672828255937
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "gaming-the-judge"
+          ],
+          "score": 0.3301103207907702
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "skilltester"
+          ],
+          "score": 0.31441665014486664
+        },
+        {
+          "pair": [
+            "skilltester",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.31337398101397573
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "safeaudit"
+          ],
+          "score": 0.3011385400234077
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skillsbench"
+          ],
+          "score": 0.26746089827810887
+        },
+        {
+          "pair": [
+            "agentrx",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.2360936006175243
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "mas-fire"
+          ],
+          "score": 0.23492418841077622
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skillsbench"
+          ],
+          "score": 0.23435008083028305
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skill-inject"
+          ],
+          "score": 0.21766598851857244
+        },
+        {
+          "pair": [
+            "agentrx",
+            "procedure-aware-eval"
+          ],
+          "score": 0.21636534129400514
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.20450443224611103
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skillsbench"
+          ],
+          "score": 0.19906494013304776
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skill-inject"
+          ],
+          "score": 0.1931522700419444
+        },
+        {
+          "pair": [
+            "agentrx",
+            "gaming-the-judge"
+          ],
+          "score": 0.17565592138189734
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skill-inject"
+          ],
+          "score": 0.16968451896465428
+        },
+        {
+          "pair": [
+            "skillsbench",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.15887632349692526
+        },
+        {
+          "pair": [
+            "aema",
+            "skilltester"
+          ],
+          "score": 0.15236241100394962
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skillsbench"
+          ],
+          "score": 0.136021900629419
+        },
+        {
+          "pair": [
+            "aema",
+            "skill-inject"
+          ],
+          "score": 0.13106568751215644
+        },
+        {
+          "pair": [
+            "agentrx",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.10090218683961585
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skill-inject"
+          ],
+          "score": 0.09914486939555692
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skillsbench"
+          ],
+          "score": 0.09692306514269358
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skill-inject"
+          ],
+          "score": 0.09598709341027478
+        },
+        {
+          "pair": [
+            "aema",
+            "skillsbench"
+          ],
+          "score": 0.0832520019450694
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skilltester"
+          ],
+          "score": 0.08270165208364626
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "mas-fire"
+          ],
+          "score": 0.07347633233142212
+        },
+        {
+          "pair": [
+            "agentrx",
+            "safeaudit"
+          ],
+          "score": 0.07157578170706162
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skilltester"
+          ],
+          "score": 0.04420020684948156
+        },
+        {
+          "pair": [
+            "aema",
+            "agentrx"
+          ],
+          "score": 0.03771694816613432
+        },
+        {
+          "pair": [
+            "agentrx",
+            "skilltester"
+          ],
+          "score": 0.029426759046670525
+        }
+      ]
+    },
+    {
+      "text": "title_only",
+      "dimension": 32,
+      "variance_explained": 0.6488684029493169,
+      "ranking": [
+        {
+          "pair": [
+            "skillsbench",
+            "skilltester"
+          ],
+          "score": 0.7278249942723202
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.6664821398460115
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "skilltester"
+          ],
+          "score": 0.6247866153699095
+        },
+        {
+          "pair": [
+            "agentrx",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.38858870127756406
+        },
+        {
+          "pair": [
+            "aema",
+            "safeaudit"
+          ],
+          "score": 0.3847058798713091
+        },
+        {
+          "pair": [
+            "aema",
+            "mas-fire"
+          ],
+          "score": 0.3695916407405024
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "mas-fire"
+          ],
+          "score": 0.3599253106431238
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.3192240888319687
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.28810207305467905
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "skilltester"
+          ],
+          "score": 0.2628985785009673
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.2607985624361904
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "safeaudit"
+          ],
+          "score": 0.25526202894710753
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skill-inject"
+          ],
+          "score": 0.24028958375955667
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "safeaudit"
+          ],
+          "score": 0.2234824905326675
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "procedure-aware-eval"
+          ],
+          "score": 0.21986420877028245
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "procedure-aware-eval"
+          ],
+          "score": 0.21295592345352155
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "procedure-aware-eval"
+          ],
+          "score": 0.20855513965753053
+        },
+        {
+          "pair": [
+            "aema",
+            "procedure-aware-eval"
+          ],
+          "score": 0.20802066288459303
+        },
+        {
+          "pair": [
+            "skilltester",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.20238932811302277
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "mas-fire"
+          ],
+          "score": 0.17637508709199537
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skillsbench"
+          ],
+          "score": 0.1676054194183864
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skillsbench"
+          ],
+          "score": 0.16120828423053737
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skillsbench"
+          ],
+          "score": 0.15571345286697225
+        },
+        {
+          "pair": [
+            "aema",
+            "skillsbench"
+          ],
+          "score": 0.14806221868026195
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "gaming-the-judge"
+          ],
+          "score": 0.14342431827381577
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "safeaudit"
+          ],
+          "score": 0.13243886388621093
+        },
+        {
+          "pair": [
+            "aema",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.12950622596240652
+        },
+        {
+          "pair": [
+            "skillsbench",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.12550662661481005
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skill-inject"
+          ],
+          "score": 0.12430133814042697
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.11730985680432361
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skillsbench"
+          ],
+          "score": 0.11557692137963416
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skill-inject"
+          ],
+          "score": 0.1151724259429855
+        },
+        {
+          "pair": [
+            "agentrx",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.10786864377165739
+        },
+        {
+          "pair": [
+            "agentrx",
+            "procedure-aware-eval"
+          ],
+          "score": 0.10534387461840658
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.10327119311475857
+        },
+        {
+          "pair": [
+            "aema",
+            "agentrx"
+          ],
+          "score": 0.10067290662956516
+        },
+        {
+          "pair": [
+            "aema",
+            "skilltester"
+          ],
+          "score": 0.10061930159986016
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "mas-fire"
+          ],
+          "score": 0.09878991377110677
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skillsbench"
+          ],
+          "score": 0.09181682708725919
+        },
+        {
+          "pair": [
+            "agentrx",
+            "skilltester"
+          ],
+          "score": 0.0758718871729595
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skilltester"
+          ],
+          "score": 0.07470075695841712
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skill-inject"
+          ],
+          "score": 0.06109417000390094
+        },
+        {
+          "pair": [
+            "agentrx",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.0485074991096586
+        },
+        {
+          "pair": [
+            "aema",
+            "skill-inject"
+          ],
+          "score": 0.04704985164710228
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skilltester"
+          ],
+          "score": 0.03436594323147629
+        },
+        {
+          "pair": [
+            "agentrx",
+            "safeaudit"
+          ],
+          "score": 0.024761562993257616
+        },
+        {
+          "pair": [
+            "agentrx",
+            "gaming-the-judge"
+          ],
+          "score": 0.022757108023153887
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skill-inject"
+          ],
+          "score": -0.03215504237209373
+        }
+      ]
+    },
+    {
+      "text": "title_note",
+      "dimension": 8,
+      "variance_explained": 0.16154122781192332,
+      "ranking": [
+        {
+          "pair": [
+            "mas-fire",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.9698566981558486
+        },
+        {
+          "pair": [
+            "skillsbench",
+            "skilltester"
+          ],
+          "score": 0.9263043967478742
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "skilltester"
+          ],
+          "score": 0.849514424278184
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "procedure-aware-eval"
+          ],
+          "score": 0.8274015844868137
+        },
+        {
+          "pair": [
+            "aema",
+            "mas-fire"
+          ],
+          "score": 0.7280242370214242
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "procedure-aware-eval"
+          ],
+          "score": 0.7210195933515519
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "safeaudit"
+          ],
+          "score": 0.6916625911112865
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "mas-fire"
+          ],
+          "score": 0.6552874464662735
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "mas-fire"
+          ],
+          "score": 0.597309074418446
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "safeaudit"
+          ],
+          "score": 0.5928971267653084
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.57901921880309
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skillsbench"
+          ],
+          "score": 0.567316551028481
+        },
+        {
+          "pair": [
+            "agentrx",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.5300417682349209
+        },
+        {
+          "pair": [
+            "aema",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.5053336962101183
+        },
+        {
+          "pair": [
+            "agentrx",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.4950864773003816
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skill-inject"
+          ],
+          "score": 0.49156312703255145
+        },
+        {
+          "pair": [
+            "aema",
+            "safeaudit"
+          ],
+          "score": 0.4714908841125
+        },
+        {
+          "pair": [
+            "aema",
+            "procedure-aware-eval"
+          ],
+          "score": 0.46878964453813093
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skilltester"
+          ],
+          "score": 0.461447202737438
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "mas-fire"
+          ],
+          "score": 0.4412297749776161
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skill-inject"
+          ],
+          "score": 0.4159838961862297
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "safeaudit"
+          ],
+          "score": 0.4040528901968865
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "procedure-aware-eval"
+          ],
+          "score": 0.391300191647466
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.37342319178979566
+        },
+        {
+          "pair": [
+            "agentrx",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.3680796258472028
+        },
+        {
+          "pair": [
+            "agentrx",
+            "gaming-the-judge"
+          ],
+          "score": 0.35965345188445885
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.3330923878475465
+        },
+        {
+          "pair": [
+            "agentrx",
+            "procedure-aware-eval"
+          ],
+          "score": 0.30583233117812747
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.2942628815132719
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "skilltester"
+          ],
+          "score": 0.2536929219432682
+        },
+        {
+          "pair": [
+            "skilltester",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.2459551404574006
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.24306553687528426
+        },
+        {
+          "pair": [
+            "skillsbench",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.21138097325350044
+        },
+        {
+          "pair": [
+            "aema",
+            "skilltester"
+          ],
+          "score": 0.20306485251466
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "gaming-the-judge"
+          ],
+          "score": 0.19728893338266798
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skillsbench"
+          ],
+          "score": 0.17789890905401404
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skill-inject"
+          ],
+          "score": 0.12378670272661088
+        },
+        {
+          "pair": [
+            "aema",
+            "skillsbench"
+          ],
+          "score": 0.12291874826676383
+        },
+        {
+          "pair": [
+            "aema",
+            "skill-inject"
+          ],
+          "score": 0.12118094485866202
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skill-inject"
+          ],
+          "score": 0.11802648998050048
+        },
+        {
+          "pair": [
+            "agentrx",
+            "skilltester"
+          ],
+          "score": 0.09477770520549113
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skillsbench"
+          ],
+          "score": 0.09351742380269393
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skill-inject"
+          ],
+          "score": 0.08998820038600376
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skillsbench"
+          ],
+          "score": 0.051411640091374285
+        },
+        {
+          "pair": [
+            "agentrx",
+            "safeaudit"
+          ],
+          "score": 0.03448718258229873
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skillsbench"
+          ],
+          "score": 0.024533509489095422
+        },
+        {
+          "pair": [
+            "aema",
+            "agentrx"
+          ],
+          "score": -0.06315876722956308
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skilltester"
+          ],
+          "score": -0.08506549050476905
+        }
+      ]
+    },
+    {
+      "text": "title_note",
+      "dimension": 16,
+      "variance_explained": 0.3031880341688433,
+      "ranking": [
+        {
+          "pair": [
+            "skillsbench",
+            "skilltester"
+          ],
+          "score": 0.8324633487439937
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "skilltester"
+          ],
+          "score": 0.7440844453048128
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.7202045079874695
+        },
+        {
+          "pair": [
+            "aema",
+            "safeaudit"
+          ],
+          "score": 0.47904297225083825
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.4319808985086074
+        },
+        {
+          "pair": [
+            "aema",
+            "mas-fire"
+          ],
+          "score": 0.42561104066010214
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "procedure-aware-eval"
+          ],
+          "score": 0.39378134409060156
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "mas-fire"
+          ],
+          "score": 0.3870122408621851
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skillsbench"
+          ],
+          "score": 0.38341461561846385
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "procedure-aware-eval"
+          ],
+          "score": 0.3786637066776458
+        },
+        {
+          "pair": [
+            "agentrx",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.3683326251785529
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "procedure-aware-eval"
+          ],
+          "score": 0.359601448264745
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.3216126042162441
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.3125493743528575
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "mas-fire"
+          ],
+          "score": 0.29657296913848613
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skill-inject"
+          ],
+          "score": 0.29504692668224763
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "safeaudit"
+          ],
+          "score": 0.29259620661626884
+        },
+        {
+          "pair": [
+            "agentrx",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.2828732726614064
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "skilltester"
+          ],
+          "score": 0.2573572386655134
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skill-inject"
+          ],
+          "score": 0.25392190625383193
+        },
+        {
+          "pair": [
+            "aema",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.2535630692694786
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "safeaudit"
+          ],
+          "score": 0.2532910168986566
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "gaming-the-judge"
+          ],
+          "score": 0.2337710379453154
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skill-inject"
+          ],
+          "score": 0.2124853005432274
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skilltester"
+          ],
+          "score": 0.20423746288627243
+        },
+        {
+          "pair": [
+            "aema",
+            "skillsbench"
+          ],
+          "score": 0.19512451894082944
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "mas-fire"
+          ],
+          "score": 0.1945406273099182
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.19438373777219686
+        },
+        {
+          "pair": [
+            "skilltester",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.18918833883104313
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skillsbench"
+          ],
+          "score": 0.18695700638121826
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "safeaudit"
+          ],
+          "score": 0.1840870409087626
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.1795660907428893
+        },
+        {
+          "pair": [
+            "aema",
+            "skill-inject"
+          ],
+          "score": 0.16413669701996333
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skillsbench"
+          ],
+          "score": 0.15939558969150835
+        },
+        {
+          "pair": [
+            "aema",
+            "procedure-aware-eval"
+          ],
+          "score": 0.15396403980776904
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skillsbench"
+          ],
+          "score": 0.14441946173166337
+        },
+        {
+          "pair": [
+            "agentrx",
+            "gaming-the-judge"
+          ],
+          "score": 0.1290365729615277
+        },
+        {
+          "pair": [
+            "skillsbench",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.12672906543731127
+        },
+        {
+          "pair": [
+            "aema",
+            "skilltester"
+          ],
+          "score": 0.1093291210319706
+        },
+        {
+          "pair": [
+            "aema",
+            "agentrx"
+          ],
+          "score": 0.10313813817301246
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skill-inject"
+          ],
+          "score": 0.08066158654763622
+        },
+        {
+          "pair": [
+            "agentrx",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.0763162922861525
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skill-inject"
+          ],
+          "score": 0.06708966520320586
+        },
+        {
+          "pair": [
+            "agentrx",
+            "safeaudit"
+          ],
+          "score": 0.054123583900014705
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skillsbench"
+          ],
+          "score": 0.053978977612331516
+        },
+        {
+          "pair": [
+            "agentrx",
+            "skilltester"
+          ],
+          "score": 0.05021474667571846
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skilltester"
+          ],
+          "score": 0.04580455568464078
+        },
+        {
+          "pair": [
+            "agentrx",
+            "procedure-aware-eval"
+          ],
+          "score": 0.014833670408325325
+        }
+      ]
+    },
+    {
+      "text": "title_note",
+      "dimension": 32,
+      "variance_explained": 0.5404783821625855,
+      "ranking": [
+        {
+          "pair": [
+            "skillsbench",
+            "skilltester"
+          ],
+          "score": 0.6397762915118543
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "skilltester"
+          ],
+          "score": 0.47460562503804715
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.46677345346504284
+        },
+        {
+          "pair": [
+            "aema",
+            "safeaudit"
+          ],
+          "score": 0.3479211294338174
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skillsbench"
+          ],
+          "score": 0.31519604581169025
+        },
+        {
+          "pair": [
+            "aema",
+            "mas-fire"
+          ],
+          "score": 0.2904355785317786
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "mas-fire"
+          ],
+          "score": 0.2848568442237296
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.28227511531576877
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skill-inject"
+          ],
+          "score": 0.2804191567739086
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "procedure-aware-eval"
+          ],
+          "score": 0.2790991015877318
+        },
+        {
+          "pair": [
+            "agentrx",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.23426708899157214
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "mas-fire"
+          ],
+          "score": 0.22839318004983966
+        },
+        {
+          "pair": [
+            "skill-inject",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.20749145995193857
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.2025836470408942
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "skilltester"
+          ],
+          "score": 0.19673858540391476
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "mas-fire"
+          ],
+          "score": 0.19095662135862707
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skill-inject"
+          ],
+          "score": 0.18684650853711682
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "gaming-the-judge"
+          ],
+          "score": 0.18212785528160713
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skill-inject"
+          ],
+          "score": 0.15876164860040412
+        },
+        {
+          "pair": [
+            "aema",
+            "skillsbench"
+          ],
+          "score": 0.15298405556311973
+        },
+        {
+          "pair": [
+            "safeaudit",
+            "skillsbench"
+          ],
+          "score": 0.15191301784115777
+        },
+        {
+          "pair": [
+            "agentrx",
+            "gaming-the-judge"
+          ],
+          "score": 0.15148486261306307
+        },
+        {
+          "pair": [
+            "mas-fire",
+            "safeaudit"
+          ],
+          "score": 0.14848474797566685
+        },
+        {
+          "pair": [
+            "aema",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.14724851466316202
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "procedure-aware-eval"
+          ],
+          "score": 0.1445580587915548
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.1334412260338806
+        },
+        {
+          "pair": [
+            "aema",
+            "procedure-aware-eval"
+          ],
+          "score": 0.12930635684711256
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skillsbench"
+          ],
+          "score": 0.1207187591763658
+        },
+        {
+          "pair": [
+            "skilltester",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.11671400689182118
+        },
+        {
+          "pair": [
+            "skillsbench",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.11266516754659175
+        },
+        {
+          "pair": [
+            "aema",
+            "agentrx"
+          ],
+          "score": 0.10411288700387655
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "when-agents-fail-to-act"
+          ],
+          "score": 0.10108169120569366
+        },
+        {
+          "pair": [
+            "agentrx",
+            "agenttrace-causal-graph"
+          ],
+          "score": 0.098366168341009
+        },
+        {
+          "pair": [
+            "agentrx",
+            "procedure-aware-eval"
+          ],
+          "score": 0.09454829158352267
+        },
+        {
+          "pair": [
+            "agentrx",
+            "safeaudit"
+          ],
+          "score": 0.08655831982097634
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skillsbench"
+          ],
+          "score": 0.08541539756033759
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skillsbench"
+          ],
+          "score": 0.08113599350550736
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "procedure-aware-eval"
+          ],
+          "score": 0.06806805864902934
+        },
+        {
+          "pair": [
+            "aema",
+            "skill-inject"
+          ],
+          "score": 0.06711831531594717
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "safeaudit"
+          ],
+          "score": 0.0642867807937858
+        },
+        {
+          "pair": [
+            "agentrx",
+            "skilltester"
+          ],
+          "score": 0.05399191167866753
+        },
+        {
+          "pair": [
+            "gaming-the-judge",
+            "skilltester"
+          ],
+          "score": 0.050348681475434656
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "safeaudit"
+          ],
+          "score": 0.042872258910943775
+        },
+        {
+          "pair": [
+            "agenttrace-causal-graph",
+            "skill-inject"
+          ],
+          "score": 0.041843103898404566
+        },
+        {
+          "pair": [
+            "aema",
+            "skilltester"
+          ],
+          "score": 0.03297150484631252
+        },
+        {
+          "pair": [
+            "dfah-replayable-financial",
+            "skilltester"
+          ],
+          "score": 0.021390133016891216
+        },
+        {
+          "pair": [
+            "agentrx",
+            "dfah-replayable-financial"
+          ],
+          "score": 0.017990295596682193
+        },
+        {
+          "pair": [
+            "procedure-aware-eval",
+            "skill-inject"
+          ],
+          "score": 0.0024022425641055598
+        }
+      ]
+    }
+  ]
+}

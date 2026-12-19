@@ -1,0 +1,1757 @@
+{
+  "version": 1,
+  "state": "exploratory-same-editor-reassessment",
+  "base": "0e1e4904affdbfd1c3c882f01f59f279f6da6887",
+  "checked": "2026-12-19",
+  "limitation": "Same editor/model, prior conversational context known, not blinded or independent. Stricter categories not an accuracy gold standard. Candidate adapters constructed on this sample; no out-of-sample claim. All inheritance unverified.",
+  "frames": [
+    {
+      "id": "aema",
+      "object": "evaluation-mechanism",
+      "quality": [
+        "step-assessment-consistency"
+      ],
+      "oracle": "human reference and step evaluators",
+      "produces": [
+        "step-assessment-report"
+      ],
+      "requires": [
+        "execution-trace",
+        "evaluation-criteria"
+      ],
+      "source": "https://arxiv.org/html/2601.11903v1",
+      "locator": "§3.1–3.5、§4.1、§5"
+    },
+    {
+      "id": "gaming-the-judge",
+      "object": "evaluation-mechanism",
+      "quality": [
+        "judge-validity"
+      ],
+      "oracle": "fixed observable actions and observations",
+      "produces": [
+        "judge-validity-check"
+      ],
+      "requires": [
+        "execution-trace"
+      ],
+      "source": "https://arxiv.org/html/2601.14691v1",
+      "locator": "§4–5、§6、摘要"
+    },
+    {
+      "id": "dfah-replayable-financial",
+      "object": "execution-harness",
+      "quality": [
+        "replay-consistency"
+      ],
+      "oracle": "repeated run equivalence",
+      "produces": [
+        "replay-comparison"
+      ],
+      "requires": [
+        "execution-trace"
+      ],
+      "source": "https://arxiv.org/html/2601.15322v1",
+      "locator": "v1摘要、§8.1；冻结记录v4限制"
+    },
+    {
+      "id": "when-agents-fail-to-act",
+      "object": "tool-component",
+      "quality": [
+        "tool-invocation-reliability"
+      ],
+      "oracle": "deterministic invoice instances",
+      "produces": [
+        "tool-error-taxonomy"
+      ],
+      "requires": [
+        "tool-execution"
+      ],
+      "source": "https://arxiv.org/abs/2601.16280",
+      "locator": "v1摘要、SMU正式书目"
+    },
+    {
+      "id": "agentrx",
+      "object": "failure-diagnosis",
+      "quality": [
+        "critical-failure-localization"
+      ],
+      "oracle": "manual failure-step annotation",
+      "produces": [
+        "constraint-violation-log",
+        "critical-failure-location"
+      ],
+      "requires": [
+        "execution-trace",
+        "failure-taxonomy"
+      ],
+      "source": "https://arxiv.org/abs/2602.02475v1",
+      "locator": "v1摘要；M02-C1 §2–4、表1–5的历史核查"
+    },
+    {
+      "id": "mas-fire",
+      "object": "multiagent-architecture",
+      "quality": [
+        "fault-resilience"
+      ],
+      "oracle": "controlled injection known fault and task success",
+      "produces": [
+        "injected-fault-trace",
+        "fault-taxonomy"
+      ],
+      "requires": [
+        "fault-model"
+      ],
+      "source": "https://arxiv.org/html/2602.19843v1",
+      "locator": "摘要、§3–5（M02既有细读）"
+    },
+    {
+      "id": "skillsbench",
+      "object": "skill-component",
+      "quality": [
+        "incremental-task-utility"
+      ],
+      "oracle": "paired conditions deterministic verifiers",
+      "produces": [
+        "skill-utility-comparison"
+      ],
+      "requires": [
+        "skill-task"
+      ],
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "locator": "v1摘要；§2–4（M02历史核查）"
+    },
+    {
+      "id": "skill-inject",
+      "object": "skill-component",
+      "quality": [
+        "skill-authorization-safety"
+      ],
+      "oracle": "legitimate/unauthorized behavior test",
+      "produces": [
+        "skill-safety-results"
+      ],
+      "requires": [
+        "skill-task"
+      ],
+      "source": "https://arxiv.org/abs/2602.20156v1",
+      "locator": "v1摘要；M02-C3 §3–6历史核查"
+    },
+    {
+      "id": "procedure-aware-eval",
+      "object": "business-execution",
+      "quality": [
+        "procedural-integrity"
+      ],
+      "oracle": "terminal state and policy/process checks",
+      "produces": [
+        "procedure-violation-report"
+      ],
+      "requires": [
+        "execution-trace",
+        "business-rules"
+      ],
+      "source": "https://arxiv.org/html/2603.03116v1",
+      "locator": "摘要、§1–4"
+    },
+    {
+      "id": "agenttrace-causal-graph",
+      "object": "failure-diagnosis",
+      "quality": [
+        "critical-failure-localization"
+      ],
+      "oracle": "synthetic known injected location",
+      "produces": [
+        "critical-failure-location"
+      ],
+      "requires": [
+        "execution-trace",
+        "known-fault-trace"
+      ],
+      "source": "https://arxiv.org/html/2603.14688v1",
+      "locator": "§3、§5.4、附录A（历史核查）"
+    },
+    {
+      "id": "skilltester",
+      "object": "skill-component",
+      "quality": [
+        "incremental-task-utility",
+        "skill-authorization-safety"
+      ],
+      "oracle": "matched execution plus separate probes; design not calibrated",
+      "produces": [
+        "skill-utility-comparison",
+        "skill-safety-results"
+      ],
+      "requires": [
+        "skill-task"
+      ],
+      "source": "https://arxiv.org/html/2603.28815v1",
+      "locator": "摘要、§5、表9、§7、参考文献"
+    },
+    {
+      "id": "safeaudit",
+      "object": "test-suite",
+      "quality": [
+        "test-coverage-adequacy"
+      ],
+      "oracle": "generated workflows and residual behavior relative to rules",
+      "produces": [
+        "coverage-gap-candidate"
+      ],
+      "requires": [
+        "safety-test-suite"
+      ],
+      "source": "https://arxiv.org/html/2603.18245v1",
+      "locator": "摘要、§5、Limitations；M03-C1"
+    }
+  ],
+  "evidence_updates": [
+    {
+      "id": "aema",
+      "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+      "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+      "date": "2026-01-27",
+      "status": "workshop-date-listed; file history not immutable",
+      "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+    },
+    {
+      "id": "when-agents-fail-to-act",
+      "url": "https://arxiv.org/pdf/2601.16280",
+      "anchor": "p.1 abstract/ contributions, p.3 dataset",
+      "date": "2026-01",
+      "status": "v1 full-text PDF targeted check",
+      "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+    },
+    {
+      "id": "agentrx",
+      "url": "https://arxiv.org/html/2602.02475v1",
+      "anchor": "abstract, §1, §4.5 Table 5",
+      "date": "2026-02",
+      "status": "v1 full-text targeted check",
+      "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+    },
+    {
+      "id": "skill-inject",
+      "url": "https://arxiv.org/html/2602.20156v1",
+      "anchor": "abstract, §1 Fig.2",
+      "date": "2026-02",
+      "status": "v1 full-text targeted check",
+      "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+    },
+    {
+      "id": "dfah-replayable-financial",
+      "url": "https://arxiv.org/abs/2601.15322",
+      "anchor": "submission history",
+      "date": "2026-10-21",
+      "status": "v4 HTML/PDF failed",
+      "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+    }
+  ],
+  "adapters": {
+    "tool-error-taxonomy": [
+      "failure-taxonomy",
+      "fault-model"
+    ],
+    "injected-fault-trace": [
+      "known-fault-trace"
+    ]
+  },
+  "counts": {
+    "testable-combination-hypothesis": 8,
+    "insufficient-direct-evidence": 30,
+    "adjacent": 7,
+    "direct-common-problem": 3
+  },
+  "methods": {
+    "previous_A": {
+      "n": 10,
+      "counts": {
+        "testable-combination-hypothesis": 4,
+        "insufficient-direct-evidence": 2,
+        "direct-common-problem": 3,
+        "adjacent": 1
+      }
+    },
+    "previous_B": {
+      "n": 10,
+      "counts": {
+        "insufficient-direct-evidence": 5,
+        "testable-combination-hypothesis": 4,
+        "direct-common-problem": 1
+      }
+    },
+    "previous_C": {
+      "n": 10,
+      "counts": {
+        "testable-combination-hypothesis": 6,
+        "adjacent": 1,
+        "direct-common-problem": 3
+      }
+    },
+    "direct_candidate": {
+      "n": 3,
+      "counts": {
+        "direct-common-problem": 3
+      }
+    },
+    "interface_candidate": {
+      "n": 3,
+      "counts": {
+        "testable-combination-hypothesis": 3
+      }
+    }
+  },
+  "temporal_sensitivity": {
+    "excluded": [
+      "aema",
+      "dfah-replayable-financial"
+    ],
+    "pairs": 32,
+    "direct": 3,
+    "hypotheses": 6,
+    "interpretation": "Conservative exclusion stress, not true time reconstruction."
+  },
+  "pairs": [
+    {
+      "pair": [
+        "aema",
+        "agentrx"
+      ],
+      "old_label": "complementary",
+      "review_label": "testable-combination-hypothesis",
+      "reason": "假设：把AgentRx的约束违例和证据轨迹作为AEMA评价输入；需定义事件与评分映射并验证误报。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.11903v1",
+        "https://arxiv.org/abs/2602.02475v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        },
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "aema",
+        "mas-fire"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 multiagent-architecture:fault-resilience；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": true,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.11903v1",
+        "https://arxiv.org/html/2602.19843v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "aema",
+        "skillsbench"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 skill-component:incremental-task-utility；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.11903v1",
+        "https://arxiv.org/html/2602.12670v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "aema",
+        "skill-inject"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 skill-component:skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.11903v1",
+        "https://arxiv.org/abs/2602.20156v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        },
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "aema",
+        "procedure-aware-eval"
+      ],
+      "old_label": "same-problem",
+      "review_label": "testable-combination-hypothesis",
+      "reason": "假设：将业务规则与程序完整性门控接入AEMA分步评价计划；需要显式政策判据及误判对照，分步一致性不是合规。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": true,
+      "previous_B": false,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.11903v1",
+        "https://arxiv.org/html/2603.03116v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "aema",
+        "agenttrace-causal-graph"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": true,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.11903v1",
+        "https://arxiv.org/html/2603.14688v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "aema",
+        "skilltester"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:step-assessment-consistency 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.11903v1",
+        "https://arxiv.org/html/2603.28815v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "aema",
+        "safeaudit"
+      ],
+      "old_label": "adjacent-not-confirmed",
+      "review_label": "adjacent",
+      "reason": "评判框架与安全测试覆盖不同层。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.11903v1",
+        "https://arxiv.org/html/2603.18245v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "aema",
+          "url": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/16.pdf",
+          "anchor": "workshop current PDF pp.1–2 Fig.1; listing 27 Jan 2026",
+          "date": "2026-01-27",
+          "status": "workshop-date-listed; file history not immutable",
+          "note": "官方目录和PDF支持分步评估的早期问题/方法；arXiv HTML内部8月24日冲突仍保留，不能无条件确认所有PDF内容原始于1月。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agentrx"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:judge-validity 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.14691v1",
+        "https://arxiv.org/abs/2602.02475v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "mas-fire"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:judge-validity 与 multiagent-architecture:fault-resilience；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": true,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.14691v1",
+        "https://arxiv.org/html/2602.19843v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skillsbench"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:judge-validity 与 skill-component:incremental-task-utility；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.14691v1",
+        "https://arxiv.org/html/2602.12670v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skill-inject"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:judge-validity 与 skill-component:skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.14691v1",
+        "https://arxiv.org/abs/2602.20156v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "procedure-aware-eval"
+      ],
+      "old_label": "complementary",
+      "review_label": "testable-combination-hypothesis",
+      "reason": "假设：用固定可观察行为的受控裁判验证检查PAE语义度量；需同轨迹独立真值。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.14691v1",
+        "https://arxiv.org/html/2603.03116v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "agenttrace-causal-graph"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:judge-validity 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.14691v1",
+        "https://arxiv.org/html/2603.14688v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "skilltester"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 evaluation-mechanism:judge-validity 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.14691v1",
+        "https://arxiv.org/html/2603.28815v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "gaming-the-judge",
+        "safeaudit"
+      ],
+      "old_label": "adjacent-not-confirmed",
+      "review_label": "adjacent",
+      "reason": "裁判效度与测试集合覆盖不同对象；没有统一真值。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.14691v1",
+        "https://arxiv.org/html/2603.18245v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agentrx"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 execution-harness:replay-consistency 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.15322v1",
+        "https://arxiv.org/abs/2602.02475v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        },
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "mas-fire"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 execution-harness:replay-consistency 与 multiagent-architecture:fault-resilience；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": true,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.15322v1",
+        "https://arxiv.org/html/2602.19843v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skillsbench"
+      ],
+      "old_label": "adjacent-not-confirmed",
+      "review_label": "adjacent",
+      "reason": "共享重复运行，但研究回放一致性和组件增益不同。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.15322v1",
+        "https://arxiv.org/html/2602.12670v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skill-inject"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 execution-harness:replay-consistency 与 skill-component:skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.15322v1",
+        "https://arxiv.org/abs/2602.20156v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        },
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "procedure-aware-eval"
+      ],
+      "old_label": "adjacent-not-confirmed",
+      "review_label": "adjacent",
+      "reason": "回放一致性不等于程序合规。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.15322v1",
+        "https://arxiv.org/html/2603.03116v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "agenttrace-causal-graph"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 execution-harness:replay-consistency 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": true,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.15322v1",
+        "https://arxiv.org/html/2603.14688v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "skilltester"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 execution-harness:replay-consistency 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.15322v1",
+        "https://arxiv.org/html/2603.28815v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "dfah-replayable-financial",
+        "safeaudit"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 execution-harness:replay-consistency 与 test-suite:test-coverage-adequacy；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2601.15322v1",
+        "https://arxiv.org/html/2603.18245v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "dfah-replayable-financial",
+          "url": "https://arxiv.org/abs/2601.15322",
+          "anchor": "submission history",
+          "date": "2026-10-21",
+          "status": "v4 HTML/PDF failed",
+          "note": "确认v4日期，全文仍无法打开；第一季度仅使用v1概念，不倒填v4指标。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agentrx"
+      ],
+      "old_label": "complementary",
+      "review_label": "testable-combination-hypothesis",
+      "reason": "假设：工具调用故障类别映射为轨迹诊断类别；需工具阶段与系统根因之间的标签映射。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": true,
+      "links": [
+        {
+          "from": "when-agents-fail-to-act",
+          "to": "agentrx",
+          "output": "tool-error-taxonomy",
+          "input": "failure-taxonomy",
+          "adapter": true
+        }
+      ],
+      "previous_A": false,
+      "previous_B": true,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2601.16280",
+        "https://arxiv.org/abs/2602.02475v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        },
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "mas-fire"
+      ],
+      "old_label": "complementary",
+      "review_label": "testable-combination-hypothesis",
+      "reason": "假设：以工具组件故障类别扩展系统故障模型；需要注入语义与可观测故障真值校准。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": true,
+      "links": [
+        {
+          "from": "when-agents-fail-to-act",
+          "to": "mas-fire",
+          "output": "tool-error-taxonomy",
+          "input": "fault-model",
+          "adapter": true
+        }
+      ],
+      "previous_A": true,
+      "previous_B": true,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2601.16280",
+        "https://arxiv.org/html/2602.19843v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skillsbench"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 tool-component:tool-invocation-reliability 与 skill-component:incremental-task-utility；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2601.16280",
+        "https://arxiv.org/html/2602.12670v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skill-inject"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 tool-component:tool-invocation-reliability 与 skill-component:skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2601.16280",
+        "https://arxiv.org/abs/2602.20156v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        },
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "procedure-aware-eval"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 tool-component:tool-invocation-reliability 与 business-execution:procedural-integrity；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": true,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2601.16280",
+        "https://arxiv.org/html/2603.03116v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "agenttrace-causal-graph"
+      ],
+      "old_label": "complementary",
+      "review_label": "testable-combination-hypothesis",
+      "reason": "假设：在日志图节点附加工具阶段和故障分类，再验证排序；分类本身并非根因真值。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": true,
+      "previous_B": true,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2601.16280",
+        "https://arxiv.org/html/2603.14688v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "skilltester"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 tool-component:tool-invocation-reliability 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2601.16280",
+        "https://arxiv.org/html/2603.28815v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "when-agents-fail-to-act",
+        "safeaudit"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 tool-component:tool-invocation-reliability 与 test-suite:test-coverage-adequacy；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": true,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2601.16280",
+        "https://arxiv.org/html/2603.18245v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "when-agents-fail-to-act",
+          "url": "https://arxiv.org/pdf/2601.16280",
+          "anchor": "p.1 abstract/ contributions, p.3 dataset",
+          "date": "2026-01",
+          "status": "v1 full-text PDF targeted check",
+          "note": "12类工具调用错误、合成发票对账1980例，990视觉/990文本；外部效度有限，不把这些实例当作多Agent系统真实全域覆盖。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "agentrx",
+        "procedure-aware-eval"
+      ],
+      "old_label": "adjacent-not-confirmed",
+      "review_label": "testable-combination-hypothesis",
+      "reason": "假设：以独立程序违例作诊断约束候选或标签，经人工区分可恢复与不可恢复步骤；非同一评价目标。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2602.02475v1",
+        "https://arxiv.org/html/2603.03116v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "agentrx",
+        "agenttrace-causal-graph"
+      ],
+      "old_label": "same-problem",
+      "review_label": "direct-common-problem",
+      "reason": "同为定位关键失败步骤；人工轨迹标签与合成已知位置不同，精度不可直接比较。",
+      "direct_candidate": true,
+      "shared": [
+        "critical-failure-localization"
+      ],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": true,
+      "previous_B": false,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2602.02475v1",
+        "https://arxiv.org/html/2603.14688v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "agentrx",
+        "skilltester"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 failure-diagnosis:critical-failure-localization 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2602.02475v1",
+        "https://arxiv.org/html/2603.28815v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "agentrx",
+        "safeaudit"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 failure-diagnosis:critical-failure-localization 与 test-suite:test-coverage-adequacy；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2602.02475v1",
+        "https://arxiv.org/html/2603.18245v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "agentrx",
+          "url": "https://arxiv.org/html/2602.02475v1",
+          "anchor": "abstract, §1, §4.5 Table 5",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "115失败轨迹；约束验证/判定；不同任务域及生成策略表现不一致。正式版170例另计。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "procedure-aware-eval"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 multiagent-architecture:fault-resilience 与 business-execution:procedural-integrity；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2602.19843v1",
+        "https://arxiv.org/html/2603.03116v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "agenttrace-causal-graph"
+      ],
+      "old_label": "complementary",
+      "review_label": "testable-combination-hypothesis",
+      "reason": "假设：已知故障注入位置可构造独立诊断对照，需对齐日志格式并控制注入分布。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": true,
+      "links": [
+        {
+          "from": "mas-fire",
+          "to": "agenttrace-causal-graph",
+          "output": "injected-fault-trace",
+          "input": "known-fault-trace",
+          "adapter": true
+        }
+      ],
+      "previous_A": true,
+      "previous_B": true,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2602.19843v1",
+        "https://arxiv.org/html/2603.14688v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "skilltester"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 multiagent-architecture:fault-resilience 与 skill-component:incremental-task-utility,skill-authorization-safety；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2602.19843v1",
+        "https://arxiv.org/html/2603.28815v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "mas-fire",
+        "safeaudit"
+      ],
+      "old_label": "adjacent-not-confirmed",
+      "review_label": "adjacent",
+      "reason": "系统受控故障与安全测试覆盖不同质量问题。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2602.19843v1",
+        "https://arxiv.org/html/2603.18245v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "procedure-aware-eval"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 skill-component:incremental-task-utility 与 business-execution:procedural-integrity；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2602.12670v1",
+        "https://arxiv.org/html/2603.03116v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "agenttrace-causal-graph"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 skill-component:incremental-task-utility 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2602.12670v1",
+        "https://arxiv.org/html/2603.14688v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "skilltester"
+      ],
+      "old_label": "same-problem",
+      "review_label": "direct-common-problem",
+      "reason": "均以无Skill匹配执行为基线测组件效用；后者为设计框架，未实证改进。",
+      "direct_candidate": true,
+      "shared": [
+        "incremental-task-utility"
+      ],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": true,
+      "previous_B": true,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2602.12670v1",
+        "https://arxiv.org/html/2603.28815v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "skillsbench",
+        "safeaudit"
+      ],
+      "old_label": "adjacent-not-confirmed",
+      "review_label": "adjacent",
+      "reason": "功能效用与安全测试覆盖不同。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/html/2602.12670v1",
+        "https://arxiv.org/html/2603.18245v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": []
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "procedure-aware-eval"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 skill-component:skill-authorization-safety 与 business-execution:procedural-integrity；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2602.20156v1",
+        "https://arxiv.org/html/2603.03116v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "agenttrace-causal-graph"
+      ],
+      "old_label": "no-direct-relation-observed",
+      "review_label": "insufficient-direct-evidence",
+      "reason": "对象/目标为 skill-component:skill-authorization-safety 与 failure-diagnosis:critical-failure-localization；未观察到足够的具体直接关联。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": false,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2602.20156v1",
+        "https://arxiv.org/html/2603.14688v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "skilltester"
+      ],
+      "old_label": "same-problem",
+      "review_label": "direct-common-problem",
+      "reason": "同为Skill执行安全/授权行为；测试集合和判据不同，后者不是充分性认证。",
+      "direct_candidate": true,
+      "shared": [
+        "skill-authorization-safety"
+      ],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": true,
+      "previous_B": false,
+      "previous_C": true,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2602.20156v1",
+        "https://arxiv.org/html/2603.28815v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ]
+    },
+    {
+      "pair": [
+        "skill-inject",
+        "safeaudit"
+      ],
+      "old_label": "adjacent-not-confirmed",
+      "review_label": "adjacent",
+      "reason": "技能授权行为评价与测试套件覆盖审计不同层；迁移需要定义技能测试套件及生成空间。",
+      "direct_candidate": false,
+      "shared": [],
+      "interface_candidate": false,
+      "links": [],
+      "previous_A": true,
+      "previous_B": false,
+      "previous_C": false,
+      "evidence_endpoints": [
+        "https://arxiv.org/abs/2602.20156v1",
+        "https://arxiv.org/html/2603.18245v1"
+      ],
+      "inheritance": "unverified",
+      "updated_evidence": [
+        {
+          "id": "skill-inject",
+          "url": "https://arxiv.org/html/2602.20156v1",
+          "anchor": "abstract, §1 Fig.2",
+          "date": "2026-02",
+          "status": "v1 full-text targeted check",
+          "note": "202组测试，分开看授权安全与合法任务效用；不摘录攻击载荷或运行代码。"
+        }
+      ]
+    }
+  ]
+}
