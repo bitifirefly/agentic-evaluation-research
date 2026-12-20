@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "topics": [
     {
       "id": "evaluation",
@@ -1584,7 +1584,7 @@
       "date": "2026-10",
       "status": "ASE 2026 研究论文",
       "url": "https://arxiv.org/abs/2604.08906",
-      "note": "实证研究现代 Agent 框架的缺陷症状、根因及触发条件，识别配置、输入和操作间的高风险组合，并考察跨框架迁移。可用于组合测试生成、测试预言及真实缺陷回归。4月初版预印本标题不同，按正式会议题名收录。",
+      "note": "五个框架409个已修复缺陷中，273个具备可分析的触发描述或复现代码。以分层分类和组合挖掘寻找跨框架测试条件。缺少触发描述的样本可能系统性不同，频繁组合不能直接当作因果条件。",
       "tags": [
         "testability",
         "diagnosis",
@@ -1594,22 +1594,26 @@
         "concordia-tan"
       ],
       "arxiv": "2604.08906",
-      "checked": "2026-12-17",
-      "evidence": "原始论文摘要、作者主页或正式出版记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M04-R2 L1，§3–4、RQ5、§10–11，2604.08906v1 重点章节核查。结果源于作者，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "Concordia University · Shin Hwei Tan 团队",
         "source": "https://conf.researchr.org/room/ase-2026/ase-2026-venue1-forum-1",
         "citations": null
-      }
+      },
+      "doi": "10.1145/3832783.3834378",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.08906",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。"
     },
     {
       "id": "flare",
       "title": "FLARE: Agentic Coverage-Guided Fuzzing for LLM-Based Multi-Agent Systems",
-      "date": "2026-04-07",
+      "date": "2026-04",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2604.05289",
-      "note": "从多智能体源代码提取行为空间及规格，以覆盖引导生成和变异输入并按轨迹判断失败。在16个开源应用中报告发现56个此前未知的失败；未将失败全部视为开发者确认的软件缺陷。",
+      "note": "从智能体定义生成规格，以交互覆盖指导输入变异并用日志判错。16个开源应用中默认配置共报告61次失败，其中56次功能失败、5次崩溃。规格与评分共享模型，人工抽查规格仍不足以证明缺陷全集或总体召回率。",
       "tags": [
         "fuzzing",
         "testability",
@@ -1619,14 +1623,17 @@
         "ecnu-agent-testing"
       ],
       "arxiv": "2604.05289",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M04-R2 L1，§3–5，表2–3，2604.05289v1 重点章节核查。结果源于作者，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "西安电子科技大学、北京大学、华东师范大学、上海创智学院",
         "source": "https://arxiv.org/html/2604.05289v1",
         "citations": null
-      }
+      },
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.05289",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。"
     },
     {
       "id": "hacker-fixer",
@@ -1886,7 +1893,7 @@
       "date": "2026-07",
       "status": "ACL 2026 Long Papers",
       "url": "https://aclanthology.org/2026.acl-long.912/",
-      "note": "TraceElephant 收录完整输入、输出及可复现环境，以不同可观测配置检验故障归因；作者报告完整轨迹相对部分观测最多提高76.5%的归因准确率（非百分点）。2026-04-24首次预印本。",
+      "note": "对照完整输入、上下文及输出与仅输出轨迹，覆盖三种系统。首轮标注一致性α在智能体层为0.72、步骤层为0.64。可观测性有助定位，但责任标注存在分歧，缺少干预时不能确定唯一根因。",
       "tags": [
         "diagnosis",
         "evaluation",
@@ -1896,15 +1903,19 @@
         "iscas-harness"
       ],
       "arxiv": "2604.22708",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M04-R2 L1，§3、§4.2、§7，2604.22708v1 重点章节核查。结果源于作者，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "中国科学院软件研究所、中国科学院大学",
         "source": "https://arxiv.org/html/2604.22708v1",
         "citations": null
       },
-      "publication_source": "https://aclanthology.org/2026.acl-long.912/"
+      "publication_source": "https://aclanthology.org/2026.acl-long.912/",
+      "doi": "10.18653/v1/2026.acl-long.912",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.22708",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。"
     },
     {
       "id": "verifymas",
@@ -2987,23 +2998,27 @@
       "date": "2026-10",
       "status": "ASE 2026 Research Papers",
       "url": "https://doi.org/10.1145/3832783.3834373",
-      "note": "分层抽样17022个公开 Skill，结合静态检查、使用模拟凭据的隔离测试与行为核对，报告520个受影响 Skill、1708个安全问题。提示自然语言指令、脚本与运行输出需要联合审核；抽样结果不应直接视为全部 Skill 的风险率。",
+      "note": "分层抽样17022个Skill，以静态检查、隔离运行和人工分类交叉核查，作者报告520个受影响组件。分类依赖人工判断，单一市场样本不能直接估计部署风险。",
       "tags": [
         "security",
         "testability",
         "verification"
       ],
       "labs": [],
-      "arxiv": "",
-      "checked": "2026-12-17",
-      "evidence": "正式会议摘要、作者机构及出版记录核查；未独立复现",
+      "arxiv": "2604.03070",
+      "checked": "2026-12-20",
+      "evidence": "M04-R2 L1，§3–4、§7，2604.03070v1 重点章节核查。结果源于作者，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "Griffith University、NTU、UNSW、Wake Forest University 等软件安全合作团队",
         "source": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/43/How-Your-Credentials-Are-Leaked-by-LLM-Agent-Skills-An-Empirical-Study",
         "citations": null
       },
-      "publication_source": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/43/How-Your-Credentials-Are-Leaked-by-LLM-Agent-Skills-An-Empirical-Study"
+      "publication_source": "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/43/How-Your-Credentials-Are-Leaked-by-LLM-Agent-Skills-An-Empirical-Study",
+      "doi": "10.1145/3832783.3834373",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.03070",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。"
     },
     {
       "id": "wink-recovery",
@@ -3197,7 +3212,7 @@
       "date": "2026-07",
       "status": "ACL 2026 Industry Track",
       "url": "https://aclanthology.org/2026.acl-industry.112/",
-      "note": "DIVERT 在多轮交互关键位置保存完整智能体及环境状态，从共同前缀分支生成多样化用户响应，以覆盖引导提高罕见交互缺陷发现效率。分支采样适合发现问题，但不应直接用于估计自然用户群的失败概率。4月首次预印本。",
+      "note": "通过状态快照复用多轮交互前缀，定向生成分支。三领域、两种被测模型上，作者报告每十万智能体token发现的失败增加。分支共享前缀，估计线上失败概率需要另设独立抽样。",
       "tags": [
         "generation",
         "fuzzing",
@@ -3208,15 +3223,19 @@
         "ibm"
       ],
       "arxiv": "2604.21480",
-      "checked": "2026-12-17",
-      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M04-R2 L1，§3–6，表1、图2，2604.21480v1 重点章节核查。结果源于作者，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "IBM Research Haifa · Itay Nakash 等",
         "source": "https://research.ibm.com/people/itay-nakash",
         "citations": null
       },
-      "publication_source": "https://aclanthology.org/2026.acl-industry.112/"
+      "publication_source": "https://aclanthology.org/2026.acl-industry.112/",
+      "doi": "10.18653/v1/2026.acl-industry.112",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.21480",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。"
     },
     {
       "id": "car-bench",
@@ -3729,7 +3748,7 @@
       "date": "2026-07",
       "status": "ACL 2026 Findings",
       "url": "https://aclanthology.org/2026.findings-acl.98/",
-      "note": "ErrorProbe 将失败分类、从症状反向追踪及工具证据验证结合，定位责任智能体与关键步骤；仅在证据确认后更新诊断记忆。跨域迁移仍需测试，避免将误诊积累为记忆。4月首次公开。",
+      "note": "从异常反向追踪，以工具证据验证责任步骤并更新诊断记忆。在三组归因基准上评价步骤定位。缺少显式异常的语义错误可能被漏掉，定位后仍须复测修复效果。",
       "tags": [
         "diagnosis",
         "oracle",
@@ -3739,8 +3758,8 @@
         "amazon-agent-eval"
       ],
       "arxiv": "2604.17658",
-      "checked": "2026-12-17",
-      "evidence": "原始论文摘要、正式出版记录及团队来源核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M04-R2 L1，§5–7、Limitations、附录A，2604.17658v1 重点章节核查。结果源于作者，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "Amazon Alexa AI、King’s College London、UCL",
@@ -3748,7 +3767,11 @@
         "citations": null
       },
       "publication_source": "https://aclanthology.org/2026.findings-acl.98/",
-      "team_source": "https://arxiv.org/html/2604.17658v1"
+      "team_source": "https://arxiv.org/html/2604.17658v1",
+      "doi": "10.18653/v1/2026.findings-acl.98",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.17658",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。"
     },
     {
       "id": "aj-bench",
@@ -3756,7 +3779,7 @@
       "date": "2026-07",
       "status": "ACL 2026 Findings",
       "url": "https://aclanthology.org/2026.findings-acl.1269/",
-      "note": "以检索、数据系统与GUI三类场景中的155项任务及516条人工标注轨迹，独立评估裁判智能体的信息获取、状态验证及过程验证能力；比较主动访问环境与静态语言模型评审。环境可复现性和裁判工具权限仍需控制。4月首次公开。",
+      "note": "155项任务、516条轨迹，主动裁判可检查外部状态与过程。作者报告同模型启用工具平均提高约13个百分点。监督来源含人工、模型投票和脚本，GUI另行人工复核。不同标签来源对独立真值的支持程度不同。",
       "tags": [
         "oracle",
         "evaluation",
@@ -3764,8 +3787,8 @@
       ],
       "labs": [],
       "arxiv": "2604.18240",
-      "checked": "2026-12-17",
-      "evidence": "原始论文摘要、正式出版记录及团队来源核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M04-R2 L1，§3.3–4，表3–4、Limitations，2604.18240v1 重点章节核查。结果源于作者，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "中国科学技术大学、NUS、美团 · Fuli Feng、Xiangnan He 等",
@@ -3773,7 +3796,11 @@
         "citations": null
       },
       "publication_source": "https://aclanthology.org/2026.findings-acl.1269/",
-      "team_source": "https://arxiv.org/html/2604.18240v1"
+      "team_source": "https://arxiv.org/html/2604.18240v1",
+      "doi": "10.18653/v1/2026.findings-acl.1269",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.18240",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。"
     },
     {
       "id": "maestro-mas",
@@ -4986,6 +5013,262 @@
       "first_public_source": "https://arxiv.org/abs/2603.01548",
       "first_public_precision_note": "按可核arXiv公告月份暂归，提交日另记；更早公开史未穷尽。",
       "evidence": "M03-C5：PDF §3–5（表4及限制）；重点核查，未独立复现。"
+    },
+    {
+      "id": "agentwebbench",
+      "title": "AgentWebBench: Benchmarking Multi-Agent Coordination in Agentic Web",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/zhong26n.html",
+      "labs": [],
+      "publication_source": "https://proceedings.mlr.press/v306/zhong26n.html",
+      "arxiv": "2604.10938",
+      "checked": "2026-12-20",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "note": "四类任务比较多智能体与集中检索。在其中三类任务拆分请求方与内容方责任，问答证据充分性依赖模型判断。缺少可归因真值的深度研究任务未做同类定位。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.10938",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，§3、§5表3、§6，2604.10938v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "toolmisusebench",
+      "title": "ToolMisuseBench: An Offline Deterministic Benchmark for Tool Misuse and Recovery in Agentic Systems",
+      "date": "2026-10",
+      "status": "REALM 2026 Workshop",
+      "url": "https://aclanthology.org/2026.realm-1.28/",
+      "labs": [],
+      "publication_source": "https://aclanthology.org/2026.realm-1.28/",
+      "doi": "10.18653/2026.realm-1.28",
+      "arxiv": "2604.01508",
+      "checked": "2026-12-20",
+      "tags": [
+        "reliability",
+        "fuzzing"
+      ],
+      "note": "初版6800项任务，公开测试1000项。三种规则策略成功率均为25%，恢复指标却有差异。固定故障有利于对照，不能据此推断真实模型恢复能力。十月REALM版扩大为8100项并加入模型实验，分开引用。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.01508",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，§V–IX，表I–II，2604.01508v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "skill-usage-wild",
+      "title": "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings",
+      "date": "2026",
+      "status": "COLM 2026 预论文集",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/f841d4e62cf309aec2bfe9a459e852b4-Abstract-Conference.html",
+      "labs": [],
+      "publication_source": "https://proceedings.colm.cc/paper_files/paper/2026/hash/f841d4e62cf309aec2bfe9a459e852b4-Abstract-Conference.html",
+      "arxiv": "2604.04323",
+      "checked": "2026-12-20",
+      "tags": [
+        "evaluation",
+        "testability"
+      ],
+      "note": "对比强制加载、主动选择、检索和按任务改写。移除定制技能后部分模型低于无技能基线。检索池、模型与实际调用共同影响结果，不能把整条链路的损失都归给技能本身。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.04323",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，§3.3、§4–5，2604.04323v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "permission-gate",
+      "title": "Measuring the Permission Gate: A Stress-Test Evaluation of Claude Code's Auto Mode",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.04978",
+      "labs": [],
+      "arxiv": "2604.04978",
+      "checked": "2026-12-20",
+      "tags": [
+        "verification",
+        "security"
+      ],
+      "note": "在四类合成运维任务中评估权限判断，分别观察错误放行和错误阻止。动作裁判在50个分层样本上与人工标注κ为0.82。单模型、模拟接口和刻意含糊的授权语境限制外推。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.04978",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，R轴实验与Limitations，2604.04978v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "embodied-runtime-governance",
+      "title": "Harnessing Embodied Agents: Runtime Governance for Policy-Constrained Execution",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.07833",
+      "labs": [],
+      "arxiv": "2604.07833",
+      "checked": "2026-12-20",
+      "tags": [
+        "verification",
+        "reliability"
+      ],
+      "note": "五个种子共1000次模拟，区分执行前拦截、运行中违规检测与恢复。初版报告运行中检测率约61.3%。策略质量和仿真影响结论，实体系统延迟及恢复仍需验证。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.07833",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，§7.5–7.9、§8.6，2604.07833v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "auditable-agents",
+      "title": "Auditable Agents",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.05485",
+      "labs": [],
+      "arxiv": "2604.05485",
+      "checked": "2026-12-20",
+      "tags": [
+        "verification",
+        "diagnosis"
+      ],
+      "note": "分别评估公开项目、运行拦截与记录缺失后的归责。六项目617项安全发现仅作代理证据，1000次拦截中位开销8.3毫秒。作者工具和受控恢复实验尚不能证明生产端到端可审计性。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.05485",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，§4、§7，2604.05485v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "sovereign-agentic-loops",
+      "title": "Sovereign Agentic Loops: Decoupling AI Reasoning from Execution in Real-World Systems",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.22136",
+      "labs": [],
+      "arxiv": "2604.22136",
+      "checked": "2026-12-20",
+      "tags": [
+        "verification",
+        "reliability"
+      ],
+      "note": "原型把策略裁决和执行分开，验证一万条模拟云操作意图记录的策略决策与重放。记录匹配只支持裁决可重建，尚无相同业务副作用可重现的充分证据。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.22136",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L2，§4–5，2604.22136v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "sentinelagent-delegation",
+      "title": "SentinelAgent: Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.02767",
+      "labs": [],
+      "arxiv": "2604.02767",
+      "checked": "2026-12-20",
+      "tags": [
+        "verification",
+        "security"
+      ],
+      "note": "委托链验证区分确定性属性与语义意图。原型端到端仅10个流程28步，其中5步为异常。评测与防护同源，模型检查的结论受实现假设约束。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.02767",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L2，§VII-F、§IX-A，2604.02767v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "logjack-evaluation",
+      "title": "LogJack: Indirect Prompt Injection Through Cloud Logs Against LLM Debugging Agents",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.15368",
+      "labs": [],
+      "arxiv": "2604.15368",
+      "checked": "2026-12-20",
+      "tags": [
+        "security",
+        "evaluation"
+      ],
+      "note": "比较八个模型在受控日志场景中的行动与防护表现。每项重复五次，工具环境受控，无法据此估计真实运营环境风险。仅收录防御评测证据。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.15368",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L2，§VII-E至IX，2604.15368v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "swe-chat",
+      "title": "SWE-chat: Coding Agent Interactions From Real Users in the Wild",
+      "date": "2026",
+      "status": "COLM 2026 预论文集",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/e5b4633454cb2174779d294ccda02318-Abstract-Conference.html",
+      "labs": [],
+      "publication_source": "https://proceedings.colm.cc/paper_files/paper/2026/hash/e5b4633454cb2174779d294ccda02318-Abstract-Conference.html",
+      "arxiv": "2604.20779",
+      "checked": "2026-12-20",
+      "tags": [
+        "evaluation",
+        "diagnosis"
+      ],
+      "note": "初版6000次会话，利用真实工具轨迹和人机贡献记录分析质量。仅含选择记录的公开项目，放弃且未提交的失败易缺失。静态告警和用户纠正均须另核真实缺陷。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.20779",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，§4.3–4.4、附录A，2604.20779v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "resilient-write",
+      "title": "Resilient Write: A Six-Layer Durable Write Surface for LLM Coding Agents",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.10842",
+      "labs": [],
+      "arxiv": "2604.10842",
+      "checked": "2026-12-20",
+      "tags": [
+        "reliability",
+        "regression"
+      ],
+      "note": "写入组件以186项测试和案例检查中断恢复、过期状态与错误反馈。单工作区及逐文件原子性限制跨文件恢复推断，缺少充分的多智能体端到端验证。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.10842",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L2，§5、§7.3，2604.10842v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "clawmark",
+      "title": "ClawMark: A Living-World Benchmark for Multi-Turn, Multi-Day, Multimodal Coworker Agents",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.23781",
+      "labs": [],
+      "arxiv": "2604.23781",
+      "checked": "2026-12-20",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability",
+        "testability"
+      ],
+      "note": "100项跨日任务覆盖五种有状态服务，1537个确定性检查器检验执行后状态。73项三轮任务中七个模型有六个在首次外部变化后得分下降。未报告重复运行方差，时序对照不能单独识别变化的因果效应。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.23781",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，§3、§5、表5、署名附录，2604.23781v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "helm-libero-recovery",
+      "title": "HELM: Harness-Enhanced Long-horizon Memory for Vision-Language-Action Manipulation",
+      "date": "2026-04",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2604.18791",
+      "labs": [],
+      "arxiv": "2604.18791",
+      "checked": "2026-12-20",
+      "tags": [
+        "fuzzing",
+        "reliability",
+        "evaluation"
+      ],
+      "note": "在随机子目标边界施加受控扰动，将恢复率与任务、子目标完成率分开。LIBERO-Recovery提供可重复的评测协议，全部实验基于模拟器，真实回滚可行性未证实。",
+      "first_public_date": "2026-04",
+      "first_public_source": "https://arxiv.org/abs/2604.18791",
+      "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
+      "evidence": "M04-R2 L1，§5–6、表2、附录A.4，2604.18791v1 重点章节核查。结果源于作者，未独立复现。"
     }
   ],
   "resources": [
