@@ -78,3 +78,7 @@ M00 规范及验证；M01–M11 逐月；T01 趋势；W01 网站；M12 年末补
 ## M06-R2 · 2026-12-20
 
 六月限定覆盖冻结63篇（36 L1、27 L2）。121条记录另有31 L3、22排除、5项日期待核。目录295篇、55团队，新增56篇、沿用7项。冻结版本以首次提交本段的 Git SHA 为准，ID见[筛选](monthly/2026-06/screening.json)的 freeze.ids。[日志](monthly/2026-06/search-log.md) · [当月分析](monthly/2026-06/analysis.md) · [五项机会](monthly/2026-06/opportunities.md)。下一 M06-R3 发布前重读五月及最新目录，核对 LongDS-Bench 不重计，不处理季度、半年或趋势。
+
+## M06-R3 · 2026-12-20
+
+[六月月报](reports/2026-06-monthly.md)与[静态页面](https://aer.edustack.org/reviews/2026-06-monthly.html)按冻结提交 1effb336df137c55ce13cc4ffe88728791111dd4 发布。63篇（36 L1、27 L2），31 L3、22排除、5项日期待核。六月冻结时目录295篇、55团队。五月移交两项仅六月计数。年度置顶与历史快照保留。未独立复现，未改动趋势数据。部署及在线核验见 [Issue #1](https://github.com/bitifirefly/agentic-evaluation-research/issues/1) 的 M06-R3 记录。后续迟到证据按版本修订。

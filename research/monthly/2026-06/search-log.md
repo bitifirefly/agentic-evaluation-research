@@ -40,3 +40,7 @@ Q150 复核五月移交的 [LongDS-Bench](https://arxiv.org/abs/2605.30434)。v1
 - 日期未决五项为 [Your Agent Has a Genome](https://arxiv.org/abs/2606.15579)（四月索引日期）、[Failure-Based Testing for Deep Reinforcement Learning Agents](https://arxiv.org/abs/2606.31372) 与 [Governance Gaps in Agent Interoperability Protocols](https://arxiv.org/abs/2606.31498)（推算七月1日UTC）、RefineAct（[机构库](https://publications.polymtl.ca/83285/)晚于消息）、AgentBreaker（[材料](https://zenodo.org/records/21063932)不代替论文）。均不入分母。机构信息未确认则留空。复现及商业需求未实测。
 
 [当月分析](analysis.md) · [机会登记](opportunities.md)。M06-R3 以冻结清单发布月报，发布前再核五月交接及并行目录，保留其他月份和趋势工作。
+
+## M06-R3 · 2026-12-20
+
+[六月月报](../../reports/2026-06-monthly.md)与[静态页面](https://aer.edustack.org/reviews/2026-06-monthly.html)按冻结提交 1effb336df137c55ce13cc4ffe88728791111dd4 发布。63篇（36 L1、27 L2），31 L3、22排除、5项日期待核。六月冻结时目录295篇、55团队。五月移交两项仅六月计数。年度置顶与历史快照保留。未独立复现，未改动趋势数据。部署及在线核验见 [Issue #1](https://github.com/bitifirefly/agentic-evaluation-research/issues/1) 的 M06-R3 记录。后续迟到证据按版本修订。

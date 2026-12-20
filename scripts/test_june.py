@@ -95,3 +95,37 @@ class JuneScreening(unittest.TestCase):
         for entry in entries:
             refs = set(re.findall(r"https://arxiv.org/abs/\d{4}\.\d+", entry))
             self.assertTrue(len(refs) >= 3 and refs <= sample)
+
+    def test_published_june_review(self):
+        from collections import Counter
+        from html import unescape
+
+        data = load("research/monthly/2026-06/screening.json")
+        sample = [r for r in data["records"] if r["decision"] in ("L1", "L2")]
+        md = (ROOT / "research/reports/2026-06-monthly.md").read_text(encoding="utf-8")
+        page = unescape((ROOT / "docs/reviews/2026-06-monthly.html").read_text(encoding="utf-8"))
+        home = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+        archive = (ROOT / "docs/reports.html").read_text(encoding="utf-8")
+        self.assertEqual(len(re.findall(r"^## 0[1-9] /", md, re.M)), 9)
+        self.assertEqual(page.count('<li id="ref-'), len(sample))
+        for i, row in enumerate(sample, 1):
+            item = page.split(f'<li id="ref-{i}">')[1].split("</li>")[0]
+            self.assertIn(f'{i}. [{row["title"]}]', md)
+            for key in ("title", "review_source", "decision", "arxiv", "reason"):
+                self.assertIn(row[key], item)
+        titles = md.splitlines()[0][2:]
+        abstract = md.splitlines()[4]
+        for text in (home, archive, page):
+            self.assertIn(titles, text)
+        for text in (page, home):
+            self.assertIn(abstract, text)
+        for text in (home, archive):
+            self.assertLess(text.index("reviews/2026-annual.html"), text.index("reviews/2026-06-monthly.html"))
+        counts = Counter(t for r in sample for t in r["topics"])
+        for topic in load("docs/data/catalog.json")["topics"]:
+            n = counts[topic["id"]]
+            percent = f"{100*n/len(sample):.1f}%"
+            self.assertIn(f'| {topic["zh"]} | {n} | {percent} |', md)
+            self.assertIn(f'<td>{topic["zh"]}</td><td>{n}</td><td>{percent}</td>', page)
+        self.assertNotIn("github.com/", page.split("</header>")[0])
+        self.assertNotIn("2606.16364", page)
