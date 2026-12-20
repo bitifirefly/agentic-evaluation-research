@@ -53,4 +53,4 @@
 ## 月度与纵向研究（2026-12-17 起）
 遵循 [月度研究与纵向趋势协议 V1.0](MONTHLY-PROTOCOL.md) 和 [Issue #1](https://github.com/bitifirefly/agentic-evaluation-research/issues/1)。月度全面纳入与历史年度精选口径分开；按首次公开日期统计，正式发表另记事件。收到“继续”优先恢复该计划的未完成检查点。
 
-自2026年4月起按[月度协议第7节](MONTHLY-PROTOCOL.md)合并为三轮问答。季末月第三轮依[纵向研究协议](trends/PROTOCOL.md)完成一次内部季度数据分析。保留每月趋势增量更新和半年研判。
+自2026年4月起按[月度协议第7节](MONTHLY-PROTOCOL.md)合并为三轮问答。月度专项只处理当月。跨月统计、季度复核、半年研判与趋势更新由独立数据分析及 T01 专项承担。
