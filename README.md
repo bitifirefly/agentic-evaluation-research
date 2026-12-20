@@ -16,6 +16,8 @@ An open research observatory for testing, evaluation, reliability and continuous
 
 [2026年4月月度综述 V1.0（限定覆盖）](https://aer.edustack.org/reviews/2026-04-monthly.html) · [原文](research/reports/2026-04-monthly.md) · [筛选](research/monthly/2026-04/screening.json) · [机会](research/monthly/2026-04/opportunities.md) · [趋势交接](research/trends/2026-04/handoff.md)
 
+[2026年5月月度综述 V1.0（限定覆盖）](https://aer.edustack.org/reviews/2026-05-monthly.html) · [原文](research/reports/2026-05-monthly.md) · [筛选](research/monthly/2026-05/screening.json) · [分析](research/monthly/2026-05/analysis.md) · [机会](research/monthly/2026-05/opportunities.md) · [当月数据交接](research/monthly/2026-05/handoff.json)
+
 [2026年6月月度综述 V1.0（限定覆盖）](https://aer.edustack.org/reviews/2026-06-monthly.html) · [原文](research/reports/2026-06-monthly.md) · [筛选](research/monthly/2026-06/screening.json) · [分析](research/monthly/2026-06/analysis.md) · [机会](research/monthly/2026-06/opportunities.md)
 
 M04-R3 · 2026-12-20。四月20篇（16 L1、4 L2），前四月96篇。冻结时目录188篇、55团队。后续部署核验见 Issue #1。

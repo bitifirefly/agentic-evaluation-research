@@ -1,0 +1,908 @@
+{
+  "version": 1,
+  "month": "2026-05",
+  "as_of": "2026-12-20",
+  "freeze_commit": "b653b707801e439970871b89f683672cde02f91e",
+  "screening_blob": "93773015aa4fcd8817cc6af81a09dba061437bcc",
+  "source": "screening.json",
+  "analysis": "analysis.md",
+  "search_log": "search-log.md",
+  "opportunities": "opportunities.md",
+  "report": "../../reports/2026-05-monthly.md",
+  "review_url": "https://aer.edustack.org/reviews/2026-05-monthly.html",
+  "denominator": 61,
+  "decisions": {
+    "L3": 46,
+    "excluded": 12,
+    "pending": 2,
+    "L1": 59,
+    "L2": 2
+  },
+  "topic_counts": {
+    "evaluation": 48,
+    "oracle": 24,
+    "diagnosis": 24,
+    "reliability": 31,
+    "fuzzing": 4,
+    "verification": 8,
+    "security": 7,
+    "testability": 12,
+    "generation": 8,
+    "regression": 11
+  },
+  "scope": "五月限定覆盖。仅cs.SE月列表完整分页，未独立复现。署名机构不构成独立团队计数。",
+  "withdrawn": [
+    "2605.04624",
+    "2605.11030"
+  ],
+  "unassigned": [
+    "agentsuite",
+    "llmmas-otel"
+  ],
+  "outside_month": [
+    "2605.30434",
+    "2605.30777"
+  ],
+  "qualitative_only": [
+    "2605.16626"
+  ],
+  "opportunity_ids": [
+    "O01",
+    "O02",
+    "O03",
+    "O04",
+    "O05",
+    "O06",
+    "O07"
+  ],
+  "records": [
+    {
+      "number": 1,
+      "catalog_id": "log-analysis",
+      "arxiv": "2605.08545",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.08545v1",
+      "locator": "§3–4图3、表3",
+      "review_anchor": "ref-1"
+    },
+    {
+      "number": 2,
+      "catalog_id": "agent-robust-bench",
+      "arxiv": "2605.11928",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "fuzzing"
+      ],
+      "source": "https://arxiv.org/html/2605.11928v1",
+      "locator": "§4.3、§6–7",
+      "review_anchor": "ref-2"
+    },
+    {
+      "number": 3,
+      "catalog_id": "agentlens",
+      "arxiv": "2605.12925",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.12925v1",
+      "locator": "§3–6、附录A",
+      "review_anchor": "ref-3"
+    },
+    {
+      "number": 4,
+      "catalog_id": "verifymas",
+      "arxiv": "2605.17467",
+      "grade": "L1",
+      "topics": [
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.17467v1",
+      "locator": "§3–4表1",
+      "review_anchor": "ref-4"
+    },
+    {
+      "number": 5,
+      "catalog_id": "agentforesight",
+      "arxiv": "2605.08715",
+      "grade": "L1",
+      "topics": [
+        "reliability",
+        "diagnosis",
+        "verification"
+      ],
+      "source": "https://arxiv.org/html/2605.08715v1",
+      "locator": "§3–4表1",
+      "review_anchor": "ref-5"
+    },
+    {
+      "number": 6,
+      "catalog_id": "probe-recovery",
+      "arxiv": "2605.08717",
+      "grade": "L1",
+      "topics": [
+        "reliability",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.08717v1",
+      "locator": "§4、局限",
+      "review_anchor": "ref-6"
+    },
+    {
+      "number": 7,
+      "catalog_id": "sleight-bench",
+      "arxiv": "2605.16626",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "verification",
+        "security"
+      ],
+      "source": "https://arxiv.org/html/2605.16626v1",
+      "locator": "监测基准与重复试验",
+      "review_anchor": "ref-7"
+    },
+    {
+      "number": 8,
+      "catalog_id": "evomembench",
+      "arxiv": "2605.18421",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/html/2605.18421v1",
+      "locator": "§4–5表1",
+      "review_anchor": "ref-8"
+    },
+    {
+      "number": 9,
+      "catalog_id": "agentcollabbench",
+      "arxiv": "2605.08647",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.08647v1",
+      "locator": "§3–5",
+      "review_anchor": "ref-9"
+    },
+    {
+      "number": 10,
+      "catalog_id": "agenthijack",
+      "arxiv": "2605.25707",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "fuzzing"
+      ],
+      "source": "https://arxiv.org/html/2605.25707v1",
+      "locator": "表2、环境扰动对照",
+      "review_anchor": "ref-10"
+    },
+    {
+      "number": 11,
+      "catalog_id": "workflow-structural-coverage",
+      "arxiv": "2605.26521",
+      "grade": "L1",
+      "topics": [
+        "testability",
+        "generation",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.26521v1",
+      "locator": "§III–IV及故障注入讨论",
+      "review_anchor": "ref-11"
+    },
+    {
+      "number": 12,
+      "catalog_id": "outcome-evidence-bounds",
+      "arxiv": "2605.10448",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "source": "https://arxiv.org/html/2605.10448v1",
+      "locator": "§3–6表1–2",
+      "review_anchor": "ref-12"
+    },
+    {
+      "number": 13,
+      "catalog_id": "agenttrust-runtime",
+      "arxiv": "2605.04785",
+      "grade": "L1",
+      "topics": [
+        "verification",
+        "security"
+      ],
+      "source": "https://arxiv.org/html/2605.04785v1",
+      "locator": "§5.3、§6表7",
+      "review_anchor": "ref-13"
+    },
+    {
+      "number": 14,
+      "catalog_id": "longmint-memory",
+      "arxiv": "2605.18565",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/html/2605.18565v1",
+      "locator": "表4及更新干扰设计",
+      "review_anchor": "ref-14"
+    },
+    {
+      "number": 15,
+      "catalog_id": "harness-bench",
+      "arxiv": "2605.27922",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.27922v1",
+      "locator": "§3–5表1",
+      "review_anchor": "ref-15"
+    },
+    {
+      "number": 16,
+      "catalog_id": "hack-verifiable-env",
+      "arxiv": "2605.20744",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "generation",
+        "oracle",
+        "security"
+      ],
+      "source": "https://arxiv.org/html/2605.20744v1",
+      "locator": "§2.2–2.3、§4",
+      "review_anchor": "ref-16"
+    },
+    {
+      "number": 17,
+      "catalog_id": "reward-hacking-benchmark",
+      "arxiv": "2605.02964",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "source": "https://arxiv.org/html/2605.02964v1",
+      "locator": "§6.5及人工复核",
+      "review_anchor": "ref-17"
+    },
+    {
+      "number": 18,
+      "catalog_id": "benchjack-audit",
+      "arxiv": "2605.12673",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "source": "https://arxiv.org/html/2605.12673v1",
+      "locator": "§4–5图5",
+      "review_anchor": "ref-18"
+    },
+    {
+      "number": 19,
+      "catalog_id": "realusersim",
+      "arxiv": "2605.20204",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "generation",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/html/2605.20204v1",
+      "locator": "§3–5表2",
+      "review_anchor": "ref-19"
+    },
+    {
+      "number": 20,
+      "catalog_id": "evalagent-empirical",
+      "arxiv": "2605.11378",
+      "grade": "L2",
+      "topics": [
+        "evaluation",
+        "generation",
+        "oracle"
+      ],
+      "source": "https://arxiv.org/abs/2605.11378v1",
+      "locator": "v1摘要、v3题头",
+      "review_anchor": "ref-20"
+    },
+    {
+      "number": 21,
+      "catalog_id": "holistic-agent-diagnosis",
+      "arxiv": "2605.14865",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.14865v1",
+      "locator": "§3–4",
+      "review_anchor": "ref-21"
+    },
+    {
+      "number": 22,
+      "catalog_id": "rollout-cards",
+      "arxiv": "2605.12131",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.12131v1",
+      "locator": "§3–4表2",
+      "review_anchor": "ref-22"
+    },
+    {
+      "number": 23,
+      "catalog_id": "consistency-testable",
+      "arxiv": "2605.10516",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.10516v1",
+      "locator": "§2–4、§6",
+      "review_anchor": "ref-23"
+    },
+    {
+      "number": 24,
+      "catalog_id": "worldmemarena",
+      "arxiv": "2605.29341",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.29341v1",
+      "locator": "§4–5图6",
+      "review_anchor": "ref-24"
+    },
+    {
+      "number": 25,
+      "catalog_id": "wildclawbench",
+      "arxiv": "2605.10912",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/html/2605.10912v1",
+      "locator": "§3–4、附录B",
+      "review_anchor": "ref-25"
+    },
+    {
+      "number": 26,
+      "catalog_id": "roadmapbench",
+      "arxiv": "2605.15846",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/html/2605.15846v1",
+      "locator": "表2及子任务计分",
+      "review_anchor": "ref-26"
+    },
+    {
+      "number": 27,
+      "catalog_id": "openskilleval",
+      "arxiv": "2605.23657",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "testability",
+        "generation",
+        "oracle"
+      ],
+      "source": "https://arxiv.org/html/2605.23657v1",
+      "locator": "§2–4表1",
+      "review_anchor": "ref-27"
+    },
+    {
+      "number": 28,
+      "catalog_id": "skill-trace-audit",
+      "arxiv": "2605.11946",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.11946v1",
+      "locator": "§3–4、§7",
+      "review_anchor": "ref-28"
+    },
+    {
+      "number": 29,
+      "catalog_id": "conformal-agent-attribution",
+      "arxiv": "2605.06788",
+      "grade": "L1",
+      "topics": [
+        "reliability",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.06788v1",
+      "locator": "§3–5及局限",
+      "review_anchor": "ref-29"
+    },
+    {
+      "number": 30,
+      "catalog_id": "masprism",
+      "arxiv": "2605.07509",
+      "grade": "L1",
+      "topics": [
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.07509v1",
+      "locator": "§3–4表1",
+      "review_anchor": "ref-30"
+    },
+    {
+      "number": 31,
+      "catalog_id": "complexmcp",
+      "arxiv": "2605.10787",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "testability",
+        "reliability",
+        "fuzzing",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.10787v1",
+      "locator": "§3–5表2",
+      "review_anchor": "ref-31"
+    },
+    {
+      "number": 32,
+      "catalog_id": "mcpshield-traffic",
+      "arxiv": "2605.11053",
+      "grade": "L1",
+      "topics": [
+        "verification",
+        "security"
+      ],
+      "source": "https://arxiv.org/html/2605.11053v1",
+      "locator": "RAS-Eval及分类对照",
+      "review_anchor": "ref-32"
+    },
+    {
+      "number": 33,
+      "catalog_id": "reflect-judge",
+      "arxiv": "2605.19196",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.19196v1",
+      "locator": "§2–3表1、图3",
+      "review_anchor": "ref-33"
+    },
+    {
+      "number": 34,
+      "catalog_id": "auto-benchmark-audit",
+      "arxiv": "2605.26079",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "source": "https://arxiv.org/html/2605.26079v1",
+      "locator": "§2–5、表6",
+      "review_anchor": "ref-34"
+    },
+    {
+      "number": 35,
+      "catalog_id": "agentatlas",
+      "arxiv": "2605.20530",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.20530v1",
+      "locator": "§7、附录D图D.1",
+      "review_anchor": "ref-35"
+    },
+    {
+      "number": 36,
+      "catalog_id": "harnessaudit",
+      "arxiv": "2605.14271",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "verification",
+        "security"
+      ],
+      "source": "https://arxiv.org/html/2605.14271v1",
+      "locator": "§3–6图4",
+      "review_anchor": "ref-36"
+    },
+    {
+      "number": 37,
+      "catalog_id": "openclawbench",
+      "arxiv": "2605.29253",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.29253v1",
+      "locator": "§3–6、表11",
+      "review_anchor": "ref-37"
+    },
+    {
+      "number": 38,
+      "catalog_id": "instruction-adherence",
+      "arxiv": "2605.10039",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "source": "https://arxiv.org/pdf/2605.10039",
+      "locator": "第1页及多重比较分析",
+      "review_anchor": "ref-38"
+    },
+    {
+      "number": 39,
+      "catalog_id": "ogx-isolation",
+      "arxiv": "2605.05287",
+      "grade": "L1",
+      "topics": [
+        "verification",
+        "security"
+      ],
+      "source": "https://arxiv.org/html/2605.05287v1",
+      "locator": "图1、图4及实验设置",
+      "review_anchor": "ref-39"
+    },
+    {
+      "number": 40,
+      "catalog_id": "execution-lineage",
+      "arxiv": "2605.06365",
+      "grade": "L1",
+      "topics": [
+        "testability",
+        "reliability",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.06365v1",
+      "locator": "§6–7表1",
+      "review_anchor": "ref-40"
+    },
+    {
+      "number": 41,
+      "catalog_id": "agentpulse-uncertainty",
+      "arxiv": "2605.19779",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.19779v1",
+      "locator": "§3–7",
+      "review_anchor": "ref-41"
+    },
+    {
+      "number": 42,
+      "catalog_id": "opencomputer",
+      "arxiv": "2605.19769",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "testability",
+        "generation",
+        "oracle"
+      ],
+      "source": "https://arxiv.org/html/2605.19769v1",
+      "locator": "§3、§5图3及表4",
+      "review_anchor": "ref-42"
+    },
+    {
+      "number": 43,
+      "catalog_id": "context-transfer-crossover",
+      "arxiv": "2605.04361",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.04361v1",
+      "locator": "§3–5",
+      "review_anchor": "ref-43"
+    },
+    {
+      "number": 44,
+      "catalog_id": "constraint-decay",
+      "arxiv": "2605.06445",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/html/2605.06445v1",
+      "locator": "§3–5表2",
+      "review_anchor": "ref-44"
+    },
+    {
+      "number": 45,
+      "catalog_id": "skillguard-drift",
+      "arxiv": "2605.10990",
+      "grade": "L1",
+      "topics": [
+        "testability",
+        "oracle",
+        "verification",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.10990v1",
+      "locator": "§3–5、已知漂移与在线检查",
+      "review_anchor": "ref-45"
+    },
+    {
+      "number": 46,
+      "catalog_id": "small-harness-stability",
+      "arxiv": "2605.12129",
+      "grade": "L2",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/abs/2605.12129",
+      "locator": "摘要及PDF题头",
+      "review_anchor": "ref-46"
+    },
+    {
+      "number": 47,
+      "catalog_id": "contractbench-observation",
+      "arxiv": "2605.17281",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/html/2605.17281v1",
+      "locator": "§3–4",
+      "review_anchor": "ref-47"
+    },
+    {
+      "number": 48,
+      "catalog_id": "procctrlbench",
+      "arxiv": "2605.20251",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.20251v1",
+      "locator": "§3–5表1",
+      "review_anchor": "ref-48"
+    },
+    {
+      "number": 49,
+      "catalog_id": "specbench-composition",
+      "arxiv": "2605.21384",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "generation",
+        "oracle"
+      ],
+      "source": "https://arxiv.org/html/2605.21384v1",
+      "locator": "规格与隐留测试、§3",
+      "review_anchor": "ref-49"
+    },
+    {
+      "number": 50,
+      "catalog_id": "repomirage",
+      "arxiv": "2605.26177",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "fuzzing"
+      ],
+      "source": "https://arxiv.org/html/2605.26177v1",
+      "locator": "§3、扰动与扩展任务",
+      "review_anchor": "ref-50"
+    },
+    {
+      "number": 51,
+      "catalog_id": "trajaudit-rootse",
+      "arxiv": "2605.26563",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.26563v1",
+      "locator": "§3–5",
+      "review_anchor": "ref-51"
+    },
+    {
+      "number": 52,
+      "catalog_id": "ramp-runtime",
+      "arxiv": "2605.27492",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "verification"
+      ],
+      "source": "https://arxiv.org/html/2605.27492v1",
+      "locator": "§3–4",
+      "review_anchor": "ref-52"
+    },
+    {
+      "number": 53,
+      "catalog_id": "coding-agent-misalignment",
+      "arxiv": "2605.29442",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.29442v1",
+      "locator": "§3–5",
+      "review_anchor": "ref-53"
+    },
+    {
+      "number": 54,
+      "catalog_id": "shepherd-trace",
+      "arxiv": "2605.10913",
+      "grade": "L1",
+      "topics": [
+        "testability",
+        "reliability",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.10913v1",
+      "locator": "§3–4",
+      "review_anchor": "ref-54"
+    },
+    {
+      "number": 55,
+      "catalog_id": "protea-workflows",
+      "arxiv": "2605.18032",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "diagnosis",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.18032v1",
+      "locator": "§3–4",
+      "review_anchor": "ref-55"
+    },
+    {
+      "number": 56,
+      "catalog_id": "skill-library-drift",
+      "arxiv": "2605.19576",
+      "grade": "L1",
+      "topics": [
+        "reliability",
+        "diagnosis",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.19576v1",
+      "locator": "§3–5",
+      "review_anchor": "ref-56"
+    },
+    {
+      "number": 57,
+      "catalog_id": "insights-generator",
+      "arxiv": "2605.21347",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.21347v1",
+      "locator": "§3–5表1",
+      "review_anchor": "ref-57"
+    },
+    {
+      "number": 58,
+      "catalog_id": "synae",
+      "arxiv": "2605.22564",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "generation",
+        "oracle"
+      ],
+      "source": "https://arxiv.org/html/2605.22564v1",
+      "locator": "§3–4表2",
+      "review_anchor": "ref-58"
+    },
+    {
+      "number": 59,
+      "catalog_id": "contextecho",
+      "arxiv": "2605.24279",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "source": "https://arxiv.org/html/2605.24279v1",
+      "locator": "§3、表3",
+      "review_anchor": "ref-59"
+    },
+    {
+      "number": 60,
+      "catalog_id": "androiddaily",
+      "arxiv": "2605.27761",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "source": "https://arxiv.org/html/2605.27761v1",
+      "locator": "§3–5",
+      "review_anchor": "ref-60"
+    },
+    {
+      "number": 61,
+      "catalog_id": "tool-behavior-consistency",
+      "arxiv": "2605.28840",
+      "grade": "L1",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "source": "https://arxiv.org/html/2605.28840v1",
+      "locator": "§3–4及重复运行结果",
+      "review_anchor": "ref-61"
+    }
+  ]
+}

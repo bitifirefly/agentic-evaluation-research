@@ -82,3 +82,7 @@ M00 规范及验证；M01–M11 逐月；T01 趋势；W01 网站；M12 年末补
 ## M06-R3 · 2026-12-20
 
 [六月月报](reports/2026-06-monthly.md)与[静态页面](https://aer.edustack.org/reviews/2026-06-monthly.html)按冻结提交 1effb336df137c55ce13cc4ffe88728791111dd4 发布。63篇（36 L1、27 L2），31 L3、22排除、5项日期待核。六月冻结时目录295篇、55团队。五月移交两项仅六月计数。年度置顶与历史快照保留。未独立复现，未改动趋势数据。部署及在线核验见 [Issue #1](https://github.com/bitifirefly/agentic-evaluation-research/issues/1) 的 M06-R3 记录。后续迟到证据按版本修订。
+
+## M05-R3 · 2026-12-20
+
+五月限定覆盖版 V1.0 [正式报告](reports/2026-05-monthly.md) · [当月结构化交接](monthly/2026-05/handoff.json) · [机会登记](monthly/2026-05/opportunities.md)。样本固定在 b653b707801e439970871b89f683672cde02f91e，61篇（59 L1、2 L2）。交接仅含当月样本、证据定位、覆盖限制和修订提示。撤稿及未决项不入分母。页面部署与线上核验见 Issue #1。六月进度独立，未改趋势文件。
