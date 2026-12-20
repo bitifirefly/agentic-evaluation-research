@@ -55,7 +55,18 @@ class SiteTests(unittest.TestCase):
         page = Page(ROOT / "reviews/2026-annual.html")
         for ref in d["reference_ids"]:
             self.assertIn("ref-" + ref, page.ids)
-        self.assertIn("reviews/2026-annual.html", Page(ROOT / "index.html").links)
+        import re
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        annual = (ROOT / "reviews/2026-annual.html").read_text(encoding="utf-8")
+        featured = re.search(r'<section id="reviews" class="featured">(.*?)</section>', home, re.S).group(1)
+        title = re.search(r'<h1>(.*?)</h1>', annual).group(1)
+        abstract = re.search(r'<p class="review-abstract">(.*?)</p>', annual).group(1)
+        self.assertIn(f'<h3><a href="reviews/2026-annual.html">{title}</a></h3>', featured)
+        self.assertIn('<p class="summary">' + abstract + '</p>', featured)
+        self.assertIn('datetime="2026-12-17"', featured)
+        self.assertIn('href="reviews/2026-annual.html">阅读全文', featured)
+        reviews = [link for link in Page(ROOT / "reports.html").links if link.startswith("reviews/")]
+        self.assertEqual(reviews[0], "reviews/2026-annual.html")
     def test_january_review(self):
         screening = json.loads((ROOT.parent / "research/monthly/2026-01/screening.json").read_text(encoding="utf-8"))
         catalog = json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))
@@ -157,11 +168,8 @@ class SiteTests(unittest.TestCase):
         abstract = re.search(r'<p class="review-abstract">(.*?)</p>', html).group(1)
         title = re.search(r'<h1>(.*?)</h1>', html).group(1)
         self.assertIn(abstract, md)
-        self.assertIn('<p class="summary">' + abstract + '</p>', home)
         self.assertIn(title, md)
-        self.assertIn(title, home)
         self.assertIn(title, (ROOT / "reports.html").read_text(encoding="utf-8"))
-        self.assertIn("2026-12-18", home)
         self.assertTrue((ROOT.parent / "research/monthly/2026-03/opportunities.md").is_file())
         for topic in catalog["topics"]:
             ns = [sum(topic["id"] in r["topics"] for r in rows) for rows in admitted]
@@ -173,6 +181,11 @@ class SiteTests(unittest.TestCase):
             expected_html = ''.join(f"<td>{v}</td>" for v in vals)
             self.assertIn(expected_html, html)
 
+
+    def test_no_site_repository_links(self):
+        for path in [*ROOT.rglob("*.html"), *ROOT.rglob("*.js")]:
+            self.assertNotIn("github.com/bitifirefly/agentic-evaluation-research",
+                             path.read_text(encoding="utf-8"), path.name)
 
     def test_independent_sections(self):
         home = Page(ROOT / "index.html")

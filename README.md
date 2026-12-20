@@ -26,7 +26,7 @@ An open research observatory for testing, evaluation, reliability and continuous
 ## 网站导航
 [研究综述](https://aer.edustack.org/reports.html) · [研究成果](https://aer.edustack.org/papers.html) · [研究团队](https://aer.edustack.org/labs.html) · [研究分类](https://aer.edustack.org/topics.html) · [工具与资源](https://aer.edustack.org/resources.html) · [待筛选成果](https://aer.edustack.org/candidates.html) · [检索来源](https://aer.edustack.org/sources.html)
 
-首页仅展示最新综述、目录统计及栏目入口。论文和候选每页20项；主题页可直接进入按主题筛选的论文目录。各栏目共享原有JSON数据，历史综述地址保持不变。
+首页仅展示重点综述、目录统计及栏目入口；年度综述优先展示并置于综述归档首位，其他综述按原有顺序归档。网站不提供本站 GitHub 仓库入口；外部学术来源和第三方工具链接不受影响。论文和候选每页20项；主题页可直接进入按主题筛选的论文目录。各栏目共享原有JSON数据，历史综述地址保持不变。
 
 ## 目录
 - `docs/`：静态网站及公开数据；无需 Node 或外部 CDN。`docs/reviews/` 为独立研究综述页面。
