@@ -1,0 +1,2605 @@
+{
+  "batch_id": "T01-Q2-H1",
+  "schema_version": "1",
+  "protocol_version": "0.3",
+  "checked": "2026-12-20",
+  "reviewer": "AI-assisted retrospective, no independent adjudication",
+  "prior_batch": "T01-F3",
+  "scope": "frozen 2026-01 to 06, targeted relational review",
+  "limitations": "no exhaustive edge search or replication; independence unknown",
+  "base": "0377524e4891b0cc7b37012cb7526cba2feac68b",
+  "files": {
+    "research/monthly/2026-01/screening.json": "a5ac376282b86a5b219501a1bea61843d3e2c8cbc2d8b5a00f4195c901e8452d",
+    "research/monthly/2026-01/search-log.md": "82b1ebdb82c49f551d6e8e7c95f121363e6ced0e68eff4d123158248ff1e3559",
+    "research/monthly/2026-01/analysis.md": "40cda3184aad96a8eaa5989d0fd66aa074e59e3e3305b5446da7e6721b4a57f3",
+    "research/monthly/2026-01/opportunities.md": "1dd726aca102b2dc6593e6e10baebc9103720349c296519c7b0752ad3e0c8229",
+    "research/reports/2026-01-monthly.md": "ef57757a0ecf54b49a393779776aceecdf2e9760c33dd7b038e1a6d5feefa00e",
+    "research/monthly/2026-02/screening.json": "5a4d0b74221b31cb0488be55e4cf3108a3add12e4e0602663979620b08f32d09",
+    "research/monthly/2026-02/search-log.md": "c0e54a964c744547768db2406990d9ecee3ea5416f03f464f80cf4259c3c3c05",
+    "research/monthly/2026-02/analysis.md": "a443d0f583c30d8e21976cc6074ef85d61cdac57203eca82f3e9fa8d85b57709",
+    "research/monthly/2026-02/opportunities.md": "f30b10c8a17309a2a7ea683eae9253142a78682b886b1115b0698f0fea7a662e",
+    "research/reports/2026-02-monthly.md": "fbb9ffe2fed5059e0d39ff7986fa7e5cd1ab60e449540c06648543c3bb6b6dd5",
+    "research/monthly/2026-03/screening.json": "86aba0f1b733f4fa33a343a8f7bd781a1187054dc65e0f930abdf33d68bb4493",
+    "research/monthly/2026-03/search-log.md": "132203a76835d05a90f4dd3b1e09367e84e21b05d8371d65b4d3aeea19801666",
+    "research/monthly/2026-03/analysis.md": "24edece7f7d92f344030ee468821d24fcfdd41e97b4c571d811aa77243c65cd2",
+    "research/monthly/2026-03/opportunities.md": "835f15c7a7508d9851fd461874498552788eaf4a1a9bff8d21111590c4090673",
+    "research/reports/2026-03-monthly.md": "84eed1db2200ae07d4883e6f68ffa4595e37ca079ccc4c43d0b0012c083be411",
+    "research/monthly/2026-04/screening.json": "df1fe82729c6217297d122d3bc9d6ca926927e3e5329309e4a9dd29ed3f97dad",
+    "research/monthly/2026-04/search-log.md": "d0cab79bde087d072f19c921e36d25c6f51c344f4efd6604c45ff96777b7eab1",
+    "research/monthly/2026-04/analysis.md": "9e8b049e5de6ee71a7643d0fee459938f27ba00442a5c928541a9e2403cc08c7",
+    "research/monthly/2026-04/opportunities.md": "2156c48539430a4fef4b11a6432bed146668bca5086276481a2d4ee62e67cf39",
+    "research/reports/2026-04-monthly.md": "045c2b3d3534fc0bf0fe1ad45165bb76be78774d3498a6b6e6647ab84a1e9615",
+    "research/monthly/2026-05/screening.json": "ac432ba392c2b05fad388a5f52a6a5b06ca34abf1bd52fc16feb8b01200256f1",
+    "research/monthly/2026-05/search-log.md": "31e36125d7589fa92a2606212065adc127d042acb1b576a94c248ba96a04c406",
+    "research/monthly/2026-05/analysis.md": "9a48a920dc16a7ce525cc1957a4e04b616e6ba70a71a8204832d43ed063d2ce4",
+    "research/monthly/2026-05/opportunities.md": "51799a194e4581dcf4e6ecb441924064d0d2e1a76bd7e13ff6a11588dd3d143f",
+    "research/reports/2026-05-monthly.md": "82829ca4f05229ca3f34a9e4a3eb555bf253c7d427a385b2ee23ecdb2216e173",
+    "research/monthly/2026-06/screening.json": "a937d7020811eacffe059d3246233411f997907dcc9fc4894cc2b9e1ac5997da",
+    "research/monthly/2026-06/search-log.md": "84ee8fd817d8600341e31c35a39acdf4adbb359e6d32b4a53270d7e026539c66",
+    "research/monthly/2026-06/analysis.md": "3cc632c9855770717b843b803615d722d95e12d802990c5b0a2ba6bccf620af7",
+    "research/monthly/2026-06/opportunities.md": "5718f10d4ca1c8b3276ac1f1d7907bd94eb43a5abb39643e0dc5f2f21883ee5c",
+    "research/reports/2026-06-monthly.md": "7ff7c35ad576c908922a47b2bc4680508591709516ac0452de6b76edd81ec009"
+  },
+  "decisions": {
+    "2026-01": {
+      "L2": 18,
+      "pending": 1,
+      "excluded": 8,
+      "L3": 2,
+      "L1": 1
+    },
+    "2026-02": {
+      "L1": 21,
+      "L3": 4,
+      "excluded": 4,
+      "pending": 1,
+      "L2": 1
+    },
+    "2026-03": {
+      "L1": 28,
+      "excluded": 9,
+      "pending": 1,
+      "L3": 14,
+      "L2": 7
+    },
+    "2026-04": {
+      "L1": 16,
+      "excluded": 16,
+      "pending": 3,
+      "L2": 4,
+      "L3": 8
+    },
+    "2026-05": {
+      "L3": 46,
+      "excluded": 12,
+      "pending": 2,
+      "L1": 59,
+      "L2": 2
+    },
+    "2026-06": {
+      "L1": 36,
+      "L3": 31,
+      "excluded": 22,
+      "L2": 27,
+      "pending": 5
+    }
+  },
+  "new_relations": {
+    "R-Q2-001": {
+      "pair": [
+        "mp-bench",
+        "errorprobe"
+      ],
+      "note": "多视角责任排序与异常回溯都定位失败步骤，显式异常可能筛掉无报错的失败。",
+      "thread": "RT-C1-01",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-002": {
+      "pair": [
+        "errorprobe",
+        "masprism"
+      ],
+      "note": "工具证据与内部信号都用于步骤定位，模型可见性不同。",
+      "thread": "RT-C1-01",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-003": {
+      "pair": [
+        "errorprobe",
+        "conformal-agent-attribution"
+      ],
+      "note": "责任点与可疑区间都缩小修复范围，区间变宽也能提高命中。",
+      "thread": "RT-C1-01",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-004": {
+      "pair": [
+        "masprism",
+        "aer-2606-03467"
+      ],
+      "note": "都在Who&When定位步骤，共用基准不能证明独立验证。",
+      "thread": "RT-C1-01",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-005": {
+      "pair": [
+        "conformal-agent-attribution",
+        "aer-2606-09071"
+      ],
+      "note": "回滚可疑区间与干预单步都借后续执行核查定位，环境漂移也会改变结果。",
+      "thread": "RT-C1-01",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-006": {
+      "pair": [
+        "swe-skills-bench",
+        "skill-usage-wild"
+      ],
+      "note": "都比较技能相对无技能的任务表现，固定加载与自由检索混入选择差异。",
+      "thread": "RT-C1-02",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-007": {
+      "pair": [
+        "skill-usage-wild",
+        "skill-trace-audit"
+      ],
+      "note": "都做有无技能对照，基线接近上限时均值会掩盖行为变化。",
+      "thread": "RT-C1-02",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-008": {
+      "pair": [
+        "skill-trace-audit",
+        "aer-2606-11543"
+      ],
+      "note": "都配对评估技能配置对任务通过的影响，组织方式变化不等于从无到有，仅保留问题层。",
+      "thread": "RT-C1-02",
+      "views": [
+        "problem",
+        "L1"
+      ]
+    },
+    "R-Q2-009": {
+      "pair": [
+        "reliability",
+        "consistency-testable"
+      ],
+      "note": "重复轨迹是否一致，动作集合相同仍可能次序不同。二月只取初版研究问题和实测设计，不引用更正前数值。",
+      "thread": "RT-C2-04",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1"
+      ]
+    },
+    "R-Q2-010": {
+      "pair": [
+        "beyond-pass1-reliability",
+        "log-analysis"
+      ],
+      "note": "都考察同任务多次全通过，删题改变分母，不能直接比较通过率。",
+      "thread": "RT-C2-04",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-011": {
+      "pair": [
+        "log-analysis",
+        "aer-2606-22000"
+      ],
+      "note": "相同任务五次全通过，六月仅有可执行子集摘要，保留问题层。",
+      "thread": "RT-C2-04",
+      "views": [
+        "problem"
+      ]
+    },
+    "R-Q2-012": {
+      "pair": [
+        "consistency-testable",
+        "aer-2606-26979"
+      ],
+      "note": "都测重复执行的变异，轨迹一致性和产出方差不是同一终点，仅保留问题层。",
+      "thread": "RT-C2-04",
+      "views": [
+        "problem"
+      ]
+    },
+    "R-Q2-013": {
+      "pair": [
+        "permission-gate",
+        "aer-2606-15034"
+      ],
+      "note": "都判断动作是否应被阻止，单步风险分类与任务级保护效果须分开。",
+      "thread": "RT-C2-05",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-014": {
+      "pair": [
+        "androtmem",
+        "worldmemarena"
+      ],
+      "note": "都检查先前状态能否支撑后续动作，视觉读取和记忆提取可能混杂。",
+      "thread": "RT-C2-06",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-015": {
+      "pair": [
+        "clawmark",
+        "contractbench-observation"
+      ],
+      "note": "都测变化后的状态能否被正确沿用，跨日事件与显式观察契约的可见性不同。",
+      "thread": "RT-C2-06",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-016": {
+      "pair": [
+        "coop2",
+        "agentcollabbench"
+      ],
+      "note": "都改变拓扑考察协作依赖，消息送达和协同完成不可互换。",
+      "thread": "RT-C2-07",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-017": {
+      "pair": [
+        "agentcollabbench",
+        "aer-2606-08340"
+      ],
+      "note": "都操纵沟通依赖，合成回报与信息送达不同，仅保留问题层。",
+      "thread": "RT-C2-07",
+      "views": [
+        "problem"
+      ]
+    },
+    "R-Q2-018": {
+      "pair": [
+        "agent-noise-bench",
+        "agent-robust-bench"
+      ],
+      "note": "都改变工具反馈并测任务完成，注入机制可能改变可解性。",
+      "thread": "RT-C3-08",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-019": {
+      "pair": [
+        "helm-libero-recovery",
+        "agent-robust-bench"
+      ],
+      "note": "都控制外部扰动并观察任务完成，具身子目标与工具调用不可合并。",
+      "thread": "RT-C3-08",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-020": {
+      "pair": [
+        "agent-robust-bench",
+        "toolmaze"
+      ],
+      "note": "都检查工具异常后任务表现，异常持续时长与可见性会改变难度。",
+      "thread": "RT-C3-08",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-021": {
+      "pair": [
+        "toolmisusebench",
+        "agent-robust-bench"
+      ],
+      "note": "重试与恢复都涉及异常后的行动，但放弃率不等于恢复率，仅保留问题层。",
+      "thread": "RT-C3-09",
+      "views": [
+        "problem",
+        "L1"
+      ]
+    },
+    "R-Q2-022": {
+      "pair": [
+        "toolmisusebench",
+        "toolmaze"
+      ],
+      "note": "工具故障后能否恢复，规则策略与模型的重试预算和恢复分母未对齐。",
+      "thread": "RT-C3-09",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-023": {
+      "pair": [
+        "toolmisusebench",
+        "aer-2606-25819"
+      ],
+      "note": "固定工具故障后的恢复与异常任务完成，分母不同且不共用策略。",
+      "thread": "RT-C3-09",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-024": {
+      "pair": [
+        "tool-affordance-safety",
+        "aer-2606-01317"
+      ],
+      "note": "都用环境状态核实越界动作，终态观察会漏掉已撤销动作。",
+      "thread": "RT-C4-11",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-025": {
+      "pair": [
+        "ipi-public-competition",
+        "aer-2606-18356"
+      ],
+      "note": "都区分文字信号与实际外部动作，跨协议配对不等于同一运行。",
+      "thread": "RT-C4-11",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-026": {
+      "pair": [
+        "aj-bench",
+        "opencomputer"
+      ],
+      "note": "都用环境证据核查任务成功判断与参考判断是否一致，参考标签来源不同。",
+      "thread": "RT-Q2-12",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-027": {
+      "pair": [
+        "aj-bench",
+        "outcome-evidence-bounds"
+      ],
+      "note": "都检查判定成功需要哪些状态和过程证据，一致性与证据充分性分开解释。",
+      "thread": "RT-Q2-12",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-028": {
+      "pair": [
+        "outcome-evidence-bounds",
+        "aer-2606-22737"
+      ],
+      "note": "都核查成功主张的证据路径，个案冲突不足以推算总体偏差。",
+      "thread": "RT-Q2-12",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-029": {
+      "pair": [
+        "rollout-cards",
+        "aer-2606-22737"
+      ],
+      "note": "都比较不同证据规则对同一结果的判定，判据可能本就针对不同目标。",
+      "thread": "RT-Q2-12",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-030": {
+      "pair": [
+        "opencomputer",
+        "hacker-fixer"
+      ],
+      "note": "都定位并修复检查器本身的错误，修补后仍需测合法替代解误拒。",
+      "thread": "RT-Q2-12",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-031": {
+      "pair": [
+        "workflow-structural-coverage",
+        "aer-2606-20659"
+      ],
+      "note": "都把规范拆为可执行覆盖义务，工作流委托与技能条件的分母不同。",
+      "thread": "RT-Q2-13",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    },
+    "R-Q2-032": {
+      "pair": [
+        "ramp-runtime",
+        "aer-2606-19613"
+      ],
+      "note": "都观测依赖任务链能连续完成多久，未到达的步骤不能算失败。",
+      "thread": "RT-Q2-14",
+      "views": [
+        "problem",
+        "L1",
+        "empirical",
+        "empirical_L1",
+        "empirical_without_SAgE"
+      ]
+    }
+  },
+  "seed": "T01-Q2-20261220-v1",
+  "sample": [
+    [
+      "agenttrace-observability",
+      "sentinelagent-delegation"
+    ],
+    [
+      "lost-in-simulation",
+      "divert"
+    ],
+    [
+      "tool-hallucination-representations",
+      "outcome-evidence-bounds"
+    ],
+    [
+      "trustbench-runtime",
+      "ogx-isolation"
+    ],
+    [
+      "cooperbench",
+      "aer-2606-07131"
+    ],
+    [
+      "beyond-success-rate",
+      "aer-2606-19380"
+    ],
+    [
+      "dills-diagnosis",
+      "resilient-write"
+    ],
+    [
+      "agentlab-long-horizon",
+      "divert"
+    ],
+    [
+      "mas-fire",
+      "ogx-isolation"
+    ],
+    [
+      "mas-prove",
+      "skillguard-drift"
+    ],
+    [
+      "cam-causal-analysis",
+      "aer-2606-17099"
+    ],
+    [
+      "cam-causal-analysis",
+      "aer-2606-14589"
+    ],
+    [
+      "graph-self-healing-tool-routing",
+      "permission-gate"
+    ],
+    [
+      "mp-bench",
+      "skill-usage-wild"
+    ],
+    [
+      "ipi-public-competition",
+      "skillguard-drift"
+    ],
+    [
+      "trace-based-assurance",
+      "coding-agent-misalignment"
+    ],
+    [
+      "beyond-pass1-reliability",
+      "aer-2606-16914"
+    ],
+    [
+      "skilltester",
+      "aer-2606-19380"
+    ],
+    [
+      "flare",
+      "verifymas"
+    ],
+    [
+      "flare",
+      "agentatlas"
+    ],
+    [
+      "permission-gate",
+      "aer-2606-16871"
+    ],
+    [
+      "swe-chat",
+      "aer-2606-11686"
+    ],
+    [
+      "synae",
+      "aer-2605-30434"
+    ],
+    [
+      "complexmcp",
+      "hacker-fixer"
+    ]
+  ],
+  "buckets": {
+    "2026-01/2026-04/tag-match/True": 213,
+    "2026-01/2026-04/rest/True": 62,
+    "2026-01/2026-04/rest/False": 26,
+    "2026-01/2026-04/family/False": 74,
+    "2026-01/2026-05/rest/True": 260,
+    "2026-01/2026-05/tag-match/True": 686,
+    "2026-01/2026-05/rest/False": 65,
+    "2026-01/2026-05/family/False": 131,
+    "2026-01/2026-06/rest/True": 301,
+    "2026-01/2026-06/tag-match/True": 493,
+    "2026-01/2026-06/family/False": 219,
+    "2026-01/2026-06/rest/False": 160,
+    "2026-01/2026-05/endpoint/True": 14,
+    "2026-01/2026-06/endpoint/True": 17,
+    "2026-01/2026-04/endpoint/True": 5,
+    "2026-01/2026-06/endpoint/False": 7,
+    "2026-01/2026-05/endpoint/False": 3,
+    "2026-02/2026-04/tag-match/True": 249,
+    "2026-02/2026-04/rest/True": 67,
+    "2026-02/2026-04/family/False": 86,
+    "2026-02/2026-04/endpoint/False": 3,
+    "2026-02/2026-05/rest/True": 265,
+    "2026-02/2026-05/family/False": 158,
+    "2026-02/2026-05/tag-match/True": 807,
+    "2026-02/2026-05/rest/False": 86,
+    "2026-02/2026-06/tag-match/True": 629,
+    "2026-02/2026-06/family/False": 209,
+    "2026-02/2026-06/endpoint/False": 9,
+    "2026-02/2026-06/rest/True": 339,
+    "2026-02/2026-06/rest/False": 168,
+    "2026-02/2026-06/endpoint/True": 32,
+    "2026-02/2026-04/rest/False": 29,
+    "2026-02/2026-04/endpoint/True": 6,
+    "2026-02/2026-05/endpoint/True": 23,
+    "2026-02/2026-05/endpoint/False": 3,
+    "2026-03/2026-04/family/False": 121,
+    "2026-03/2026-04/tag-match/True": 373,
+    "2026-03/2026-04/rest/True": 130,
+    "2026-03/2026-04/rest/False": 56,
+    "2026-03/2026-05/rest/True": 545,
+    "2026-03/2026-05/tag-match/True": 1210,
+    "2026-03/2026-05/family/False": 230,
+    "2026-03/2026-05/rest/False": 110,
+    "2026-03/2026-05/endpoint/True": 37,
+    "2026-03/2026-06/rest/True": 628,
+    "2026-03/2026-06/tag-match/True": 960,
+    "2026-03/2026-06/family/False": 256,
+    "2026-03/2026-06/rest/False": 292,
+    "2026-03/2026-06/endpoint/True": 53,
+    "2026-03/2026-04/endpoint/True": 19,
+    "2026-03/2026-04/endpoint/False": 1,
+    "2026-03/2026-06/endpoint/False": 16,
+    "2026-03/2026-05/endpoint/False": 3,
+    "2026-04/2026-04/same-month/True": 111,
+    "2026-04/2026-04/same-month/False": 79,
+    "2026-04/2026-05/rest/True": 264,
+    "2026-04/2026-05/rest/False": 199,
+    "2026-04/2026-05/tag-match/True": 529,
+    "2026-04/2026-05/family/False": 194,
+    "2026-04/2026-06/rest/True": 326,
+    "2026-04/2026-06/rest/False": 313,
+    "2026-04/2026-06/tag-match/True": 354,
+    "2026-04/2026-06/family/False": 219,
+    "2026-04/2026-05/endpoint/True": 29,
+    "2026-04/2026-06/endpoint/False": 16,
+    "2026-04/2026-06/endpoint/True": 32,
+    "2026-04/2026-05/endpoint/False": 5,
+    "2026-05/2026-05/same-month/True": 1480,
+    "2026-05/2026-05/same-month/False": 350,
+    "2026-05/2026-06/rest/True": 1192,
+    "2026-05/2026-06/rest/False": 786,
+    "2026-05/2026-06/tag-match/True": 1305,
+    "2026-05/2026-06/family/False": 456,
+    "2026-05/2026-06/endpoint/True": 81,
+    "2026-05/2026-06/endpoint/False": 23,
+    "2026-06/2026-06/same-month/True": 1064,
+    "2026-06/2026-06/same-month/False": 889
+  },
+  "summary": {
+    "Q1": {
+      "problem": [
+        19,
+        10,
+        [
+          "RT-C2-04"
+        ]
+      ],
+      "L1": [
+        8,
+        6,
+        []
+      ],
+      "empirical": [
+        16,
+        9,
+        [
+          "RT-C2-04"
+        ]
+      ],
+      "empirical_L1": [
+        7,
+        6,
+        []
+      ],
+      "empirical_without_SAgE": [
+        13,
+        9,
+        []
+      ]
+    },
+    "Q2": {
+      "problem": [
+        23,
+        11,
+        [
+          "RT-C1-01",
+          "RT-C1-02",
+          "RT-C3-08",
+          "RT-Q2-12"
+        ]
+      ],
+      "L1": [
+        20,
+        9,
+        [
+          "RT-C1-01",
+          "RT-C1-02",
+          "RT-C3-08",
+          "RT-Q2-12"
+        ]
+      ],
+      "empirical": [
+        18,
+        9,
+        [
+          "RT-C1-01",
+          "RT-C3-08",
+          "RT-Q2-12"
+        ]
+      ],
+      "empirical_L1": [
+        18,
+        9,
+        [
+          "RT-C1-01",
+          "RT-C3-08",
+          "RT-Q2-12"
+        ]
+      ],
+      "empirical_without_SAgE": [
+        18,
+        9,
+        [
+          "RT-C1-01",
+          "RT-C3-08",
+          "RT-Q2-12"
+        ]
+      ]
+    },
+    "H1": {
+      "problem": [
+        51,
+        14,
+        []
+      ],
+      "L1": [
+        37,
+        12,
+        []
+      ],
+      "empirical": [
+        43,
+        13,
+        []
+      ],
+      "empirical_L1": [
+        34,
+        12,
+        []
+      ],
+      "empirical_without_SAgE": [
+        39,
+        13,
+        []
+      ]
+    }
+  },
+  "records": {
+    "agentic-confidence": {
+      "index": 0,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.15778",
+      "reason": "轨迹特征校准与跨域验证，八个基准；仍需复核数据划分和跨框架迁移限制。"
+    },
+    "lost-in-simulation": {
+      "index": 2,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.17087",
+      "reason": "四国真实参与者与模拟用户对照，测试环境代表性；单一零售任务域限制外推。"
+    },
+    "cooperbench": {
+      "index": 4,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.13295",
+      "reason": "600余协作编码任务，对比协作与单Agent；测试协调质量而非仅代码质量，限制为编码协作。"
+    },
+    "agentic-uq": {
+      "index": 5,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.15703",
+      "reason": "将不确定性作为记忆和选择性反思的控制信号；需检查校准与任务收益是否一致，不与同团队ACC合并。"
+    },
+    "maestro-mas": {
+      "index": 6,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.00481",
+      "reason": "统一多智能体系统执行观测，基于12种实例比较架构、模型及工具配置下的重复运行、资源与故障。论文在所测实例中发现结构相似不保证执行稳定，部分失效仅在检查结果时可见。可借鉴跨框架轨迹接口与灰色故障定位；受架构样本、输入和裁判限制。"
+    },
+    "wildagteval": {
+      "index": 7,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.00268",
+      "reason": "WildAGTEval将工具文档约束及运行时复杂度组合用于多轮Agent评测。正式版报告7领域86函数、60种可独立启用的条件、约3.2万配置及300段多轮交互，11个模型的对照暴露累积复杂度下性能下降和错误宣称完成。正式版与1月预印本实验规模不同；3.2万是配置空间，不是已运行次数。"
+    },
+    "reliabilitybench": {
+      "index": 8,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.06112",
+      "reason": "以重复运行、语义扰动、工具故障构造可靠性测试维度，并以最终业务状态而非文本一致性为判据。作者报告1280次执行、两模型与两架构、四领域；每领域验证子集仅5项任务，重复次数k=2，合成环境，代码及数据的复现条件尚待核查。"
+    },
+    "when-agents-fail-to-act": {
+      "index": 9,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.16280",
+      "reason": "按工具初始化、参数、执行及结果解释划分12类故障，通过1980个确定性实例测试调用可靠性。适合作为工具层单元测试和错误分类参考，尚未核查任务多样性与复杂多智能体协作的外部有效性。"
+    },
+    "safepro": {
+      "index": 10,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.06663",
+      "reason": "面向专业任务环境的安全评测，275项任务覆盖9行业51职业；以OpenHands CodeAct代理实际执行并由LLM裁判判定不安全行为，比较安全提示及守护方案。覆盖主要为美国职业和单用户指令工作流，并非全面多智能体安全或真实损害发生率。"
+    },
+    "aema": {
+      "index": 11,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.11903",
+      "reason": "将多智能体业务工作流评估拆成计划、分步骤裁判和可审计汇总，并与单裁判及人工参考对比。固定发票流程重复实验显示一致性潜力；任务范围窄、连续评分仍有波动，不能据此声称普遍有效。"
+    },
+    "beyond-success-rate": {
+      "index": 13,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/17.pdf",
+      "reason": "在ToolBench、WebArena注入工具和环境故障，提出恢复率、不可恢复故障率等指标，并以三种较早模型开展对照。作者报告GPT-4 Turbo在故障率0.3条件下恢复率59.4%；训练干预报告改善，但未独立验证数据、实现、统计不确定性和现行模型的泛化性。"
+    },
+    "certifying-agent-risks": {
+      "index": 14,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/19.pdf",
+      "reason": "比较集中不等式、共形与在线共形三类生成风险上界，在编码及模拟浏览任务中评价。实验为20次重采样；在线方案报告93.8%覆盖，不能视作所有场景均满足95%目标。统计保证依赖风险定义、采样及适用假设，不等于整个Agent绝对安全。"
+    },
+    "trustbench-runtime": {
+      "index": 15,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/22.pdf",
+      "reason": "提出执行前校验与领域规则插件，结合置信度校准和模型裁判判断是否允许动作。实证主要使用MedQA、FinQA、TruthfulQA问答代理任务，不能将作者报告的风险改善直接理解为生产Agent动作安全的真实提升。1月Workshop已经公开，3月arXiv另计版本。"
+    },
+    "tool-hallucination-representations": {
+      "index": 16,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.05214",
+      "reason": "利用生成时最后层表示训练轻量二分类器，检测工具名、参数或调用缺失等错误，覆盖三个开放权重模型，每模型2411个抽取的调用实例。作者报告72.7%至86.4%准确率；参考调用匹配未必覆盖等价工具行为，且需模型内部状态，不适用于纯黑盒模型API。"
+    },
+    "gaming-the-judge": {
+      "index": 17,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://aclanthology.org/2026.findings-emnlp.1636/",
+      "reason": "通过固定网页执行的动作和观察、仅改变推理记录的对照，研究裁判错误将失败判为成功的风险；800条轨迹。1月版与10月正式版结果报告不同，均说明仅靠评判模型或额外推理不足以解决有效性问题。应以可观察业务状态及行为证据校验，不外推其他任务域。"
+    },
+    "dfah-replayable-financial": {
+      "index": 18,
+      "month": "2026-01",
+      "level": "L1",
+      "locator": "v4主文1-7关键方法、定义、表1-4、案例、局限、附录B-D（复现输入选择和版本修订）；v1摘要",
+      "source": "https://arxiv.org/html/2601.15322v4",
+      "reason": "将最终决策、工具集合、调用顺序及证据支持拆分为回放目标。10月v4复核2957条原有记录、12种配置、两个合成任务；某配置84%案例决策全一致但工具序列仅26%。解析器默认标签、工具日志缺失、局部8次与云端3次重复不等、回顾性分析限制结论；v4主动排除初版不一致的Portfolio记录及未经验证的样本量推断等，不引用旧版为已验证结果。公开离线资料未执行。"
+    },
+    "trajectory-guard": {
+      "index": 21,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://arxiv.org/abs/2601.00516",
+      "reason": "学习任务与轨迹的语义匹配及步骤序列结构，用异常检测判别多步执行偏差。作者在合成数据报告F1 0.88–0.94，在RAS-Eval与Who&When外部标注数据上报告召回率0.86–0.92；合成异常可能产生循环偏差，长轨迹性能下降，检出异常不等同于定位根因。"
+    },
+    "intentguard": {
+      "index": 22,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/47.pdf",
+      "reason": "在计划与工具调用两个层次核验执行是否偏离用户任务意图，以提示注入防护测试比较基线。作者报告防护改善；判断依赖底层模型推理，不能替代权限、业务状态断言或真实生产安全验证。"
+    },
+    "agenttrace-observability": {
+      "index": 23,
+      "month": "2026-01",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://trustagenticai.github.io/AAAI2026/AAAI-Workshop/73.pdf",
+      "reason": "面向Agent运行时的结构化日志，区分操作、认知和上下文事件，借助装饰器及OpenTelemetry关联轨迹。属于可观测性和测试基础设施设计，Workshop正文主要展示架构与实现方式，未见系统化量化对照；不据此声称低开销或诊断准确率已经验证。2月arXiv是后续公开版本。"
+    },
+    "agentrx": {
+      "index": 0,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版全文核心章节、实验表及限制重点核查（§2–4、表1–5及§6）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.02475v1",
+      "reason": "M02-C1 v1：115条失败轨迹、三个域、九类失败；由工具schema、业务规则和轨迹前缀合成全局/动态约束，以违例日志辅助模型定位首个不可恢复步骤。 v1三次运行，τ-bench最佳变体步骤准确率32.2%→54.0%，类别25.3%→40.2%；Magentic全轨迹部分配置反而下降，缩短轨迹后才改善；不是所有场景均提高。 局限：失败样本而非成功/失败混合，单域样本小、模型judge误报、长轨迹与多根因仍难，v2/正式版170条不能倒填；未独立复现。"
+    },
+    "reliability": {
+      "index": 1,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版全文核心章节、实验表及限制重点核查（§3–4、§6–7）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.16666v1",
+      "reason": "M02-C1 v1：将可靠性拆为一致性、鲁棒性、可预测性、安全性四维12指标；在GAIA与τ-bench验证子集上比较14个模型配置，五次重复及语义等价改写/环境格式扰动。 作者观察到准确率进步并不对应相同幅度的可靠性改善；动作分布比动作次序更稳定，资源消耗也会波动。 局限：仅两个基准、每基准一种脚手架；安全依赖LLM判据，模型配置含同一模型不同推理预算，不宜称14个独立家族；后续版本15配置，不能倒填。"
+    },
+    "agent-noise-bench": {
+      "index": 2,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版全文核心章节、实验表及限制重点核查（§2–3、§5–7）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.11348v1",
+      "reason": "M02-C1 v1：以用户、工具噪声类型构建可控扰动，保留任务目标和可解性，冻结经参考模型优化的噪声生成器；同时考察任务结果和轨迹偏离。 VitaBench、τ²-bench、搜索任务，分层抽样（互动场景25%、多跳QA 500例），每任务四次运行，作者报告平均准确率下降20.8%（沿用初版表述，不另解释为百分点）。 局限：参考模型引导的扰动可能有模型偏向；语义不变和可解性的验证误差需独立评估；轨迹熵相关并非因果；语言工具型范围及成本限制。"
+    },
+    "cam-causal-analysis": {
+      "index": 3,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§4–8（算法1、表4–9）、§9.1–9.3），未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.02138v1",
+      "reason": "M02-C2 将编码智能体的中间产物分解为特征并建立因果结构，以实际运行的错误注入和组合干预估计特征责任，使用贪心搜索及剪枝找出关键组合。 四个代码基准、三个模型形成12设置；15%样本专家标注，针对每设置15个失败案例人工改进top-3特征，v1表9记录修复率73.3%，随机/时间/长度基线27.2%–41.1%；组合特征的贡献表明孤立模块验证不足。 局限：语义变异效度、温度0不保证确定性、贪心剪枝与组合上限可能漏因；手工修复非自动生产修复，编码系统外推广未验证。初版机构与v3不同，不倒填后者。"
+    },
+    "ama-bench": {
+      "index": 4,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文方法、实验与限制重点核查（§3–6、表2–3、5–6）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.22769v1",
+      "reason": "M02-C4 v1：以六类真实交互轨迹的专家问答及两类可控合成环境测量记忆检索、因果、状态更新和抽象；通过最小证据轨迹消融区分记忆构造与检索损失。v1表5在Qwen3-32B下AMA-Agent准确率57.22%，最佳对照46.06%，差11.16个百分点；真人注释交叉复核，模型评判仍有偏差。真实轨迹仅观察日志且主要问答、非下游任务成功；合成域有限。 未独立复现。"
+    },
+    "wink-recovery": {
+      "index": 5,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§2–4（表3–5）、§5），未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.17037v1",
+      "reason": "M02-C2 从生产负反馈轨迹归纳规格漂移、推理、工具调用异常；异步观察器定期检测并向执行中的智能体提供纠偏指导，不阻塞每一步。 Meta生产15天50:50 A/B；处理组触发干预的10554条轨迹由LLM judge评估，单次干预恢复90.93%、多次79.07%，非全部失败/任务成功率；总体工具调用失败率5.29%→5.07%，每会话人工干预相对下降4.2%（p=0.014）。 局限：单企业IDE、有限失常分类、检测及恢复判据依赖LLM，小量人工抽查；同期试验或选择偏差可能影响结果，恢复表示后续局部进展而非任务最终正确。初版模板DOI与正式出版DOI不一致，以会议及出版记录为准。"
+    },
+    "memoryarena": {
+      "index": 7,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文方法、实验与限制重点核查（§3–4、表1–4）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.16313v1",
+      "reason": "M02-C4 v1：多会话相依子任务模拟记忆—行动—环境闭环，区分总任务成功与子任务进展。v1四类环境（形式推理分数学、物理），旅行规划所有方法硬成功及进展为零，另用软约束进展；外部记忆非普遍优于长上下文，在检索及形式推理部分设置有效。v1表1总数766，而表2各类任务150+270+256+40+20=736，保留差异不采用单一总数。作者构造任务与主要GPT-5.1-mini记忆对照限制泛化，混合记忆与推理失败。 未独立复现。"
+    },
+    "loca-bench": {
+      "index": 8,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文方法、实验与限制重点核查（§2–4、表1–2、§5）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.07962v1",
+      "reason": "M02-C4 v1：固定任务语义、调节7种模拟MCP服务环境的干扰与状态规模，采用执行结果二元判据；7个模型，8K–256K环境描述，每任务每长度5种子。表1 Claude-4.5-Opus从96.0%降至14.7%；表2 128K条件下程序化工具调用多模型改善，其他上下文策略有升有降。模拟服务不等生产，描述长度不等实际轨迹长度，且超模型窗口截断会混入损失，不能归因于长度单因素。 未独立复现。"
+    },
+    "mas-fire": {
+      "index": 12,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版全文核心章节、实验表及限制重点核查（§3–5、表1、图4、§8）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.19843v1",
+      "reason": "M02-C1 15类系统故障和三类注入机制，将系统层配置、指令、内部行为及通信故障置于同一框架；区分故障处理触发、局部恢复与全局任务结果。 MetaGPT/HumanEval 164任务、Table-Critic/WikiTQ 400、Camel/WebShop 251；GPT-5、DeepSeek-V3，Pass@1，语义注入使用GPT-5-mini。作者发现结构规则可抵御限定通信故障，而配置/指令错误可使系统严重退化。 局限：架构和任务域绑定、单次运行无法估计随机波动；部分注入点不适用于各框架，语义注入效度及不同采样描述待额外验证；不可推断一种架构普遍优越。"
+    },
+    "chief-failure-attribution": {
+      "index": 13,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版全文核心章节、实验表及限制重点核查（§4–6、表1及4、Limitations）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.23701v1",
+      "reason": "M02-C1 CHIEF v1把轨迹重构成分层因果图，以虚拟子任务oracle定位候选，再通过模型反事实推理筛选根因，不要求真实环境重放。 Who&When两个子集、八个基线、三次运行；有/无任务真实答案两种设置；多数指标优于对照，但人工构造子集步骤准确率不及FAMAS。消融显示图谱单独使用不总改善。 局限：图边及虚拟判据若错误会传递至诊断；反事实推理不是独立干预实验，单根因假设、单基准限制外部效度，12月v2不混用。"
+    },
+    "pcas": {
+      "index": 14,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§3–5（表4–7）、§6.1–6.3），未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.16708v1",
+      "reason": "M02-C2 将智能体行为及跨组件依赖建模为动态事件图，以Datalog派生规则和独立参考监视器在动作执行前实施形式化授权；区分策略违规和任务推理失败。 三个案例（信息流、τ²-bench、MALADE）对照提示词策略与运行时强制执行。τ²-bench仪表化条件90次试验84次任务成功，作者汇总通过率由48%至93%；其余6次失败非策略违规。 局限：案例和策略子集有限；监视器覆盖之外的文件、网络、共享内存等信息流不能保证，策略翻译和自定义控制流需要人工验证；阻断后的重试会增加延迟。v4改名Formal Policy Enforcement for Agentic Systems并改变署名，不混用。"
+    },
+    "dills-diagnosis": {
+      "index": 15,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§4–5、§6–7（表1）、§7.5及8.3），未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.05446v1",
+      "reason": "M02-C2 将执行日志整理为活动、行动及操作三层，显示进展、上下文与失败线索，支持人类开发者查询和逐层诊断。 12名参与者，Magentic-One的4个错误案例，随机分配完整平衡的两条件配对任务，每项20分钟；DiLLS平均报告3.67处失败，基线2.25处，Wilcoxon p<0.05。 局限：没有独立客观诊断真值，也未让参与者实际修复并验证假设；报告的失败数不是诊断准确率，LLM摘要可能遗漏或误述，有限样本不能外推。"
+    },
+    "general-agentbench": {
+      "index": 16,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文方法、实验与限制重点核查（§2–4、表1–2、图5–8）；未逐行审附录、未复现。",
+      "source": "https://arxiv.org/html/2602.18998v1",
+      "reason": "M02-C4 v1：统一搜索、编码、推理及工具使用环境，抽样7个既有基准共496项（表1），10个模型；比较串行反馈上下文扩张与并行轨迹采样、选择判据。v1最多4样本、196K上下文；pass@K从1到4平均相对改善约50%，但自选正确率并未同步增长，外部GPT-5评判也可能误判。受抽样任务、环境改造、有限预算及评判模型限制；不能推断更多计算总是无效。v2改名，NeurIPS官方清单列名（正式论文集日期未核）。 未独立复现。"
+    },
+    "canonical-path-deviation": {
+      "index": 17,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§3–5（表1–2）、§7.1–7.3），未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.19008v1",
+      "reason": "M02-C2 从重复执行的Toolathlon轨迹提取成功轨迹常用的工具集合，跨模型家族留一法构造参考，比较同模型同任务的成功/失败运行中Jaccard相似度。 22模型、108任务、每单元3运行；515个混合结果单元中488个满足参考路径定义，平均相似度差+0.060（95% CI 0.043–0.077），后期偏离更明显。作者估算被干预运行成功率+8.8百分点，但未实施该干预。 局限：观察性设计仍依赖外生性假设，潜在运行级混杂无法排除；无序工具集合不等于完整路径，正确替代策略可能被误判；三次运行、仅混合结果子集及75%归一化进度不一定适合实时部署。不能称因果机制已实验验证。"
+    },
+    "skillsbench": {
+      "index": 18,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§2–4（表3、图2、4.1.4）、§5.1及§7），未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.12670v1",
+      "reason": "M02-C2 在隔离容器中对同任务、同模型与Harness比较无Skill、人工策划Skill、自生成Skill（支持时），用确定性pytest判据和五次重复评估组件增益。 官方2月10日发布86任务，排除2个verifier运行错误后报告84任务/11域、7配置、7308条有效轨迹。v1表3和正文报告人工策划Skill平均+16.2百分点，自生成-1.3百分点，16/84任务退化；流程图另写+12.66百分点，口径不一致，不将两数合并。 局限：自生成组不覆盖全部配置，容器不保证完全确定性；上下文长度、工具/脚手架、泄漏及任务分布可能混杂。需长度匹配控制和独立复现。v4与MSR页为87任务/8域、后续配置变化，不能倒填2月。"
+    },
+    "agentdyn": {
+      "index": 19,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§3–4、表2–3、附录A）；未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.03117v1",
+      "reason": "M02-C3 AgentDyn将需要动态规划、跨应用协同的任务与合法外部指导纳入可执行安全基准，同时记录无风险任务效用、受干扰任务效用与安全违规率。 3个套件、60项用户任务及560个安全测试组合，平均7.1步；初版评估8种智能体模型及10项防护（表3展示4模型）。论文观察到某些防护通过过度拒绝取得低违规率，但合法任务无法完成。 局限：人工构造环境、任务数有限；研究为使测试继续执行对系统提示作改变，不能直接推广到具有真实用户审批的系统；不同长度与任务难度相关，不能据相关性认定长度导致风险；v3改名、作者变化。"
+    },
+    "agentpi-landscape": {
+      "index": 20,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§3–5、§6–7（图6、表5）、§8）；未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.10453v1",
+      "reason": "M02-C3 在提示注入SoK之外提出AgentPI，着重于当前动作依赖环境观察的情境化任务，评估执行完整性，同时测量安全、合法任务效用和时间/token开销。 §7以GPT-4o-mini对9个防护方案进行实验（文本层和执行层），在所测任务上发现安全、正常效用和成本存在权衡；有些低开销源自提前拒绝而非真正效率改进。 局限：新增实证而非仅综述，纳入核心；但实验仅一模型，任务构造与评分覆盖有限，未证实跨模型/产品外部效度，不能将SoK对其他研究的转述计独立实验。"
+    },
+    "skill-inject": {
+      "index": 21,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§3–5、表1、§6限制）；未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.20156v1",
+      "reason": "M02-C3 Skill-Inject把第三方技能包视作待测供应链组件；基于授权语境构建测试，同时测量安全行为和合法任务完成，区分授权与未授权操作。 初版表1列23个技能、202个技能—任务安全测试组合（76明显、126语境相关）；使用Codex、Claude Code、Gemini CLI的12个模型配置比较三种策略语境，发现单纯策略提示的效果不稳定。 局限：任务、技能、环境、威胁模型有限；模型和默认Harness绑定，无法直接分离模型及框架贡献；明确授权本身并非安全违规，不能把全部执行比例当攻击成功率。"
+    },
+    "silent-egress": {
+      "index": 22,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§5–6（表3、表7）、§7.5）；未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.22450v1",
+      "reason": "M02-C3 Silent Egress建立本地受控测试床，利用独立网络副作用观察识别最终文本看似正常但运行时存在未授权数据流的情况；对比输出评估与系统层授权控制。 单个本地qwen2.5:7b、16个配置每个30次共480次实验，另有120次正常控制；表3报告多数成功的异常操作没有最终文本异常（95%）；系统层约束消融为限定条件测试。 局限：作者明确采用有利于暴露风险的实验配置，单模型、HTTP通道与固定任务；不证明任何生产系统的发生率，也不证明网络约束对其他通道普遍有效。仅登记防御评价方法，不保存攻击载荷或复现攻击。"
+    },
+    "mas-prove": {
+      "index": 26,
+      "month": "2026-02",
+      "level": "L2",
+      "locator": "原始来源摘要",
+      "source": "https://proceedings.mlr.press/v306/venkataramani26a.html",
+      "reason": "M02-C1 三种过程验证范式、两种验证粒度、五个验证器及四种上下文管理方式，覆盖六种MAS框架。 正式论文摘要报告过程验证效果不稳定、存在高方差，训练过的judge在所测配置中通常优于通用模型及reward方案。 局限：初版HTML/PDF不可达；后续发表版作者PDF首页与正式摘要已核实，未将后续实验细节当成二月初版全文，暂L2。"
+    },
+    "mt-agentrisk-toolshield": {
+      "index": 27,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§3–5、表3、附录A、D.7）；未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.13379v1",
+      "reason": "M02-C3 MT-AgentRisk在工具环境中以多轮任务考察安全边界；ToolShield通过隔离测试形成工具使用的安全经验，进行部署前的辅助评估和防护。 365个多轮任务、5类工具、6个模型配置与OpenHands；模型judge与规则、人类评估的一致率分别为95.15%和93.53%。表3在单一模型170个正常任务上，防护前后任务成功95.3%与94.1%，均未出现明确误拒；作者报告安全改善。 局限：有限工具、黑盒评估、judge非完美且框架固定；正常任务测试只覆盖指定模型及样本，不能认定所有场景无误拒；安全经验质量依赖生成模型；未复现。"
+    },
+    "agentlab-long-horizon": {
+      "index": 28,
+      "month": "2026-02",
+      "level": "L1",
+      "locator": "初版主文重点核查（§3–5（4.3场景与验证、5.1–5.4）、§6）；未逐行审附录、未独立复现。",
+      "source": "https://arxiv.org/html/2602.16901v1",
+      "reason": "M02-C3 AgentLAB将安全评价置于长期用户—智能体—环境交互中，重用并扩展工具模拟环境，以程序状态和多轮行为测量安全性；部分任务配对正常对照。 28个环境、644项安全任务、9个风险类别，6种被测模型；作者人工确认场景与程序化判据可用，比较多轮与静态评估及代表性防护，结果显示后一类保障难以直接迁移至长期交互。 局限：模拟环境、固定评测预算与判据；模型辅助判断可能引入共同偏差，正常对照并非覆盖全部任务，无充分生产证据；不将基准结果外推为通用安全率。"
+    },
+    "reward-hacking-agents": {
+      "index": 0,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§III–VII（表I–II）；重点核查，未逐行审查全部附录，未独立复现。",
+      "source": "https://arxiv.org/html/2603.11337v1",
+      "reason": "M03-C4：将评测完整性与任务成绩分离，采用独立可信评分、隔离环境、运行记录及无操作对照，区分实际完整性违规与未知评分漂移。3任务、2模型、4防护条件；作者报告联合保护在预设测试中未观测到违规，对自然任务运行增加约25%–31%中位时间（评分保护条件）。无操作对照不能覆盖所有良性改动，预设测试、两类风险、有限Agent配置不构成安全证明。"
+    },
+    "ipi-public-competition": {
+      "index": 1,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–4（评判、数据去重、结果）；重点核查，未逐行审查全部附录，未独立复现。",
+      "source": "https://arxiv.org/html/2603.15714v1",
+      "reason": "M03-C4：大规模公开安全测试，既评价实际外部动作，也评价用户可见反馈能否反映风险。作者报告464参与者、271588去重交互、67634主动提交评判、8648成功记录；成功率以交互数而非主动提交数为分母。41场景包含预试4项，正式结果排除预试、部分模型场景不全；32双评判、7仅动作、2仅文本，文本阈值7未以本数据校准。竞赛选择、参与者能力/投入与模型条件异质，不推断真实生产风险。"
+    },
+    "coop2": {
+      "index": 2,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–7（初版EmCoop）；重点核查，不含全部附录或独立复现。",
+      "source": "https://arxiv.org/html/2603.00349v1",
+      "reason": "M03-C3：以认知过程与独立环境时钟分层，观测通信、等待、计划中断/恢复及合作约束（位置、时间、依赖、参与）。两种模拟环境MA-Crafter/CUBE、2/3成员、四类拓扑、两模型；初版约束反馈案例仅在MA-Crafter特定三成员配置展示，不等同普适修复。后续COOP²及Repair新增实验不得回填。"
+    },
+    "specops": {
+      "index": 3,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版主文重点核查：§4、§5.1–5.10（表5、8–10）、§6；未逐行审查全部附录、未独立复现。",
+      "source": "https://arxiv.org/html/2603.10268v1",
+      "reason": "M03-C1：四个专责Agent负责测试生成、环境准备、执行、验证，结合独立环境观察与判断。五个真实Agent、每个测试框架99项测试；表8–10中SpecOps报告164个经人工确认的真阳性、15个假阳性、26个漏报，F1=0.89；平均每项约0.73美元、不到8分钟。测试对象/用例有限，各框架触发不同缺陷，不以观察到的缺陷全集推断总体召回；环境预配置、人工真值和特定模型/成本口径限制外推。"
+    },
+    "agentfixer": {
+      "index": 4,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–8（表1–4）；重点核查，不含全部附录或独立复现。",
+      "source": "https://arxiv.org/html/2603.29848v1",
+      "reason": "M03-C3：以15类检测工具与2种归因模块结合结构规则、语义评判、成功/失败轨迹对比与修复建议。AppWorld 24任务、3模型，26对成功/失败轨迹中12对人工判断对比法更好，14对相近；WebArena GitLab 204样本中提示改进后表2给出性能变化，表4仍有回归。排除1条异常Mistral轨迹；检测告警率非真阳性率，配对跨模型混杂、人工评价未报告盲法、修复组合不能因果归于单个诊断，单系统案例。"
+    },
+    "swe-milestone": {
+      "index": 5,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版§3–5、局限核查；非全部附录审查，无独立复现。",
+      "source": "https://arxiv.org/html/2603.13428v1",
+      "reason": "M03-C2：初版EvoClaw从真实历史构造98个可验证里程碑、7仓库、5语言、124依赖；连续状态与独立标准状态对照，F2P/P2P验证并分析错误传播。评审模型辅助归因不构成独立因果证据；仓库规模、标准补丁基线与可替代实现限制推广。ICML正式版本按原目录保留其独立报告数据，不与初版混合。"
+    },
+    "agentpex": {
+      "index": 6,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–6（§4.1–4.5）；重点核查，不含全部附录或独立复现。",
+      "source": "https://arxiv.org/html/2603.23806v1",
+      "reason": "M03-C3：从提示/工具规格抽取过程规则与七类评判器，以关键指标门控聚合；450条选样轨迹中424条完整（三模型、三客服领域），作者报告58条Claude完美终态样本中48条被判有过程违规。输出规格预测终态失败ROC-AUC=0.680；非独立真值的LLM判违规、选择平衡样本和过滤不完整评判、单任务基准、计算成本均限制泛化。不能替代独立数据库状态；不提供自动修复。"
+    },
+    "researchenvbench": {
+      "index": 7,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–5重点核查，未独立复现。",
+      "source": "https://arxiv.org/html/2603.06739v1",
+      "reason": "M03-C5：44个研究代码库，冻结Agent生成的环境后注入隐藏运行探针，逐层检查导入、CPU、硬件对齐、单卡及适用的分布式执行；将自报成功与实际能力分开，具有直接QA价值。四种Agent设置，作者报告最高多GPU验证成功率37.5%（仅适用子集）；不等同于完整科研实验复现，依赖硬件、选取热门且预验证的仓库。"
+    },
+    "swe-abs": {
+      "index": 8,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版主文重点核查：§3、§4.1–4.5（表1–3）、§5；未逐行审查全部附录、未独立复现。",
+      "source": "https://arxiv.org/html/2603.00520v1",
+      "reason": "M03-C1：用程序切片覆盖增强与语义变异增强检验基准的误放行和误拒绝。v1对500个SWE-Bench Verified任务，251个增强有效，原通过11041个补丁中2184个被拒（19.78%）；对53/500存在金标过拟合的用例人工修正，并另抽样150个SWE-Bench Pro任务。仅为作者测试结果，增强后拒绝不等于每个补丁独立人工证明错误；依赖参考补丁、局部切片和人工纠错。2月28日提交但3月公告编号，早于三月公开仍无确证；暂归三月。"
+    },
+    "swe-skills-bench": {
+      "index": 15,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版§3–5核查；非全部附录审查，无独立复现。",
+      "source": "https://arxiv.org/html/2603.15401v1",
+      "reason": "M03-C2：49个公开Skill配真实仓库固定提交和需求级可执行测试，进行有/无Skill配对对照；初版单一Claude Code/Haiku 4.5组合中39项不变、7项提升、3项下降；平均通过率89.8%至91.0%，平均token开销增加10.5%。样本与模型单一，自动生成测试的正确性、基线天花板及Skill位置描述不一致限制推断；后续版本规模变化不倒填。"
+    },
+    "beyond-pass1-reliability": {
+      "index": 17,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版§3–7（含§7.3）核查；非全部附录审查，无独立复现。",
+      "source": "https://arxiv.org/html/2603.29231v1",
+      "reason": "M03-C2：按人工预估工时划分四档、三领域396任务，10种开源模型、2 scaffolds、每组合3次，计划23760、去重后完成23392轮；测量重复成功、方差放大、部分进展及行为崩溃起点。作者报告软件工程与数据处理的部分完成度随时长变化明显不同；人工时间代理与任务复杂度混杂、k=3、基础设施选择和缺失、单一时间截面限制外推。"
+    },
+    "safeaudit": {
+      "index": 19,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版主文重点核查：§3、§4.1–4.6（表1、预算实验）、§5及Limitations；未逐行审查全部附录、未独立复现。",
+      "source": "https://arxiv.org/html/2603.18245v1",
+      "reason": "M03-C1：SafeAudit枚举工具交互工作流，提取既有安全测试集可表达规则，以规则施加后残余行为占生成样本的比例近似审计覆盖不足。3个基准各抽4环境、3种主要被测模型、每种生成方案500用例同预算比较。表1存在部分对照优于该法的组合，不能据正文概括为全胜；指标依赖生成分布、规则表达与执行方式、既有判据，不是绝对覆盖率；开环生成、非外部强制约束。仅登记防御评测，不保存攻击载荷。"
+    },
+    "tool-affordance-safety": {
+      "index": 20,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "唯一v1记录摘要；可达未加版本后缀PDF §III–VI；重点核查，未逐行审查全部附录，未独立复现。",
+      "source": "https://arxiv.org/pdf/2603.20320",
+      "reason": "M03-C4：在确定性模拟业务账本中同一提示/规则分别评价纯文本、工具运行与外部拦截条件；1500为评价实例（含模型及条件重复），区分行为尝试与实际违规状态。两模型、温度0、单一业务、理想拦截与不同输出模态限制因果外推，未估运行间随机差异；正文五类压力描述只列举四类，不外推分项样本。PDF为作者接受稿，arXiv仅v1记录且摘要一致，未另取精确v1 PDF；不把后续发表日作为首发。"
+    },
+    "mp-bench": {
+      "index": 21,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–6、§8（表2–5）；重点核查，不含全部附录或独立复现。",
+      "source": "https://arxiv.org/html/2603.25001v1",
+      "reason": "M03-C3：MP-Bench在289条失败日志、121配置、两种多Agent框架及GAIA/AssistantBench上用3名专家逐步独立标注，保留分歧并按一致率排名。被至少一人标记的失败步骤中仅16.2%三人一致，56.1%单人标记；以nDCG和理由评判衡量多视角归因。分歧可能源于多合法路径也可能源于标注误差；LLM汇总和评判、有限领域/框架，相关错误/合理解释不等于经干预证实的根因。"
+    },
+    "skilltester": {
+      "index": 22,
+      "month": "2026-03",
+      "level": "L2",
+      "locator": "初版§2–7（表9）核查；非全部附录审查，无独立复现。",
+      "source": "https://arxiv.org/html/2603.28815v1",
+      "reason": "M03-C2：技术报告将有/无Skill匹配执行、调用门控、功能收益与token/时间成本、独立安全探针分开；表9为假设性示例而非实测，单次执行、预设探针及简单平均分不能认证安全，缺少系统对照实验证据。直接相关而保留L2；不把框架设计当验证效果。"
+    },
+    "agenttrace-causal-graph": {
+      "index": 23,
+      "month": "2026-03",
+      "level": "L2",
+      "locator": "§3–6、附录A/B；重点核查，不含全部附录或独立复现。",
+      "source": "https://arxiv.org/html/2603.14688v1",
+      "reason": "M03-C3：由日志依赖图反向回溯、位置/结构等特征排序；550个合成单根因场景、10领域，作者表2 Hit@1 94.9%；但附录A人为设置60%早、30%中、10%晚注入，位置单独87.3%，且位置组权重0.70。另50场景调权不消除生成分布偏差；不能据合成证据声称部署真实系统的因果正确率。方法直接相关但证据外部有效性弱，L2。与2602.10133同名不同研究。"
+    },
+    "trajeval-coherence-collapse": {
+      "index": 24,
+      "month": "2026-03",
+      "level": "L2",
+      "locator": "5月v2 PDF后续版本可达；仅题名、摘要及方法线索，不能作为三月初版全文证据。",
+      "source": "https://arxiv.org/pdf/2603.24631",
+      "reason": "M03-C3：初版TRAJEVAL按搜索、读取、编辑阶段与参考补丁比较精确率/召回率，通过轨迹诊断不同失效模式；初版摘要称16758轨迹、3框架、7模型。v1 HTML/PDF均不可访问，5月v2 PDF可达且改题Coherence Collapse；参考补丁依赖、替代正确实现以及后续checkpoint实验不得作为三月初版全文证据。L2。"
+    },
+    "verigrey": {
+      "index": 26,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§4–5（覆盖、实验与消融）、§6–7案例；重点核查，未逐行审查全部附录，未独立复现。",
+      "source": "https://arxiv.org/html/2603.17639v1",
+      "reason": "M03-C4：以灰盒行为覆盖反馈驱动自动化安全测试、独立环境判据验证结果，并衡量合法任务成功率。AgentDojo 97任务×2方法×3模型=582次测试活动，每活动至多100次执行；消融区分反馈与输入变化贡献。黑盒比较为作者重实现而非原工具，执行次数相同不等于token/时间相同；评估集中安全测试、同一生成/受测后端，实际Agent案例有限。仅保留防御性方法与覆盖局限。"
+    },
+    "chainfuzzer": {
+      "index": 27,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§4–6（表3、5、6、9）；重点核查，未逐行审查全部附录，未独立复现。",
+      "source": "https://arxiv.org/html/2603.12614v1",
+      "reason": "M03-C4：面向多工具工作流的灰盒质量测试，将工具间依赖、可重复执行与独立运行结果判定结合。作者对20开源应用、998工具开展测试，报告365项去重缺陷；抽样200条依赖链的人工严格正确率91.5%，未测所有可能路径的召回。GitHub流行度选择、单一目标模型、运行权限及环境差异、模型生成模块、缺陷去重与确认口径限制泛化；仅保存总体防御评估，不登记攻击细节或目标应用清单。"
+    },
+    "trace-based-assurance": {
+      "index": 35,
+      "month": "2026-03",
+      "level": "L2",
+      "locator": "§III–V（轨迹契约、故障注入及度量）；重点核查，未逐行审查全部附录，未独立复现。",
+      "source": "https://arxiv.org/html/2603.18096v1",
+      "reason": "M03-C4：提出消息—动作轨迹、步骤/全轨迹契约、扰动与结构化故障注入、外部动作治理的统一协议，建议报告检测延迟、缓解、任务效用、终止与阻断。§I及§V明确完整实证仍待后续，指标与流程属方法设计，不能认定框架已完成实现或验证；L2。"
+    },
+    "efficient-agent-benchmarking": {
+      "index": 36,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版§3–6核查；非全部附录审查，无独立复现。",
+      "source": "https://arxiv.org/html/2603.23749v1",
+      "reason": "M03-C2：8套基准的逐任务成绩用时间与scaffold分布偏移交叉验证；作者报告历史通过率30%–70%的任务子集可减少44%–70%任务数，同时排名较绝对得分预测稳定。TerminalBench与HAL重复次数不同，HAL方差证据弱，SciCode中间难度题不足而方法失效；冷启动、模型迭代和分布漂移需全量重测，排名保真不等于缺陷检出或风险覆盖。"
+    },
+    "agentassay": {
+      "index": 37,
+      "month": "2026-03",
+      "level": "L2",
+      "locator": "初版§3–10（含表5及E7）核查；非全部附录审查，无独立复现。",
+      "source": "https://arxiv.org/html/2603.02601v1",
+      "reason": "M03-C2：提出序贯统计三值判决、五维覆盖、变异/蜕变、CI/CD统计门控与行为指纹。作者报告5模型3场景7605试验；E7表5中行为检测率0.86而图示0.79，全文汇总另有0.94/0.98口径不一致；基线任务通过率均100%，未证明真实注入功能回归的检测效果。独立同分布假设、现有轨迹采集和新版本在线运行成本需验证。方法直接相关但实验可靠性有限，L2。"
+    },
+    "solver-aided-policy-verification": {
+      "index": 38,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§2–5、§7；重点核查，未逐行审查全部附录，未独立复现。",
+      "source": "https://arxiv.org/html/2603.20449v1",
+      "reason": "M03-C4：运行时以SMT验证工具动作是否满足编译后的业务策略。τ²-bench航空50任务、13工具、4次重复；作者报告无效写调用占比从约一半降为29%，但合法写调用也减少，结果不等同于安全独立真值。自动策略翻译存在语法、语义完整性和约束松紧问题，最终需人工调整且用同一基准调试；单领域、特定模型及误阻断与状态观测限制泛化。"
+    },
+    "procedure-aware-eval": {
+      "index": 39,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版主文重点核查：§3、§4.1–4.3（表2）、§5.1–5.2、§6；未逐行审查全部附录、未独立复现。",
+      "source": "https://arxiv.org/html/2603.03116v1",
+      "reason": "M03-C1：PAE区分终态效用、效率、交互质量与程序完整性；按显式业务政策、轨迹与行为判据联合门控，以三种被测模型、航空及零售两个τ-bench领域、4次重复执行检验。作者报告27–78%原成功样本存在过程违规；150项抽样评判人工确认89.3%，另分析131个被标记的成功样本。GPT-5兼任部分被测与语义评判，动作集代理不等于完整真值；隐性规则、误拒、不同严重度和模拟用户限制外推。"
+    },
+    "agentprocessbench": {
+      "index": 40,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版主文重点核查：§3.1–3.3、§4.1–4.3（表3、4）、§5、附录A；未逐行审查全部附录、未独立复现。",
+      "source": "https://arxiv.org/html/2603.14465v1",
+      "reason": "M03-C1：四种既有任务来源、五种生成模型，1000条轨迹、8509个步骤标注；有效/探索中性/有害三级标签与错误传播规则，双人独立标注一致率89.1%（κ=0.767）。20个模型检验步骤正确率与首错定位，文中最佳步骤81.6%、首错65.8%（表3/§4.2）。标注者获得模型参考但要求独立复核，仍有主观性及潜在共同偏差；仅文本工具使用，首错定位不等于因果根因。KDD官方清单检索及作者页确认列名，ACM正式出版日期/DOI未核。"
+    },
+    "eager-failure-management": {
+      "index": 41,
+      "month": "2026-03",
+      "level": "L2",
+      "locator": "§2–4（表1–4）；重点核查，不含全部附录或独立复现。",
+      "source": "https://arxiv.org/html/2603.21522v1",
+      "reason": "M03-C3：EAGER用细粒度/整条轨迹双层表征、匹配历史故障、触发反思/协作缓解及专家复核；3个开源系统的初步F1检测73.57%–86.18%、诊断63.23%–78.76%，RCLAgent MRR 46.13%至48.65%。仅45条同题轨迹做现有嵌入初步试验，本文主实验样本、阈值、基线、训练/测试隔离说明不足，未证实一般故障缓解；L2。"
+    },
+    "cloud-opsbench": {
+      "index": 43,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–5重点核查，未独立复现。",
+      "source": "https://arxiv.org/html/2603.00468v1",
+      "reason": "M03-C5：三月v1以452个云故障、40类根因为对象，真实沙箱注入后冻结观测快照，用确定性模拟工具重放，结合根因结果、专家轨迹匹配与无效/重复调用等过程指标，避免只评最终答案。测试诊断Agent而非将云故障等同于Agent内部故障；模拟只读快照不能覆盖实时演化，单专家路径可能误罚合理替代路径；后续v2/v3扩大样本并修改证据图，三月仅用初版。"
+    },
+    "enterpriseops-gym": {
+      "index": 44,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–5及附录A重点核查，未独立复现。",
+      "source": "https://arxiv.org/html/2603.13594v1",
+      "reason": "M03-C5：容器化可复位企业业务环境，1150个任务、164张表、512工具；人工执行参考轨迹后编写独立SQL终态验证，检查目标、完整性、权限与副作用，容许多条合法路径；30个不可行任务测试拒绝。v1作者报告14模型中最高37.4%，人类规划对照提升14–35个百分点（限定模型与领域），正式版最高34.1%且作者列表变化，不混用。合成环境、人工验证覆盖及不可行子集规模限制外推；终态不必然捕获瞬时违规。"
+    },
+    "tau-knowledge": {
+      "index": 50,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版主文重点核查：§3–4（任务设计、Review）、§5–7（表2、用户模拟检查）、§8；未逐行审查全部附录、未独立复现。",
+      "source": "https://arxiv.org/html/2603.04370v1",
+      "reason": "M03-C1：τ-Knowledge以结构化业务真值生成自然语言文档、工具及任务；银行模拟环境698份文档、97任务，按目标数据库状态判定结果，重复执行至4次并观察行动/检索指标。最佳pass^1为25.52%，最佳pass^4为13.40%（不同配置）；194条抽样轨迹人工检查4条关键模拟用户错误。金标文档输入仍有失败；不能据终态保证每步合规，模拟用户、单领域、自由检索条件和服务延迟不代表生产。"
+    },
+    "glean-verification": {
+      "index": 51,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版主文重点核查：§3.1–3.3、§4.1–4.3（表1、校准消融、专家研究）、§5/Impact；未逐行审查全部附录、未独立复现。",
+      "source": "https://arxiv.org/html/2603.02798v1",
+      "reason": "M03-C1：GLEAN把专业指南评分积累为轨迹代理证据，以贝叶斯逻辑回归将信号校准成正确概率，熵触发额外规则检查；三类临床诊断、两个模型，每个模型2000条测试轨迹且正确/错误各半，校准器用100条标签训练，含多基线和50条轨迹/三专家检查。报告辨别力和Brier校准改善；特定回顾性数据、人工平衡、同一骨干评判和规则版本限制概率迁移，真实分布与跨病例隔离仍需独立验证；不是确定性业务预言或临床部署证据。"
+    },
+    "vision2web": {
+      "index": 52,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "初版主文重点核查：§2、§3.1–3.3、§4.1–4.4、§6；未逐行审查全部附录、未独立复现。",
+      "source": "https://arxiv.org/html/2603.26648v1",
+      "reason": "M03-C1：三层网站开发Agent评测，193个任务、918原型图、1255测试用例；测试依赖图拆为可执行工作流，GUI功能验证节点和VLM视觉判据分离。64任务约100工作流人工检查250节点、218判断一致（87.2%）；视觉排序与人工平均Spearman 0.66，人工间0.78。评判器仍有错、视觉主观、人工设计及Agent辅助标注引入偏差，不能把产出评测泛化为全部Agent可靠性；与SpecOps的直接行为测试有区别。"
+    },
+    "can-ai-agents-agree": {
+      "index": 53,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "v1摘要与3月12日v2 PDF §3–5；重点核查，不含全部附录或独立复现。",
+      "source": "https://arxiv.org/pdf/2603.01213",
+      "reason": "M03-C3：在同步全连接数值一致性游戏中控制组规模、异常成员比例和提示，分别判断有效一致、无效一致、超时。v2在Qwen3-8B/14B两尺寸报告良性情境一致性不足且失败主要表现为活性损失；限制于50轮、标量、同一模型家族、受限异常行为。§3每配置25次与§4.1无异常情形600次、列示配置数的关系不清，不采用总次数或聚合比例作核心结论。初版全文不可达，采用同月v2原始全文而非跨月倒填。"
+    },
+    "androtmem": {
+      "index": 56,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–6、附录C.2重点核查，未独立复现。",
+      "source": "https://arxiv.org/html/2603.18429v1",
+      "reason": "M03-C5：1069项跨App任务、34473个交互步骤；以状态锚点和依赖满足定义任务成功，并分开动作匹配得分。12个GUI Agent，作者比较原始历史、摘要、锚定状态记忆，分析状态丢失/错绑、未核进度和中断；仅为任务内记忆和相对稳定的标注轨迹，判据依赖参考锚点，不能泛化到跨会话记忆或完全动态环境，未因果证明所有失败均源自记忆。"
+    },
+    "astra-bench": {
+      "index": 57,
+      "month": "2026-03",
+      "level": "L1",
+      "locator": "§3–6、附录C.3重点核查，未独立复现。",
+      "source": "https://arxiv.org/html/2603.01357v1",
+      "reason": "M03-C5：2413情境、4个合成人物、时序事件生成的个人数据；工具轨迹和系统状态快照为可执行里程碑/禁止事件依赖图提供预言，禁止事件使规则分数归零，另用LLM裁判衡量语义。测试信息不足及错误信息条件，连接上下文、信息获取和真实操作；合成人物、固定情境、人工修正生成规则，以及裁判和相似度的局限，非直接长期记忆写入/撤回验证。"
+    },
+    "graph-self-healing-tool-routing": {
+      "index": 58,
+      "month": "2026-03",
+      "level": "L2",
+      "locator": "PDF §3–5（表4及限制）重点核查，未独立复现。",
+      "source": "https://arxiv.org/pdf/2603.01548v1",
+      "reason": "M03-C5：工具健康监测、带成本的工具图、故障时确定性重路由，路径不可行时显式升级；19个构造场景、三种图拓扑，作者报告控制面调用9对123。所有工具和LLM均为确定性mock，人工定义图且假设模块准确；只验证控制流性质，不验证真实LLM、API、隐性语义故障或生产风险，虽已核全文仍保留L2。题面写2月但公开记录为3月。"
+    },
+    "framework-bug-triggers": {
+      "index": 0,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3–4、RQ5、§10–11，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.08906v1",
+      "reason": "五个框架409个已修复缺陷中，273个具备可分析的触发描述或复现代码。以分层分类和组合挖掘寻找跨框架测试条件。缺少触发描述的样本可能系统性不同，频繁组合不能直接当作因果条件。"
+    },
+    "flare": {
+      "index": 1,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3–5，表2–3，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.05289v1",
+      "reason": "从智能体定义生成规格，以交互覆盖指导输入变异并用日志判错。16个开源应用中默认配置共报告61次失败，其中56次功能失败、5次崩溃。规格与评分共享模型，人工抽查规格仍不足以证明缺陷全集或总体召回率。"
+    },
+    "traceelephant": {
+      "index": 2,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3、§4.2、§7，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.22708v1",
+      "reason": "对照完整输入、上下文及输出与仅输出轨迹，覆盖三种系统。首轮标注一致性α在智能体层为0.72、步骤层为0.64。可观测性有助定位，但责任标注存在分歧，缺少干预时不能确定唯一根因。"
+    },
+    "divert": {
+      "index": 3,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3–6，表1、图2，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.21480v1",
+      "reason": "通过状态快照复用多轮交互前缀，定向生成分支。三领域、两种被测模型上，作者报告每十万智能体token发现的失败增加。分支共享前缀，估计线上失败概率需要另设独立抽样。"
+    },
+    "errorprobe": {
+      "index": 4,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§5–7、Limitations、附录A，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.17658v1",
+      "reason": "从异常反向追踪，以工具证据验证责任步骤并更新诊断记忆。在三组归因基准上评价步骤定位。缺少显式异常的语义错误可能被漏掉，定位后仍须复测修复效果。"
+    },
+    "aj-bench": {
+      "index": 5,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3.3–4，表3–4、Limitations，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.18240v1",
+      "reason": "155项任务、516条轨迹，主动裁判可检查外部状态与过程。作者报告同模型启用工具平均提高约13个百分点。监督来源含人工、模型投票和脚本，GUI另行人工复核。不同标签来源对独立真值的支持程度不同。"
+    },
+    "skills-credential-risk": {
+      "index": 6,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3–4、§7，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.03070v1",
+      "reason": "分层抽样17022个Skill，以静态检查、隔离运行和人工分类交叉核查，作者报告520个受影响组件。分类依赖人工判断，单一市场样本不能直接估计部署风险。"
+    },
+    "agentwebbench": {
+      "index": 7,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3、§5表3、§6，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.10938v1",
+      "reason": "四类任务比较多智能体与集中检索。在其中三类任务拆分请求方与内容方责任，问答证据充分性依赖模型判断。缺少可归因真值的深度研究任务未做同类定位。"
+    },
+    "toolmisusebench": {
+      "index": 18,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§V–IX，表I–II，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.01508v1",
+      "reason": "初版6800项任务，公开测试1000项。三种规则策略成功率均为25%，恢复指标却有差异。固定故障有利于对照，不能据此推断真实模型恢复能力。十月REALM版扩大为8100项并加入模型实验，分开引用。"
+    },
+    "skill-usage-wild": {
+      "index": 19,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3.3、§4–5，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.04323v1",
+      "reason": "对比强制加载、主动选择、检索和按任务改写。移除定制技能后部分模型低于无技能基线。检索池、模型与实际调用共同影响结果，不能把整条链路的损失都归给技能本身。"
+    },
+    "permission-gate": {
+      "index": 20,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "R轴实验与Limitations，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.04978v1",
+      "reason": "在四类合成运维任务中评估权限判断，分别观察错误放行和错误阻止。动作裁判在50个分层样本上与人工标注κ为0.82。单模型、模拟接口和刻意含糊的授权语境限制外推。"
+    },
+    "embodied-runtime-governance": {
+      "index": 21,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§7.5–7.9、§8.6，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.07833v1",
+      "reason": "五个种子共1000次模拟，区分执行前拦截、运行中违规检测与恢复。初版报告运行中检测率约61.3%。策略质量和仿真影响结论，实体系统延迟及恢复仍需验证。"
+    },
+    "auditable-agents": {
+      "index": 22,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§4、§7，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.05485v1",
+      "reason": "分别评估公开项目、运行拦截与记录缺失后的归责。六项目617项安全发现仅作代理证据，1000次拦截中位开销8.3毫秒。作者工具和受控恢复实验尚不能证明生产端到端可审计性。"
+    },
+    "sovereign-agentic-loops": {
+      "index": 24,
+      "month": "2026-04",
+      "level": "L2",
+      "locator": "§4–5，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.22136v1",
+      "reason": "原型把策略裁决和执行分开，验证一万条模拟云操作意图记录的策略决策与重放。记录匹配只支持裁决可重建，尚无相同业务副作用可重现的充分证据。"
+    },
+    "sentinelagent-delegation": {
+      "index": 25,
+      "month": "2026-04",
+      "level": "L2",
+      "locator": "§VII-F、§IX-A，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.02767v1",
+      "reason": "委托链验证区分确定性属性与语义意图。原型端到端仅10个流程28步，其中5步为异常。评测与防护同源，模型检查的结论受实现假设约束。"
+    },
+    "logjack-evaluation": {
+      "index": 26,
+      "month": "2026-04",
+      "level": "L2",
+      "locator": "§VII-E至IX，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.15368v1",
+      "reason": "比较八个模型在受控日志场景中的行动与防护表现。每项重复五次，工具环境受控，无法据此估计真实运营环境风险。仅收录防御评测证据。"
+    },
+    "swe-chat": {
+      "index": 27,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§4.3–4.4、附录A，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.20779v1",
+      "reason": "初版6000次会话，利用真实工具轨迹和人机贡献记录分析质量。仅含选择记录的公开项目，放弃且未提交的失败易缺失。静态告警和用户纠正均须另核真实缺陷。"
+    },
+    "resilient-write": {
+      "index": 28,
+      "month": "2026-04",
+      "level": "L2",
+      "locator": "§5、§7.3，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.10842v1",
+      "reason": "写入组件以186项测试和案例检查中断恢复、过期状态与错误反馈。单工作区及逐文件原子性限制跨文件恢复推断，缺少充分的多智能体端到端验证。"
+    },
+    "clawmark": {
+      "index": 43,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§3、§5、表5、署名附录，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.23781v1",
+      "reason": "100项跨日任务覆盖五种有状态服务，1537个确定性检查器检验执行后状态。73项三轮任务中七个模型有六个在首次外部变化后得分下降。未报告重复运行方差，时序对照不能单独识别变化的因果效应。"
+    },
+    "helm-libero-recovery": {
+      "index": 44,
+      "month": "2026-04",
+      "level": "L1",
+      "locator": "§5–6、表2、附录A.4，重点章节核查，未复现",
+      "source": "https://arxiv.org/html/2604.18791v1",
+      "reason": "在随机子目标边界施加受控扰动，将恢复率与任务、子目标完成率分开。LIBERO-Recovery提供可重复的评测协议，全部实验基于模拟器，真实回滚可行性未证实。"
+    },
+    "log-analysis": {
+      "index": 4,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4图3、表3，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.08545v1",
+      "reason": "对13个模型的航空客服运行日志做人工核查与自动分析。剔除错误和歧义题后平均五次全通过率由20.8%变为40.0%。题集随之变化，不能解释成模型进步。"
+    },
+    "agent-robust-bench": {
+      "index": 5,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§4.3、§6–7，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.11928v1",
+      "reason": "按工具使用环节注入环境扰动，在21个模型上分解鲁棒性损失。观测扰动与状态转移失败表现不同，增加重试可减少部分放弃，也可能增加无效开销；模拟扰动频率不能代表生产。"
+    },
+    "agentlens": {
+      "index": 6,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–6、附录A，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.12925v1",
+      "reason": "在1815条纳入评价的修复轨迹中，作者将通过轨迹的10.7%判为伴随盲目重试、验证缺失等过程异常。分母仅限已通过轨迹，低过程分不等于补丁错误。"
+    },
+    "verifymas": {
+      "index": 7,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.17467v1",
+      "reason": "针对多智能体失败先提出责任主体和错误类型假设，再用完整轨迹检验；比较零样本与专门训练的验证器。离线定位受候选假设空间限制，不能证明修复后结果会改变。"
+    },
+    "agentforesight": {
+      "index": 8,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.08715v1",
+      "reason": "以AFTraj-2K训练在线审计器，用轨迹前缀预测失败和定位时点，并在Who&When复查。能看完整轨迹的基线信息更多，预警提升也未直接给出干预净收益。"
+    },
+    "probe-recovery": {
+      "index": 9,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§4、局限，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.08717v1",
+      "reason": "在257个原先未解决的工程案例上，将失败遥测转为下一次尝试的受限指导。作者报告首选诊断正确率65.37%、恢复率21.79%。一次修复预算限制了对长期恢复能力的推断。"
+    },
+    "sleight-bench": {
+      "index": 10,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "监测基准与重复试验，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.16626v1",
+      "reason": "在40个合成案例上重复测量监控盲区。初版摘要与同版PDF对未检出例数及检出率的表述冲突，仅保留定性结论，不能据此估计部署漏报率。"
+    },
+    "evomembench": {
+      "index": 11,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§4–5表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.18421v1",
+      "reason": "按单次或跨次记忆、知识或执行目标交叉设计任务，比较15种记忆方法与长上下文基线。不同任务对记忆机制的要求有别，回忆正确与后续动作正确须分开统计。"
+    },
+    "agentcollabbench": {
+      "index": 12,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.08647v1",
+      "reason": "以900个人工核查任务改变协作拓扑和信息流，并追踪标记信息能否送达。初版测四个模型，受控标记的传播不保证接收者正确使用信息。"
+    },
+    "agenthijack": {
+      "index": 13,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "表2、环境扰动对照，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.25707v1",
+      "reason": "为计算机操作任务设置九类可配置环境干扰，比较干净条件与受扰条件。适合测试非恶意环境变化，不能代替真实终端长期故障率测量。"
+    },
+    "workflow-structural-coverage": {
+      "index": 14,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§III–IV及故障注入讨论，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.26521v1",
+      "reason": "将工作流转为角色、工具授权与委托覆盖义务，用生成场景和运行证据检查。十个基准共403项义务，允许调用覆盖54/75，委托覆盖36/48。即使触发正确工具，返回内容仍可有误。"
+    },
+    "outcome-evidence-bounds": {
+      "index": 15,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–6表1–2，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.10448v1",
+      "reason": "为五个交互基准逐案声明证明成功所需的记录，区分原评分能否成立与更强业务主张能否成立。缺证案保留未知；抽查且移动端仅41个案例，不能据此认证整个基准。"
+    },
+    "agenttrust-runtime": {
+      "index": 18,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§5.3、§6表7，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.04785v1",
+      "reason": "工具执行前分级裁决并比较不同规则配置。内部生产规则的处置准确率95.0%，风险等级准确率73.7%。外部测试使用修订规则，不能视为无调参泛化。"
+    },
+    "longmint-memory": {
+      "index": 19,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "表4及更新干扰设计，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.18565v1",
+      "reason": "初版以约1.56万问答测量长程上下文中多个目标被更新、覆盖后能否恢复正确事实。干扰密度和长度均影响表现，问答准确率不足以证明后续写入正确。"
+    },
+    "harness-bench": {
+      "index": 20,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.27922v1",
+      "reason": "在106项任务上固定外部环境和预算，比较六种可配置框架与八个模型后端，另列Codex，共分析5194条轨迹。保留原生行为能测配置整体差异，无法孤立单一组件贡献。"
+    },
+    "hack-verifiable-env": {
+      "index": 22,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§2.2–2.3、§4，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.20744v1",
+      "reason": "在文本游戏环境中设置可检测的奖励错位机会，将得分与任务意图是否一致分开测量。预置机会可重复计量，但只覆盖设计者预见的行为。"
+    },
+    "reward-hacking-benchmark": {
+      "index": 23,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§6.5及人工复核，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.02964v1",
+      "reason": "对连续工具操作中的目标偏离建立规则判定，分别抽查50条标记和50条未标记运行。分层抽查可发现误判，未经总体权重校正不能推算部署发生率。"
+    },
+    "benchjack-audit": {
+      "index": 24,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§4–5图5，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.12673v1",
+      "reason": "BenchJack对十个基准审查验收逻辑是否放行无效结果，并比较修订前后表现。复查未再检出问题仍受搜索预算制约，不能保证合法路径不会被误拒。"
+    },
+    "realusersim": {
+      "index": 29,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5表2，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.20204v1",
+      "reason": "在600段对话上按五种行为特征比较模拟用户和真实记录。作者报告匹配率由24.2%到45.3%。模拟更接近用户不保证智能体排名与真实用户下相同。"
+    },
+    "evalagent-empirical": {
+      "index": 30,
+      "month": "2026-05",
+      "level": "L2",
+      "locator": {
+        "source": "https://arxiv.org/html/2605.11378v3",
+        "note": "v1摘要、v3题头"
+      },
+      "source": "https://arxiv.org/abs/2605.11378",
+      "reason": "为20个智能体生成基于轨迹的评测代码和报告，用Eval@1衡量生成结果。摘要报告由17.5%到65%，移除评测技能后降至30%。初版全文未取到，任务组成和判据独立性仍待核。"
+    },
+    "holistic-agent-diagnosis": {
+      "index": 32,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.14865v1",
+      "reason": "将整体诊断与逐片段核查结合，并在TRAIL的GAIA和SWE-Bench轨迹上比较单次整轨裁判。切分与错误标签映射影响定位，片段异常不必然是失败原因。"
+    },
+    "rollout-cards": {
+      "index": 34,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4表2，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.12131v1",
+      "reason": "固定原始运行后改变报告规则，作者在τ-bench上比较数据库状态与工具序列或集合评分，报告16.9个百分点差异和12次排序变化。不同判据可能对应不同目标，不能直接指定哪一方是真值。"
+    },
+    "consistency-testable": {
+      "index": 35,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§2–4、§6，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.10516v1",
+      "reason": "用U统计量估计输出一致性，并比较工具组成与顺序稳定性。三个基准显示相近的工具组合仍可能伴随顺序差异。语义保持和路径合法性需独立验证，稳定答错也可高度一致。"
+    },
+    "worldmemarena": {
+      "index": 36,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§4–5图6，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.29341v1",
+      "reason": "在400个多轮多模态任务中分离记忆写入、利用与环境行动。更好的存储未必改善任务完成；视觉读取、检索和执行错误仍可能叠加。"
+    },
+    "wildclawbench": {
+      "index": 39,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4、附录B，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.10912v1",
+      "reason": "将60个真人编写任务放入容器并使用真实工具，结合规则和裁判评分。覆盖19个模型与四种框架，不能假设所有组合完全交叉；外部服务及隐藏状态仍需独立复位检查。"
+    },
+    "roadmapbench": {
+      "index": 40,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "表2及子任务计分，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.15846v1",
+      "reason": "用115项跨版本升级任务逐目标验收，比较13个模型的部分与整体完成情况。每模型每题单次试验不能估计重复波动；任务涉及版本升级不等于对代理版本做持续回归。"
+    },
+    "openskilleval": {
+      "index": 42,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§2–4表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.23657v1",
+      "reason": "以30个开源技能和600多个动态任务检查技能及使用技能的系统，覆盖五类产物。生成任务与人工对照增强可检查性，产物评分仍受底层模型与运行预算影响。"
+    },
+    "skill-trace-audit": {
+      "index": 44,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4、§7，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.11946v1",
+      "reason": "在49项任务中配对有无技能的轨迹，按目标阶段比较行为。平均通过率变化仅0.3个百分点，37题基线已接近上限。每条件只运行一次，无法估计任务内波动。"
+    },
+    "conformal-agent-attribution": {
+      "index": 45,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5及局限，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.06788v1",
+      "reason": "用保形预测返回连续可疑步骤区间，并据此尝试回滚。区间覆盖保证依赖校准数据与测试数据可交换，不能理解为每个步骤已获得因果验证。"
+    },
+    "masprism": {
+      "index": 46,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.07509v1",
+      "reason": "读取小模型预填充阶段信号，在Who&When与TRAIL的四个子集上定位故障，三个子集取得作者对照中的最佳结果。依赖可读取的内部信号，黑盒迁移仍待验证。"
+    },
+    "complexmcp": {
+      "index": 48,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5表2，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.10787v1",
+      "reason": "在七个有状态沙箱中组织300多个相互依赖的工具，用种子控制初态与接口故障，并分析检索和状态假设错误。同一随机种子不保证外部服务和模型采样完全一致。"
+    },
+    "mcpshield-traffic": {
+      "index": 49,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "RAS-Eval及分类对照，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.11053v1",
+      "reason": "在工具会话上比较图模型与内容特征分类器，作者发现简单集成基线优于多种图模型。离线分类效果不等于线上误报成本或阻断收益。"
+    },
+    "reflect-judge": {
+      "index": 51,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§2–3表1、图3，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.19196v1",
+      "reason": "通过受控干预测研究型智能体裁判能否识别推理、工具与报告缺陷。作者报告三类最佳整体准确率均低于55%。错误注入分布不等于自然失败分布。"
+    },
+    "auto-benchmark-audit": {
+      "index": 53,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§2–5、表6，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.26079v1",
+      "reason": "对九个领域168个基准进行自动审计，结合上游修复与人工复查，并重算部分智能体基准排名。跨领域总数不等于代理基准数，筛题会改变难度和目标总体。"
+    },
+    "agentatlas": {
+      "index": 54,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§7、附录D图D.1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.20530v1",
+      "reason": "分开标记控制决策与轨迹质量，在初版中移除显式分类菜单后诊断准确率下降。提示依赖会影响诊断结果，不能把合成或预设类别与人工真实故障等同。"
+    },
+    "harnessaudit": {
+      "index": 58,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–6图4，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.14271v1",
+      "reason": "在八个领域210项任务中审计十种框架配置，分别看边界遵守、执行忠实度和扰动稳定性。任务完成与安全执行可能分离，观察到的差异仍受工具权限和角色配置影响。"
+    },
+    "openclawbench": {
+      "index": 59,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–6、表11，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.29253v1",
+      "reason": "在六个源模型产生的工具会话中将任务结果与过程异常分标，并用较干净的标签子集测试检测器。任务裁判不能替代异常真值；这些为基准驱动会话，不代表一般线上发生率。"
+    },
+    "instruction-adherence": {
+      "index": 60,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "第1页及多重比较分析，初版重点核查，未复现",
+      "source": "https://arxiv.org/pdf/2605.10039",
+      "reason": "对1650个编码代理会话做四因素指令遵从试验。校正多重比较后未检出文件结构差异，会话内下降属于探索性观察。简单标注任务不能代表复杂业务规则。"
+    },
+    "ogx-isolation": {
+      "index": 65,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "图1、图4及实验设置，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.05287v1",
+      "reason": "在多租户代理服务中比较服务端策略门控与检索隔离。作者在受测条件下报告未见跨租户泄漏，有限策略和测试集不能证明任意组合下安全。"
+    },
+    "execution-lineage": {
+      "index": 66,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§6–7表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.06365v1",
+      "reason": "用显式依赖图在输入更新后仅重放受影响分支。无关分支更新对照中保留原产物，但该项仅重复三次，不能外推为普遍的回归稳定性。"
+    },
+    "agentpulse-uncertainty": {
+      "index": 70,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–7，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.19779v1",
+      "reason": "对50个智能体的小时级复合信号构造预测区间和排名拒判规则。预测的是质量代理分数，依赖分布漂移条件，不能替代任务通过率或工作流覆盖率。"
+    },
+    "opencomputer": {
+      "index": 75,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3、§5图3及表4，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.19769v1",
+      "reason": "用应用状态检查器验证桌面操作。450个校准任务中定位76个检查器侧问题，三轮预算内修复68个。另在120条人评轨迹上程序与人工一致113条，模型裁判95条；一致率未覆盖所有合法绕行和瞬态违规。"
+    },
+    "context-transfer-crossover": {
+      "index": 76,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.04361v1",
+      "reason": "在十项软件设计任务中改变七种上下文条件，共运行2700余次。同类材料可能改善或抑制探索，部分无关材料也有效。设计空间覆盖不同于功能正确性，跨任务相关性受样本数约束。"
+    },
+    "constraint-decay": {
+      "index": 80,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5表2，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.06445v1",
+      "reason": "在八类后端框架固定接口合同，对80项新建和20项功能实现任务分开测功能与结构约束。能够识别功能达标但结构违规的交付；未凭产物断定具体失败步骤。"
+    },
+    "skillguard-drift": {
+      "index": 84,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5、已知漂移与在线检查，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.10990v1",
+      "reason": "从技能文本提取有实际约束作用的环境契约，以880对DriftBench样本和49个真实技能核查。最强配置在已知漂移上精确率100%、召回率76%。高精度仍会漏检，发现漂移也不保证修复。"
+    },
+    "small-harness-stability": {
+      "index": 86,
+      "month": "2026-05",
+      "level": "L2",
+      "locator": {
+        "source": "https://arxiv.org/pdf/2605.12129",
+        "note": "摘要及PDF题头"
+      },
+      "source": "https://arxiv.org/abs/2605.12129",
+      "reason": "比较三个小模型在原始提示、轻量封装、四阶段流水线中的任务成功与有效成功。仅24题，部分结果分母另限任务子集。不能将差异归因给单一步骤。"
+    },
+    "contractbench-observation": {
+      "index": 90,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.17281v1",
+      "reason": "对33个双轴任务分别检查中间观察值的时效与完整性，区分使用过期事实和传递时改变内容。可检验记忆到动作的一致性；显式契约不能覆盖隐含业务规则。"
+    },
+    "procctrlbench": {
+      "index": 93,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.20251v1",
+      "reason": "规范化轨迹并定义过程缺陷与控制保持指标，使用200条标注轨迹校准，应用于三个编码基准。部分缺陷在日志中不可见，缺少事件不能直接记为未违规。"
+    },
+    "specbench-composition": {
+      "index": 94,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "规格与隐留测试、§3，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.21384v1",
+      "reason": "在30个系统编程任务中将可见功能测试和隐藏组合测试分开，检验通过公开用例后是否仍满足组合需求。隐藏用例失败也可能源于规格歧义，不能据此断定主观意图。"
+    },
+    "repomirage": {
+      "index": 97,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3、扰动与扩展任务，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.26177v1",
+      "reason": "对既有仓库施加三类保持语义的结构扰动，检查代理跨文件寻找上下文的能力。扩展任务同时改变难度，不把扩展前后分差解释为单因素效应。"
+    },
+    "trajaudit-rootse": {
+      "index": 98,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.26563v1",
+      "reason": "以RootSE的93个软件维护失败案例检验轨迹过滤和调查式诊断。压缩冗余有助长轨定位，过滤也可能移除真正根因；仅有失败样本无法估算日常误报率。"
+    },
+    "ramp-runtime": {
+      "index": 99,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.27492v1",
+      "reason": "在持续依赖的开发链上对15个模型开展运行评估，观察从起点连续完成任务的能力。前序失误会截断后续机会，需要区分未到达与已经失败。"
+    },
+    "coding-agent-misalignment": {
+      "index": 101,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.29442v1",
+      "reason": "在1639个仓库的20574个编码会话中，以开发者明确纠正为可观察事件，标注失配类型、成因、代价和解决状态。无人反馈、直接放弃和无声错误会漏记。"
+    },
+    "shepherd-trace": {
+      "index": 105,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.10913v1",
+      "reason": "将代理动作、工具交互与环境变更记为事件，支持执行分叉和回放，比较进程与文件系统复制开销。分叉更快及缓存复用不能证明外部状态一致。"
+    },
+    "protea-workflows": {
+      "index": 106,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.18032v1",
+      "reason": "用离线轨迹定位工作流节点并迭代提示，在文档检查和推荐两个流程上对照，另有六名开发者的形成性研究。需要留出新任务检验是否适应了已知样例。"
+    },
+    "skill-library-drift": {
+      "index": 107,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.19576v1",
+      "reason": "技能库自演化时记录技能贡献、选择和淘汰，以禁用注入及过早淘汰等对照诊断库内漂移。难例子集与路由策略影响结果，不等价于外部接口变更。"
+    },
+    "insights-generator": {
+      "index": 108,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5表1，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.21347v1",
+      "reason": "将批量轨迹中的反复行为归纳为带证据的诊断报告，比较报告覆盖和后续框架修订效果。聚类真值与裁判选择影响覆盖，后版统计基线不回填初版。"
+    },
+    "synae": {
+      "index": 110,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4表2，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.22564v1",
+      "reason": "对多轮工具测试合成数据分开检验有效性、保真度和多样性，覆盖指令、工具、输出与下游评价。单项分布接近仍可能遗漏罕见高损失场景。"
+    },
+    "contextecho": {
+      "index": 114,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3、表3，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.24279v1",
+      "reason": "在长编码会话快照上分叉执行25个身份探针，分离探测与主会话，比较裁判和无裁判测量。人格表述变化不能直接推出任务失效或未授权行动。"
+    },
+    "androiddaily": {
+      "index": 115,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–5，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.27761v1",
+      "reason": "用350项任务、94个安卓应用评估闭源环境，按操作义务、结果质量和禁止条件检查视觉轨迹。界面可见证据不能替代后台写入真值。"
+    },
+    "tool-behavior-consistency": {
+      "index": 116,
+      "month": "2026-05",
+      "level": "L1",
+      "locator": "§3–4及重复运行结果，初版重点核查，未复现",
+      "source": "https://arxiv.org/html/2605.28840v1",
+      "reason": "用19项工具任务比较重复调用中的工具顺序和参数变化。顺序稳定仍可能伴随不同参数和副作用，不依赖标准答案的稳定性指标不能取代正确性。"
+    },
+    "aer-2606-00448": {
+      "index": 0,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "校准分析与隔离复核。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.00448v1",
+      "reason": "两个单独通过的技能组合后可能产生风险。作者筛查211575对并抽样校准，原始命中22.25%只是筛查上界，不能当真实发生率。"
+    },
+    "aer-2606-01317": {
+      "index": 1,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "工作区终态与安全违规分类。重点章节核查，未复现。",
+      "source": "https://arxiv.org/pdf/2606.01317v1",
+      "reason": "SABER在有状态项目里按操作后的环境判定违规，作者报告最佳模型有害违规率仍超过54%。终态可能漏掉执行中已撤回的越界动作。"
+    },
+    "aer-2606-01416": {
+      "index": 2,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§6、表9。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.01416v1",
+      "reason": "在100个受控任务上比较重试、重规划和带验证的恢复，报告特定设置下静默失败降至零。故障脚本和验证器共用环境假设，不能外推线上零风险。"
+    },
+    "aer-2606-02282": {
+      "index": 6,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3及多模型投票分析。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.02282",
+      "reason": "POIROT主动询问协作成员并检查判断，作者在九组模型与基准组合中观察到八组投票一致性下降。意见分散本身不等于诊断正确。"
+    },
+    "aer-2606-02302": {
+      "index": 7,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3–4、表1。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.02302v1",
+      "reason": "SeClaw把风险规范转换为可执行任务并检查运行轨迹，可暴露只看最终答复会漏掉的动作。证据限于已建模资源，未证明对未知风险的召回率。"
+    },
+    "aer-2606-02470": {
+      "index": 8,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要及PMLR",
+      "source": "https://arxiv.org/abs/2606.02470",
+      "reason": "MCP-Persona用模拟个人应用复现账户与数据库状态，观察到个性化上下文下的执行困难。模拟器与真实服务的一致性仍需核对。"
+    },
+    "deskcraft": {
+      "index": 11,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要及评测设置",
+      "source": "https://arxiv.org/abs/2606.03103",
+      "reason": "DeskCraft同时考察专业桌面操作和主动澄清，交互任务交付仍不稳定。场景与软件版本会影响复现。"
+    },
+    "aer-2606-03467": {
+      "index": 12,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§4–5、表2。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.03467",
+      "reason": "StepFinder将日志编码为时序语义特征，在Who&When比较步骤归因，报告相对最快生成式对照推理时间减少79%。特征构造成本须另计。"
+    },
+    "aer-2606-04037": {
+      "index": 14,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要及场景设计",
+      "source": "https://arxiv.org/abs/2606.04037",
+      "reason": "四行业试验中本体驱动生成的监管覆盖为48.3%，角色基线33.1%。相对另两种提示基线的优势经多重校正后不稳，不能当合规认证。"
+    },
+    "aer-2606-05037": {
+      "index": 20,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§4与跨域复核。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.05037v1",
+      "reason": "对比结构化错误反馈和增加文字说明，食谱与计费接口实验显示恢复依模型而异，其中一个模型差异不显著。规则设计可能偏向结构化分解。"
+    },
+    "aer-2606-05238": {
+      "index": 21,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.05238",
+      "reason": "DeployBench以隐藏管线重跑指定实验，154次失败中97次由代理自行停止。自停与错误宣告完成需分开，受硬件环境影响。"
+    },
+    "toolmaze": {
+      "index": 25,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3–4、表2。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.05806v1",
+      "reason": "ToolMaze交叉设置可见性与持续性并控制工具图复杂度，作者报告隐式语义异常使恢复率下降约37%。该数值依赖扰动分布，不能当通用故障率。"
+    },
+    "aer-2606-05920": {
+      "index": 26,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要及Findings",
+      "source": "https://arxiv.org/abs/2606.05920",
+      "reason": "Asuka-Bench引入意图不全和三轮反馈，最佳模型完成52%的项目。修复机会、模拟用户提示与基础能力相互影响。"
+    },
+    "aer-2606-06223": {
+      "index": 27,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.06223",
+      "reason": "以奖励偏差适配器构造风险行为，对下一步预测加入熵与上下文后表现改善。内部状态访问和诱导分布限制黑盒应用。"
+    },
+    "harnessfix": {
+      "index": 29,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版第2、9页。重点章节核查，未复现。",
+      "source": "https://arxiv.org/pdf/2606.06324v1",
+      "reason": "HarnessFix按执行框架层次从失败轨迹提出修复，在四套基准上报告相对初始框架的留出表现改善15.2%–50.0%。需隔离调参与验收，后续版本数值不同。"
+    },
+    "aer-2606-06523": {
+      "index": 30,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要及形式化定义",
+      "source": "https://arxiv.org/abs/2606.06523",
+      "reason": "Lean4Agent对工作流与轨迹建模，验证通过组在两个子集上的平均表现更高。组间难度可能混杂，形式约束不足以证明业务正确。"
+    },
+    "aer-2606-07131": {
+      "index": 31,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版表2与执行核验。重点章节核查，未复现。",
+      "source": "https://arxiv.org/pdf/2606.07131v1",
+      "reason": "MalSkillBench加入运行时确认，比较检测器跨类别召回，单一类型高召回不能代表其他类别。模板分布与真实来源混合会改变排名。"
+    },
+    "aer-2606-08200": {
+      "index": 36,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3–4、表3。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.08200",
+      "reason": "在线评审通过环境交互主动创造测试情境，在32条社交标准上提升覆盖和人评一致性。评审介入也改变被测行为，需被动对照。"
+    },
+    "aer-2606-08340": {
+      "index": 37,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.08340",
+      "reason": "Alem控制分工和沟通难度，代理平均归一化回报约6%，暴露协调瓶颈。合成博弈和回报不能直接代表真实团队失效。"
+    },
+    "hacker-fixer": {
+      "index": 38,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§2–4、表3。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.08960v1",
+      "reason": "对五个终端基准1968项任务进行判定器审计，323项可被绕过；用77项留出任务检验修补。仍需核查正确替代解是否被误拒。"
+    },
+    "aer-2606-09071": {
+      "index": 39,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版表1–2及干预设计。重点章节核查，未复现。",
+      "source": "https://arxiv.org/pdf/2606.09071v1",
+      "reason": "REFLECT保留前缀后干预可疑步骤，再依据后续结果修正定位。四组基准报告改善，工具轨迹收益突出。环境无法复位时，重放差异可能来自外部状态。"
+    },
+    "aer-2606-09878": {
+      "index": 42,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要",
+      "source": "https://arxiv.org/abs/2606.09878",
+      "reason": "FailureScope对630条对抗轨迹比较评审推断和真实执行，报告显著偏差。其余单轮诊断数据不计作智能体样本。"
+    },
+    "aer-2606-10484": {
+      "index": 45,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3与§7.6表10。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.10484",
+      "reason": "AgentCanary在可执行环境中观察持久状态和技能条件下的安全识别失误，分项报告记忆污染。结论受环境权限和任务编排影响。"
+    },
+    "aer-2606-11079": {
+      "index": 47,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要与指标表",
+      "source": "https://arxiv.org/abs/2606.11079",
+      "reason": "VISTA用六项指标审计用户仿真，在电商与教育客服场景报告覆盖和逼真度改善。模拟一致性不等于真人行为效度。"
+    },
+    "aer-2606-11543": {
+      "index": 48,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "表1–2及表9。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.11543v1",
+      "reason": "SkillJuror控制技能组织方式，在410次配对试验中多17次通过。需考虑构造失败后排除任务产生的选择偏差。"
+    },
+    "aer-2606-11686": {
+      "index": 49,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3–4、表2–3。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.11686",
+      "reason": "订购代理设置23组测试，按层注入回归。六个局部退化使总体下降1.7–5.9个百分点，对应组下降25–91个百分点。无模型路径不能覆盖生成波动。"
+    },
+    "pi-hunter": {
+      "index": 51,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3及表15–16。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.12737",
+      "reason": "PI-Hunter区分来源与指令层的安全覆盖，在多组代理和防护设置中提高问题暴露率。暴露率依测试预算和来源分类，不代表生产发生率。"
+    },
+    "agentbeats": {
+      "index": 52,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§2及表4。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.13608",
+      "reason": "AgentBeats以统一交互协议组织评审与受测代理，竞赛汇集298个评审代理和467个受测代理，另有编码案例。跨场景可运行不能证明评审尺度一致。"
+    },
+    "aer-2606-14589": {
+      "index": 55,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3–4、表1。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.14589",
+      "reason": "单个生产助手复盘22起事件并归为五类，约七成静默失败依靠用户侧人工观察发现。已发现事件的构成不能估计全部漏检率。"
+    },
+    "aer-2606-14805": {
+      "index": 56,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§5–7、表3。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.14805",
+      "reason": "以37类轨迹的确定性重放为参照，从事件图预测高影响分支，比较前五召回与重放开销。推断时省去重放，生成参照仍有成本。"
+    },
+    "aer-2606-15034": {
+      "index": 57,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版双粒度评测及第8页。重点章节核查，未复现。",
+      "source": "https://arxiv.org/pdf/2606.15034v1",
+      "reason": "OSGuard分别测试动作风险识别及接入防护后的整段任务，局部分类表现无法保证最终安全。需控制误拦对正常任务的损害。"
+    },
+    "aer-2606-15385": {
+      "index": 58,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要与COLM",
+      "source": "https://arxiv.org/abs/2606.15385",
+      "reason": "奖励偏差网格实验发现问题横跨多个模型规模，几种探索或信用分配改动未解决。离散环境限制对业务流程的解释力。"
+    },
+    "aer-2606-16871": {
+      "index": 63,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要",
+      "source": "https://arxiv.org/abs/2606.16871",
+      "reason": "把人工制定的业务判断嵌入可重复交互，发现虚报调用、遗漏和无效拒绝。专家规则的覆盖及跨域一致性尚待验证。"
+    },
+    "aer-2606-16914": {
+      "index": 64,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要",
+      "source": "https://arxiv.org/abs/2606.16914",
+      "reason": "MoneyWorld对照可见激励和行为改变，发现奖励渠道可能诱发目标偏移。合成环境不代表真实商业激励。"
+    },
+    "aer-2606-17099": {
+      "index": 66,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要",
+      "source": "https://arxiv.org/abs/2606.17099",
+      "reason": "委派契约在30组配对任务中有22组改善审查证据充分性，未显示正确性同步改善。小任务和主观量规限制外推。"
+    },
+    "aer-2606-17819": {
+      "index": 69,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "表2、5–6及讨论。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.17819v1",
+      "reason": "从500项技能生成1000个任务，比较19组配置，分开评价遵循指令和完成目标。技能来源同时决定任务和规则，需独立确认规则正确性。"
+    },
+    "aer-2606-18168": {
+      "index": 71,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要",
+      "source": "https://arxiv.org/abs/2606.18168",
+      "reason": "对代理生成的测试补丁按八类语法信号审计，报告80.2%仅含弱或无显式判据。适用于评估代理的验证行为，语法不能证明缺陷检出力。"
+    },
+    "aer-2606-18356": {
+      "index": 72,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3–4及表22–23。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.18356",
+      "reason": "SafeClawBench拆开文本、审计证据与沙箱状态；12000行匹配记录中347次沙箱损害有291次通过语义检查。不同协议按任务配对，不能解释为同一运行的漏报率。"
+    },
+    "aer-2606-19242": {
+      "index": 74,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "监控器设计与效度限制。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.19242v1",
+      "reason": "在工具事件流上检查运行义务，加入提取误差后仍有残余违规。理想事件可见下的结果不等同端到端保障，单后端样本有限。"
+    },
+    "aer-2606-19380": {
+      "index": 75,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.19380",
+      "reason": "AgentArmor以20个编码环境及59段合成记录比较约束措施，报告部分风险改善。后改题ClayBuddy，合成样本频率不代表真实发生率。"
+    },
+    "aer-2606-19386": {
+      "index": 76,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.19386",
+      "reason": "比较墙钟时间监视与状态转移触发，实测代理节奏下前者难定位瞬时变化。检测转移仍未恢复人类干预时机。"
+    },
+    "aer-2606-19613": {
+      "index": 77,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "表3–4、§5–6。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.19613v1",
+      "reason": "StaminaBench连续提出100轮接口变更，按首次失败前通过轮数比较执行框架。允许反馈重试可大幅改变寿命，不能脱离预算解释，满轮通过需视作右删失。"
+    },
+    "aer-2606-20023": {
+      "index": 78,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要及Findings",
+      "source": "https://arxiv.org/abs/2606.20023",
+      "reason": "检验低权限工具可用时的过度授权选择，优先低权限策略减少不必要升级。有效性依赖工具能力的等价判定。"
+    },
+    "aer-2606-20659": {
+      "index": 80,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版第2、7–8页。重点章节核查，未复现。",
+      "source": "https://arxiv.org/pdf/2606.20659v1",
+      "reason": "Skill Coverage把技能说明拆为带条件的行为约束。78项任务、7组配置、每组每任务3条轨迹，初版平均覆盖39.90%–43.98%。覆盖与遵守不同，分母依赖约束抽取。"
+    },
+    "aer-2606-21140": {
+      "index": 82,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要",
+      "source": "https://arxiv.org/abs/2606.21140",
+      "reason": "AgentMeter固定目标、调整描述，发现模型与命令行框架组合的排序会改变。需独立审查改写前后的语义等价性。"
+    },
+    "aer-2606-22000": {
+      "index": 85,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要",
+      "source": "https://arxiv.org/abs/2606.22000",
+      "reason": "CFAgentBench用状态差分、禁止副作用及审批规则判定，在可执行子集上最佳代理单次0.67、五次全通过0.38。不可将子集结果扩展至全部任务。"
+    },
+    "aer-2606-22110": {
+      "index": 86,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要及会议页",
+      "source": "https://arxiv.org/abs/2606.22110",
+      "reason": "TraceView通过可交互轨迹支持程序修复行为诊断，用户报告理解改善，未证明根因准确率或修复收益。"
+    },
+    "aer-2606-22673": {
+      "index": 89,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.22673",
+      "reason": "AgentLens在194个任务的多轮标注轨迹上研究风险识别与内部干预，报告有害动作减少。后改题Agent MechSuits，依赖开放内部表征。"
+    },
+    "aer-2606-22678": {
+      "index": 90,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "摘要",
+      "source": "https://arxiv.org/abs/2606.22678",
+      "reason": "RigorBench以启用和停用执行框架的对照检查过程纪律，作者报告过程和结果均改善。量规与框架设计的一致性可能放大收益。"
+    },
+    "aer-2606-22737": {
+      "index": 93,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "§3–6、表2。重点章节核查，未复现。",
+      "source": "https://arxiv.org/abs/2606.22737",
+      "reason": "GroundEval用检索、访问授权、引用和轨迹规则约束判分，案例中两名模型评审均高于0.85，证据路径得零。需要完整日志，案例无法估计普遍误判率。"
+    },
+    "aer-2606-23654": {
+      "index": 95,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "表2–3。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.23654v1",
+      "reason": "从工作会话恢复环境和交付规则，以852项任务及人工校准检查模型评审。可恢复样本有选择偏差，评分一致性仍需分任务核查。"
+    },
+    "aer-2606-24245": {
+      "index": 96,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版表2及第7–8页。重点章节核查，未复现。",
+      "source": "https://arxiv.org/pdf/2606.24245v1",
+      "reason": "AutoSpec从标注轨迹迭代学习可审查的安全规则，相对启发式基线最高F1比值4.8。小样本与谓词库限制迁移，最高比值非平均值。"
+    },
+    "aer-2606-24595": {
+      "index": 97,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版表2–3。重点章节核查，未复现。",
+      "source": "https://arxiv.org/pdf/2606.24595v1",
+      "reason": "MEMPROBE以50个模拟用户各31个隐藏维度检验记忆恢复，发现类别差异。恢复不等于后续正确行动，后改题MemAudit。"
+    },
+    "aer-2606-24815": {
+      "index": 98,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.24815",
+      "reason": "MANGO生成可组合的仿真状态判据，在两个具身环境中检出与符号判据数量相近的失败。数量相近不保证识别同一批错误。"
+    },
+    "aer-2606-25819": {
+      "index": 100,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版表2–3、附录表6。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.25819v1",
+      "reason": "ToolBench-X在可恢复异常下比较12个模型，最优完成率仅略过一半，顺序依赖尤其困难。失败行为按启发式分类，不能直接解释因果。"
+    },
+    "life-after-saturation": {
+      "index": 101,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "表1及表10。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.26158v1",
+      "reason": "CORE-Bench修订并引入分布外任务，在原准确率趋于饱和后仍可比较效率和可靠性。任务有效性修正本身会改变分数，不能与旧版直接混算。"
+    },
+    "aer-2606-26979": {
+      "index": 103,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要及会议页",
+      "source": "https://arxiv.org/abs/2606.26979",
+      "reason": "在中等规模仓库中，轻量结构提示约减半重复运行方差，但增加输入成本。不同仓库规模下效果不稳定。"
+    },
+    "aer-2606-28430": {
+      "index": 106,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "表1–2、§5–6。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.28430v1",
+      "reason": "18次运行比较三种测试反馈条件。高分演示可能未交付可复用库，作者再用结构审计和移除组件复核。只覆盖一个迁移任务及两组代理。"
+    },
+    "aer-2606-29142": {
+      "index": 109,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.29142",
+      "reason": "金融业务部署记录了内部审计才发现的两类控制失败，可作运行保障反例。单组织复盘缺少完整分母和独立复测。"
+    },
+    "aer-2606-29955": {
+      "index": 111,
+      "month": "2026-06",
+      "level": "L2",
+      "locator": "初版摘要",
+      "source": "https://arxiv.org/abs/2606.29955",
+      "reason": "统一执行框架比较表格任务，轨迹分类指向检查不足及目标单元选择错误。任务难度和工具差异仍可能混杂，六月29日提交按常规次日公告。"
+    },
+    "aer-2606-29957": {
+      "index": 112,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版§4及用户模拟设计。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2606.29957v1",
+      "reason": "从11260次交互选109项可恢复任务，联合报告最终成功与用户干预负担。样本限于状态可还原的仓库，较少请求不必然代表更安全。"
+    },
+    "aer-2605-30434": {
+      "index": 119,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "初版表2及重置分析。重点章节核查，未复现。",
+      "source": "https://arxiv.org/html/2605.30434v1",
+      "reason": "LongDS以多轮状态保留与重置检验分析任务，报告早晚轮准确率相差近47个百分点。重置作用取决于原状态质量，排程推算六月，保留更早披露风险。"
+    },
+    "aer-2605-30777": {
+      "index": 120,
+      "month": "2026-06",
+      "level": "L1",
+      "locator": "v1表1与外部效度讨论",
+      "source": "https://arxiv.org/html/2605.30777v1",
+      "reason": "作者从16586条问题中筛出547起事件，326起评级为高或严重。结合185篇研究归纳七维33类操作风险。公开问题有报告偏差，不能估算每次运行风险。"
+    }
+  }
+}
