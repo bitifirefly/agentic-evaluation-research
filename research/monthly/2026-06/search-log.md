@@ -25,3 +25,18 @@
 Q150 复核五月移交的 [LongDS-Bench](https://arxiv.org/abs/2605.30434)。v1 提交为 05-28 18:00:20 UTC，按常规排程为 06-01 00:00 UTC 公告，非实测。八月、九月修订单列。五月与六月均留待核记录，正式计数前只能归属一个月。AgentSuite 的 OpenReview 本轮仍未取得有效日期。五月 cs.SE 另尝试 skip=450、500、550、600、650，前四页未解析，末页2条，不能排除同期其他迟到项。
 
 下一检查点 M06-R2。对100项直接及范围候选和2项日期线索核查，重点补齐未读原页、五月交接、同题异名、初版、实验与复现证据。只交付六月数据，不处理跨月分析。
+## M06-R2 · 2026-12-20 · 限定冻结
+
+执行基线 b653b707801e439970871b89f683672cde02f91e。重新核对五月及目录。冻结前五月状态为 M05-R2-frozen，五月61篇已冻结，新增交接已复查。六月初筛的120条全部保留，102条待核记录本次处理为35 L1、27 L2、31 L3、4排除、5日期待核。保留初筛排除18，另增五月移交1篇L1，合计121项。目录原239篇，复用7项、新增56项，现295篇、55个跟踪团队。正式ID清单见 freeze.ids。冻结版本为首次含本节的提交。
+
+### 证据取得与补检
+
+- screening.searches 的 Q151–252 按初筛待核顺序逐题检索作者、出版与资源；Q253–289 包含日期、会议、资源及别名追踪；Q290–353 对初判的64项用题名加 before:2026-06-01 补查早期披露；Q354–377 补查未确定机构；Q378–387 追查 OpenReview、ICML 等。每式首批至多10条，日期过滤未严格生效，parsed_hits 仍以可解析标题块计，重复不去作总量推断。Q388–389查五月新移交，Q390–488为99个原候选编号补查撤稿状态。精确编号查询常返回空结果，未命中不能证明无撤稿。338式有2237个可解析块，107式未解析。
+- 按编号取 arXiv 原页、v1 摘要、初版 HTML 或 PDF，直开失败时回查原始索引的正文、会议、作者站和资源。L1 中25篇锁定v1，11篇从 arXiv 索引取得正文关键章节但未锁版本，review_source 为原始入口，review_locator 为复查位置。L2 以摘要或原始记录为最低要求。AgentArmor/ClayBuddy、AgentLens/Agent MechSuits、MEMPROBE/MemAudit 按同号合并。会议日程与作者自报录用不代替正式出版日。正式版与资源事件按可证精度保留，不以核查日期填补。
+- 按目录ID、无版本编号、非空DOI、规范题名检查，结合作者与别名核对。AgentBeats 与[四作者立场文](https://proceedings.mlr.press/v306/liu26gy.html)共享评测理念，作者范围和实验不同，不把立场文当作同一正式版。[Human-on-the-Bridge](https://arxiv.org/abs/2606.16871) 与[配套工程论文](https://arxiv.org/abs/2605.24134)分开。未系统覆盖付费全文、所有非英文成果和私有复现实验。SkillGuard 与 AgentRiskBOM 仅二级材料，限L3。
+- [Reins AI](https://www.reinsai.com/portfolio/monitoring-agentic-systems-before-theyre-reliable)及[研讨会论文](https://openreview.net/pdf/312460bd720865cac32bc423938490fce6380500.pdf)指向五月26日，[Monitoring Agentic Systems Before They're Reliable](https://arxiv.org/abs/2606.02494) 移交五月复核。[伯克利五月19日消息](https://www.ischool.berkeley.edu/news/2026/awards-honor-may-2026-graduates)已披露 AgentWatch 成果，六月为白皮书。[Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning](https://arxiv.org/abs/2606.04923) 主要为模型训练。另有 [Looking Is Not Picking](https://arxiv.org/abs/2606.16364v3) 在Q205的版本历史及[镜像](https://arxiv.cnoctave.top/abs/2606.16364)中明确标注11月22日撤稿，旧摘要未同步，排除。
+- [What Breaks When LLMs Code? Characterizing Operational Safety Failures of Agentic Code Assistants](https://arxiv.org/abs/2605.30777) 周五提交，同样推算6月1日UTC公告，[作者组](https://resaid-lab.github.io/posts/what-breaks-when-llms-code/)六月11日介绍。五月明确将两篇移出其分母。
+- [LongDS-Bench](https://arxiv.org/abs/2605.30434) 五月28日18:00:20 UTC 提交，按[排程](https://info.arxiv.org/help/availability.html)暂计六月。五月末提交的00448、01317、01416、01494按六月公告；29955、29957暂计六月30日。无逐篇上线秒级日志，出现更早公开时另行修订。
+- 日期未决五项为 [Your Agent Has a Genome](https://arxiv.org/abs/2606.15579)（四月索引日期）、[Failure-Based Testing for Deep Reinforcement Learning Agents](https://arxiv.org/abs/2606.31372) 与 [Governance Gaps in Agent Interoperability Protocols](https://arxiv.org/abs/2606.31498)（推算七月1日UTC）、RefineAct（[机构库](https://publications.polymtl.ca/83285/)晚于消息）、AgentBreaker（[材料](https://zenodo.org/records/21063932)不代替论文）。均不入分母。机构信息未确认则留空。复现及商业需求未实测。
+
+[当月分析](analysis.md) · [机会登记](opportunities.md)。M06-R3 以冻结清单发布月报，发布前再核五月交接及并行目录，保留其他月份和趋势工作。

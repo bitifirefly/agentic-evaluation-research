@@ -58,3 +58,40 @@ class JuneScreening(unittest.TestCase):
                 if r["decision"] in ("L1", "L2"):
                     self.assertFalse(seen & keys, seen & keys)
                     seen.update(keys)
+
+    def test_june_freeze(self):
+        data = load("research/monthly/2026-06/screening.json")
+        papers = {p["id"]: p for p in load("docs/data/catalog.json")["papers"]}
+        rows = data["records"]
+        sample = [r for r in rows if r["decision"] in ("L1", "L2")]
+        self.assertEqual([r["catalog_id"] for r in sample], data["freeze"]["ids"])
+        self.assertEqual(len(sample), data["freeze"]["total"])
+        self.assertEqual(len(rows), sum(data["freeze"]["counts"].values()))
+        for decision, count in data["freeze"]["counts"].items():
+            self.assertEqual(sum(r["decision"] == decision for r in rows), count)
+        for r in sample:
+            p = papers[r["catalog_id"]]
+            self.assertEqual(r["arxiv"], p["arxiv"])
+            self.assertEqual(r["title"], p["title"])
+            self.assertTrue(r["authors"] and r["date_source"] and r["review_locator"])
+            self.assertTrue(r["events"] and r["artifact"]["tested"] is False)
+            self.assertTrue(set(r["topics"]) <= set(p["tags"]))
+            levels = {e["level"] for e in r["evidence"]}
+            self.assertIn("abstract", levels)
+            if r["decision"] == "L1":
+                self.assertIn("full-text", levels)
+            for e in r["events"] + r["evidence"]:
+                self.assertTrue(e["source"].startswith("https://"))
+        if data["state"] == "M06-R2":
+            self.assertEqual(data["freeze"]["counts"],
+                             dict(L1=36, L2=27, L3=31, excluded=22, pending=5))
+
+    def test_june_opportunity_sources(self):
+        data = load("research/monthly/2026-06/screening.json")
+        sample = {r["url"] for r in data["records"] if r["decision"] in ("L1", "L2")}
+        notes = (ROOT / "research/monthly/2026-06/opportunities.md").read_text(encoding="utf-8")
+        entries = re.split(r"^## J06-O\d+ ", notes, flags=re.M)[1:]
+        self.assertEqual(len(entries), 5)
+        for entry in entries:
+            refs = set(re.findall(r"https://arxiv.org/abs/\d{4}\.\d+", entry))
+            self.assertTrue(len(refs) >= 3 and refs <= sample)

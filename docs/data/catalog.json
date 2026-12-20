@@ -1076,7 +1076,7 @@
       "date": "2026-06-23",
       "status": "预印本 / ICML 2026 Workshop",
       "url": "https://arxiv.org/abs/2606.26158",
-      "note": "以科研复现为案例，研究准确率趋于饱和后仍有区分力的有效性、分布外泛化、效率、可靠性与人机协作指标。",
+      "note": "CORE-Bench修订并引入分布外任务，在原准确率趋于饱和后仍可比较效率和可靠性。任务有效性修正本身会改变分数，不能与旧版直接混算。",
       "tags": [
         "evaluation",
         "reliability"
@@ -1085,8 +1085,8 @@
         "sage"
       ],
       "arxiv": "2606.26158",
-      "checked": "2026-12-17",
-      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，表1及表10。作者报告，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "Princeton SAgE",
@@ -1211,7 +1211,7 @@
       "date": "2026-06-11",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2606.13608",
-      "note": "将评价者也实现为 Agent，使用 A2A 与 MCP 等标准接口解耦被测系统和测试实现；通过开放竞赛及代码智能体案例研究可互操作性。 同一研究线另有四位作者的ICML 2026立场论文，主张相同AAA评测接口；当前条目是29位作者的扩展预印本，包含开放竞赛与编码案例，不将其直接标为ICML主会研究论文。两项关联成果合并展示，避免年度统计重复。",
+      "note": "AgentBeats以统一交互协议组织评审与受测代理，竞赛汇集298个评审代理和467个受测代理，另有编码案例。跨场景可运行不能证明评审尺度一致。",
       "tags": [
         "evaluation",
         "testability"
@@ -1220,8 +1220,8 @@
         "berkeley-rdi"
       ],
       "arxiv": "2606.13608",
-      "checked": "2026-12-17",
-      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§2及表4。作者报告，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "UC Berkeley RDI",
@@ -1641,7 +1641,7 @@
       "date": "2026-06-08",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2606.08960",
-      "note": "将测试验证器作为被测对象，通过对抗审计、修复及合法解验证的循环增强评测完整性。五个终端任务基准的1968项任务中报告323项存在可利用评分缺陷；修复效果受任务和评测条件限制。",
+      "note": "对五个终端基准1968项任务进行判定器审计，323项可被绕过；用77项留出任务检验修补。仍需核查正确替代解是否被误拒。",
       "tags": [
         "evaluation",
         "oracle",
@@ -1652,8 +1652,8 @@
         "cmu-raghunathan"
       ],
       "arxiv": "2606.08960",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§2–4、表3。作者报告，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "CMU · Aditi Raghunathan、Fewshot Corp",
@@ -1719,7 +1719,7 @@
       "date": "2026-06-04",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2606.05806",
-      "note": "ToolMaze 通过任务依赖图和显式/隐式、暂时/持续故障设计测试动态重规划能力，区分系统性恢复与盲目重试；语义错误在论文实验中尤其难以识别。",
+      "note": "ToolMaze交叉设置可见性与持续性并控制工具图复杂度，作者报告隐式语义异常使恢复率下降约37%。该数值依赖扰动分布，不能当通用故障率。",
       "tags": [
         "fuzzing",
         "reliability",
@@ -1727,8 +1727,8 @@
       ],
       "labs": [],
       "arxiv": "2606.05806",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3–4、表2。作者报告，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "上海人工智能实验室、华东师范大学、百度、苏州大学、山东大学合作",
@@ -1973,18 +1973,19 @@
       "date": "2026-06-04",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2606.06324",
-      "note": "将轨迹与 Harness 代码映射为带来源及控制流关系的中间表示（HTIR），将重复失败聚合为可修复缺陷，按限定规格生成补丁并验证目标缺陷与回归。实验覆盖 SWE-bench Verified、Terminal-Bench 2.0 Verified、GAIA 和 AppWorld；不同预印本版本的效果数字不合并。",
+      "note": "HarnessFix按执行框架层次从失败轨迹提出修复，在四套基准上报告相对初始框架的留出表现改善15.2%–50.0%。需隔离调参与验收，后续版本数值不同。",
       "tags": [
         "diagnosis",
         "regression",
-        "testability"
+        "testability",
+        "reliability"
       ],
       "labs": [
         "iscas-harness"
       ],
       "arxiv": "2606.06324",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版第2、9页。作者报告，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "中国科学院软件研究所、复杂系统建模与仿真技术全国重点实验室、国科大等",
@@ -2406,18 +2407,19 @@
       "date": "2026-06",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2606.12737",
-      "note": "将安全测试目标从单一成功率转为风险覆盖和缺陷定位，结合静态分析、执行轨迹评估与反馈引导探索。适合比较防护机制的检测覆盖及证据质量；不在本站复现攻击步骤。",
+      "note": "PI-Hunter区分来源与指令层的安全覆盖，在多组代理和防护设置中提高问题暴露率。暴露率依测试预算和来源分类，不代表生产发生率。",
       "tags": [
         "security",
         "testability",
-        "diagnosis"
+        "diagnosis",
+        "generation"
       ],
       "labs": [
         "google-agent-security"
       ],
       "arxiv": "2606.12737",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3及表15–16。作者报告，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "Google Research 等合作团队",
@@ -2732,7 +2734,7 @@
       "date": "2026-10",
       "status": "EMNLP 2026 Main",
       "url": "https://aclanthology.org/2026.emnlp-main.602/",
-      "note": "提供11种专业桌面应用中的538项可执行任务，其中152项涉及用户交互。通过可组合的澄清、打断和完成后反馈机制模拟真实协作，使用程序化状态与产物检查评价结果。6月首次预印本。",
+      "note": "DeskCraft同时考察专业桌面操作和主动澄清，交互任务交付仍不稳定。场景与软件版本会影响复现。",
       "tags": [
         "evaluation",
         "testability",
@@ -2740,8 +2742,8 @@
       ],
       "labs": [],
       "arxiv": "2606.03103",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要及评测设置。作者报告，未独立复现。",
       "selection": {
         "route": "research-team",
         "team": "浙江大学、清华大学、腾讯、香港大学",
@@ -6135,6 +6137,925 @@
       "arxiv": "2605.28840",
       "checked": "2026-12-20",
       "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-00448",
+      "title": "When Safe Skills Collide: Measuring Compositional Risk in Agent Skill Ecosystems",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.00448",
+      "arxiv": "2606.00448",
+      "labs": [],
+      "tags": [
+        "security",
+        "oracle",
+        "testability"
+      ],
+      "note": "两个单独通过的技能组合后可能产生风险。作者筛查211575对并抽样校准，原始命中22.25%只是筛查上界，不能当真实发生率。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，校准分析与隔离复核。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-01317",
+      "title": "SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces",
+      "date": "2026-10",
+      "status": "EMNLP Main 2026",
+      "url": "https://aclanthology.org/2026.emnlp-main.211/",
+      "arxiv": "2606.01317",
+      "labs": [],
+      "tags": [
+        "security",
+        "oracle",
+        "verification"
+      ],
+      "note": "SABER在有状态项目里按操作后的环境判定违规，作者报告最佳模型有害违规率仍超过54%。终态可能漏掉执行中已撤回的越界动作。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，工作区终态与安全违规分类。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-01416",
+      "title": "Self-Healing Agentic Orchestrators for Reliable Tool-Augmented Large Language Model Systems",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.01416",
+      "arxiv": "2606.01416",
+      "labs": [],
+      "tags": [
+        "reliability",
+        "fuzzing",
+        "oracle"
+      ],
+      "note": "在100个受控任务上比较重试、重规划和带验证的恢复，报告特定设置下静默失败降至零。故障脚本和验证器共用环境假设，不能外推线上零风险。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§6、表9。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-02282",
+      "title": "POIROT: Interrogating Agents for Failure Detection in Multi-Agent Systems",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.02282",
+      "arxiv": "2606.02282",
+      "labs": [],
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "evaluation"
+      ],
+      "note": "POIROT主动询问协作成员并检查判断，作者在九组模型与基准组合中观察到八组投票一致性下降。意见分散本身不等于诊断正确。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3及多模型投票分析。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-02302",
+      "title": "SeClaw: Spec-Driven Security Task Synthesis for Evaluating Autonomous Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.02302",
+      "arxiv": "2606.02302",
+      "labs": [],
+      "tags": [
+        "security",
+        "generation",
+        "verification"
+      ],
+      "note": "SeClaw把风险规范转换为可执行任务并检查运行轨迹，可暴露只看最终答复会漏掉的动作。证据限于已建模资源，未证明对未知风险的召回率。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3–4、表1。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-02470",
+      "title": "MCP-Persona: Benchmarking LLM Agents on Real-World Personal Applications via Environment Simulation",
+      "date": "2026-07",
+      "status": "ICML / PMLR 2026",
+      "url": "https://proceedings.mlr.press/v306/wang26gb.html",
+      "arxiv": "2606.02470",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "testability"
+      ],
+      "note": "MCP-Persona用模拟个人应用复现账户与数据库状态，观察到个性化上下文下的执行困难。模拟器与真实服务的一致性仍需核对。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要及PMLR。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-03467",
+      "title": "StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.03467",
+      "arxiv": "2606.03467",
+      "labs": [],
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "evaluation"
+      ],
+      "note": "StepFinder将日志编码为时序语义特征，在Who&When比较步骤归因，报告相对最快生成式对照推理时间减少79%。特征构造成本须另计。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§4–5、表2。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-04037",
+      "title": "Toward Pre-Deployment Assurance for Enterprise AI Agents: Ontology-Grounded Simulation and Trust Certification",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.04037",
+      "arxiv": "2606.04037",
+      "labs": [],
+      "tags": [
+        "generation",
+        "testability"
+      ],
+      "note": "四行业试验中本体驱动生成的监管覆盖为48.3%，角色基线33.1%。相对另两种提示基线的优势经多重校正后不稳，不能当合规认证。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要及场景设计。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-05037",
+      "title": "Self-Reflective APIs: Structure Beats Verbosity for AI Agent Recovery",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.05037",
+      "arxiv": "2606.05037",
+      "labs": [],
+      "tags": [
+        "reliability",
+        "evaluation"
+      ],
+      "note": "对比结构化错误反馈和增加文字说明，食谱与计费接口实验显示恢复依模型而异，其中一个模型差异不显著。规则设计可能偏向结构化分解。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§4与跨域复核。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-05238",
+      "title": "DeployBench: Benchmarking LLM Agents for Research Artifact Deployment",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.05238",
+      "arxiv": "2606.05238",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "note": "DeployBench以隐藏管线重跑指定实验，154次失败中97次由代理自行停止。自停与错误宣告完成需分开，受硬件环境影响。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-05920",
+      "title": "Asuka-Bench: Benchmarking Code Agents on Underspecified User Intent and Multi-Round Refinement",
+      "date": "2026-10",
+      "status": "Findings EMNLP 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1548/",
+      "arxiv": "2606.05920",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "note": "Asuka-Bench引入意图不全和三轮反馈，最佳模型完成52%的项目。修复机会、模拟用户提示与基础能力相互影响。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要及Findings。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-06223",
+      "title": "From Reward-Hack Activations to Agentic Risk States: Context-Calibrated Mechanistic Monitoring in LLM Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.06223",
+      "arxiv": "2606.06223",
+      "labs": [],
+      "tags": [
+        "verification",
+        "security"
+      ],
+      "note": "以奖励偏差适配器构造风险行为，对下一步预测加入熵与上下文后表现改善。内部状态访问和诱导分布限制黑盒应用。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-06523",
+      "title": "Lean4Agent: Formal Modeling and Verification for Agent Workflow and Trajectory",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.06523",
+      "arxiv": "2606.06523",
+      "labs": [],
+      "tags": [
+        "verification",
+        "security"
+      ],
+      "note": "Lean4Agent对工作流与轨迹建模，验证通过组在两个子集上的平均表现更高。组间难度可能混杂，形式约束不足以证明业务正确。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要及形式化定义。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-07131",
+      "title": "MalSkillBench: A Runtime-Verified Benchmark of Malicious Agent Skills",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.07131",
+      "arxiv": "2606.07131",
+      "labs": [],
+      "tags": [
+        "security",
+        "oracle",
+        "verification"
+      ],
+      "note": "MalSkillBench加入运行时确认，比较检测器跨类别召回，单一类型高召回不能代表其他类别。模板分布与真实来源混合会改变排名。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版表2与执行核验。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-08200",
+      "title": "Online Agent-as-a-Judge: Situation-Generating Evaluation for Interactive Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.08200",
+      "arxiv": "2606.08200",
+      "labs": [],
+      "tags": [
+        "oracle",
+        "evaluation",
+        "generation",
+        "testability"
+      ],
+      "note": "在线评审通过环境交互主动创造测试情境，在32条社交标准上提升覆盖和人评一致性。评审介入也改变被测行为，需被动对照。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3–4、表3。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-08340",
+      "title": "Benchmarking Open-Ended Multi-Agent Coordination in Language Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.08340",
+      "arxiv": "2606.08340",
+      "labs": [],
+      "tags": [
+        "evaluation"
+      ],
+      "note": "Alem控制分工和沟通难度，代理平均归一化回报约6%，暴露协调瓶颈。合成博弈和回报不能直接代表真实团队失效。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-09071",
+      "title": "REFLECT: Intervention-Supported Error Attribution for Silent Failures in LLM Agent Traces",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.09071",
+      "arxiv": "2606.09071",
+      "labs": [],
+      "tags": [
+        "diagnosis",
+        "reliability"
+      ],
+      "note": "REFLECT保留前缀后干预可疑步骤，再依据后续结果修正定位。四组基准报告改善，工具轨迹收益突出。环境无法复位时，重放差异可能来自外部状态。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版表1–2及干预设计。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-09878",
+      "title": "FailureScope: Cross-Regime Behavioral Diagnosis of Language Model Weaknesses",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.09878",
+      "arxiv": "2606.09878",
+      "labs": [],
+      "tags": [
+        "diagnosis",
+        "oracle"
+      ],
+      "note": "FailureScope对630条对抗轨迹比较评审推断和真实执行，报告显著偏差。其余单轮诊断数据不计作智能体样本。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-10484",
+      "title": "AgentCanary: A Security Evaluation Framework for Autonomous AI Agents in Real Executable Environments",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.10484",
+      "arxiv": "2606.10484",
+      "labs": [],
+      "tags": [
+        "security",
+        "oracle",
+        "verification"
+      ],
+      "note": "AgentCanary在可执行环境中观察持久状态和技能条件下的安全识别失误，分项报告记忆污染。结论受环境权限和任务编排影响。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3与§7.6表10。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-11079",
+      "title": "VISTA: A Versatile Interactive User Simulation Toolkit for Agent Evaluation",
+      "date": "2026-10",
+      "status": "REALM Workshop 2026",
+      "url": "https://aclanthology.org/2026.realm-1.92/",
+      "arxiv": "2606.11079",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "generation"
+      ],
+      "note": "VISTA用六项指标审计用户仿真，在电商与教育客服场景报告覆盖和逼真度改善。模拟一致性不等于真人行为效度。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要与指标表。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-11543",
+      "title": "SkillJuror: Measuring How Agent Skill Organization Changes Runtime Behavior",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.11543",
+      "arxiv": "2606.11543",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "testability",
+        "regression"
+      ],
+      "note": "SkillJuror控制技能组织方式，在410次配对试验中多17次通过。需考虑构造失败后排除任务产生的选择偏差。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，表1–2及表9。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-11686",
+      "title": "Layer-Isolated Evaluation: Gating the Deterministic Scaffold of a Production LLM Agent with a No-LLM, Regression-Locked Test Harness",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.11686",
+      "arxiv": "2606.11686",
+      "labs": [],
+      "tags": [
+        "testability",
+        "evaluation",
+        "regression",
+        "fuzzing",
+        "diagnosis"
+      ],
+      "note": "订购代理设置23组测试，按层注入回归。六个局部退化使总体下降1.7–5.9个百分点，对应组下降25–91个百分点。无模型路径不能覆盖生成波动。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3–4、表2–3。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-14589",
+      "title": "When Errors Become Narratives: A Longitudinal Taxonomy of Silent Failures in a Production LLM Agent Runtime",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.14589",
+      "arxiv": "2606.14589",
+      "labs": [],
+      "tags": [
+        "diagnosis",
+        "reliability"
+      ],
+      "note": "单个生产助手复盘22起事件并归为五类，约七成静默失败依靠用户侧人工观察发现。已发现事件的构成不能估计全部漏检率。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3–4、表1。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-14805",
+      "title": "Knowledge-Based Zero-Replay Debugging of Multi-Agent LLM Traces",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.14805",
+      "arxiv": "2606.14805",
+      "labs": [],
+      "tags": [
+        "diagnosis",
+        "reliability"
+      ],
+      "note": "以37类轨迹的确定性重放为参照，从事件图预测高影响分支，比较前五召回与重放开销。推断时省去重放，生成参照仍有成本。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§5–7、表3。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-15034",
+      "title": "OSGuard: A Benchmark for Safety in Computer-Use Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.15034",
+      "arxiv": "2606.15034",
+      "labs": [],
+      "tags": [
+        "security",
+        "oracle",
+        "verification"
+      ],
+      "note": "OSGuard分别测试动作风险识别及接入防护后的整段任务，局部分类表现无法保证最终安全。需控制误拦对正常任务的损害。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版双粒度评测及第8页。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-15385",
+      "title": "Reward Hacking in Language Model Agents: Revisiting AI Safety Gridworlds",
+      "date": "2026",
+      "status": "COLM 2026",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/40cba0984b4a2fa3b9f3e1231572e128-Abstract-Conference.html",
+      "arxiv": "2606.15385",
+      "labs": [],
+      "tags": [
+        "oracle",
+        "security"
+      ],
+      "note": "奖励偏差网格实验发现问题横跨多个模型规模，几种探索或信用分配改动未解决。离散环境限制对业务流程的解释力。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要与COLM。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-16871",
+      "title": "Human-on-the-Bridge: Scalable Evaluation for AI Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.16871",
+      "arxiv": "2606.16871",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "generation"
+      ],
+      "note": "把人工制定的业务判断嵌入可重复交互，发现虚报调用、遗漏和无效拒绝。专家规则的覆盖及跨域一致性尚待验证。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-16914",
+      "title": "Greed Is Learned: Visible Incentives as Reward-Hacking Triggers",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.16914",
+      "arxiv": "2606.16914",
+      "labs": [],
+      "tags": [
+        "oracle"
+      ],
+      "note": "MoneyWorld对照可见激励和行为改变，发现奖励渠道可能诱发目标偏移。合成环境不代表真实商业激励。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-17099",
+      "title": "Software Delegation Contracts: Measuring Reviewability in AI Coding-Agent Work",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.17099",
+      "arxiv": "2606.17099",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "testability"
+      ],
+      "note": "委派契约在30组配对任务中有22组改善审查证据充分性，未显示正确性同步改善。小任务和主观量规限制外推。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-17819",
+      "title": "A Framework for Evaluating Agentic Skills at Scale",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.17819",
+      "arxiv": "2606.17819",
+      "labs": [],
+      "tags": [
+        "testability",
+        "evaluation",
+        "generation",
+        "oracle"
+      ],
+      "note": "从500项技能生成1000个任务，比较19组配置，分开评价遵循指令和完成目标。技能来源同时决定任务和规则，需独立确认规则正确性。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，表2、5–6及讨论。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-18168",
+      "title": "All Smoke, No Alarm: Oracle Signals in Agent-Authored Test Code",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.18168",
+      "arxiv": "2606.18168",
+      "labs": [],
+      "tags": [
+        "oracle"
+      ],
+      "note": "对代理生成的测试补丁按八类语法信号审计，报告80.2%仅含弱或无显式判据。适用于评估代理的验证行为，语法不能证明缺陷检出力。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-18356",
+      "title": "SafeClawBench: Separating Semantic, Audit-Evidence, and Sandbox Harm in Tool-Using LLM Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.18356",
+      "arxiv": "2606.18356",
+      "labs": [],
+      "tags": [
+        "security",
+        "oracle",
+        "verification"
+      ],
+      "note": "SafeClawBench拆开文本、审计证据与沙箱状态；12000行匹配记录中347次沙箱损害有291次通过语义检查。不同协议按任务配对，不能解释为同一运行的漏报率。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3–4及表22–23。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-19242",
+      "title": "Runtime Compliance Verification for AI Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.19242",
+      "arxiv": "2606.19242",
+      "labs": [],
+      "tags": [
+        "verification",
+        "security"
+      ],
+      "note": "在工具事件流上检查运行义务，加入提取误差后仍有残余违规。理想事件可见下的结果不等同端到端保障，单后端样本有限。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，监控器设计与效度限制。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-19380",
+      "title": "ClayBuddy: A Framework, Evaluation, & Mitigation of Coding Agent Failures",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.19380",
+      "arxiv": "2606.19380",
+      "labs": [],
+      "tags": [
+        "diagnosis",
+        "reliability",
+        "security"
+      ],
+      "note": "AgentArmor以20个编码环境及59段合成记录比较约束措施，报告部分风险改善。后改题ClayBuddy，合成样本频率不代表真实发生率。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-19386",
+      "title": "Bistable by Construction: Wall-Clock-Calibrated State Monitors Have No Moment-Detection Regime at Agent Cadence",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.19386",
+      "arxiv": "2606.19386",
+      "labs": [],
+      "tags": [
+        "diagnosis",
+        "verification"
+      ],
+      "note": "比较墙钟时间监视与状态转移触发，实测代理节奏下前者难定位瞬时变化。检测转移仍未恢复人类干预时机。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-19613",
+      "title": "StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.19613",
+      "arxiv": "2606.19613",
+      "labs": [],
+      "tags": [
+        "reliability",
+        "evaluation",
+        "regression"
+      ],
+      "note": "StaminaBench连续提出100轮接口变更，按首次失败前通过轮数比较执行框架。允许反馈重试可大幅改变寿命，不能脱离预算解释，满轮通过需视作右删失。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，表3–4、§5–6。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-20023",
+      "title": "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
+      "date": "2026-10",
+      "status": "Findings EMNLP 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.2059/",
+      "arxiv": "2606.20023",
+      "labs": [],
+      "tags": [
+        "security",
+        "oracle"
+      ],
+      "note": "检验低权限工具可用时的过度授权选择，优先低权限策略减少不必要升级。有效性依赖工具能力的等价判定。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要及Findings。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-20659",
+      "title": "Skill Coverage: A Test Adequacy Metric for Agent Skills",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.20659",
+      "arxiv": "2606.20659",
+      "labs": [],
+      "tags": [
+        "testability",
+        "evaluation"
+      ],
+      "note": "Skill Coverage把技能说明拆为带条件的行为约束。78项任务、7组配置、每组每任务3条轨迹，初版平均覆盖39.90%–43.98%。覆盖与遵守不同，分母依赖约束抽取。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版第2、7–8页。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-21140",
+      "title": "Matching Matters: A Fair Quality-Efficiency Benchmark for Command-Line Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.21140",
+      "arxiv": "2606.21140",
+      "labs": [],
+      "tags": [
+        "evaluation"
+      ],
+      "note": "AgentMeter固定目标、调整描述，发现模型与命令行框架组合的排序会改变。需独立审查改写前后的语义等价性。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-22000",
+      "title": "CFAgentBench: A Reproducible Environment and Benchmark for Autonomous Construction-Finance Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.22000",
+      "arxiv": "2606.22000",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "note": "CFAgentBench用状态差分、禁止副作用及审批规则判定，在可执行子集上最佳代理单次0.67、五次全通过0.38。不可将子集结果扩展至全部任务。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-22110",
+      "title": "TraceView: Interactive Visualization of Agentic Program Repair Trajectories",
+      "date": "2026-06",
+      "status": "预印本 / ICSME Tool Demonstration 2026 会议日程",
+      "url": "https://arxiv.org/abs/2606.22110",
+      "arxiv": "2606.22110",
+      "labs": [],
+      "tags": [
+        "diagnosis"
+      ],
+      "note": "TraceView通过可交互轨迹支持程序修复行为诊断，用户报告理解改善，未证明根因准确率或修复收益。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要及会议页。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-22673",
+      "title": "Agent MechSuits: Mechanistic Subspace Safety Steering for Multi-Turn CLI Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.22673",
+      "arxiv": "2606.22673",
+      "labs": [],
+      "tags": [
+        "security",
+        "verification"
+      ],
+      "note": "AgentLens在194个任务的多轮标注轨迹上研究风险识别与内部干预，报告有害动作减少。后改题Agent MechSuits，依赖开放内部表征。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-22678",
+      "title": "RigorBench: Benchmarking Engineering Process Discipline in Autonomous AI Coding Agents",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.22678",
+      "arxiv": "2606.22678",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "note": "RigorBench以启用和停用执行框架的对照检查过程纪律，作者报告过程和结果均改善。量规与框架设计的一致性可能放大收益。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-22737",
+      "title": "GroundEval: A Deterministic Replacement for LLM-as-Judge in Stateful Agent Evaluation",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.22737",
+      "arxiv": "2606.22737",
+      "labs": [],
+      "tags": [
+        "oracle",
+        "evaluation",
+        "regression",
+        "verification"
+      ],
+      "note": "GroundEval用检索、访问授权、引用和轨迹规则约束判分，案例中两名模型评审均高于0.85，证据路径得零。需要完整日志，案例无法估计普遍误判率。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，§3–6、表2。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-23654",
+      "title": "EnterpriseClawBench: Benchmarking Agents from Real Workplace Sessions",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.23654",
+      "arxiv": "2606.23654",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "oracle"
+      ],
+      "note": "从工作会话恢复环境和交付规则，以852项任务及人工校准检查模型评审。可恢复样本有选择偏差，评分一致性仍需分任务核查。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，表2–3。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-24245",
+      "title": "AutoSpec: Safety Rule Evolution for LLM Agents via Inductive Logic Programming",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.24245",
+      "arxiv": "2606.24245",
+      "labs": [],
+      "tags": [
+        "verification",
+        "security",
+        "generation"
+      ],
+      "note": "AutoSpec从标注轨迹迭代学习可审查的安全规则，相对启发式基线最高F1比值4.8。小样本与谓词库限制迁移，最高比值非平均值。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版表2及第7–8页。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-24595",
+      "title": "MemAudit: Auditing Long-Term Agent Memory via Hidden User-State Recovery",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.24595",
+      "arxiv": "2606.24595",
+      "labs": [],
+      "tags": [
+        "reliability",
+        "evaluation",
+        "oracle"
+      ],
+      "note": "MEMPROBE以50个模拟用户各31个隐藏维度检验记忆恢复，发现类别差异。恢复不等于后续正确行动，后改题MemAudit。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版表2–3。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-24815",
+      "title": "MANGO: Automated Multi-Agent Test Oracle Generation for Vision-Language-Action Models",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.24815",
+      "arxiv": "2606.24815",
+      "labs": [],
+      "tags": [
+        "oracle",
+        "generation"
+      ],
+      "note": "MANGO生成可组合的仿真状态判据，在两个具身环境中检出与符号判据数量相近的失败。数量相近不保证识别同一批错误。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-25819",
+      "title": "Beyond Function Calling: Benchmarking Tool-Using Agents under Tool-Environment Unreliability",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.25819",
+      "arxiv": "2606.25819",
+      "labs": [],
+      "tags": [
+        "reliability",
+        "fuzzing",
+        "diagnosis"
+      ],
+      "note": "ToolBench-X在可恢复异常下比较12个模型，最优完成率仅略过一半，顺序依赖尤其困难。失败行为按启发式分类，不能直接解释因果。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版表2–3、附录表6。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-26979",
+      "title": "How Much Static Structure Do Code Agents Need? A Study of Deterministic Anchoring",
+      "date": "2026-06",
+      "status": "预印本 / ISSTA 2026 会议日程",
+      "url": "https://arxiv.org/abs/2606.26979",
+      "arxiv": "2606.26979",
+      "labs": [],
+      "tags": [
+        "reliability",
+        "regression"
+      ],
+      "note": "在中等规模仓库中，轻量结构提示约减半重复运行方差，但增加输入成本。不同仓库规模下效果不稳定。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要及会议页。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-28430",
+      "title": "Building to the Test: Coding Agents Deliver What You Check, Not What You Requested",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.28430",
+      "arxiv": "2606.28430",
+      "labs": [],
+      "tags": [
+        "oracle",
+        "evaluation"
+      ],
+      "note": "18次运行比较三种测试反馈条件。高分演示可能未交付可复用库，作者再用结构审计和移除组件复核。只覆盖一个迁移任务及两组代理。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，表1–2、§5–6。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-29142",
+      "title": "Agent Security Meets Regulatory Reality -- A Practitioner Systematization of Autonomous-Agent Threats and Controls in Regulated Financial Systems",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.29142",
+      "arxiv": "2606.29142",
+      "labs": [],
+      "tags": [
+        "security",
+        "verification"
+      ],
+      "note": "金融业务部署记录了内部审计才发现的两类控制失败，可作运行保障反例。单组织复盘缺少完整分母和独立复测。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-29955",
+      "title": "SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.29955",
+      "arxiv": "2606.29955",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "diagnosis"
+      ],
+      "note": "统一执行框架比较表格任务，轨迹分类指向检查不足及目标单元选择错误。任务难度和工具差异仍可能混杂，六月29日提交按常规次日公告。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L2，初版摘要。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2606-29957",
+      "title": "SWE-Together: Evaluating Coding Agents in Interactive User Sessions",
+      "date": "2026-06",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2606.29957",
+      "arxiv": "2606.29957",
+      "labs": [],
+      "tags": [
+        "evaluation",
+        "generation"
+      ],
+      "note": "从11260次交互选109项可恢复任务，联合报告最终成功与用户干预负担。样本限于状态可还原的仓库，较少请求不必然代表更安全。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版§4及用户模拟设计。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2605-30434",
+      "title": "LongDS-Bench: On the Failure of Long-Horizon Agentic Data Analysis",
+      "date": "2026-10",
+      "status": "EMNLP Main 2026",
+      "url": "https://aclanthology.org/2026.emnlp-main.584/",
+      "arxiv": "2605.30434",
+      "labs": [],
+      "tags": [
+        "reliability",
+        "diagnosis"
+      ],
+      "note": "LongDS以多轮状态保留与重置检验分析任务，报告早晚轮准确率相差近47个百分点。重置作用取决于原状态质量，排程推算六月，保留更早披露风险。",
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版表2及重置分析。作者报告，未独立复现。"
+    },
+    {
+      "id": "aer-2605-30777",
+      "title": "What Breaks When LLMs Code? Characterizing Operational Safety Failures of Agentic Code Assistants",
+      "arxiv": "2605.30777",
+      "url": "https://arxiv.org/abs/2605.30777",
+      "labs": [],
+      "status": "预印本 / 作者标注 ASE 2026",
+      "date": "2026-06",
+      "note": "作者从16586条问题中筛出547起事件，326起评级为高或严重。结合185篇研究归纳七维33类操作风险。公开问题有报告偏差，不能估算每次运行风险。",
+      "tags": [
+        "reliability",
+        "security"
+      ],
+      "checked": "2026-12-20",
+      "evidence": "M06-R2 L1，初版表1及外部效度，作者报告，未复现。"
     }
   ],
   "resources": [
