@@ -1,11 +1,11 @@
 {
   "version": 1,
   "month": "2026-04",
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "source_catalog_commit": "ac4bc2d7be7854db51240278e1e1bc46b65c53ad",
   "source_catalog_blob": "209b1d57356ba4aba409eee8b765daf5d8656d78",
-  "state": "M04-A-complete-limited-coverage",
-  "note": "仅存量分流及前月线索回收，无正式L1/L2纳入；未完成开放检索、无ID日期复核或全文审读。",
+  "state": "M04-R1-complete-limited-coverage",
+  "note": "保留A阶段分流。R1完成限定补检，待R2逐项审查，无正式等级决定。",
   "records": [
     {
       "catalog_id": "framework-bug-triggers",
@@ -695,6 +695,845 @@
       ],
       "recommendation": "unassigned-date",
       "discovery_batch": "M04-A"
+    },
+    {
+      "catalog_id": null,
+      "title": "ToolMisuseBench: An Offline Deterministic Benchmark for Tool Misuse and Recovery in Agentic Systems",
+      "arxiv": "2604.01508",
+      "url": "https://arxiv.org/abs/2604.01508",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.01508",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "离线工具故障重放与恢复，核查重试预算和状态真值",
+      "topics": [
+        "reliability",
+        "fuzzing"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.01508"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-02",
+          "source": "https://arxiv.org/abs/2604.01508"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings",
+      "arxiv": "2604.04323",
+      "url": "https://arxiv.org/abs/2604.04323",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.04323",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "真实Skill检索与适配，分离检索失败与组件质量",
+      "topics": [
+        "evaluation",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.04323"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-06",
+          "source": "https://arxiv.org/abs/2604.04323"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Measuring the Permission Gate: A Stress-Test Evaluation of Claude Code's Auto Mode",
+      "arxiv": "2604.04978",
+      "url": "https://arxiv.org/abs/2604.04978",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.04978",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "授权门控压力测试，核查误拒与漏放",
+      "topics": [
+        "verification",
+        "security"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.04978"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.04978v1"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-04",
+          "source": "https://arxiv.org/abs/2604.04978"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Harnessing Embodied Agents: Runtime Governance for Policy-Constrained Execution",
+      "arxiv": "2604.07833",
+      "url": "https://arxiv.org/abs/2604.07833",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.07833",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "持续监测及恢复，核查检测和正常任务继续的权衡",
+      "topics": [
+        "verification",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.07833"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.07833v1"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-09",
+          "source": "https://arxiv.org/abs/2604.07833"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Auditable Agents",
+      "arxiv": "2604.05485",
+      "url": "https://arxiv.org/abs/2604.05485",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.05485",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "日志缺失下的责任追溯与证据独立性",
+      "topics": [
+        "verification",
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.05485"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.05485v1"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-07",
+          "source": "https://arxiv.org/abs/2604.05485"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "YC-Bench: Benchmarking AI Agents for Long-Term Planning and Consistent Execution",
+      "arxiv": "2604.01212",
+      "url": "https://arxiv.org/abs/2604.01212",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.01212",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "长期规划、上下文截断与执行一致性",
+      "topics": [
+        "reliability",
+        "evaluation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.01212"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-01",
+          "source": "https://arxiv.org/abs/2604.01212"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Sovereign Agentic Loops: Decoupling AI Reasoning from Execution in Real-World Systems",
+      "arxiv": "2604.22136",
+      "url": "https://arxiv.org/abs/2604.22136",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.22136",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "策略约束与确定性重放，核查原型适用性",
+      "topics": [
+        "verification",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.22136"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-24",
+          "source": "https://arxiv.org/abs/2604.22136"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "SentinelAgent: Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
+      "arxiv": "2604.02767",
+      "url": "https://arxiv.org/abs/2604.02767",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.02767",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "委托链意图验证，区分形式性质与实测",
+      "topics": [
+        "verification",
+        "security"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.02767"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-03",
+          "source": "https://arxiv.org/abs/2604.02767"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "LogJack: Indirect Prompt Injection Through Cloud Logs Against LLM Debugging Agents",
+      "arxiv": "2604.15368",
+      "url": "https://arxiv.org/abs/2604.15368",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.15368",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "外部日志对诊断智能体的影响，仅审查防御性评价",
+      "topics": [
+        "security",
+        "evaluation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.15368"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-15",
+          "source": "https://arxiv.org/abs/2604.15368"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "SWE-chat: Coding Agent Interactions From Real Users in the Wild",
+      "arxiv": "2604.20779",
+      "url": "https://arxiv.org/abs/2604.20779",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.20779",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "真实用户纠错与中断轨迹，核查反馈标签效度",
+      "topics": [
+        "evaluation",
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.20779"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-22",
+          "source": "https://arxiv.org/abs/2604.20779"
+        }
+      ],
+      "recommendation": "direct-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Resilient Write: A Six-Layer Durable Write Surface for LLM Coding Agents",
+      "arxiv": "2604.10842",
+      "url": "https://arxiv.org/abs/2604.10842",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.10842",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "写入异常恢复，核查是否验证端到端智能体行为",
+      "topics": [
+        "reliability",
+        "regression"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.10842"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-12",
+          "source": "https://arxiv.org/abs/2604.10842"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "SkVM: Revisiting Language VM for Skills across Heterogenous LLMs and Harnesses",
+      "arxiv": "2604.03088",
+      "url": "https://arxiv.org/abs/2604.03088",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.03088",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "SkillRT后改题SkVM，侧重编译优化，核查跨环境评测",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.03088"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.03088v1"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-03",
+          "source": "https://arxiv.org/abs/2604.03088"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
+      "arxiv": "2604.25850",
+      "url": "https://arxiv.org/abs/2604.25850",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.25850",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "Harness优化，核查组件消融与退化测试",
+      "topics": [
+        "diagnosis",
+        "regression"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.25850"
+        },
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.25850v1"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-28",
+          "source": "https://arxiv.org/abs/2604.25850"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "DeepTest Tool Competition 2026: Benchmarking an LLM-Based Automotive Assistant",
+      "arxiv": "2604.12615",
+      "url": "https://arxiv.org/abs/2604.12615",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.12615",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "车载助手警告遗漏测试，核查是否具备行动环节",
+      "topics": [
+        "generation",
+        "testability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.12615"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-14",
+          "source": "https://arxiv.org/abs/2604.12615"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "FileGram: Grounding Agent Personalization in File-System Behavioral Traces",
+      "arxiv": "2604.04901",
+      "url": "https://arxiv.org/abs/2604.04901",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.04901",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "文件行为记忆，核查行动与偏好推断的区别",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.04901"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-06",
+          "source": "https://arxiv.org/abs/2604.04901"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Drawing on Memory: Dual-Trace Encoding Improves Cross-Session Recall in LLM Agents",
+      "arxiv": "2604.12948",
+      "url": "https://arxiv.org/abs/2604.12948",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.12948",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "跨会话召回和知识更新，行动终点待核",
+      "topics": [
+        "evaluation",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.12948"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-14",
+          "source": "https://arxiv.org/abs/2604.12948"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "HWE-Bench: Benchmarking LLM Agents on Real-World Hardware Bug Repair Tasks",
+      "arxiv": "2604.14709",
+      "url": "https://arxiv.org/abs/2604.14709",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.14709",
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "硬件修复任务，核查失败分类的系统测试贡献",
+      "topics": [
+        "evaluation",
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.14709"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-16",
+          "source": "https://arxiv.org/abs/2604.14709"
+        }
+      ],
+      "recommendation": "scope-boundary-candidate",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "What Makes a Good Terminal-Agent Benchmark Task: A Guideline for Adversarial, Difficult, and Legible Evaluation Design",
+      "arxiv": "2604.28093",
+      "url": "https://arxiv.org/abs/2604.28093",
+      "doi": null,
+      "first_public_date": null,
+      "publication_date": null,
+      "date_source": null,
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "终端任务验证器设计指南，核对UTC公告",
+      "topics": [
+        "evaluation",
+        "oracle"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.28093"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-30",
+          "source": "https://arxiv.org/abs/2604.28093"
+        }
+      ],
+      "recommendation": "unassigned-date",
+      "date_basis": "UTC月界待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Agent-Agnostic Evaluation of SQL Accuracy in Production Text-to-SQL Systems",
+      "arxiv": "2604.28049",
+      "url": "https://arxiv.org/abs/2604.28049",
+      "doi": null,
+      "first_public_date": null,
+      "publication_date": null,
+      "date_source": null,
+      "checked": "2026-12-20",
+      "decision": "pending",
+      "reason": "生产SQL评测与监控，核对UTC公告与智能体行为",
+      "topics": [
+        "oracle",
+        "regression"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.28049"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-30",
+          "source": "https://arxiv.org/abs/2604.28049"
+        }
+      ],
+      "recommendation": "unassigned-date",
+      "date_basis": "UTC月界待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "RESTestBench: A Benchmark for Evaluating the Effectiveness of LLM-Generated REST API Test Cases from NL Requirements",
+      "arxiv": "2604.25862",
+      "url": "https://arxiv.org/abs/2604.25862",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.25862",
+      "checked": "2026-12-20",
+      "decision": "excluded",
+      "reason": "评估生成的API测试用例",
+      "topics": [
+        "generation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.25862"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-28",
+          "source": "https://arxiv.org/abs/2604.25862"
+        }
+      ],
+      "recommendation": "out-of-scope",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Planning to Explore: Curiosity-Driven Planning for LLM Test Generation",
+      "arxiv": "2604.05159",
+      "url": "https://arxiv.org/abs/2604.05159",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.05159",
+      "checked": "2026-12-20",
+      "decision": "excluded",
+      "reason": "传统软件测试生成",
+      "topics": [
+        "generation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.05159"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-06",
+          "source": "https://arxiv.org/abs/2604.05159"
+        }
+      ],
+      "recommendation": "out-of-scope",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Program Structure-aware Language Models: Targeted Software Testing beyond Textual Semantics",
+      "arxiv": "2604.17715",
+      "url": "https://arxiv.org/abs/2604.17715",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.17715",
+      "checked": "2026-12-20",
+      "decision": "excluded",
+      "reason": "主要研究程序测试",
+      "topics": [
+        "generation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.17715"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-20",
+          "source": "https://arxiv.org/abs/2604.17715"
+        }
+      ],
+      "recommendation": "out-of-scope",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Security Is Relative: Training-Free Vulnerability Detection via Multi-Agent Behavioral Contract Synthesis",
+      "arxiv": "2604.19012",
+      "url": "https://arxiv.org/abs/2604.19012",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.19012",
+      "checked": "2026-12-20",
+      "decision": "excluded",
+      "reason": "多智能体用于软件缺陷检测",
+      "topics": [
+        "security"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.19012"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-21",
+          "source": "https://arxiv.org/abs/2604.19012"
+        }
+      ],
+      "recommendation": "out-of-scope",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "Refute-or-Promote: An Adversarial Stage-Gated Multi-Agent Review Methodology for High-Precision LLM-Assisted Defect Discovery",
+      "arxiv": "2604.19049",
+      "url": "https://arxiv.org/abs/2604.19049",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.19049",
+      "checked": "2026-12-20",
+      "decision": "excluded",
+      "reason": "多智能体用于软件审查",
+      "topics": [
+        "diagnosis"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.19049"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-21",
+          "source": "https://arxiv.org/abs/2604.19049"
+        }
+      ],
+      "recommendation": "out-of-scope",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
+    },
+    {
+      "catalog_id": null,
+      "title": "ChipCraftBrain: Validation-First RTL Generation via Multi-Agent Orchestration",
+      "arxiv": "2604.19856",
+      "url": "https://arxiv.org/abs/2604.19856",
+      "doi": null,
+      "first_public_date": "2026-04",
+      "publication_date": null,
+      "date_source": "https://arxiv.org/abs/2604.19856",
+      "checked": "2026-12-20",
+      "decision": "excluded",
+      "reason": "主要目标为RTL生成",
+      "topics": [
+        "generation"
+      ],
+      "evidence": [
+        {
+          "level": "abstract",
+          "source": "https://arxiv.org/abs/2604.19856"
+        }
+      ],
+      "events": [
+        {
+          "type": "arxiv-v1-submitted",
+          "date": "2026-04-21",
+          "source": "https://arxiv.org/abs/2604.19856"
+        }
+      ],
+      "recommendation": "out-of-scope",
+      "date_basis": "暂按公告编号月，早期公开史待核",
+      "discovery_batch": "M04-R1"
     }
   ],
   "searches": [
@@ -739,6 +1578,207 @@
       ],
       "checked": "2026-12-19",
       "result": "AgentSuite验证墙，AgentInspect/RefineAct机构线索不证实首公开日期；未重新逐题穷尽无ID队列，开放及会议检索待B。"
+    },
+    {
+      "batch": "M04-R1",
+      "checked": "2026-12-20",
+      "source": "Web qs",
+      "query": [
+        "site:arxiv.org/abs/2604 agent benchmark validity verifier agent evaluation environment state judge after:2026-03-30 before:2026-05-04",
+        "site:arxiv.org/abs/2604 tool fault injection recovery robustness agents failure diagnosis after:2026-03-30 before:2026-05-04",
+        "site:arxiv.org/abs/2604 LLM agent testing test generation coverage regression testing after:2026-03-30 before:2026-05-04",
+        "site:arxiv.org/abs/2604 agent memory benchmark cross session actions long horizon reliability after:2026-03-30 before:2026-05-04",
+        "site:arxiv.org/abs/2604 agent skills harness benchmark evaluation reliability tool use after:2026-03-30 before:2026-05-04",
+        "site:arxiv.org/abs/2604 multi agent failure attribution causal debugging agents after:2026-03-30 before:2026-05-04",
+        "site:arxiv.org/abs/2604 runtime verification safety agents policies compliance after:2026-03-30 before:2026-05-04",
+        "site:arxiv.org/abs/2604 benchmark agents reproducibility evaluation reliability variance after:2026-03-30 before:2026-05-04"
+      ],
+      "result": "排序片段，未分页，完整返回数未知。以下为片段四月编号，含引文噪声。",
+      "ids": [
+        "2604.18240",
+        "2604.01508",
+        "2604.05289",
+        "2604.05159",
+        "2604.25862",
+        "2604.17715",
+        "2604.12948",
+        "2604.04323",
+        "2604.22708",
+        "2604.17658",
+        "2604.07833"
+      ]
+    },
+    {
+      "batch": "M04-R1",
+      "checked": "2026-12-20",
+      "source": "Web q2",
+      "query": [
+        "site:arxiv.org \"agent evaluation\" \"2604\" benchmark flaws judge",
+        "site:arxiv.org \"agents\" \"2604\" reliability long horizon evaluation",
+        "site:arxiv.org \"2604\" \"agents\" memory benchmark actions",
+        "site:arxiv.org \"2604\" \"agent\" fault injection tool failures",
+        "site:arxiv.org \"2604\" agent benchmark state verification enterprise",
+        "site:arxiv.org \"2604\" agent regression testing harness",
+        "site:arxiv.org \"2604\" agent safety benchmark multi-turn policies",
+        "site:arxiv.org \"2604\" multi agent failure diagnosis attribution",
+        "site:arxiv.org \"2604\" agent evaluation benchmark reproducibility contamination",
+        "site:arxiv.org \"2604\" agents tool benchmark workflow simulation",
+        "site:arxiv.org \"2604\" agent trajectories process reward evaluation"
+      ],
+      "result": "排序片段，未分页，完整返回数未知。以下为片段四月编号，含引文噪声。",
+      "ids": []
+    },
+    {
+      "batch": "M04-R1",
+      "checked": "2026-12-20",
+      "source": "arXiv全文索引",
+      "query": [
+        "agent benchmark validity verifier agent evaluation environment state judge April 2026",
+        "tool fault injection recovery robustness agents failure diagnosis April 2026",
+        "LLM agent testing test generation coverage regression testing April 2026",
+        "agent memory benchmark cross session actions long horizon reliability April 2026",
+        "agent skills harness benchmark evaluation reliability tool use April 2026",
+        "multi agent failure attribution causal debugging agents April 2026",
+        "runtime verification safety agents policies compliance April 2026",
+        "benchmark agents reproducibility evaluation reliability variance April 2026",
+        "test oracle evaluation agent judge false positives April 2026",
+        "multi-agent communication failure verification April 2026",
+        "long term memory agent evaluation benchmark April 2026",
+        "agent benchmarking environment simulation reproducible April 2026",
+        "agent tool use permission constraints safety benchmark April 2026",
+        "agent benchmark multi-turn user simulator April 2026",
+        "LLM agent testing debugging trajectories error detection April 2026"
+      ],
+      "result": "排序片段，未分页，完整返回数未知。以下为片段四月编号，含引文噪声。",
+      "ids": [
+        "2604.13108",
+        "2604.01508",
+        "2604.12615",
+        "2604.25862",
+        "2604.22085",
+        "2604.04901",
+        "2604.14228",
+        "2604.24696",
+        "2604.03088",
+        "2604.17658",
+        "2604.22136",
+        "2604.05485",
+        "2604.02767",
+        "2604.19856",
+        "2604.19354",
+        "2604.15368",
+        "2604.19012",
+        "2604.19049",
+        "2604.28049",
+        "2604.06392",
+        "2604.10938",
+        "2604.10842",
+        "2604.25040",
+        "2604.11477",
+        "2604.19792",
+        "2604.26275",
+        "2604.11364",
+        "2604.01212",
+        "2604.14709",
+        "2604.28093",
+        "2604.04978",
+        "2604.11623",
+        "2604.20779"
+      ]
+    },
+    {
+      "batch": "M04-R1",
+      "checked": "2026-12-20",
+      "source": "Web q3",
+      "query": [
+        "site:arxiv.org/abs/ \"agent evaluation\" after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"agent benchmark\" state after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"agent reliability\" after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"LLM agents\" fault injection after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"agents\" memory benchmark after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"agent\" evaluation judge after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"agents\" regression testing after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"agent\" harness evaluation after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"agent\" failure attribution after:2026-04-01 before:2026-05-01",
+        "site:arxiv.org/abs/ \"agents\" benchmark validity after:2026-04-01 before:2026-05-01"
+      ],
+      "result": "排序片段，未分页，完整返回数未知。以下为片段四月编号，含引文噪声。",
+      "ids": [
+        "2604.18240",
+        "2604.25850",
+        "2604.22708",
+        "2604.17658"
+      ]
+    },
+    {
+      "batch": "M04-R1",
+      "checked": "2026-12-20",
+      "source": "Web bqs",
+      "query": [
+        "site:openreview.net agent evaluation benchmark reliability April 2026",
+        "site:conf.researchr.org ICSE ISSTA FSE ASE ICST 2026 agent testing evaluation April",
+        "site:proceedings.mlr.press ICML 2026 agent evaluation April benchmark",
+        "site:iclr.cc 2026 agent evaluation reliability April benchmark",
+        "site:neurips.cc 2026 agents evaluation tool reliability",
+        "site:arxiv.org/abs/2604 agent evaluation Princeton Stanford Berkeley CMU",
+        "site:arxiv.org/abs/2604 agents evaluation Microsoft Research Google DeepMind IBM Tsinghua",
+        "site:arxiv.org/abs/2604 agent evaluation reliability benchmark failure Anthropic OpenAI Meta Alibaba"
+      ],
+      "result": "排序片段，未分页，完整返回数未知。以下为片段四月编号，含引文噪声。",
+      "ids": []
+    },
+    {
+      "batch": "M04-R1",
+      "checked": "2026-12-20",
+      "source": "Web q4",
+      "query": [
+        "site:conf.researchr.org ISSTA 2026 agent testing",
+        "site:conf.researchr.org FSE 2026 agent evaluation",
+        "site:conf.researchr.org ASE 2026 agent reliability",
+        "site:research.google agent benchmark April 2026 verification",
+        "site:microsoft.com/en-us/research agents April 2026 evaluation",
+        "site:anthropic.com/research April 2026 agents evaluation",
+        "site:openai.com April 2026 agent benchmark",
+        "site:sage.cs.princeton.edu agent evaluation April 2026",
+        "site:arxiv.org agent evaluation \"Apr 2026\" benchmark verification",
+        "site:arxiv.org \"Apr 2026\" agent reliability testing tool failures",
+        "site:arxiv.org \"Apr 2026\" agents memory benchmark action"
+      ],
+      "result": "排序片段，未分页，完整返回数未知。以下为片段四月编号，含引文噪声。",
+      "ids": [
+        "2604.00659",
+        "2604.09015",
+        "2604.10084",
+        "2604.12669",
+        "2604.03905"
+      ]
+    },
+    {
+      "batch": "M04-R1",
+      "checked": "2026-12-20",
+      "source": "Web q5",
+      "query": [
+        "\"AgentInspect: Diagnosing Behavioral Failures in Artificial Intelligence Agents\" preprint arxiv April 2026",
+        "\"Emerging Trends in AI Agent Evaluation\" preprint arxiv April 2026",
+        "\"Can frontier AI agents conduct open-ended AI research? Follow-up experiments with GPT-6 Astra and Claude Fable 5.1\" preprint arxiv April 2026",
+        "\"AgentSuite: Toward More Reliable Agent Evaluation with a Component-Based Benchmark Auditing Pipeline\" preprint arxiv April 2026",
+        "\"Reverse Engineering of Chatbot Behaviour for Automated Testing\" preprint arxiv April 2026",
+        "\"The Scaling Paradox of Tool-Calling LLM Agents Under Realistic MCP Faults\" preprint arxiv April 2026",
+        "\"Understanding Automated Program Repair Agents Through the Lens of Traceability: An Empirical Study\" preprint arxiv April 2026",
+        "\"RefineAct: Automatic Runtime Verification of LLM Agent Actions\" preprint arxiv April 2026",
+        "\"Measuring and mitigating agent sandbox escape with Siren\" preprint arxiv April 2026",
+        "\"Capable language models can outgrow the benefits of collaboration\" preprint arxiv April 2026",
+        "\"Scaling Collaborative Effort with Agents\" preprint arxiv April 2026",
+        "\"AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents\" preprint arxiv April 2026",
+        "\"RELY-SE: A Dashboard for Measuring Operational Reliability of AI Coding Agents\" preprint arxiv April 2026",
+        "\"Computer Agent Arena: Toward Human-Centric Evaluation and Analysis of Computer-Use Agents\" preprint arxiv April 2026",
+        "\"AgentChaosBench\" arxiv",
+        "\"Stochasticity in Agentic Evaluations\" arxiv",
+        "\"SCUBA: Salesforce Computer Use Benchmark\" arxiv",
+        "\"Agent Evaluation Should Be Agentified\" arxiv"
+      ],
+      "result": "排序片段，未分页，完整返回数未知。以下为片段四月编号，含引文噪声。",
+      "ids": []
     }
   ],
   "seed_audit": {
