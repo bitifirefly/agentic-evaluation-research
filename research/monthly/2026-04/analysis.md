@@ -85,3 +85,7 @@ TraceElephant表明步骤标签分歧大于责任主体分歧。ErrorProbe用工
 |[HELM: Harness-Enhanced Long-horizon Memory for Vision-Language-Action Manipulation](https://arxiv.org/html/2604.18791v1)|L1|在随机子目标边界施加受控扰动，将恢复率与任务、子目标完成率分开。LIBERO-Recovery提供可重复的评测协议，全部实验基于模拟器，真实回滚可行性未证实。|
 |[Long-Term Memory for VLA-based Agents in Open-World Task Execution](https://arxiv.org/html/2604.15671v1)|L3|面向长时操作的记忆架构，主要贡献为系统能力改进，未单独验证测试方法。|
 |[PASK: Toward Intent-Aware Proactive Agents with Long-Term Memory](https://arxiv.org/html/2604.08000v1)|L3|主要评测主动需求识别与延迟，未独立核查实际行动副作用。|
+
+## M04-R3 · 2026-12-20
+
+[九节定稿](../../reports/2026-04-monthly.md)整合20篇和六项机会。O01 首选配对判据变异实验，O02、O04 为迁移检验。判据缺乏独立真值时限于材料审计。详见[线索清单](../../trends/2026-04/handoff.md)。

@@ -14,6 +14,10 @@ An open research observatory for testing, evaluation, reliability and continuous
 
 [2026年3月月度综述 V1.0（限定覆盖，含第一季度初步纵向分析）](https://aer.edustack.org/reviews/2026-03-monthly.html) · [Markdown 原文](research/reports/2026-03-monthly.md) · [筛选记录](research/monthly/2026-03/screening.json) · [科研机会](research/monthly/2026-03/opportunities.md)
 
+[2026年4月月度综述 V1.0（限定覆盖）](https://aer.edustack.org/reviews/2026-04-monthly.html) · [原文](research/reports/2026-04-monthly.md) · [筛选](research/monthly/2026-04/screening.json) · [机会](research/monthly/2026-04/opportunities.md) · [趋势交接](research/trends/2026-04/handoff.md)
+
+M04-R3 · 2026-12-20。四月20篇（16 L1、4 L2），前四月96篇。冻结时目录188篇、55团队。后续部署核验见 Issue #1。
+
 ## 研究目标
 以 **Testing of Agents** 为核心，研究智能体软件系统自身的质量，而非泛化收集使用 Agent 测试传统软件的论文。覆盖模型与 Harness 交互、业务行为、测试预言、可靠性、安全、诊断、回归及持续保障。以研究证据为基础，不做未经核查的排行榜或宣传。
 
