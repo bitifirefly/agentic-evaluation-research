@@ -48,3 +48,56 @@ class MayScreeningTests(unittest.TestCase):
             by_id = {r["arxiv"]: r for r in rows}
             for key in ("2604.28049", "2604.28093", "2605.30434"):
                 self.assertEqual(by_id[key]["events"][1]["type"], "scheduled-announcement-inferred")
+
+    def test_frozen_may(self):
+        from collections import Counter
+        import re
+        import unicodedata
+
+        def key(s):
+            return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", s).casefold())
+
+        def read(rel):
+            return json.loads((ROOT / rel).read_text(encoding="utf-8"))
+
+        data = read("research/monthly/2026-05/screening.json")
+        rows = data["records"]
+        catalog = {p["id"]: p for p in read("docs/data/catalog.json")["papers"]}
+        self.assertEqual(len(data["cs_se_ids"]), 652)
+        self.assertEqual(len(set(data["cs_se_ids"])), 652)
+        self.assertEqual(len(data["searches"]), len({q["id"] for q in data["searches"]}))
+        if data["state"] == "M05-R2-frozen":
+            self.assertEqual(Counter(r["decision"] for r in rows),
+                             dict(L1=59, L2=2, L3=46, excluded=12, pending=2))
+        by_id = {r["arxiv"]: r for r in rows}
+        for a in ("2605.04624", "2605.11030"):
+            self.assertEqual(by_id[a]["decision"], "excluded")
+            self.assertIn("withdrawal-submission", {e["type"] for e in by_id[a]["events"]})
+            self.assertNotIn(a, {p["arxiv"] for p in catalog.values()})
+        for a in ("2605.30434", "2605.30777"):
+            self.assertEqual(by_id[a]["handoff"], "2026-06")
+            self.assertNotIn(by_id[a]["decision"], ("L1", "L2"))
+        seen = set()
+        for n in range(1, 6):
+            for r in read(f"research/monthly/2026-{n:02}/screening.json")["records"]:
+                if r["decision"] not in ("L1", "L2"):
+                    continue
+                keys = {(k, r[k].lower()) for k in ("catalog_id", "arxiv", "doi") if r.get(k)}
+                keys.update(("title", key(t)) for t in [r["title"], *r.get("title_aliases", [])])
+                self.assertFalse(keys & seen, str(keys & seen))
+                seen.update(keys)
+                if n != 5:
+                    continue
+                p = catalog[r["catalog_id"]]
+                self.assertEqual(p["arxiv"], r["arxiv"])
+                self.assertIn(key(p["title"]), {v for k, v in keys if k == "title"})
+                self.assertTrue(r["authors"] and r["date_source"] and r["events"])
+                self.assertTrue(all(e["source"].startswith("https://") for e in r["evidence"]))
+                full = [e for e in r["evidence"] if e["level"] == "full-text" and e.get("note")]
+                self.assertEqual(bool(full), r["decision"] == "L1")
+        if data["state"] == "M05-R2-frozen":
+            accepted = [r for r in rows if r["decision"] in ("L1", "L2")]
+            analysis = (ROOT / "research/monthly/2026-05/analysis.md").read_text(encoding="utf-8")
+            for t in read("docs/data/catalog.json")["topics"]:
+                n = sum(t["id"] in r["topics"] for r in accepted)
+                self.assertIn(f'|{t["zh"]}|{n}|{100*n/len(accepted):.1f}%|', analysis)

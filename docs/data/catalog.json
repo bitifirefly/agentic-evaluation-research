@@ -1051,18 +1051,18 @@
       "date": "2026-05-08",
       "status": "预印本 / ICML 2026 Workshop",
       "url": "https://arxiv.org/abs/2605.08545",
-      "note": "系统检查输入、执行与输出日志，识别基准漏洞、真实部署效度不足及最终成功掩盖的风险；轨迹裁判仍需独立验证。",
+      "note": "对13个模型的航空客服运行日志做人工核查与自动分析。剔除错误和歧义题后平均五次全通过率由20.8%变为40.0%。题集随之变化，不能解释成模型进步。",
       "tags": [
         "evaluation",
-        "diagnosis",
-        "oracle"
+        "oracle",
+        "diagnosis"
       ],
       "labs": [
         "sage"
       ],
       "arxiv": "2605.08545",
-      "checked": "2026-12-17",
-      "evidence": "公开摘要、正式出版记录或官方研究说明核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "Princeton SAgE",
@@ -1696,16 +1696,16 @@
       "date": "2026",
       "status": "NeurIPS 2026（Evaluations & Datasets）",
       "url": "https://arxiv.org/abs/2605.11928",
-      "note": "用实际 GitHub 缺陷和已记录工具调用故障构建22类扰动，按观测、动作、奖励相关元数据及转移过程分层测试；模型规模本身不能消除不同扰动造成的性能损失。5月首次预印本，11月修订题名。",
+      "note": "按工具使用环节注入环境扰动，在21个模型上分解鲁棒性损失。观测扰动与状态转移失败表现不同，增加重试可减少部分放弃，也可能增加无效开销；模拟扰动频率不能代表生产。",
       "tags": [
-        "fuzzing",
+        "evaluation",
         "reliability",
-        "evaluation"
+        "fuzzing"
       ],
       "labs": [],
       "arxiv": "2605.11928",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "ASU、USC、University of Alberta、CMU、Adobe Research 合作",
@@ -1842,18 +1842,18 @@
       "date": "2026",
       "status": "NeurIPS 2026",
       "url": "https://arxiv.org/abs/2605.12925",
-      "note": "基于多个成功轨迹构建任务参考行为图，结合执行阶段标签衡量过程质量。作者在1136条通过轨迹中将122条归为 Lucky Pass（10.7%）；低过程分不等价于错误或违规，需容纳新的有效策略。5月首次预印本。",
+      "note": "在1815条纳入评价的修复轨迹中，作者将通过轨迹的10.7%判为伴随盲目重试、验证缺失等过程异常。分母仅限已通过轨迹，低过程分不等于补丁错误。",
       "tags": [
-        "oracle",
         "evaluation",
+        "oracle",
         "diagnosis"
       ],
       "labs": [
         "msr"
       ],
       "arxiv": "2605.12925",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、官方出版或作者项目页；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "UIUC、Microsoft",
@@ -1923,18 +1923,16 @@
       "date": "2026",
       "status": "NeurIPS 2026（学校报告及会议索引）",
       "url": "https://arxiv.org/abs/2605.17467",
-      "note": "先从全局轨迹验证候选错误假设，再定位有关智能体，以减少组合搜索并捕获跨步骤、跨角色的错误。实验覆盖 Aegis-Bench 与 Who&When；假设验证不是严格的因果干预证明。2026-05-17首次预印本。",
+      "note": "针对多智能体失败先提出责任主体和错误类型假设，再用完整轨迹检验；比较零样本与专门训练的验证器。离线定位受候选假设空间限制，不能证明修复后结果会改变。",
       "tags": [
-        "diagnosis",
-        "oracle",
-        "reliability"
+        "diagnosis"
       ],
       "labs": [
         "smu-pang"
       ],
       "arxiv": "2605.17467",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "Singapore Management University、UIUC、UIC",
@@ -1949,18 +1947,18 @@
       "date": "2026",
       "status": "NeurIPS 2026（作者项目页）",
       "url": "https://arxiv.org/abs/2605.08715",
-      "note": "将事后定位改为仅观察当前轨迹前缀的在线告警，在 AFTraj-2K 上训练7B审计模型，作者报告2,272条数据及66.44 Exact-F1。告警效果需要同时考量误报、检测延迟及是否阻碍正常自我纠正。2026-05-09首次预印本。",
+      "note": "以AFTraj-2K训练在线审计器，用轨迹前缀预测失败和定位时点，并在Who&When复查。能看完整轨迹的基线信息更多，预警提升也未直接给出干预净收益。",
       "tags": [
+        "reliability",
         "diagnosis",
-        "verification",
-        "reliability"
+        "verification"
       ],
       "labs": [
         "rutgers-tang"
       ],
       "arxiv": "2605.08715",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "Rutgers、UT Austin、Purdue",
@@ -2001,18 +1999,17 @@
       "date": "2026-05",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2605.08717",
-      "note": "PROBE 以遥测证据、结构化诊断与恢复指导门控连接失败分析和再执行。在257个初次未解决案例中，作者报告65.37% Top-1诊断准确率及21.79%恢复率；正确诊断不等于成功恢复。覆盖软件修复、企业工作流与AIOps。",
+      "note": "在257个原先未解决的工程案例上，将失败遥测转为下一次尝试的受限指导。作者报告首选诊断正确率65.37%、恢复率21.79%。一次修复预算限制了对长期恢复能力的推断。",
       "tags": [
-        "diagnosis",
         "reliability",
-        "regression"
+        "diagnosis"
       ],
       "labs": [
         "msr"
       ],
       "arxiv": "2605.08717",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议记录或作者/机构发表记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "Microsoft Research 合作团队",
@@ -2249,18 +2246,18 @@
       "date": "2026-05-15",
       "status": "预印本",
       "url": "https://arxiv.org/abs/2605.16626",
-      "note": "构建40条合成测试场景、覆盖11类监控盲区，用于评估监控器漏检风险；在论文指定监控器和1%误报约束下报告总体检出率32%。合成高难度测试不代表生产环境事件发生率。",
+      "note": "在40个合成案例上重复测量监控盲区。初版摘要与同版PDF对未检出例数及检出率的表述冲突，仅保留定性结论，不能据此估计部署漏报率。",
       "tags": [
+        "evaluation",
         "verification",
-        "security",
-        "evaluation"
+        "security"
       ],
       "labs": [
         "anthropic-safeguards"
       ],
       "arxiv": "2605.16626",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、正式会议页、作者实验室或机构研究报告核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。初版网页摘要与PDF数字冲突，仅采定性结论。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "Anthropic Fellows Program、Redwood Research、Anthropic",
@@ -2497,18 +2494,17 @@
       "date": "2026",
       "status": "NeurIPS 2026（会议下载索引）",
       "url": "https://arxiv.org/abs/2605.18421",
-      "note": "从单次任务内与跨任务两个作用域，以及知识和执行两类内容构建记忆评测，比较15种记忆方法与长上下文基线；区分保留、更新与实际执行效用。5月首次公开。",
+      "note": "按单次或跨次记忆、知识或执行目标交叉设计任务，比较15种记忆方法与长上下文基线。不同任务对记忆机制的要求有别，回忆正确与后续动作正确须分开统计。",
       "tags": [
         "evaluation",
-        "reliability",
-        "regression"
+        "reliability"
       ],
       "labs": [
         "hkustgz-memory"
       ],
       "arxiv": "2605.18421",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "HKUST (Guangzhou)、北邮、北理工、Createlink",
@@ -2603,7 +2599,7 @@
       "date": "2026",
       "status": "NeurIPS 2026 Evaluations and Datasets（会议索引及作者记录）",
       "url": "https://arxiv.org/abs/2605.08647",
-      "note": "以900个人工验证任务测试多跳消息传播中约束丢失、共识污染和任务间信息隔离等过程属性；作者观察到通信拓扑与信息传播质量存在显著关联。适合比较协作架构而非只比较模型成功率。5月首次公开。",
+      "note": "以900个人工核查任务改变协作拓扑和信息流，并追踪标记信息能否送达。初版测四个模型，受控标记的传播不保证接收者正确使用信息。",
       "tags": [
         "evaluation",
         "reliability",
@@ -2611,8 +2607,8 @@
       ],
       "labs": [],
       "arxiv": "2605.08647",
-      "checked": "2026-12-17",
-      "evidence": "原始摘要、论文 HTML、正式会议/期刊或机构项目记录核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "University of Utah、UMBC、University of Virginia 等专项合作团队",
@@ -3160,18 +3156,18 @@
       "date": "2026-07",
       "status": "ICML 2026",
       "url": "https://proceedings.mlr.press/v306/sun26ba.html",
-      "note": "测试弹窗、分辨率变化、其他应用干扰等非恶意的环境扰动对计算机操作智能体的影响。将动态环境鲁棒性与针对性安全攻击区分，适合建立干净环境及扰动条件的对照测试。5月首次预印本。",
+      "note": "为计算机操作任务设置九类可配置环境干扰，比较干净条件与受扰条件。适合测试非恶意环境变化，不能代替真实终端长期故障率测量。",
       "tags": [
-        "fuzzing",
+        "evaluation",
         "reliability",
-        "evaluation"
+        "fuzzing"
       ],
       "labs": [
         "hkbu-tmlr"
       ],
       "arxiv": "2605.25707",
-      "checked": "2026-12-17",
-      "evidence": "正式出版记录及研究团队公开材料核查；未独立复现",
+      "checked": "2026-12-20",
+      "evidence": "五月初版全文重点核查，未独立复现。出版状态沿用已有书目及来源。",
       "selection": {
         "route": "research-team",
         "team": "HKBU TMLR、UT Austin、University of Sydney、上海人工智能实验室",
@@ -5269,6 +5265,876 @@
       "first_public_source": "https://arxiv.org/abs/2604.18791",
       "first_public_precision_note": "按arXiv公告月暂归，首次提交另列，早期公开史未穷尽。",
       "evidence": "M04-R2 L1，§5–6、表2、附录A.4，2604.18791v1 重点章节核查。结果源于作者，未独立复现。"
+    },
+    {
+      "id": "workflow-structural-coverage",
+      "title": "Testing Agentic Workflows with Structural Coverage Criteria",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.26521",
+      "note": "将工作流转为角色、工具授权与委托覆盖义务，用生成场景和运行证据检查。十个基准共403项义务，允许调用覆盖54/75，委托覆盖36/48。即使触发正确工具，返回内容仍可有误。",
+      "tags": [
+        "testability",
+        "generation",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.26521",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "outcome-evidence-bounds",
+      "title": "Can Agent Benchmarks Support Their Scores? Evidence-Supported Bounds for Interactive-Agent Evaluation",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.10448",
+      "note": "为五个交互基准逐案声明证明成功所需的记录，区分原评分能否成立与更强业务主张能否成立。缺证案保留未知；抽查且移动端仅41个案例，不能据此认证整个基准。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2605.10448",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "agenttrust-runtime",
+      "title": "AgentTrust: Runtime Safety Evaluation and Interception for AI Agent Tool Use",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.04785",
+      "note": "工具执行前分级裁决并比较不同规则配置。内部生产规则的处置准确率95.0%，风险等级准确率73.7%。外部测试使用修订规则，不能视为无调参泛化。",
+      "tags": [
+        "verification",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2605.04785",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "longmint-memory",
+      "title": "MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems",
+      "date": "2026-05",
+      "status": "预印本 · 作者标注 NeurIPS 2026",
+      "url": "https://arxiv.org/abs/2605.18565",
+      "note": "初版以约1.56万问答测量长程上下文中多个目标被更新、覆盖后能否恢复正确事实。干扰密度和长度均影响表现，问答准确率不足以证明后续写入正确。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2605.18565",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。目录使用后版题名，五月按初版分析。"
+    },
+    {
+      "id": "harness-bench",
+      "title": "Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.27922",
+      "note": "在106项任务上固定外部环境和预算，比较六种可配置框架与八个模型后端，另列Codex，共分析5194条轨迹。保留原生行为能测配置整体差异，无法孤立单一组件贡献。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.27922",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。目录使用后版题名，五月按初版分析。"
+    },
+    {
+      "id": "hack-verifiable-env",
+      "title": "Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.20744",
+      "note": "在文本游戏环境中设置可检测的奖励错位机会，将得分与任务意图是否一致分开测量。预置机会可重复计量，但只覆盖设计者预见的行为。",
+      "tags": [
+        "evaluation",
+        "generation",
+        "oracle",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2605.20744",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "reward-hacking-benchmark",
+      "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/thaman26a.html",
+      "note": "对连续工具操作中的目标偏离建立规则判定，分别抽查50条标记和50条未标记运行。分层抽查可发现误判，未经总体权重校正不能推算部署发生率。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2605.02964",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。",
+      "publication_source": "https://proceedings.mlr.press/v306/thaman26a.html"
+    },
+    {
+      "id": "benchjack-audit",
+      "title": "Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.12673",
+      "note": "BenchJack对十个基准审查验收逻辑是否放行无效结果，并比较修订前后表现。复查未再检出问题仍受搜索预算制约，不能保证合法路径不会被误拒。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2605.12673",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "realusersim",
+      "title": "RealUserSim: Bridging the Reality Gap in Agent Benchmarking via Grounded User Simulation",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.20204",
+      "note": "在600段对话上按五种行为特征比较模拟用户和真实记录。作者报告匹配率由24.2%到45.3%。模拟更接近用户不保证智能体排名与真实用户下相同。",
+      "tags": [
+        "evaluation",
+        "generation",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2605.20204",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "evalagent-empirical",
+      "title": "An Empirical Study of Automating Agent Evaluation",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.11378",
+      "note": "为20个智能体生成基于轨迹的评测代码和报告，用Eval@1衡量生成结果。摘要报告由17.5%到65%，移除评测技能后降至30%。初版全文未取到，任务组成和判据独立性仍待核。",
+      "tags": [
+        "evaluation",
+        "generation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2605.11378",
+      "checked": "2026-12-20",
+      "evidence": "五月原始摘要核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "holistic-agent-diagnosis",
+      "title": "Holistic Evaluation and Failure Diagnosis of AI Agents",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.14865",
+      "note": "将整体诊断与逐片段核查结合，并在TRAIL的GAIA和SWE-Bench轨迹上比较单次整轨裁判。切分与错误标签映射影响定位，片段异常不必然是失败原因。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.14865",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "rollout-cards",
+      "title": "Rollout Cards: A Reproducibility Standard for Agent Research",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.12131",
+      "note": "固定原始运行后改变报告规则，作者在τ-bench上比较数据库状态与工具序列或集合评分，报告16.9个百分点差异和12次排序变化。不同判据可能对应不同目标，不能直接指定哪一方是真值。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.12131",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "consistency-testable",
+      "title": "Consistency as a Testable Property: Statistical Methods to Evaluate AI Agent Reliability",
+      "date": "2026-05",
+      "status": "预印本 · 作者标注 NeurIPS 2026",
+      "url": "https://arxiv.org/abs/2605.10516",
+      "note": "用U统计量估计输出一致性，并比较工具组成与顺序稳定性。三个基准显示相近的工具组合仍可能伴随顺序差异。语义保持和路径合法性需独立验证，稳定答错也可高度一致。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.10516",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "worldmemarena",
+      "title": "WorldMemArena: Evaluating Multimodal Agent Memory Through Action-World Interaction",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.29341",
+      "note": "在400个多轮多模态任务中分离记忆写入、利用与环境行动。更好的存储未必改善任务完成；视觉读取、检索和执行错误仍可能叠加。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.29341",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "wildclawbench",
+      "title": "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.10912",
+      "note": "将60个真人编写任务放入容器并使用真实工具，结合规则和裁判评分。覆盖19个模型与四种框架，不能假设所有组合完全交叉；外部服务及隐藏状态仍需独立复位检查。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2605.10912",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "roadmapbench",
+      "title": "RoadmapBench: Evaluating Long-Horizon Agentic Software Development Across Version Upgrades",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.15846",
+      "note": "用115项跨版本升级任务逐目标验收，比较13个模型的部分与整体完成情况。每模型每题单次试验不能估计重复波动；任务涉及版本升级不等于对代理版本做持续回归。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2605.15846",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "openskilleval",
+      "title": "OpenSkillEval: Automatically Auditing the Open Skill Ecosystem for LLM Agents",
+      "date": "2026-10",
+      "status": "Findings of EMNLP 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1554/",
+      "note": "以30个开源技能和600多个动态任务检查技能及使用技能的系统，覆盖五类产物。生成任务与人工对照增强可检查性，产物评分仍受底层模型与运行预算影响。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "generation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2605.23657",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。",
+      "publication_source": "https://aclanthology.org/2026.findings-emnlp.1554/"
+    },
+    {
+      "id": "skill-trace-audit",
+      "title": "Counterfactual Trace Auditing of LLM Agent Skills",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.11946",
+      "note": "在49项任务中配对有无技能的轨迹，按目标阶段比较行为。平均通过率变化仅0.3个百分点，37题基线已接近上限。每条件只运行一次，无法估计任务内波动。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.11946",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "conformal-agent-attribution",
+      "title": "Conformal Agent Error Attribution",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.06788",
+      "note": "用保形预测返回连续可疑步骤区间，并据此尝试回滚。区间覆盖保证依赖校准数据与测试数据可交换，不能理解为每个步骤已获得因果验证。",
+      "tags": [
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.06788",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "masprism",
+      "title": "MASPrism: Lightweight Failure Attribution for Multi-Agent Systems Using Prefill-Stage Signals",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.07509",
+      "note": "读取小模型预填充阶段信号，在Who&When与TRAIL的四个子集上定位故障，三个子集取得作者对照中的最佳结果。依赖可读取的内部信号，黑盒迁移仍待验证。",
+      "tags": [
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.07509",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "complexmcp",
+      "title": "ComplexMCP: Evaluation of LLM Agents in Dynamic, Interdependent, and Large-Scale Tool Sandbox",
+      "date": "2026-07",
+      "status": "ICML 2026",
+      "url": "https://proceedings.mlr.press/v306/li26ij.html",
+      "note": "在七个有状态沙箱中组织300多个相互依赖的工具，用种子控制初态与接口故障，并分析检索和状态假设错误。同一随机种子不保证外部服务和模型采样完全一致。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "reliability",
+        "fuzzing",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.10787",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。",
+      "publication_source": "https://proceedings.mlr.press/v306/li26ij.html"
+    },
+    {
+      "id": "mcpshield-traffic",
+      "title": "Content-Aware Attack Detection in LLM Agent Tool-Call Traffic: An Empirical Study of Features, Architectures, and Evaluation Protocols",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.11053",
+      "note": "在工具会话上比较图模型与内容特征分类器，作者发现简单集成基线优于多种图模型。离线分类效果不等于线上误报成本或阻断收益。",
+      "tags": [
+        "verification",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2605.11053",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。目录使用后版题名，五月按初版分析。"
+    },
+    {
+      "id": "reflect-judge",
+      "title": "Time to REFLECT: Can We Trust LLM Judges for Evidence-based Research Agents?",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.19196",
+      "note": "通过受控干预测研究型智能体裁判能否识别推理、工具与报告缺陷。作者报告三类最佳整体准确率均低于55%。错误注入分布不等于自然失败分布。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.19196",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "auto-benchmark-audit",
+      "title": "Automated Benchmark Auditing for AI Agents and Large Language Models",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.26079",
+      "note": "对九个领域168个基准进行自动审计，结合上游修复与人工复查，并重算部分智能体基准排名。跨领域总数不等于代理基准数，筛题会改变难度和目标总体。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2605.26079",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "agentatlas",
+      "title": "AgentAtlas: Beyond Outcome Leaderboards for LLM Agents",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.20530",
+      "note": "分开标记控制决策与轨迹质量，在初版中移除显式分类菜单后诊断准确率下降。提示依赖会影响诊断结果，不能把合成或预设类别与人工真实故障等同。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.20530",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "harnessaudit",
+      "title": "Auditing Agent Harness Safety",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.14271",
+      "note": "在八个领域210项任务中审计十种框架配置，分别看边界遵守、执行忠实度和扰动稳定性。任务完成与安全执行可能分离，观察到的差异仍受工具权限和角色配置影响。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "verification",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2605.14271",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "openclawbench",
+      "title": "OpenClawBench: Benchmarking Process-side Anomalies in Real-world Agent Execution Trajectories",
+      "date": "2026-05",
+      "status": "预印本 · 作者标注 NeurIPS 2026",
+      "url": "https://arxiv.org/abs/2605.29253",
+      "note": "在六个源模型产生的工具会话中将任务结果与过程异常分标，并用较干净的标签子集测试检测器。任务裁判不能替代异常真值；这些为基准驱动会话，不代表一般线上发生率。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.29253",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "instruction-adherence",
+      "title": "Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.10039",
+      "note": "对1650个编码代理会话做四因素指令遵从试验。校正多重比较后未检出文件结构差异，会话内下降属于探索性观察。简单标注任务不能代表复杂业务规则。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.10039",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "ogx-isolation",
+      "title": "Securing the Agent: Vendor-Neutral, Multitenant Enterprise Retrieval and Tool Use",
+      "date": "2026-05",
+      "status": "预印本 · 作者标注 ACM CAIS 2026",
+      "url": "https://arxiv.org/abs/2605.05287",
+      "note": "在多租户代理服务中比较服务端策略门控与检索隔离。作者在受测条件下报告未见跨租户泄漏，有限策略和测试集不能证明任意组合下安全。",
+      "tags": [
+        "verification",
+        "security"
+      ],
+      "labs": [],
+      "arxiv": "2605.05287",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "execution-lineage",
+      "title": "From Agent Loops to Deterministic Graphs: Execution Lineage for Reproducible AI-Native Work",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.06365",
+      "note": "用显式依赖图在输入更新后仅重放受影响分支。无关分支更新对照中保留原产物，但该项仅重复三次，不能外推为普遍的回归稳定性。",
+      "tags": [
+        "testability",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.06365",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "agentpulse-uncertainty",
+      "title": "Distribution-Free Uncertainty Quantification for Continuous AI Agent Evaluation",
+      "date": "2026-05",
+      "status": "预印本 · 作者标注 ICML 2026 AgenticUQ Workshop",
+      "url": "https://arxiv.org/abs/2605.19779",
+      "note": "对50个智能体的小时级复合信号构造预测区间和排名拒判规则。预测的是质量代理分数，依赖分布漂移条件，不能替代任务通过率或工作流覆盖率。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.19779",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "opencomputer",
+      "title": "OpenComputer: Verifiable Software Worlds for Computer-Use Agents",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.19769",
+      "note": "用应用状态检查器验证桌面操作。450个校准任务中定位76个检查器侧问题，三轮预算内修复68个。另在120条人评轨迹上程序与人工一致113条，模型裁判95条；一致率未覆盖所有合法绕行和瞬态违规。",
+      "tags": [
+        "evaluation",
+        "testability",
+        "generation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2605.19769",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "context-transfer-crossover",
+      "title": "When Context Hurts: The Crossover Effect of Knowledge Transfer on Multi-Agent Design Exploration",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.04361",
+      "note": "在十项软件设计任务中改变七种上下文条件，共运行2700余次。同类材料可能改善或抑制探索，部分无关材料也有效。设计空间覆盖不同于功能正确性，跨任务相关性受样本数约束。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.04361",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "constraint-decay",
+      "title": "Constraint Decay: The Fragility of LLM Agents in Backend Code Generation",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.06445",
+      "note": "在八类后端框架固定接口合同，对80项新建和20项功能实现任务分开测功能与结构约束。能够识别功能达标但结构违规的交付；未凭产物断定具体失败步骤。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2605.06445",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。目录使用后版题名，五月按初版分析。"
+    },
+    {
+      "id": "skillguard-drift",
+      "title": "Skill Drift Is Contract Violation: Proactive Maintenance for LLM Agent Skill Libraries",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.10990",
+      "note": "从技能文本提取有实际约束作用的环境契约，以880对DriftBench样本和49个真实技能核查。最强配置在已知漂移上精确率100%、召回率76%。高精度仍会漏检，发现漂移也不保证修复。",
+      "tags": [
+        "testability",
+        "oracle",
+        "verification",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.10990",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "small-harness-stability",
+      "title": "It's Not the Size: Harness Design Determines Operational Stability in Small Language Models",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.12129",
+      "note": "比较三个小模型在原始提示、轻量封装、四阶段流水线中的任务成功与有效成功。仅24题，部分结果分母另限任务子集。不能将差异归因给单一步骤。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2605.12129",
+      "checked": "2026-12-20",
+      "evidence": "五月原始摘要核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "contractbench-observation",
+      "title": "ContractBench: Can LLM Agents Preserve Observation Contracts?",
+      "date": "2026-05",
+      "status": "预印本 · 作者标注 NeurIPS 2026",
+      "url": "https://arxiv.org/abs/2605.17281",
+      "note": "对33个双轴任务分别检查中间观察值的时效与完整性，区分使用过期事实和传递时改变内容。可检验记忆到动作的一致性；显式契约不能覆盖隐含业务规则。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2605.17281",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "procctrlbench",
+      "title": "ProcCtrlBench: Evaluating Process-Level Defects and Control Preservation in LLM Coding Agents",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.20251",
+      "note": "规范化轨迹并定义过程缺陷与控制保持指标，使用200条标注轨迹校准，应用于三个编码基准。部分缺陷在日志中不可见，缺少事件不能直接记为未违规。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.20251",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。目录使用后版题名，五月按初版分析。"
+    },
+    {
+      "id": "specbench-composition",
+      "title": "SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.21384",
+      "note": "在30个系统编程任务中将可见功能测试和隐藏组合测试分开，检验通过公开用例后是否仍满足组合需求。隐藏用例失败也可能源于规格歧义，不能据此断定主观意图。",
+      "tags": [
+        "evaluation",
+        "generation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2605.21384",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "repomirage",
+      "title": "RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.26177",
+      "note": "对既有仓库施加三类保持语义的结构扰动，检查代理跨文件寻找上下文的能力。扩展任务同时改变难度，不把扩展前后分差解释为单因素效应。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "fuzzing"
+      ],
+      "labs": [],
+      "arxiv": "2605.26177",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "trajaudit-rootse",
+      "title": "TrajAudit: Automated Failure Diagnosis for Agentic Coding Systems",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.26563",
+      "note": "以RootSE的93个软件维护失败案例检验轨迹过滤和调查式诊断。压缩冗余有助长轨定位，过滤也可能移除真正根因；仅有失败样本无法估算日常误报率。",
+      "tags": [
+        "evaluation",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.26563",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "ramp-runtime",
+      "title": "Benchmarks are Not Enough: RAMP for Runtime Assessing of Agentic Models in Production Systems",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.27492",
+      "note": "在持续依赖的开发链上对15个模型开展运行评估，观察从起点连续完成任务的能力。前序失误会截断后续机会，需要区分未到达与已经失败。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "verification"
+      ],
+      "labs": [],
+      "arxiv": "2605.27492",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "coding-agent-misalignment",
+      "title": "How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions",
+      "date": "2026-10",
+      "status": "EMNLP 2026",
+      "url": "https://aclanthology.org/2026.emnlp-main.1011/",
+      "note": "在1639个仓库的20574个编码会话中，以开发者明确纠正为可观察事件，标注失配类型、成因、代价和解决状态。无人反馈、直接放弃和无声错误会漏记。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.29442",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。",
+      "publication_source": "https://aclanthology.org/2026.emnlp-main.1011/"
+    },
+    {
+      "id": "shepherd-trace",
+      "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible Agentic Execution Traces",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.10913",
+      "note": "将代理动作、工具交互与环境变更记为事件，支持执行分叉和回放，比较进程与文件系统复制开销。分叉更快及缓存复用不能证明外部状态一致。",
+      "tags": [
+        "testability",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.10913",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。目录使用后版题名，五月按初版分析。"
+    },
+    {
+      "id": "protea-workflows",
+      "title": "PROTEA: Offline Evaluation and Iterative Refinement for Multi-Agent LLM Workflows",
+      "date": "2026-07",
+      "status": "ACL 2026 System Demonstrations",
+      "url": "https://aclanthology.org/2026.acl-demo.3/",
+      "note": "用离线轨迹定位工作流节点并迭代提示，在文档检查和推荐两个流程上对照，另有六名开发者的形成性研究。需要留出新任务检验是否适应了已知样例。",
+      "tags": [
+        "evaluation",
+        "diagnosis",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.18032",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。",
+      "publication_source": "https://aclanthology.org/2026.acl-demo.3/"
+    },
+    {
+      "id": "skill-library-drift",
+      "title": "Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries",
+      "date": "2026-05",
+      "status": "预印本 · 作者标注 ICML 2026 FAGEN Workshop",
+      "url": "https://arxiv.org/abs/2605.19576",
+      "note": "技能库自演化时记录技能贡献、选择和淘汰，以禁用注入及过早淘汰等对照诊断库内漂移。难例子集与路由策略影响结果，不等价于外部接口变更。",
+      "tags": [
+        "reliability",
+        "diagnosis",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.19576",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "insights-generator",
+      "title": "Insights Generator: Systematic Corpus-Level Trace Diagnostics for LLM Agents",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.21347",
+      "note": "将批量轨迹中的反复行为归纳为带证据的诊断报告，比较报告覆盖和后续框架修订效果。聚类真值与裁判选择影响覆盖，后版统计基线不回填初版。",
+      "tags": [
+        "evaluation",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.21347",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "synae",
+      "title": "SynAE: A Framework for Measuring the Quality of Synthetic Data for Tool-Calling Agent Evaluations",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.22564",
+      "note": "对多轮工具测试合成数据分开检验有效性、保真度和多样性，覆盖指令、工具、输出与下游评价。单项分布接近仍可能遗漏罕见高损失场景。",
+      "tags": [
+        "evaluation",
+        "generation",
+        "oracle"
+      ],
+      "labs": [],
+      "arxiv": "2605.22564",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "contextecho",
+      "title": "ContextEcho: A Benchmark for Persona Drift in Long Agentic-Coding Sessions",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.24279",
+      "note": "在长编码会话快照上分叉执行25个身份探针，分离探测与主会话，比较裁判和无裁判测量。人格表述变化不能直接推出任务失效或未授权行动。",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "regression"
+      ],
+      "labs": [],
+      "arxiv": "2605.24279",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "androiddaily",
+      "title": "AndroidDaily: A Verifiable Benchmark for Mobile GUI Agents on Real-World Closed-Source Applications",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.27761",
+      "note": "用350项任务、94个安卓应用评估闭源环境，按操作义务、结果质量和禁止条件检查视觉轨迹。界面可见证据不能替代后台写入真值。",
+      "tags": [
+        "evaluation",
+        "oracle",
+        "diagnosis"
+      ],
+      "labs": [],
+      "arxiv": "2605.27761",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
+    },
+    {
+      "id": "tool-behavior-consistency",
+      "title": "How Consistent Are LLM Agents? Measuring Behavioral Reproducibility in Multi-Step Tool-Calling Pipelines",
+      "date": "2026-05",
+      "status": "预印本",
+      "url": "https://arxiv.org/abs/2605.28840",
+      "note": "用19项工具任务比较重复调用中的工具顺序和参数变化。顺序稳定仍可能伴随不同参数和副作用，不依赖标准答案的稳定性指标不能取代正确性。",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "labs": [],
+      "arxiv": "2605.28840",
+      "checked": "2026-12-20",
+      "evidence": "五月初版重点章节核查，作者报告，未独立复现。"
     }
   ],
   "resources": [

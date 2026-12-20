@@ -37,3 +37,26 @@
 [AgentSuite](https://openreview.net/forum?id=2Exmr1eIKZ) 仍受验证页限制。[llmmas-otel](https://doi.org/10.1109/ICST69053.2026.00037) 有5月19日报告日程，作者机构页面只确认出版年份，8月预印本不能排除更早公开。保留 CAR-bench、CausalArmor、YC-Bench 的一至三月迟到队列，SWE-ABS、AgentFixer 等沿用历史判定，不在五月回改。
 
 下一步 M05-R2，逐项核查67篇和3项日期疑问，先按初版判定，再记录修订、机构、正式版、反证与证据等级。保持限定覆盖。
+
+## M05-R2 · 限定覆盖冻结 · 2026-12-20
+
+上文描述 R1 的历史状态，当前判定以本节及 [screening.json](screening.json) 的 decision 为准。R1 提交 2503a14，执行中纳入 9cbf9c1 的最新月度职责及六月候选、91158c3 的四月案例澄清。五月仅提交当月样本和核查资料。
+
+### 补检和去重
+
+1. 对原67项直接与边界候选及3项未决逐一复核。原78项最终42 L1、1 L2、23 L3、10排除、2待定。R1 的8项排除继续保留。
+2. [cs.SE 五月列表](https://arxiv.org/list/cs.SE/2026-05)含交叉列表，按 show=50、skip=0,50,…,650 取14页，350页偏移首次失败，调整参数顺序重取成功。652个唯一编号按列表顺序存于 cs_se_ids。按 agent、harness、skill、MCP 等与 evaluation、testing、oracle、trace、control、replay、stability、drift、audit 等题名线索交叉筛查，再回看合同、运行环境与评测效度。经编号排重，43条进入详细补检（17 L1、1 L2、23 L3、2排除）。其余条目含原有候选与题名未选项，不视作逐篇全文排除。列表编号和题名按同一条目绑定，避免片段截断造成邻项错配。
+3. searches 共246条，含原93条、111条题名与出版状态定向查询（PUB 后缀为R1从0起的记录位置，补检项为列表序号）、28条交叉查证、14页分类列表。列表的 returned_blocks 表示可解析条目，其他查询表示可见结果块，两者不合并为论文分母。精确原文打开和段落定位在 records 的 evidence、review_locator、events 及来源字段中，不另计查询。原始题名检索只看首个排序窗口。cs.HC 大页及分页尝试未取得 RealUserSim 的有效命中，cs.AI 用 show=2000、skip=0/2000/4000 检索编号，第三页第4960条确认。
+4. 对详细核查的111个有编号条目核对摘要、题头、版本史与状态，56个有多个版本（含撤稿）。用同编号、已知DOI、规范化题名、目录ID及作者对照处理别名。未能完整核实的署名或首次公开日保持空值；部分署名按后版标注。目录沿用现有日期语义，正式版按出版日期，预印本保留可核实的公开月份。触发历史冲突时先回查，不能作两篇。5月既有条目10篇更新说明与标签，新增51篇，目录239篇，55个团队不变。署名机构不自动等同于已跟踪的具体课题组。
+5. 限定覆盖。仅 cs.SE 五月列表完成全页编号核对；不覆盖所有其他分类、会议及团队。部分直接摘要版本入口失败时使用初版 HTML、PDF 与版本史交叉核对。会议索引、作者自报录用和正式出版分列。未确定全部DOI、独立最早镜像、全体机构、引用或代码可运行性。所有数值为作者报告，未运行论文代码、未独立复现、未做第二位审阅者复核。
+
+### 明确更正与未决项
+
+- **撤回R1对 AuditRepairBench 的实证引用。** [2605.04624v2](https://arxiv.org/abs/2605.04624v2) 7月24日和 [2605.11030v2](https://arxiv.org/abs/2605.11030v2) 6月30日均有作者撤稿记录，原因涉及支撑主要结论的错误。两篇均排除。历史检索记录留存，后续不据此支持效果或需求。
+- [SLEIGHT-Bench 初版摘要](https://arxiv.org/abs/2605.16626v1)与[初版PDF第1–2页](https://arxiv.org/pdf/2605.16626v1)就同一监控条件分别给出24/40和20/40从未检出、总体检出率23%和32%。[v2摘要](https://arxiv.org/abs/2605.16626v2)与初版PDF一致。仅用监控盲区这一质性发现。其他版本以初版为主，AgentAtlas、OpenClawBench 的后版补充结果、Insights Generator v5 对照不能回填初版。
+- [2604.28093](https://arxiv.org/abs/2604.28093) 和 [2604.28049](https://arxiv.org/abs/2604.28049) 按前述公告排程作五月外围索引，均为 L3，不影响正式数。[RealUserSim](https://arxiv.org/list/cs.AI/2026-05?skip=4000&show=2000) 与 [工具行为一致性](https://arxiv.org/abs/2605.28840) 是四月提交、五月公告，未查到更早可证实的独立论文版本。自报提交日期和搜索引擎日期不作上线证明。
+- [LongDS-Bench](https://arxiv.org/abs/2605.30434) 和 [编码代理操作安全](https://arxiv.org/abs/2605.30777) 分别在5月28日18:00:20、29日03:09:37 UTC提交，均指向6月1日UTC例行公告。排除出五月，移交六月复核。第二篇来自本轮补检。两篇未实测公告时刻。
+- [AgentSuite](https://openreview.net/forum?id=2Exmr1eIKZ) 验证页及接口仍未提供最早公开时间。[llmmas-otel](https://research.tudelft.nl/en/publications/observability-and-fault-injection-for-llm-based-multi-agent-syste/) 的会议日程、出版年与后续预印本不足以判定首公开月，DOI/API直开受限。两项 pending，不计正式样本。相关 Zenodo 记录未完整读取，不用资源创建日替代论文日期。
+- 已确认的出版入口包括 [ICML](https://proceedings.mlr.press/v306/li26ij.html)、[ACL](https://aclanthology.org/2026.acl-demo.3/)、[EMNLP](https://aclanthology.org/2026.emnlp-main.1011/)、[Findings](https://aclanthology.org/2026.findings-emnlp.1554/) 等。其他仅有作者标注或既有索引的条目不据此补造出版日。
+
+**冻结结果**：121项，59 L1、2 L2、46 L3、12排除、2待定。正式分母61。L1为全文重点章节核查，L2为原始来源核查。下一 M05-R3。冻结提交由 Issue #1 回填，按该提交下本目录的 screening.json 固定样本。
