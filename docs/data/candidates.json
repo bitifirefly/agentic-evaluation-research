@@ -1,6 +1,5180 @@
 {
   "version": 1,
-  "last_successful_scan": null,
+  "last_successful_scan": "2026-12-21T10:32:07+00:00",
   "rejected_ids": [],
-  "items": []
+  "items": [
+    {
+      "arxiv": "2612.31191",
+      "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+      "published": "2026-12-18T17:23:03Z",
+      "updated": "2026-12-18T17:23:03Z",
+      "authors": [
+        "Ruihua Luo",
+        "Yuan Guo",
+        "Jiaxuan Li",
+        "Yilong Chen",
+        "Jiani Wu",
+        "Jie Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.31191",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2605.18859",
+      "title": "TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing",
+      "published": "2026-05-14T08:58:59Z",
+      "updated": "2026-12-18T16:30:25Z",
+      "authors": [
+        "Pei Yang",
+        "Wanyi Chen",
+        "Tongyun Yang",
+        "Pengbin Feng",
+        "Jiarong Xing",
+        "Wentao Guo",
+        "Yuhang Yao",
+        "Yuhang Han",
+        "Hanchen Li",
+        "Xu Wang",
+        "Yuan Gao",
+        "Zeyu Wang",
+        "Jie Xiao",
+        "Anjie Yang",
+        "Liang Tian",
+        "Lynn Ai",
+        "Eric Yang",
+        "Tianyu Shi"
+      ],
+      "url": "https://arxiv.org/abs/2605.18859",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.30905",
+      "title": "HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction",
+      "published": "2026-12-18T14:56:44Z",
+      "updated": "2026-12-18T14:56:44Z",
+      "authors": [
+        "Jingwei Ye",
+        "Zhiping Li",
+        "Ge Chu",
+        "Chenbin Su",
+        "Chunbo Liu",
+        "Zhi Wang",
+        "Zhaojun Gu"
+      ],
+      "url": "https://arxiv.org/abs/2612.30905",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.30879",
+      "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+      "published": "2026-12-18T14:42:44Z",
+      "updated": "2026-12-18T14:42:44Z",
+      "authors": [
+        "Luca Müller",
+        "Rolf Drechsler"
+      ],
+      "url": "https://arxiv.org/abs/2612.30879",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.30616",
+      "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+      "published": "2026-12-18T12:22:25Z",
+      "updated": "2026-12-18T12:22:25Z",
+      "authors": [
+        "Jin Nakamura",
+        "Naoki Takahashi",
+        "Yoshihide Sawada",
+        "Fumiya Uchiyama",
+        "Shota Takashiro",
+        "Masanori Koyama",
+        "Kohei Hayashi"
+      ],
+      "url": "https://arxiv.org/abs/2612.30616",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.30548",
+      "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+      "published": "2026-12-18T11:35:56Z",
+      "updated": "2026-12-18T11:35:56Z",
+      "authors": [
+        "Tishya Sarma Sarkar",
+        "Upasana Mandal",
+        "Sarani Bhattacharya",
+        "Debdeep Mukhopadhyay"
+      ],
+      "url": "https://arxiv.org/abs/2612.30548",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.30413",
+      "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+      "published": "2026-12-18T09:54:51Z",
+      "updated": "2026-12-18T09:54:51Z",
+      "authors": [
+        "Aniruddha Mukherjee",
+        "Adithya Ubaradka",
+        "Hrishikesh Haritas"
+      ],
+      "url": "https://arxiv.org/abs/2612.30413",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.25928",
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "published": "2026-12-16T05:24:25Z",
+      "updated": "2026-12-18T09:31:23Z",
+      "authors": [
+        "Zhangchi Feng",
+        "Yangyifei Luo",
+        "Zhuoxiao Yang",
+        "Yuen Zeng",
+        "Wenhao Fang",
+        "Peilin Li",
+        "Junye Zhang",
+        "Tao Zhou",
+        "Chenyang Wang",
+        "Chenhui Zhu",
+        "Yilin Zhang",
+        "Tianyang Gao",
+        "Diandian Xin",
+        "Yuanyuan Wang",
+        "Shenghao Wan",
+        "Fanhao Mu",
+        "Xingyu Shi",
+        "Harry Jiang",
+        "Zhixin Cai",
+        "Stella Lin",
+        "Shichao Wang",
+        "Jie Cao",
+        "Ray Zhang",
+        "Gaowei Fan",
+        "Shiqi Gao",
+        "Yanling Liao",
+        "Yaowei Zheng",
+        "Yifan Fu",
+        "Yuanlong Yan",
+        "Bingmiao Gao",
+        "Richong Zhang",
+        "Jianxin Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.25928",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.30344",
+      "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
+      "published": "2026-12-18T09:10:41Z",
+      "updated": "2026-12-18T09:10:41Z",
+      "authors": [
+        "Mehmet Murat Huyut"
+      ],
+      "url": "https://arxiv.org/abs/2612.30344",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.30302",
+      "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+      "published": "2026-12-18T08:40:30Z",
+      "updated": "2026-12-18T08:40:30Z",
+      "authors": [
+        "Haoran Li",
+        "Yulin Chen",
+        "Yuxuan Liu",
+        "Wenbin Hu",
+        "Huihao Jing",
+        "Haochen Shi",
+        "Sirui Zhang",
+        "Sirui Han",
+        "Shuai Wang",
+        "Yangqiu Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.30302",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.29242",
+      "title": "Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents",
+      "published": "2026-11-22T05:25:28Z",
+      "updated": "2026-12-18T08:33:20Z",
+      "authors": [
+        "Fei Ding"
+      ],
+      "url": "https://arxiv.org/abs/2611.29242",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.04226",
+      "title": "Diagnosis-Guided Adaptive Recovery for Robot-Use Agents",
+      "published": "2026-11-03T03:05:25Z",
+      "updated": "2026-12-18T07:45:37Z",
+      "authors": [
+        "Renkai Yi",
+        "Yuwei Wu",
+        "Haoyu Zhang",
+        "Penghao Dai",
+        "Jin Chen",
+        "Zhi Gao",
+        "Yongchun Liu",
+        "Yinhang Tang",
+        "Che Sun"
+      ],
+      "url": "https://arxiv.org/abs/2611.04226",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.31756",
+      "title": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents",
+      "published": "2026-11-24T01:01:49Z",
+      "updated": "2026-12-18T07:28:33Z",
+      "authors": [
+        "Ilia Hashemi Rad",
+        "Feijie Wu",
+        "Haoyu Wang",
+        "Jing Gao"
+      ],
+      "url": "https://arxiv.org/abs/2611.31756",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.21299",
+      "title": "Sage-Turing Agent: Agentic Proof Discovery and Formal Verification for Mathematical Research",
+      "published": "2026-11-16T16:02:37Z",
+      "updated": "2026-12-18T07:02:21Z",
+      "authors": [
+        "Yang Chen",
+        "Qianyi Wang",
+        "Zhanhao Li",
+        "Ronghui Yang",
+        "Yu Cong",
+        "Chen Zhang",
+        "Hangfan Zhang",
+        "Shao Zhang",
+        "Shuai Li",
+        "Toru Takisaka",
+        "Chao Xu",
+        "Yi Zhou",
+        "Zhihao Tang",
+        "Xiao Wang",
+        "Bo Zhang",
+        "Shuyue Hu"
+      ],
+      "url": "https://arxiv.org/abs/2611.21299",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2604.04078",
+      "title": "BAAI Cardiac Agent: An intelligent multimodal agent for automated reasoning and diagnosis of cardiovascular diseases from cardiac magnetic resonance imaging",
+      "published": "2026-04-05T11:52:46Z",
+      "updated": "2026-12-18T06:54:15Z",
+      "authors": [
+        "Taiping Qu",
+        "Hongkai Zhang",
+        "Lantian Zhang",
+        "Can Zhao",
+        "Zifei Dong",
+        "Nan Zhang",
+        "Hui Wang",
+        "Zhen Zhou",
+        "Yang Liu",
+        "Mingye Zou",
+        "Kairui Bo",
+        "Pengfei Zhao",
+        "Xingxing Jin",
+        "Xuelian Gao",
+        "Ning Su",
+        "Zixian Su",
+        "Kun Jiang",
+        "Huan Liu",
+        "Yu Du",
+        "Maozhou Wang",
+        "Nan Zhang",
+        "Ruifang Yan",
+        "Zhongyuan Wang",
+        "Tiejun Huang",
+        "Lei Xu",
+        "Henggui Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2604.04078",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29806",
+      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+      "published": "2026-12-18T00:11:33Z",
+      "updated": "2026-12-18T00:11:33Z",
+      "authors": [
+        "Han Guo",
+        "Mingshi Chen",
+        "Pengtao Xie"
+      ],
+      "url": "https://arxiv.org/abs/2612.29806",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29776",
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "published": "2026-12-17T23:29:32Z",
+      "updated": "2026-12-17T23:29:32Z",
+      "authors": [
+        "Mariyam Mohamed Ayoob"
+      ],
+      "url": "https://arxiv.org/abs/2612.29776",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29683",
+      "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+      "published": "2026-12-17T21:21:42Z",
+      "updated": "2026-12-17T21:21:42Z",
+      "authors": [
+        "Fozle Rabbi Shafi",
+        "Mahdieh Safarzadehvahed",
+        "M. Anwar Hossain",
+        "Mohammad Zulkernine"
+      ],
+      "url": "https://arxiv.org/abs/2612.29683",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29645",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "published": "2026-12-17T20:38:38Z",
+      "updated": "2026-12-17T20:38:38Z",
+      "authors": [
+        "Xuelin Li",
+        "Abhishek Pillai",
+        "Samir Kumar Nayak",
+        "Yuan Chen",
+        "Samyak Shrimali",
+        "Sanjana Somayajula",
+        "Michael Fu",
+        "Kris Murphy",
+        "Nicola Sessions"
+      ],
+      "url": "https://arxiv.org/abs/2612.29645",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2609.32701",
+      "title": "Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time",
+      "published": "2026-09-26T15:06:44Z",
+      "updated": "2026-12-17T20:03:37Z",
+      "authors": [
+        "Jacob Dineen",
+        "Silei Ren",
+        "Muhao Chen",
+        "Dan Roth",
+        "Ben Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2609.32701",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.13217",
+      "title": "Reliability of Claude Code as an Agentic AI Grading System for Handwritten University Exams",
+      "published": "2026-11-09T20:39:02Z",
+      "updated": "2026-12-17T19:26:39Z",
+      "authors": [
+        "Rayed AlGhamdi"
+      ],
+      "url": "https://arxiv.org/abs/2611.13217",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29395",
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "published": "2026-12-17T18:51:12Z",
+      "updated": "2026-12-17T18:51:12Z",
+      "authors": [
+        "Sebastian Benthall"
+      ],
+      "url": "https://arxiv.org/abs/2612.29395",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29338",
+      "title": "The BESSER method: a Low-Code Workflow for Reliable Agentic Development",
+      "published": "2026-12-17T18:32:08Z",
+      "updated": "2026-12-17T18:32:08Z",
+      "authors": [
+        "Iván Alfonso",
+        "Jordi Cabot",
+        "Renaud Pawlak",
+        "Armen Sulejmani"
+      ],
+      "url": "https://arxiv.org/abs/2612.29338",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19981",
+      "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+      "published": "2026-12-12T14:11:33Z",
+      "updated": "2026-12-17T17:22:10Z",
+      "authors": [
+        "Yue Guo",
+        "Harish Karthikeyan",
+        "Leo de Castro",
+        "Antigoni Polychroniadou",
+        "Larry Ray Voss",
+        "Jeremy Wimmer",
+        "Brenden Lane",
+        "Zack Anderson",
+        "Sumitra Ganesh"
+      ],
+      "url": "https://arxiv.org/abs/2612.19981",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29131",
+      "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+      "published": "2026-12-17T16:56:28Z",
+      "updated": "2026-12-17T16:56:28Z",
+      "authors": [
+        "Yifan Zhou",
+        "Wenhao Wang",
+        "Ruiwen Hu",
+        "Yaxin Du",
+        "Yijun Lu",
+        "Lifeng Fan",
+        "Siheng Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.29131",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29125",
+      "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+      "published": "2026-12-17T16:51:08Z",
+      "updated": "2026-12-17T16:51:08Z",
+      "authors": [
+        "Mahadi Hasan",
+        "Anamul Hoque Emtiaj",
+        "Xiayan Ji",
+        "Wenxi Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.29125",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.29063",
+      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+      "published": "2026-12-17T16:22:08Z",
+      "updated": "2026-12-17T16:22:08Z",
+      "authors": [
+        "Pengyuan Wang",
+        "Xutong Mu",
+        "Xiao Li",
+        "Yuheng Xia",
+        "Yiding Zheng",
+        "Bo Xu",
+        "Xueli Geng",
+        "Ke Cheng",
+        "Yulong Shen"
+      ],
+      "url": "https://arxiv.org/abs/2612.29063",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.24087",
+      "title": "OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners",
+      "published": "2026-10-16T18:13:25Z",
+      "updated": "2026-12-17T15:25:57Z",
+      "authors": [
+        "Peisong Wang",
+        "Feixue Liu",
+        "Yize Meng",
+        "Bowen Liu",
+        "Ruoyu Chen",
+        "Gaoyang Dai",
+        "Xing He",
+        "Aiqian Li",
+        "Fengchi Yuan",
+        "Aochuan Chen",
+        "Chenyi Zi",
+        "Yuhan Li",
+        "Hongchuan Zeng",
+        "Yimo Yan",
+        "Nuo Chen",
+        "Jie Fu",
+        "Zuo-Jun Max Shen",
+        "Yong-Hong Kuo",
+        "Jia Li"
+      ],
+      "url": "https://arxiv.org/abs/2610.24087",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.28863",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "published": "2026-12-17T14:59:46Z",
+      "updated": "2026-12-17T14:59:46Z",
+      "authors": [
+        "Hengjie Zhu",
+        "Yongxin Wang",
+        "Dayan Wu",
+        "Jingxuan Yu",
+        "Sijia Yao",
+        "Siyuan Liu",
+        "Peng Fu",
+        "Zheng Lin",
+        "Weiping Wang",
+        "Ruqian Shi",
+        "Sicheng Zhou",
+        "Zhiyong Cao"
+      ],
+      "url": "https://arxiv.org/abs/2612.28863",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22175",
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "published": "2026-12-14T12:56:41Z",
+      "updated": "2026-12-17T14:31:32Z",
+      "authors": [
+        "Xinhua Xiao"
+      ],
+      "url": "https://arxiv.org/abs/2612.22175",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.28783",
+      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+      "published": "2026-12-17T14:29:36Z",
+      "updated": "2026-12-17T14:29:36Z",
+      "authors": [
+        "Qinglin Zeng",
+        "Jusheng Zhang",
+        "Luozhang Xu",
+        "Jiangqi Huang",
+        "Ningyuan Liu",
+        "Jin Jiang",
+        "Wenhao Wang",
+        "Keze Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.28783",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.24867",
+      "title": "Choosing What to Observe: Budget-Paired Counterfactual Audits for Credible Evaluation of Visual Agents",
+      "published": "2026-11-18T18:20:12Z",
+      "updated": "2026-12-17T13:34:10Z",
+      "authors": [
+        "Ruiqi Liu",
+        "Jinming Li",
+        "Mo Wang",
+        "Yang Lu",
+        "Yanlan Kang"
+      ],
+      "url": "https://arxiv.org/abs/2611.24867",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.23257",
+      "title": "StatePortal: Agentic Checkpoint Synthesis for Testing Deep States in Interactive Software",
+      "published": "2026-09-29T17:55:57Z",
+      "updated": "2026-12-17T12:54:09Z",
+      "authors": [
+        "Zhiyuan Peng",
+        "Wei Tao",
+        "Chenhao Ying",
+        "Yuan Luo",
+        "Yiwen Guo"
+      ],
+      "url": "https://arxiv.org/abs/2611.23257",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.28293",
+      "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+      "published": "2026-12-17T09:55:12Z",
+      "updated": "2026-12-17T09:55:12Z",
+      "authors": [
+        "Xinyi Zhou",
+        "Yi Li",
+        "Weiheng Li",
+        "Yipeng Wei",
+        "Hongda Li",
+        "Shuo Sun",
+        "Yajiao Wang",
+        "Yu Lei",
+        "Hongcheng Gao"
+      ],
+      "url": "https://arxiv.org/abs/2612.28293",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.28044",
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "published": "2026-12-17T06:55:04Z",
+      "updated": "2026-12-17T06:55:04Z",
+      "authors": [
+        "Junhao Zhuo",
+        "Yuchen Yan",
+        "Luhao Zhu",
+        "Xinyin Ma",
+        "Kaitao Song",
+        "Xudong Cai",
+        "Xinyu Dong",
+        "Weiming Lu",
+        "Jun Xiao",
+        "Yueting Zhuang",
+        "Yongliang Shen"
+      ],
+      "url": "https://arxiv.org/abs/2612.28044",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.27948",
+      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
+      "published": "2026-12-17T05:27:49Z",
+      "updated": "2026-12-17T05:27:49Z",
+      "authors": [
+        "Jianhe Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.27948",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23709",
+      "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
+      "published": "2026-12-15T04:26:20Z",
+      "updated": "2026-12-17T03:25:23Z",
+      "authors": [
+        "Ruibo Song",
+        "Ce Li",
+        "Ethan X. Fang",
+        "Junwei Lu",
+        "Zhuoran Yang",
+        "Dirk Bergemann"
+      ],
+      "url": "https://arxiv.org/abs/2612.23709",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.27759",
+      "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+      "published": "2026-12-17T02:11:29Z",
+      "updated": "2026-12-17T02:11:29Z",
+      "authors": [
+        "Yuho Lee",
+        "Jisu Shin",
+        "Chanjoong Kim",
+        "Minsun Yu",
+        "Hayoon Park",
+        "Jihwan Bang",
+        "Juntae Lee",
+        "Kyuwoong Hwang",
+        "Fatih Porikli",
+        "Hwanjun Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.27759",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.27668",
+      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
+      "published": "2026-12-17T00:06:00Z",
+      "updated": "2026-12-17T00:06:00Z",
+      "authors": [
+        "Gregory M. Ruddell"
+      ],
+      "url": "https://arxiv.org/abs/2612.27668",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.27408",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "published": "2026-12-16T19:06:50Z",
+      "updated": "2026-12-16T19:06:50Z",
+      "authors": [
+        "Zijian Xu",
+        "Hongyu Chen",
+        "Tahmid Hussain",
+        "Qi Xu",
+        "Md Mahmudul Hasan",
+        "Mei Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.27408",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.27211",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "published": "2026-12-16T18:56:23Z",
+      "updated": "2026-12-16T18:56:23Z",
+      "authors": [
+        "Ruirong Huang",
+        "Zhe Ou",
+        "Jienan Chen",
+        "Zihan Wang",
+        "Renjie Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.27211",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.27331",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "published": "2026-12-16T18:43:45Z",
+      "updated": "2026-12-16T18:43:45Z",
+      "authors": [
+        "Arena Team",
+        "Anastasios N. Angelopoulos",
+        "Kai-Wei Chang",
+        "Wei-Lin Chiang",
+        "Sam Corbett-Davies",
+        "Evan Frick",
+        "Thu Le",
+        "Shawn Liu",
+        "Chen Peng",
+        "Rattana Pukdee",
+        "Ion Stoica",
+        "Lezhi Tan",
+        "Clayton Thorrez",
+        "Ryan J. Tibshirani",
+        "Aryan Vichare",
+        "Kunhe Yang",
+        "Wayne Zhang",
+        "Tijana Zrnic"
+      ],
+      "url": "https://arxiv.org/abs/2612.27331",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.26529",
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "published": "2026-12-16T13:06:34Z",
+      "updated": "2026-12-16T13:06:34Z",
+      "authors": [
+        "Vadim Liventsev",
+        "Arseny Kravchenko",
+        "Joey Orlando",
+        "Innokentii Konstantinov",
+        "Ildar Iskhakov",
+        "Matvey Kukuy"
+      ],
+      "url": "https://arxiv.org/abs/2612.26529",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.26424",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "published": "2026-12-16T11:51:54Z",
+      "updated": "2026-12-16T11:51:54Z",
+      "authors": [
+        "Swarat Chaudhuri",
+        "Andrew Ferraiuolo",
+        "Anton Kovsharov",
+        "Tej Chajed",
+        "Sam Schlesinger",
+        "Karn Seth",
+        "Jonathan Katz",
+        "Charles Sutton",
+        "Pushmeet Kohli"
+      ],
+      "url": "https://arxiv.org/abs/2612.26424",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.26294",
+      "title": "An Ontology-Guided Policy Compiler for Verifiable Agentic Security Operations",
+      "published": "2026-12-16T10:18:41Z",
+      "updated": "2026-12-16T10:18:41Z",
+      "authors": [
+        "Taeoh Hong"
+      ],
+      "url": "https://arxiv.org/abs/2612.26294",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.26283",
+      "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+      "published": "2026-12-16T10:12:26Z",
+      "updated": "2026-12-16T10:12:26Z",
+      "authors": [
+        "Ilias Tsingenopoulos",
+        "Shae McFadden",
+        "Abel Rodriguez Romero",
+        "Joppe Bos"
+      ],
+      "url": "https://arxiv.org/abs/2612.26283",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.05497",
+      "title": "VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents",
+      "published": "2026-12-03T11:19:07Z",
+      "updated": "2026-12-16T08:02:42Z",
+      "authors": [
+        "Jianwei Sun",
+        "Jiaxuan Xie",
+        "Shichen Yang",
+        "Wenhui Luo",
+        "Yifeng He",
+        "Xuan Ji",
+        "Blaze Zhang",
+        "Jianqiang Wei"
+      ],
+      "url": "https://arxiv.org/abs/2612.05497",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2602.20708",
+      "title": "INSURE: Inference-Time Defense Framework for Securing Agents against Hijacking",
+      "published": "2026-02-24T09:13:05Z",
+      "updated": "2026-12-16T05:27:51Z",
+      "authors": [
+        "Che Wang",
+        "Fuyao Zhang",
+        "Jiaming Zhang",
+        "Ziqi Zhang",
+        "Yinghui Wang",
+        "Longtao Huang",
+        "Jianbo Gao",
+        "Zhong Chen",
+        "Wei Yang Bryan Lim"
+      ],
+      "url": "https://arxiv.org/abs/2602.20708",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.30797",
+      "title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
+      "published": "2026-12-16T04:07:37Z",
+      "updated": "2026-12-16T04:07:37Z",
+      "authors": [
+        "Seungho Lee",
+        "Aayush Singh",
+        "Arjun Bahuguna"
+      ],
+      "url": "https://arxiv.org/abs/2612.30797",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06745",
+      "title": "Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems",
+      "published": "2026-12-04T02:51:04Z",
+      "updated": "2026-12-16T03:43:20Z",
+      "authors": [
+        "Rongsheng Zhang",
+        "Ruofan Hu",
+        "Weijie Chen",
+        "Jiji Tang",
+        "Shengyang Xu",
+        "Junnan Ren",
+        "Tangjie Lv",
+        "Tao Jin",
+        "Zhou Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.06745",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.25716",
+      "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+      "published": "2026-12-16T01:21:59Z",
+      "updated": "2026-12-16T01:21:59Z",
+      "authors": [
+        "Jiaxing Zhao",
+        "Hanwen Wang",
+        "Qian Zha",
+        "Yuzhen Lei",
+        "Shuangxue Liu",
+        "Hongbin Xie",
+        "Shaoteng Liu",
+        "Xuan Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.25716",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.25697",
+      "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+      "published": "2026-12-16T00:45:43Z",
+      "updated": "2026-12-16T00:45:43Z",
+      "authors": [
+        "Niruthiha Selvanayagam",
+        "Cedric Lam"
+      ],
+      "url": "https://arxiv.org/abs/2612.25697",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.25601",
+      "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+      "published": "2026-12-15T23:10:28Z",
+      "updated": "2026-12-15T23:10:28Z",
+      "authors": [
+        "Saloni Garg",
+        "Amit Sagtani"
+      ],
+      "url": "https://arxiv.org/abs/2612.25601",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.25579",
+      "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+      "published": "2026-12-15T22:33:56Z",
+      "updated": "2026-12-15T22:33:56Z",
+      "authors": [
+        "Yibo Zhao",
+        "Yunze Zhao",
+        "Nengneng Yu",
+        "Sixian Xiong",
+        "Zaoxing Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.25579",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.25451",
+      "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+      "published": "2026-12-15T20:33:29Z",
+      "updated": "2026-12-15T20:33:29Z",
+      "authors": [
+        "Nathan Libman",
+        "Mahmood Sharif"
+      ],
+      "url": "https://arxiv.org/abs/2612.25451",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.25364",
+      "title": "Testing Agent Updates Against Saved Checkpoints: Detecting and Repairing Misassigned Results",
+      "published": "2026-12-15T19:14:25Z",
+      "updated": "2026-12-15T19:14:25Z",
+      "authors": [
+        "Jeffrey Zhou",
+        "K. Mani Chandy"
+      ],
+      "url": "https://arxiv.org/abs/2612.25364",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.25282",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "published": "2026-12-15T18:31:32Z",
+      "updated": "2026-12-15T18:31:32Z",
+      "authors": [
+        "Hui Liu",
+        "Ziwei Wu",
+        "Ziwei Dong",
+        "Yan Han",
+        "Juanhui Li",
+        "Xing Wu",
+        "Hongye Sun",
+        "Rui Mao",
+        "Zhiji Liu",
+        "Qi He"
+      ],
+      "url": "https://arxiv.org/abs/2612.25282",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.24915",
+      "title": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+      "published": "2026-12-15T17:19:13Z",
+      "updated": "2026-12-15T17:19:13Z",
+      "authors": [
+        "Tianrun Gou",
+        "Qingyao Yang",
+        "Vincent Xu",
+        "Charles Chen",
+        "Kevin Li",
+        "Bei Yu",
+        "Ngai Wong",
+        "Elvis Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.24915",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.24625",
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "published": "2026-12-15T15:01:51Z",
+      "updated": "2026-12-15T15:01:51Z",
+      "authors": [
+        "Enhao Huang",
+        "Kaichun Hu",
+        "Yiming Li",
+        "Mengze Hong",
+        "Di Jiang",
+        "Wangze Ni",
+        "Zhan Qin",
+        "Kui Ren"
+      ],
+      "url": "https://arxiv.org/abs/2612.24625",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.09905",
+      "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+      "published": "2026-12-06T17:33:11Z",
+      "updated": "2026-12-15T11:41:19Z",
+      "authors": [
+        "Jieke Wu",
+        "Balsam Alkouz",
+        "Basem Shihada"
+      ],
+      "url": "https://arxiv.org/abs/2612.09905",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.32012",
+      "title": "Marketing-Bench: Evaluating Frontier Models and Agents on Real-World Marketing Capabilities",
+      "published": "2026-11-24T05:57:13Z",
+      "updated": "2026-12-15T08:55:46Z",
+      "authors": [
+        "Sumanth Balaji",
+        "Siddharth Gupta",
+        "Ameet Deshpande",
+        "Vishvak Murahari",
+        "Karthik Narasimhan"
+      ],
+      "url": "https://arxiv.org/abs/2611.32012",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.17878",
+      "title": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+      "published": "2026-12-11T02:32:07Z",
+      "updated": "2026-12-15T07:33:46Z",
+      "authors": [
+        "Ning Wang",
+        "Zhengxin Zhang",
+        "Maosen Tang",
+        "Sainyam Galhotra",
+        "Claire Cardie"
+      ],
+      "url": "https://arxiv.org/abs/2612.17878",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.21640",
+      "title": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
+      "published": "2026-12-14T07:16:31Z",
+      "updated": "2026-12-15T07:23:33Z",
+      "authors": [
+        "Hong Kang",
+        "Eric Wang",
+        "Oguzhan Baser",
+        "Nico Vergauwen",
+        "Sam Kazemian",
+        "Elahe Sadeghi",
+        "Weixu Zhang",
+        "Yankai Chen",
+        "Xiuying Chen",
+        "Xue Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.21640",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2607.22014",
+      "title": "Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents",
+      "published": "2026-07-24T06:22:50Z",
+      "updated": "2026-12-15T07:12:23Z",
+      "authors": [
+        "Suman Navaratnarajah",
+        "Taehyoung Kim",
+        "Jona Ruthardt",
+        "Ishaan Bhimwal",
+        "Ryousuke Yamada",
+        "Yannik Blei",
+        "Wolfram Burgard",
+        "Yuki M Asano"
+      ],
+      "url": "https://arxiv.org/abs/2607.22014",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23840",
+      "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+      "published": "2026-12-15T06:28:19Z",
+      "updated": "2026-12-15T06:28:19Z",
+      "authors": [
+        "Xiangyang Wang",
+        "Deyao Hong",
+        "Yizhe Chi",
+        "Bingxiang He",
+        "Cheng Qian",
+        "Shulin Tian",
+        "Junxiao Yang",
+        "Erle Zhu",
+        "Bo Zhang",
+        "Jiayu Liu",
+        "Yixuan Shi",
+        "Bo Peng",
+        "Fangzhou Xiong",
+        "Zheng Jiang",
+        "Mingju Gao",
+        "Qiran Liu",
+        "Kaisen Yang",
+        "Calvin Xiao",
+        "Chun Yu",
+        "Huan-ang Gao"
+      ],
+      "url": "https://arxiv.org/abs/2612.23840",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23805",
+      "title": "Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift",
+      "published": "2026-12-15T06:00:32Z",
+      "updated": "2026-12-15T06:00:32Z",
+      "authors": [
+        "Shivraj S. Bhatti",
+        "Harshal Nahane"
+      ],
+      "url": "https://arxiv.org/abs/2612.23805",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23753",
+      "title": "CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows",
+      "published": "2026-12-15T05:20:14Z",
+      "updated": "2026-12-15T05:20:14Z",
+      "authors": [
+        "Jielin Qiu",
+        "Zhepeng Cen",
+        "Wenting Zhao",
+        "Liangwei Yang",
+        "Flora Lan",
+        "Defu Cao",
+        "Guangchen Lan",
+        "Akshara Prabhakar",
+        "Roshan Ram",
+        "Cheng Qian",
+        "Heng Wang",
+        "Weizhi Zhang",
+        "Kaixuan Ji",
+        "Junming Yin",
+        "Honglu Zhou",
+        "Shelby Heinecke",
+        "Silvio Savarese",
+        "Huan Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.23753",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.14581",
+      "title": "When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench",
+      "published": "2026-11-10T05:34:47Z",
+      "updated": "2026-12-15T05:10:49Z",
+      "authors": [
+        "Sungbin Im"
+      ],
+      "url": "https://arxiv.org/abs/2611.14581",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23724",
+      "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+      "published": "2026-12-15T04:51:07Z",
+      "updated": "2026-12-15T04:51:07Z",
+      "authors": [
+        "Zenan Li",
+        "Ziran Yang",
+        "Mike He",
+        "Zhaoyu Li",
+        "Aarti Gupta",
+        "Kaiyu Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.23724",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23685",
+      "title": "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces",
+      "published": "2026-12-15T04:05:04Z",
+      "updated": "2026-12-15T04:05:04Z",
+      "authors": [
+        "Chaitanya Anne",
+        "Deepthi Sai Anantaneni",
+        "Satya Chalavadi"
+      ],
+      "url": "https://arxiv.org/abs/2612.23685",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.09567",
+      "title": "From Runnable to Verifiable: An Independent Reproducibility Study of LLM/Agent-Driven Vulnerability Validation Artifacts",
+      "published": "2026-08-10T13:05:02Z",
+      "updated": "2026-12-15T03:33:50Z",
+      "authors": [
+        "Bo Chen"
+      ],
+      "url": "https://arxiv.org/abs/2608.09567",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23655",
+      "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
+      "published": "2026-12-15T03:31:37Z",
+      "updated": "2026-12-15T03:31:37Z",
+      "authors": [
+        "Jian Sun",
+        "Min Hu",
+        "Zongjun Zang",
+        "Yu Wang",
+        "Junhao Chen",
+        "Zhiqian Yang",
+        "En Zhang",
+        "Bowen Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.23655",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23467",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "published": "2026-12-14T23:55:22Z",
+      "updated": "2026-12-14T23:55:22Z",
+      "authors": [
+        "Xingdi Yuan",
+        "Chang Su",
+        "Zigeng Xu",
+        "Raphael Tang",
+        "Hyunwoo Lee",
+        "Adam Vawda",
+        "Emine Yilmaz",
+        "Zhengyan Shi",
+        "Yao Lu"
+      ],
+      "url": "https://arxiv.org/abs/2612.23467",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2309.05833",
+      "title": "PACE-LM: Calibrating Confidence In Cloud Incident Diagnosis By LLM Agents",
+      "published": "2023-09-11T21:24:00Z",
+      "updated": "2026-12-14T22:45:45Z",
+      "authors": [
+        "Dylan Zhang",
+        "Xuchao Zhang",
+        "Chetan Bansal",
+        "Pedro Las-Casas",
+        "Rodrigo Fonseca",
+        "Saravan Rajmohan"
+      ],
+      "url": "https://arxiv.org/abs/2309.05833",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23406",
+      "title": "PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents",
+      "published": "2026-12-14T22:41:48Z",
+      "updated": "2026-12-14T22:41:48Z",
+      "authors": [
+        "Lama Moukheiber"
+      ],
+      "url": "https://arxiv.org/abs/2612.23406",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08265",
+      "title": "When forward diagnostics help language agents hand off verified inverse designs",
+      "published": "2026-12-04T20:04:08Z",
+      "updated": "2026-12-14T20:34:09Z",
+      "authors": [
+        "Shaoliang Yang",
+        "Jun Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.08265",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.23195",
+      "title": "Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scope Enforcement in an LLM Security-Testing Agent",
+      "published": "2026-12-14T19:10:23Z",
+      "updated": "2026-12-14T19:10:23Z",
+      "authors": [
+        "Juhani Merilehto"
+      ],
+      "url": "https://arxiv.org/abs/2612.23195",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08604",
+      "title": "The Autonomous Research Compiler for Physics-Verified Device Design",
+      "published": "2026-12-05T05:59:54Z",
+      "updated": "2026-12-14T18:05:21Z",
+      "authors": [
+        "Rui Ding",
+        "Junhong Chen",
+        "Yuxin Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.08604",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22689",
+      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+      "published": "2026-12-14T16:59:41Z",
+      "updated": "2026-12-14T16:59:41Z",
+      "authors": [
+        "Junle Li",
+        "Weijian Deng",
+        "Hehe Fan"
+      ],
+      "url": "https://arxiv.org/abs/2612.22689",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22685",
+      "title": "A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data",
+      "published": "2026-12-14T16:57:41Z",
+      "updated": "2026-12-14T16:57:41Z",
+      "authors": [
+        "Emanuele Nicoletti",
+        "Fabrizio Pittorino",
+        "Wesley Qi Tong Poh",
+        "Simon Achatz",
+        "Manuel Roveri"
+      ],
+      "url": "https://arxiv.org/abs/2612.22685",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22634",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "published": "2026-12-14T16:34:10Z",
+      "updated": "2026-12-14T16:34:10Z",
+      "authors": [
+        "Zifei Shan",
+        "Yao Zhou",
+        "Haolin Yan",
+        "Dahai Peng",
+        "Lifan Zhao",
+        "Jizhan Fang",
+        "Qian Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.22634",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22586",
+      "title": "RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents",
+      "published": "2026-12-14T16:10:07Z",
+      "updated": "2026-12-14T16:10:07Z",
+      "authors": [
+        "Wichinpong Park Sinchaisri",
+        "Nicholas Chen",
+        "Jiaming Guan"
+      ],
+      "url": "https://arxiv.org/abs/2612.22586",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22551",
+      "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
+      "published": "2026-12-14T15:51:59Z",
+      "updated": "2026-12-14T15:51:59Z",
+      "authors": [
+        "Anton Sokolov"
+      ],
+      "url": "https://arxiv.org/abs/2612.22551",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22335",
+      "title": "StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents",
+      "published": "2026-12-14T14:24:11Z",
+      "updated": "2026-12-14T14:24:11Z",
+      "authors": [
+        "Guohao Zhang",
+        "Yongshuo Chen",
+        "Ji Pei",
+        "Lin Xu",
+        "Shuai Yuan"
+      ],
+      "url": "https://arxiv.org/abs/2612.22335",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2604.09338",
+      "title": "Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym",
+      "published": "2026-04-10T14:05:50Z",
+      "updated": "2026-12-14T14:18:03Z",
+      "authors": [
+        "Lars Benedikt Kaesberg",
+        "Tianyu Yang",
+        "Niklas Bauer",
+        "Terry Ruas",
+        "Jan Philip Wahle",
+        "Bela Gipp"
+      ],
+      "url": "https://arxiv.org/abs/2604.09338",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.07307",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "published": "2026-12-04T11:20:05Z",
+      "updated": "2026-12-14T13:18:29Z",
+      "authors": [
+        "Peiyang Liu",
+        "Liang Wang",
+        "Nan Yang",
+        "Furu Wei",
+        "Xi Wang",
+        "Wei Ye"
+      ],
+      "url": "https://arxiv.org/abs/2612.07307",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.11482",
+      "title": "Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows",
+      "published": "2026-10-08T08:26:46Z",
+      "updated": "2026-12-14T13:06:09Z",
+      "authors": [
+        "Jorge García-Carrasco",
+        "Javier Sanchis",
+        "Alejandro Reina-Reina",
+        "Alejandro Maté",
+        "Juan Trujillo"
+      ],
+      "url": "https://arxiv.org/abs/2610.11482",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22161",
+      "title": "Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation",
+      "published": "2026-12-14T12:51:29Z",
+      "updated": "2026-12-14T12:51:29Z",
+      "authors": [
+        "Fanyu Wang",
+        "Chetan Arora",
+        "Yonghui Liu",
+        "Chakkrit Tantithamthavorn",
+        "Aldeida Aleti",
+        "Yutan Huang",
+        "Zhenchang Xing"
+      ],
+      "url": "https://arxiv.org/abs/2612.22161",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.36857",
+      "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "published": "2026-11-27T03:52:26Z",
+      "updated": "2026-12-14T12:44:05Z",
+      "authors": [
+        "Chenrui Cao",
+        "Chongxiao Li",
+        "Yutong Wu",
+        "Hongqin Lyu",
+        "Di Huang",
+        "Chuanhao Wang",
+        "Lei Zhang",
+        "Chao Wang",
+        "Tian Zhi",
+        "Rui Zhang",
+        "Yiwei Ci",
+        "Qiusong Yang",
+        "Zidong Du",
+        "Qi Guo",
+        "Xing Hu",
+        "Yunji Chen"
+      ],
+      "url": "https://arxiv.org/abs/2611.36857",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22083",
+      "title": "Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training",
+      "published": "2026-12-14T12:05:36Z",
+      "updated": "2026-12-14T12:05:36Z",
+      "authors": [
+        "Zirui Li",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "url": "https://arxiv.org/abs/2612.22083",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.22033",
+      "title": "ExperienceCompiler: Grounding Agent Experience in Verified Instances",
+      "published": "2026-12-14T11:36:17Z",
+      "updated": "2026-12-14T11:36:17Z",
+      "authors": [
+        "Hongjun Xu",
+        "Jiaxin Bai"
+      ],
+      "url": "https://arxiv.org/abs/2612.22033",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2606.18037",
+      "title": "ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents",
+      "published": "2026-06-16T15:10:29Z",
+      "updated": "2026-12-14T09:36:44Z",
+      "authors": [
+        "Ander Alvarez",
+        "Santhiya Rajan",
+        "Alessandro Genuardi",
+        "Oliver Wirjadi",
+        "Samuel Mugel",
+        "Román Orús"
+      ],
+      "url": "https://arxiv.org/abs/2606.18037",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.21511",
+      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+      "published": "2026-12-14T05:22:05Z",
+      "updated": "2026-12-14T05:22:05Z",
+      "authors": [
+        "Yuqing Yang",
+        "Wang Bill Zhu",
+        "Xinyue Cui",
+        "Ziyi Liu",
+        "Brihi Joshi",
+        "Tengxiao Liu",
+        "Yuehan Qin",
+        "Linxin Song",
+        "Xi Ye",
+        "Robin Jia"
+      ],
+      "url": "https://arxiv.org/abs/2612.21511",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.05990",
+      "title": "Physical residual diagnostics for reliable agent-driven optical experiments",
+      "published": "2026-08-06T13:03:22Z",
+      "updated": "2026-12-14T05:10:24Z",
+      "authors": [
+        "Ning Xu",
+        "Xiang Zheng",
+        "Huadong Wang",
+        "Xiaolong Wu",
+        "Fuqiang Zhong",
+        "Zhiyuan Liu",
+        "Hui Ning"
+      ],
+      "url": "https://arxiv.org/abs/2608.05990",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.02425",
+      "title": "Finding the Move Is Not Winning the Game: XiangqiBench for Closed-Loop Evaluation of LLM Agents",
+      "published": "2026-10-01T19:48:08Z",
+      "updated": "2026-12-14T04:53:22Z",
+      "authors": [
+        "Yekun Chai",
+        "Qiwei Peng",
+        "Haoyi Xiong"
+      ],
+      "url": "https://arxiv.org/abs/2610.02425",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2602.13214",
+      "title": "BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents",
+      "published": "2026-01-22T13:15:08Z",
+      "updated": "2026-12-14T04:16:18Z",
+      "authors": [
+        "Lingfeng Li",
+        "Yunlong Lu",
+        "Yuefei Zhang",
+        "Jingyu Yao",
+        "Yixin Zhu",
+        "Keyuan Cheng",
+        "Yongyi Wang",
+        "Qirui Zheng",
+        "Xionghui Yang",
+        "Wenxin Li"
+      ],
+      "url": "https://arxiv.org/abs/2602.13214",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.21429",
+      "title": "LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction",
+      "published": "2026-12-14T03:38:06Z",
+      "updated": "2026-12-14T03:38:06Z",
+      "authors": [
+        "Shivam Negi",
+        "Arpit Rawat",
+        "Rashi Jain",
+        "Spandan Ghose Chowdhury"
+      ],
+      "url": "https://arxiv.org/abs/2612.21429",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.21412",
+      "title": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
+      "published": "2026-12-14T03:22:45Z",
+      "updated": "2026-12-14T03:22:45Z",
+      "authors": [
+        "Haoyuan Xu",
+        "Xinyan Ma",
+        "Xiaohan Wang",
+        "Chang Li",
+        "Rongchuan Mu",
+        "Jiajun Chai",
+        "Wei Lin",
+        "Ming Liu",
+        "Bing Qin"
+      ],
+      "url": "https://arxiv.org/abs/2612.21412",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.32531",
+      "title": "On Task, Off Track: Benchmarking LLM and Agent Robustness to Contrastive-Target Prompt Injection",
+      "published": "2026-10-23T12:05:14Z",
+      "updated": "2026-12-14T02:58:36Z",
+      "authors": [
+        "Yuyang Gong",
+        "Zihao Wang",
+        "Jiawei Liu",
+        "XiaoFeng Wang"
+      ],
+      "url": "https://arxiv.org/abs/2610.32531",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.39728",
+      "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+      "published": "2026-11-29T14:48:58Z",
+      "updated": "2026-12-14T02:34:49Z",
+      "authors": [
+        "Richard Abrich"
+      ],
+      "url": "https://arxiv.org/abs/2611.39728",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.21296",
+      "title": "QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems",
+      "published": "2026-12-14T01:27:11Z",
+      "updated": "2026-12-14T01:27:11Z",
+      "authors": [
+        "Mohammed Kamran Syed",
+        "Anudeep Rentala",
+        "Somesh Rahul",
+        "Raghuram Malpe Pai",
+        "Krishna Suman Dara"
+      ],
+      "url": "https://arxiv.org/abs/2612.21296",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16433",
+      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "published": "2026-12-10T09:37:13Z",
+      "updated": "2026-12-14T01:23:12Z",
+      "authors": [
+        "Jiaxuan Luo",
+        "Xiangxi Shi",
+        "Yingxin Jia",
+        "Wenqi Zheng",
+        "Yuanyuan Tan",
+        "Fiona Gu"
+      ],
+      "url": "https://arxiv.org/abs/2612.16433",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.21287",
+      "title": "KC-Kit: Refining Knowledge Components with Testable Natural-Language Rules",
+      "published": "2026-12-14T01:09:13Z",
+      "updated": "2026-12-14T01:09:13Z",
+      "authors": [
+        "Alex Archebasov",
+        "Eason Chen",
+        "Ayush Sehgal",
+        "Gautam Yadav",
+        "Ken Koedinger"
+      ],
+      "url": "https://arxiv.org/abs/2612.21287",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.07051",
+      "title": "Trustworthy Evaluation of Deployed LLM Agents: Closing the Loop from Measurement to Release",
+      "published": "2026-11-04T19:11:47Z",
+      "updated": "2026-12-13T22:07:30Z",
+      "authors": [
+        "Ruifeng Ren",
+        "Gun Ahn"
+      ],
+      "url": "https://arxiv.org/abs/2611.07051",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2609.39154",
+      "title": "DAGent: Evaluate-then-Grow Planning for Deep Research Agents",
+      "published": "2026-09-30T07:19:01Z",
+      "updated": "2026-12-13T19:51:53Z",
+      "authors": [
+        "Hanwen Liu",
+        "Yuanfu Sun",
+        "Qiaoyu Tan"
+      ],
+      "url": "https://arxiv.org/abs/2609.39154",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.21080",
+      "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+      "published": "2026-12-13T19:14:47Z",
+      "updated": "2026-12-13T19:14:47Z",
+      "authors": [
+        "Yousef A. Radwan",
+        "Ahmad Yehia",
+        "Aly O. Abdelkareem",
+        "Abdelrahman Mohamed",
+        "Hesham Omran",
+        "Mohamed Elhoseiny",
+        "Abduallah Mohamed"
+      ],
+      "url": "https://arxiv.org/abs/2612.21080",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.20927",
+      "title": "Beyond Payment Verification: A Lifecycle Relational Security Analysis of Agentic Payment Protocols",
+      "published": "2026-12-13T16:14:07Z",
+      "updated": "2026-12-13T16:14:07Z",
+      "authors": [
+        "Yihang Huang",
+        "Shengchen Ling",
+        "Yajin Zhou",
+        "Lei Wu",
+        "Cong Wang",
+        "Wei-Bin Lee"
+      ],
+      "url": "https://arxiv.org/abs/2612.20927",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.20917",
+      "title": "Raw Pointers, Refined: Agentic Verification of Unsafe Rust",
+      "published": "2026-12-13T16:02:47Z",
+      "updated": "2026-12-13T16:02:47Z",
+      "authors": [
+        "Stefan Weigl-Bosker",
+        "Ryan Fanchiotti",
+        "Kristofer Gaudel",
+        "Nico Lehmann",
+        "Ranjit Jhala",
+        "Evan Johnson"
+      ],
+      "url": "https://arxiv.org/abs/2612.20917",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16358",
+      "title": "Evidence-Driven Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents",
+      "published": "2026-12-10T08:45:38Z",
+      "updated": "2026-12-13T15:34:26Z",
+      "authors": [
+        "Yutong Li",
+        "Yong Yu",
+        "Jianqiao Yu"
+      ],
+      "url": "https://arxiv.org/abs/2612.16358",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.14952",
+      "title": "JoyFrontBench: Evaluating Front-End Coding Agents through Goal-Oriented Acceptance Contracts",
+      "published": "2026-11-11T02:58:14Z",
+      "updated": "2026-12-13T14:49:56Z",
+      "authors": [
+        "Xiaoyi Qiao",
+        "Yicheng Wang",
+        "Jianan Lin",
+        "Xiaoyang Ji",
+        "Dongyi Lv",
+        "Yidan Huang",
+        "Shi Suo",
+        "Shiying Fan",
+        "Nan Duan",
+        "Jiaqi Wang"
+      ],
+      "url": "https://arxiv.org/abs/2611.14952",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.20784",
+      "title": "When More Control Can Lead to More Exposure: Replanning-Induced Security Regression in LLM Agents",
+      "published": "2026-12-13T14:01:44Z",
+      "updated": "2026-12-13T14:01:44Z",
+      "authors": [
+        "Damin Kim",
+        "Dongho Kim",
+        "Moohong Min"
+      ],
+      "url": "https://arxiv.org/abs/2612.20784",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.08045",
+      "title": "Lingjing: A Simulation Testbed for Multi-Agent Embodied Tasks in Open-Ended Cities",
+      "published": "2026-08-08T10:18:58Z",
+      "updated": "2026-12-13T13:42:48Z",
+      "authors": [
+        "Xiaohe Li",
+        "Yiru Wang",
+        "Junhao Fan",
+        "Chen Qian",
+        "Zide Fan",
+        "Xinyu Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2608.08045",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.17071",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "published": "2026-12-10T16:48:38Z",
+      "updated": "2026-12-13T12:41:01Z",
+      "authors": [
+        "Tianyi Yang",
+        "Chenjin Wang",
+        "Zexuan Wen",
+        "Tiangang Luo",
+        "Tianle Chen",
+        "Zihan Zhou",
+        "Jun Gao",
+        "Wenzheng Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.17071",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.20681",
+      "title": "SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems",
+      "published": "2026-12-13T11:43:10Z",
+      "updated": "2026-12-13T11:43:10Z",
+      "authors": [
+        "Chingkwun Lam",
+        "Jiaxin Li",
+        "KoPang",
+        "Lingfei Zhang",
+        "Zhao Kuo"
+      ],
+      "url": "https://arxiv.org/abs/2612.20681",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.20577",
+      "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?",
+      "published": "2026-12-13T09:24:49Z",
+      "updated": "2026-12-13T09:24:49Z",
+      "authors": [
+        "Qiaohong Zhang",
+        "Jialong Chen",
+        "Zhihai Hu",
+        "Chuan Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.20577",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2609.10939",
+      "title": "Evaluating Scaffolding-Oriented Multi-Agent Large Language Model System for Clinical Interview Training",
+      "published": "2026-09-10T00:56:03Z",
+      "updated": "2026-12-13T07:31:40Z",
+      "authors": [
+        "Luming Yang",
+        "Haoxian Liu",
+        "Siqing Li",
+        "Rong Jia",
+        "Yue Xiao",
+        "Guanhua Chen",
+        "Li Lu"
+      ],
+      "url": "https://arxiv.org/abs/2609.10939",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2510.10909",
+      "title": "PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature",
+      "published": "2025-10-13T02:10:39Z",
+      "updated": "2026-12-13T05:32:20Z",
+      "authors": [
+        "Daoyu Wang",
+        "Mingyue Cheng",
+        "Shuo Yu",
+        "Zirui Liu",
+        "Ze Guo",
+        "Xin Li",
+        "Qi Liu"
+      ],
+      "url": "https://arxiv.org/abs/2510.10909",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.20375",
+      "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics",
+      "published": "2026-12-13T02:54:10Z",
+      "updated": "2026-12-13T02:54:10Z",
+      "authors": [
+        "Bolin Ding",
+        "Ling Ding",
+        "Zhihao Ding",
+        "Zhongjun Ding",
+        "Yuntao Hong",
+        "Weidan Kong",
+        "Zhuowen Liang",
+        "Xuankun Liao",
+        "Dandan Liu",
+        "Yinan Mei",
+        "Jiazhen Peng",
+        "Yunxiang Su",
+        "Qifeng Wang",
+        "Qihang Wang",
+        "Yiming Wang",
+        "Lianggui Weng",
+        "Tianjing Zeng",
+        "Wei Zhang",
+        "Xiaojian Zhang",
+        "Yilei Zhang",
+        "Jingren Zhou",
+        "Jingyu Zhu",
+        "Junhao Zhu",
+        "Rong Zhu"
+      ],
+      "url": "https://arxiv.org/abs/2612.20375",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2607.08983",
+      "title": "Adaptive Supervision of Coding Agents for Test Generation",
+      "published": "2026-07-09T23:13:46Z",
+      "updated": "2026-12-13T01:27:10Z",
+      "authors": [
+        "Sijia Gu",
+        "Noor Nashid",
+        "Ali Mesbah"
+      ],
+      "url": "https://arxiv.org/abs/2607.08983",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.20095",
+      "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+      "published": "2026-12-12T16:19:32Z",
+      "updated": "2026-12-12T16:19:32Z",
+      "authors": [
+        "Hannuo Zhang",
+        "Zhixiang Chi",
+        "Seyed Mehdi Ayyoubzadeh",
+        "Yuanhao Yu",
+        "Yang Wang",
+        "Xinxin Zuo"
+      ],
+      "url": "https://arxiv.org/abs/2612.20095",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.20052",
+      "title": "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit",
+      "published": "2026-12-12T15:36:47Z",
+      "updated": "2026-12-12T15:36:47Z",
+      "authors": [
+        "Gianluca Longoni"
+      ],
+      "url": "https://arxiv.org/abs/2612.20052",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.03355",
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "published": "2026-12-02T08:03:36Z",
+      "updated": "2026-12-12T13:35:27Z",
+      "authors": [
+        "Yicheng Tao",
+        "Yitian Wang",
+        "Haotian Liu",
+        "Hongteng Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.03355",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2607.24300",
+      "title": "Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents",
+      "published": "2026-07-27T11:45:14Z",
+      "updated": "2026-12-12T13:15:01Z",
+      "authors": [
+        "Diandian Guo",
+        "Yu Liu",
+        "Cong Cao",
+        "Fangfang Yuan",
+        "Yingqi Wang",
+        "Yueshan Wang",
+        "Dakui Wang",
+        "Yanbing Liu"
+      ],
+      "url": "https://arxiv.org/abs/2607.24300",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2606.19595",
+      "title": "IHBench: Evaluating Post-Interruption Recovery in Voice Agents with Structured Workflows",
+      "published": "2026-06-17T20:58:35Z",
+      "updated": "2026-12-12T12:35:34Z",
+      "authors": [
+        "Ahmad Salimi",
+        "Wentao Ma",
+        "Yuzhi Tang",
+        "Dongming Shen",
+        "Mu Li",
+        "Alex Smola"
+      ],
+      "url": "https://arxiv.org/abs/2606.19595",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.12320",
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+      "published": "2026-12-08T02:02:54Z",
+      "updated": "2026-12-12T10:48:46Z",
+      "authors": [
+        "Samuele Marro",
+        "Vittorio Rivabella",
+        "Marcello Politi",
+        "Samir Salman",
+        "Davide Crapis",
+        "Federico Bianchi",
+        "Philip Torr"
+      ],
+      "url": "https://arxiv.org/abs/2612.12320",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19734",
+      "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+      "published": "2026-12-12T07:43:27Z",
+      "updated": "2026-12-12T07:43:27Z",
+      "authors": [
+        "Dianyun Wang",
+        "Yuhu Shang",
+        "Zhifeng Lu",
+        "Jiacheng Bi",
+        "Yusheng Wang",
+        "Huijia Wu",
+        "Zhaofeng He"
+      ],
+      "url": "https://arxiv.org/abs/2612.19734",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19731",
+      "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+      "published": "2026-12-12T07:38:59Z",
+      "updated": "2026-12-12T07:38:59Z",
+      "authors": [
+        "Dev Patel",
+        "Shis Maheta",
+        "Krrish Bhagat",
+        "Meet Purohit"
+      ],
+      "url": "https://arxiv.org/abs/2612.19731",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2607.04242",
+      "title": "Progress- and Reliability-Oriented Group Policy Optimization for Agentic Reinforcement Learning",
+      "published": "2026-07-05T11:41:46Z",
+      "updated": "2026-12-12T02:43:49Z",
+      "authors": [
+        "Mingxuan Fan",
+        "Peiyang Liu"
+      ],
+      "url": "https://arxiv.org/abs/2607.04242",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19555",
+      "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+      "published": "2026-12-12T02:04:45Z",
+      "updated": "2026-12-12T02:04:45Z",
+      "authors": [
+        "Koushik Ghosh",
+        "Avishek Arora",
+        "Crispin Velez",
+        "Neelima Reddy",
+        "Hafizul Adli Bin Juraimi",
+        "Jinhua Ding"
+      ],
+      "url": "https://arxiv.org/abs/2612.19555",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19424",
+      "title": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+      "published": "2026-12-11T21:39:41Z",
+      "updated": "2026-12-11T21:39:41Z",
+      "authors": [
+        "Ruide Yin",
+        "Nanyi Zhao",
+        "Chen Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.19424",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19414",
+      "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+      "published": "2026-12-11T21:32:01Z",
+      "updated": "2026-12-11T21:32:01Z",
+      "authors": [
+        "Mayukh Debnath",
+        "Manan Roy Choudhury"
+      ],
+      "url": "https://arxiv.org/abs/2612.19414",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19328",
+      "title": "Simulating Non-Linear Epidemic Dynamics: An Agent-Based Evaluation of Intervention Strategies and Metapopulation Interactions",
+      "published": "2026-12-11T19:58:10Z",
+      "updated": "2026-12-11T19:58:10Z",
+      "authors": [
+        "Paweł B. Raif",
+        "Janusz A. Starzyk",
+        "Przemysław Stokłosa",
+        "Marcin Kowalik",
+        "Renata Suchanek-Raif"
+      ],
+      "url": "https://arxiv.org/abs/2612.19328",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.13522",
+      "title": "Vero: Can AI Agents Build Formally Verified Software Repositories?",
+      "published": "2026-08-13T17:41:27Z",
+      "updated": "2026-12-11T19:51:03Z",
+      "authors": [
+        "Zhe Ye",
+        "Hantao Lou",
+        "Yuechun Sun",
+        "Peiyang Song",
+        "Zhengxu Yan",
+        "Timothe Kasriel",
+        "Qingyang Zhang",
+        "Kaiyu Yang",
+        "Soonho Kong",
+        "Jingxuan He",
+        "Dawn Song"
+      ],
+      "url": "https://arxiv.org/abs/2608.13522",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19310",
+      "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+      "published": "2026-12-11T19:37:04Z",
+      "updated": "2026-12-11T19:37:04Z",
+      "authors": [
+        "Dong Hyeon Park",
+        "Yikai Zhao",
+        "Saurabh Pandey",
+        "Pradeep Kumar Misra",
+        "Arun Bhat Kottur"
+      ],
+      "url": "https://arxiv.org/abs/2612.19310",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.18915",
+      "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+      "published": "2026-12-11T17:51:17Z",
+      "updated": "2026-12-11T17:51:17Z",
+      "authors": [
+        "Enrico Santus",
+        "Ioana Baldini"
+      ],
+      "url": "https://arxiv.org/abs/2612.18915",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.18837",
+      "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+      "published": "2026-12-11T17:04:23Z",
+      "updated": "2026-12-11T17:04:23Z",
+      "authors": [
+        "Yi-Kai Yang",
+        "Pei-Cing Huang",
+        "Ci-Siang Chen",
+        "Chan-Tung Ku",
+        "Yihuang Kang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18837",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.18795",
+      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "published": "2026-12-11T16:32:14Z",
+      "updated": "2026-12-11T16:32:14Z",
+      "authors": [
+        "Aananth Venkatesh",
+        "Saurabh Agarwal",
+        "Yoga Sri Varshan Varadharajan",
+        "Aditya Akella"
+      ],
+      "url": "https://arxiv.org/abs/2612.18795",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2605.25357",
+      "title": "Towards Reliable Fetal Ultrasound Interpretation with Multi-Agent Collaboration",
+      "published": "2026-05-25T02:22:53Z",
+      "updated": "2026-12-11T12:32:36Z",
+      "authors": [
+        "Xiaotian Hu",
+        "Mingxuan Liu",
+        "Junwei Huang",
+        "Kasidit Anmahapong",
+        "Yifei Chen",
+        "Yiming Huang",
+        "Xuguang Bai",
+        "Zihan Li",
+        "Hongjia Yang",
+        "Yingqi Hao",
+        "Hong Xu",
+        "Yu Jiang",
+        "Tian Tian",
+        "Yi Liao",
+        "Haibo Qu",
+        "Qiyuan Tian"
+      ],
+      "url": "https://arxiv.org/abs/2605.25357",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.18323",
+      "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "published": "2026-12-11T10:50:41Z",
+      "updated": "2026-12-11T10:50:41Z",
+      "authors": [
+        "Teng Wang",
+        "Qiqiang Lin",
+        "Hongjiang Chen",
+        "Jinxiang Xia",
+        "Jiamu Zhou",
+        "Xiaoyun Mo",
+        "Junjie Wu",
+        "Jiaye Wang",
+        "Yingyun Cui",
+        "Heyuan Huang",
+        "Jihong Wang",
+        "Xiangmou Qu",
+        "Jiaxin Yin",
+        "Mingzhi Wang",
+        "Jiadeng Huang",
+        "Yin Zhao",
+        "Haoyu Zhang",
+        "Weiwen Liu",
+        "Zhuosheng Zhang",
+        "Weinan Zhang",
+        "Xingyu Lou",
+        "Jun Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18323",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.18321",
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "published": "2026-12-11T10:49:31Z",
+      "updated": "2026-12-11T10:49:31Z",
+      "authors": [
+        "Yannis Tzitzikas",
+        "Grigorios Tsagkatakis"
+      ],
+      "url": "https://arxiv.org/abs/2612.18321",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06903",
+      "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+      "published": "2026-12-04T05:41:43Z",
+      "updated": "2026-12-11T10:27:58Z",
+      "authors": [
+        "Hanrui Xu",
+        "Zongji Yu",
+        "Bo Peng",
+        "Yingjun Shang",
+        "Run Liu",
+        "Chen Gong",
+        "Chaochao Lu"
+      ],
+      "url": "https://arxiv.org/abs/2612.06903",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.09483",
+      "title": "Can Coding Agents Verify Their Own Diagnoses?",
+      "published": "2026-12-06T07:46:32Z",
+      "updated": "2026-12-11T10:07:56Z",
+      "authors": [
+        "Junyi Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.09483",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.03591",
+      "title": "DiagChain: A Diagnostic Benchmark for Evaluating LLM Agents on Evidence-Grounded Attack Chain Reconstruction",
+      "published": "2026-08-04T12:43:47Z",
+      "updated": "2026-12-11T10:05:42Z",
+      "authors": [
+        "Xuyang Liu",
+        "Yibin Han",
+        "Zhenwei Zhang",
+        "Kai Chang",
+        "Zhiwei Xu",
+        "Tian Qiu",
+        "Weixian Deng",
+        "Jiabao Gao",
+        "Xiaolin Peng",
+        "Hai Wan",
+        "Xibin Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2608.03591",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06559",
+      "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+      "published": "2026-12-03T21:39:02Z",
+      "updated": "2026-12-11T08:52:50Z",
+      "authors": [
+        "Yuan Gao",
+        "Junnan Li",
+        "Yongzhe Kindred Yi",
+        "TianMing Sha",
+        "Yanchuan Tang",
+        "Anhao Li",
+        "Ziqi Liu",
+        "Zhaoting Sun",
+        "Zeren Yang",
+        "Zhan Cheng"
+      ],
+      "url": "https://arxiv.org/abs/2612.06559",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.18128",
+      "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
+      "published": "2026-12-11T08:11:54Z",
+      "updated": "2026-12-11T08:11:54Z",
+      "authors": [
+        "Zhengzhou Cai",
+        "Yuxin Chen",
+        "Siyue Hao",
+        "Ziang Ye",
+        "Zihan Wang",
+        "Zhiyuan Yao",
+        "Fan Wu",
+        "Qi Gu",
+        "Xiang Wang",
+        "An Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18128",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.19209",
+      "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+      "published": "2026-12-11T06:19:46Z",
+      "updated": "2026-12-11T06:19:46Z",
+      "authors": [
+        "Jinyuan Liu",
+        "Zhicheng Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.19209",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2603.12310",
+      "title": "VQQA: An Agentic Approach for Video Evaluation and Quality Improvement",
+      "published": "2026-03-12T18:00:00Z",
+      "updated": "2026-12-11T03:39:30Z",
+      "authors": [
+        "Yiwen Song",
+        "Tomas Pfister",
+        "Yale Song"
+      ],
+      "url": "https://arxiv.org/abs/2603.12310",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.17823",
+      "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "published": "2026-12-11T01:04:03Z",
+      "updated": "2026-12-11T01:04:03Z",
+      "authors": [
+        "Adam Mastalerz",
+        "Tomasz Skowron",
+        "Arkadiusz Czerwiński",
+        "Adam Domański",
+        "Jakub Szyguła"
+      ],
+      "url": "https://arxiv.org/abs/2612.17823",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.17231",
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "published": "2026-12-10T18:13:41Z",
+      "updated": "2026-12-10T18:13:41Z",
+      "authors": [
+        "Akshat Pandey",
+        "Aryan Jain",
+        "Sarwari Mallela",
+        "Mohith Kotiya"
+      ],
+      "url": "https://arxiv.org/abs/2612.17231",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.17223",
+      "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+      "published": "2026-12-10T18:05:50Z",
+      "updated": "2026-12-10T18:05:50Z",
+      "authors": [
+        "Fred Defokue",
+        "Clément Hongler"
+      ],
+      "url": "https://arxiv.org/abs/2612.17223",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.17171",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "published": "2026-12-10T17:37:56Z",
+      "updated": "2026-12-10T17:37:56Z",
+      "authors": [
+        "Yang Meng",
+        "Jiachun Li",
+        "Qizheng Zhang",
+        "Zhenya Liu",
+        "Zhuokai Zhao",
+        "Yuxin Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.17171",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16993",
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "published": "2026-12-10T16:03:00Z",
+      "updated": "2026-12-10T16:03:00Z",
+      "authors": [
+        "Jun Yang",
+        "Wei Zhang",
+        "Kexin Pei",
+        "Shyam Ramji"
+      ],
+      "url": "https://arxiv.org/abs/2612.16993",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16981",
+      "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+      "published": "2026-12-10T15:56:36Z",
+      "updated": "2026-12-10T15:56:36Z",
+      "authors": [
+        "Logan Cross",
+        "Stephanie C. Y. Chan",
+        "Davide Paglieri",
+        "Brian Eoff",
+        "Krishna Somandepalli",
+        "Adam Bales",
+        "Matija Franklin",
+        "William A Cunningham",
+        "Sasha Vezhnevets",
+        "Joel Z. Leibo"
+      ],
+      "url": "https://arxiv.org/abs/2612.16981",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16953",
+      "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "published": "2026-12-10T15:40:47Z",
+      "updated": "2026-12-10T15:40:47Z",
+      "authors": [
+        "Vishesh Narayan",
+        "Faizan Wajid",
+        "Ashok Agrawala"
+      ],
+      "url": "https://arxiv.org/abs/2612.16953",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16826",
+      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "published": "2026-12-10T14:25:45Z",
+      "updated": "2026-12-10T14:25:45Z",
+      "authors": [
+        "Nicholas Kluge Corrêa",
+        "Anna Höpfner",
+        "Aniket Sen"
+      ],
+      "url": "https://arxiv.org/abs/2612.16826",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16742",
+      "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+      "published": "2026-12-10T13:19:36Z",
+      "updated": "2026-12-10T13:19:36Z",
+      "authors": [
+        "Jiawei Xin",
+        "Minjie Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.16742",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16525",
+      "title": "M-Claw: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration",
+      "published": "2026-12-10T10:47:44Z",
+      "updated": "2026-12-10T10:47:44Z",
+      "authors": [
+        "Yilun Liu",
+        "Lingqi Miao",
+        "Shimin Tao",
+        "Li Zhang",
+        "Chenxin Liu",
+        "Haofeng Li",
+        "Yuanze Gong",
+        "Miao Zhang",
+        "Chen Liu",
+        "Xiaojun Meng",
+        "Liqun Deng",
+        "Daimeng Wei"
+      ],
+      "url": "https://arxiv.org/abs/2612.16525",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16282",
+      "title": "Validation of Moremi Asabia Agent on the Ethio-CXR Dataset: A Radiologist-Reviewed Diagnostic Accuracy Study",
+      "published": "2026-12-10T07:44:19Z",
+      "updated": "2026-12-10T07:44:19Z",
+      "authors": [
+        "Osman Tanko",
+        "Joshua Opare-Boateng",
+        "Kibrom Haftu",
+        "Ewunate Assaye Kassaw",
+        "Messay Gebrekidan",
+        "Darlington Akogo"
+      ],
+      "url": "https://arxiv.org/abs/2612.16282",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.07644",
+      "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+      "published": "2026-12-04T15:24:39Z",
+      "updated": "2026-12-10T07:41:42Z",
+      "authors": [
+        "Xiaoning Yu",
+        "Lei Liu",
+        "Wuyang Zhang",
+        "Jiahui Huang",
+        "Bin Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.07644",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.25066",
+      "title": "DVBench-v1.0: End-to-End Benchmark for Real-World UVM Design Verification Agents",
+      "published": "2026-11-18T19:10:37Z",
+      "updated": "2026-12-10T07:18:42Z",
+      "authors": [
+        "Jiaru Qian",
+        "Jiawei Li",
+        "Xiaolong Hu",
+        "Zheng Shen",
+        "LiMing Zhao",
+        "Xin Zhang",
+        "Siyuan Jiang",
+        "Yongqiang Wei",
+        "Dong Liu",
+        "Jianyang Li",
+        "Yihua Chen",
+        "Yangxu Liao",
+        "Yuxin Wu",
+        "Jing Liang",
+        "Bin Wen",
+        "Junjie Zhang",
+        "Yongsheng Han",
+        "Yihong Dong",
+        "Ge Li"
+      ],
+      "url": "https://arxiv.org/abs/2611.25066",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.16239",
+      "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+      "published": "2026-12-10T07:00:52Z",
+      "updated": "2026-12-10T07:00:52Z",
+      "authors": [
+        "Zehua Zhang",
+        "Han Zhang",
+        "Shiyuan Wang",
+        "Weilun Liu",
+        "Yifan Yang",
+        "Lanyu Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.16239",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.14080",
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "published": "2026-12-08T23:20:11Z",
+      "updated": "2026-12-10T05:44:18Z",
+      "authors": [
+        "Daniele Comi"
+      ],
+      "url": "https://arxiv.org/abs/2612.14080",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.15861",
+      "title": "Personal Agent Market with Verification",
+      "published": "2026-12-09T22:27:34Z",
+      "updated": "2026-12-09T22:27:34Z",
+      "authors": [
+        "Tong Zhang",
+        "Yijing Peng",
+        "Yun Peng",
+        "Tao Xie"
+      ],
+      "url": "https://arxiv.org/abs/2612.15861",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.15715",
+      "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+      "published": "2026-12-09T19:24:36Z",
+      "updated": "2026-12-09T19:24:36Z",
+      "authors": [
+        "Hyejun Jeong",
+        "Peter Snyder",
+        "Yan Zhu",
+        "Hamed Haddadi",
+        "Ali Shahin Shamsabadi"
+      ],
+      "url": "https://arxiv.org/abs/2612.15715",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.15329",
+      "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+      "published": "2026-12-09T17:17:39Z",
+      "updated": "2026-12-09T17:17:39Z",
+      "authors": [
+        "Martin Bichler",
+        "Philip Hierhager",
+        "Kassian Köck",
+        "Fabian Pieroth"
+      ],
+      "url": "https://arxiv.org/abs/2612.15329",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.15236",
+      "title": "CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures",
+      "published": "2026-12-09T16:20:10Z",
+      "updated": "2026-12-09T16:20:10Z",
+      "authors": [
+        "Zhijian Chen",
+        "Rui Huang",
+        "Antonio De Domenico",
+        "Jingxuan Li",
+        "Mohamed Sana",
+        "Xudong He",
+        "Judith Zhang",
+        "Fengkai Liu",
+        "Nicola Piovesan",
+        "Weiguo Tan",
+        "Xiaoqian Chai",
+        "Zhimeng Zhong"
+      ],
+      "url": "https://arxiv.org/abs/2612.15236",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.15167",
+      "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+      "published": "2026-12-09T15:35:58Z",
+      "updated": "2026-12-09T15:35:58Z",
+      "authors": [
+        "Harini Dandu",
+        "Varun Vankineni"
+      ],
+      "url": "https://arxiv.org/abs/2612.15167",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.13491",
+      "title": "EviRepair: Evidence-Driven Agents for Reliable Vulnerability Repair",
+      "published": "2026-10-09T12:22:43Z",
+      "updated": "2026-12-09T11:59:43Z",
+      "authors": [
+        "Yilian Shi",
+        "Qingyu Liu",
+        "Tianyi Zhou",
+        "Wende Tan",
+        "Chenyang Si",
+        "Yueming Lyu",
+        "Xia Hu",
+        "Dongrui Liu"
+      ],
+      "url": "https://arxiv.org/abs/2610.13491",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.14604",
+      "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
+      "published": "2026-12-09T09:02:42Z",
+      "updated": "2026-12-09T09:02:42Z",
+      "authors": [
+        "Moshe Atlow",
+        "Benjamin Gruenbaum",
+        "Or Itzahary",
+        "Chemi Atlow",
+        "Assaf Natanzon"
+      ],
+      "url": "https://arxiv.org/abs/2612.14604",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.14537",
+      "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+      "published": "2026-12-09T08:10:52Z",
+      "updated": "2026-12-09T08:10:52Z",
+      "authors": [
+        "Manuela Bergau",
+        "Moritz Lange",
+        "Rafet Sifa"
+      ],
+      "url": "https://arxiv.org/abs/2612.14537",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.14480",
+      "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+      "published": "2026-12-09T07:18:21Z",
+      "updated": "2026-12-09T07:18:21Z",
+      "authors": [
+        "Jiayi Tu",
+        "Jindong Tu",
+        "Baofu Han",
+        "Meng Zhang",
+        "Guoqing Li",
+        "Zushuai Xie",
+        "Tinghuan Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.14480",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.12648",
+      "title": "From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing",
+      "published": "2026-12-08T07:39:47Z",
+      "updated": "2026-12-09T04:29:28Z",
+      "authors": [
+        "Yuchen Zhang",
+        "Yuwei Liu",
+        "Yanhao Wang",
+        "Minghua Wang",
+        "Lin Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.12648",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.14258",
+      "title": "Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels",
+      "published": "2026-12-09T03:44:54Z",
+      "updated": "2026-12-09T03:44:54Z",
+      "authors": [
+        "Francois Costa",
+        "Mark Chen",
+        "Merritt Vassallo",
+        "Christos Kozyrakis",
+        "Thomas Bourgeat",
+        "Alex Aiken",
+        "Charly Castes",
+        "Azalia Mirhoseini"
+      ],
+      "url": "https://arxiv.org/abs/2612.14258",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.14019",
+      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+      "published": "2026-12-08T21:54:31Z",
+      "updated": "2026-12-08T21:54:31Z",
+      "authors": [
+        "Yu Mao"
+      ],
+      "url": "https://arxiv.org/abs/2612.14019",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.13974",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "published": "2026-12-08T21:01:45Z",
+      "updated": "2026-12-08T21:01:45Z",
+      "authors": [
+        "Parag Paul",
+        "Saurabh Sarkar",
+        "Avinash Anand",
+        "Eugene Cheng"
+      ],
+      "url": "https://arxiv.org/abs/2612.13974",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.13899",
+      "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+      "published": "2026-12-08T19:25:34Z",
+      "updated": "2026-12-08T19:25:34Z",
+      "authors": [
+        "Zijian Zhang",
+        "Zhen Zeng",
+        "Zhongshu Gu",
+        "Sandeep Pisharody"
+      ],
+      "url": "https://arxiv.org/abs/2612.13899",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.13673",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "published": "2026-12-08T18:53:15Z",
+      "updated": "2026-12-08T18:53:15Z",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "url": "https://arxiv.org/abs/2612.13673",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.00262",
+      "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+      "published": "2026-11-30T19:37:48Z",
+      "updated": "2026-12-08T18:33:09Z",
+      "authors": [
+        "Tianran Hu",
+        "Ben Nguyen",
+        "Jimmy Feng",
+        "Daniel Yue Zhang",
+        "Yuan",
+        "Li",
+        "Mohamed Elfeki",
+        "Guangze Luo",
+        "Kelvin Luu",
+        "Vijay Kalmath",
+        "Veronica Chatrath",
+        "Minglai Yang",
+        "Chen Yang",
+        "Yupin Huang",
+        "Yuan",
+        "Xue"
+      ],
+      "url": "https://arxiv.org/abs/2612.00262",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.13448",
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "published": "2026-12-08T16:15:42Z",
+      "updated": "2026-12-08T16:15:42Z",
+      "authors": [
+        "Mingxuan Li",
+        "Jingbo Zhou",
+        "Le Zhang",
+        "Dejing Dou",
+        "Hua Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.13448",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.13437",
+      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+      "published": "2026-12-08T16:09:03Z",
+      "updated": "2026-12-08T16:09:03Z",
+      "authors": [
+        "Guoshenghui Zhao",
+        "Jinting Liu",
+        "Tan Yu",
+        "Weijie Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.13437",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.13308",
+      "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+      "published": "2026-12-08T14:52:43Z",
+      "updated": "2026-12-08T14:52:43Z",
+      "authors": [
+        "Jason Kao"
+      ],
+      "url": "https://arxiv.org/abs/2612.13308",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.13230",
+      "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
+      "published": "2026-12-08T14:10:41Z",
+      "updated": "2026-12-08T14:10:41Z",
+      "authors": [
+        "Shunan Luo",
+        "Wanqiang Liu",
+        "Yinbo Wang",
+        "He Dai",
+        "Xinhua Long"
+      ],
+      "url": "https://arxiv.org/abs/2612.13230",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2607.11185",
+      "title": "SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL",
+      "published": "2026-07-13T07:32:35Z",
+      "updated": "2026-12-08T13:13:47Z",
+      "authors": [
+        "Bowen Lv",
+        "Xiao Liu",
+        "Yanyu Ren",
+        "Hanyu Lai",
+        "Bohao Jing",
+        "Hanchen Zhang",
+        "Yanxiao Zhao",
+        "Shuntian Yao",
+        "Jie Tang",
+        "Yuxiao Dong"
+      ],
+      "url": "https://arxiv.org/abs/2607.11185",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.13140",
+      "title": "Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research",
+      "published": "2026-12-08T13:13:08Z",
+      "updated": "2026-12-08T13:13:08Z",
+      "authors": [
+        "Meysam Alizadeh",
+        "Nils A. Herrmann",
+        "Mohsen Mosleh",
+        "Fabrizio Gilardi",
+        "Enkelejda Kasneci"
+      ],
+      "url": "https://arxiv.org/abs/2612.13140",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06002",
+      "title": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "published": "2026-12-03T16:17:18Z",
+      "updated": "2026-12-08T10:23:01Z",
+      "authors": [
+        "Wenhao Lu",
+        "Josua Spisak",
+        "Jae Hee Lee",
+        "Stefan Wermter"
+      ],
+      "url": "https://arxiv.org/abs/2612.06002",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.09804",
+      "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+      "published": "2026-12-06T15:15:45Z",
+      "updated": "2026-12-08T07:39:10Z",
+      "authors": [
+        "Chen Han",
+        "Shuangyue Qian",
+        "Yijia Ma",
+        "Bohan Yu",
+        "Jin Tan",
+        "Xijin Tang"
+      ],
+      "url": "https://arxiv.org/abs/2612.09804",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.40700",
+      "title": "AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments",
+      "published": "2026-11-30T08:45:47Z",
+      "updated": "2026-12-08T06:17:35Z",
+      "authors": [
+        "Genliang Zhu",
+        "Ziyuan Wang",
+        "Xiaobo Chen",
+        "Chu Wang"
+      ],
+      "url": "https://arxiv.org/abs/2611.40700",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.32884",
+      "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
+      "published": "2026-11-24T16:17:51Z",
+      "updated": "2026-12-08T06:14:03Z",
+      "authors": [
+        "Richmond Sin Jing Xuan",
+        "Peilin Feng",
+        "Wenbin Wang",
+        "Soujanya Poria"
+      ],
+      "url": "https://arxiv.org/abs/2611.32884",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.24237",
+      "title": "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation",
+      "published": "2026-08-25T08:43:15Z",
+      "updated": "2026-12-08T06:09:17Z",
+      "authors": [
+        "Junyeong Maeng",
+        "Eunsong Kang",
+        "Heung-Il Suk"
+      ],
+      "url": "https://arxiv.org/abs/2608.24237",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.17713",
+      "title": "Cross-View Correspondence Is a Measurement Intervention: Two-Sided Validation for Agent Evaluation and Credit Assignment",
+      "published": "2026-08-18T12:39:21Z",
+      "updated": "2026-12-07T19:21:39Z",
+      "authors": [
+        "Zhen Zhang",
+        "Ahmad Hafez",
+        "Amr Alanwar"
+      ],
+      "url": "https://arxiv.org/abs/2608.17713",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.11614",
+      "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+      "published": "2026-12-07T18:18:53Z",
+      "updated": "2026-12-07T18:18:53Z",
+      "authors": [
+        "Jinmyeong An",
+        "Solee Im",
+        "Seonjeong Hwang"
+      ],
+      "url": "https://arxiv.org/abs/2612.11614",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.11607",
+      "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+      "published": "2026-12-07T18:12:18Z",
+      "updated": "2026-12-07T18:12:18Z",
+      "authors": [
+        "Xavier Bellekens"
+      ],
+      "url": "https://arxiv.org/abs/2612.11607",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2605.24247",
+      "title": "Improving Labeling Consistency with Detailed Constitutional Definitions and AI-Driven Evaluation",
+      "published": "2026-05-22T21:52:12Z",
+      "updated": "2026-12-07T17:40:23Z",
+      "authors": [
+        "Konstantin Berlin",
+        "Adam Swanda"
+      ],
+      "url": "https://arxiv.org/abs/2605.24247",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.11456",
+      "title": "Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems",
+      "published": "2026-12-07T16:46:44Z",
+      "updated": "2026-12-07T16:46:44Z",
+      "authors": [
+        "Samrendra Roy",
+        "Yoon Pyo Lee",
+        "Kazuma Kobayashi",
+        "Souvik Chakraborty",
+        "Syed Bahauddin Alam"
+      ],
+      "url": "https://arxiv.org/abs/2612.11456",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.11350",
+      "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+      "published": "2026-12-07T15:54:42Z",
+      "updated": "2026-12-07T15:54:42Z",
+      "authors": [
+        "Doha Nam",
+        "Yihan Yang",
+        "Chenyuan Yang",
+        "Lingming Zhang",
+        "Yiling Lou"
+      ],
+      "url": "https://arxiv.org/abs/2612.11350",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.11019",
+      "title": "CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring",
+      "published": "2026-12-07T13:07:51Z",
+      "updated": "2026-12-07T13:07:51Z",
+      "authors": [
+        "Wenkai Chen",
+        "Tianshu Li",
+        "Wenyong Huang",
+        "Yichun Yin",
+        "Lifeng Shang",
+        "Chengwei Qin"
+      ],
+      "url": "https://arxiv.org/abs/2612.11019",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.02670",
+      "title": "The Hardening Tax: Policy-Graded Evaluation of Coding Agents under Enterprise Security Constraints",
+      "published": "2026-08-02T14:26:12Z",
+      "updated": "2026-12-07T12:12:34Z",
+      "authors": [
+        "Yair Amar",
+        "Dotan Davidovich",
+        "Hai Rozencwajg",
+        "Or Hiltch",
+        "Ravid Shwartz Ziv"
+      ],
+      "url": "https://arxiv.org/abs/2608.02670",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.11854",
+      "title": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+      "published": "2026-12-07T10:35:59Z",
+      "updated": "2026-12-07T10:35:59Z",
+      "authors": [
+        "Ajitabh Kumar"
+      ],
+      "url": "https://arxiv.org/abs/2612.11854",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.10794",
+      "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+      "published": "2026-12-07T10:32:32Z",
+      "updated": "2026-12-07T10:32:32Z",
+      "authors": [
+        "Sujoy Nath",
+        "Aswini Kumar",
+        "Archana Yadav",
+        "Akshay Nambi",
+        "Tanmoy Chakraborty"
+      ],
+      "url": "https://arxiv.org/abs/2612.10794",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.31972",
+      "title": "Reproducible Evaluation as the Substrate for Safe Prompt Compression in Production Agents",
+      "published": "2026-10-22T22:24:35Z",
+      "updated": "2026-12-07T09:01:17Z",
+      "authors": [
+        "Prabal Vashisht",
+        "Zheng Hu",
+        "Ying Yang"
+      ],
+      "url": "https://arxiv.org/abs/2610.31972",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.10624",
+      "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+      "published": "2026-12-07T08:52:58Z",
+      "updated": "2026-12-07T08:52:58Z",
+      "authors": [
+        "Xiaohai Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.10624",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.10600",
+      "title": "Translating Editorial Requirements into Traceable Architecture: Toward a Structurally Robust and Verification-Aware Agentic News Pipeline",
+      "published": "2026-12-07T08:28:30Z",
+      "updated": "2026-12-07T08:28:30Z",
+      "authors": [
+        "Ziyuan Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.10600",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2606.02754",
+      "title": "$Ψ$-Bench: Evaluating Persona-Sensitive Influencing in Persuasive Dialogues",
+      "published": "2026-06-01T18:20:27Z",
+      "updated": "2026-12-07T05:18:36Z",
+      "authors": [
+        "Peixuan Han",
+        "Hongyi Du",
+        "Jiayu Liu",
+        "Yihang Sun",
+        "Yutong Liu",
+        "Jiaxuan You"
+      ],
+      "url": "https://arxiv.org/abs/2606.02754",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2604.12258",
+      "title": "Agentic AI Framework for Hypothesis-to-Report Clinical Research via Indirect and Secure Data Access",
+      "published": "2026-04-14T04:22:44Z",
+      "updated": "2026-12-07T05:13:25Z",
+      "authors": [
+        "Taehun Kim",
+        "Hyeryun Park",
+        "Yushin Lee",
+        "Kyungsang Kim",
+        "Hyung-Chul Lee"
+      ],
+      "url": "https://arxiv.org/abs/2604.12258",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.10222",
+      "title": "Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes",
+      "published": "2026-12-07T02:40:32Z",
+      "updated": "2026-12-07T02:40:32Z",
+      "authors": [
+        "Bin Liu",
+        "Yilei Wang",
+        "Yifeng Lu",
+        "Yingchao Li",
+        "Xiaoyu Li",
+        "Yuanpu Ding",
+        "Jun Guo"
+      ],
+      "url": "https://arxiv.org/abs/2612.10222",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.10171",
+      "title": "AI Containment: A Systems Security Perspective",
+      "published": "2026-12-07T01:33:57Z",
+      "updated": "2026-12-07T01:33:57Z",
+      "authors": [
+        "Meenatchi Sundaram Muthu Selva Annamalai",
+        "Jonas Guan",
+        "Tom Blanchard",
+        "Guozhen Ding",
+        "Kelvin Yuxiang Huang",
+        "Hengrui Jia",
+        "Kexin Li",
+        "Yixuan Tang",
+        "Yuqin Yan",
+        "Zixu Zhou",
+        "Ilya Grishchenko",
+        "David Lie",
+        "Thomas Ristenpart",
+        "Gururaj Saileshwar",
+        "Nicolas Papernot"
+      ],
+      "url": "https://arxiv.org/abs/2612.10171",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.10165",
+      "title": "Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild",
+      "published": "2026-12-07T01:21:56Z",
+      "updated": "2026-12-07T01:21:56Z",
+      "authors": [
+        "Shigang Ou",
+        "Mingjun Xu",
+        "Linfeng Zhang",
+        "Tianhan Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.10165",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.10099",
+      "title": "Effort Reallocation in Self-Verifying LLM Agent Teams",
+      "published": "2026-12-06T23:23:15Z",
+      "updated": "2026-12-06T23:23:15Z",
+      "authors": [
+        "Ömer Bıçakcıoğlu",
+        "Mehmet M. Dalkilic",
+        "Hasan Kurban"
+      ],
+      "url": "https://arxiv.org/abs/2612.10099",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04376",
+      "title": "Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26",
+      "published": "2026-11-25T15:52:14Z",
+      "updated": "2026-12-06T21:27:41Z",
+      "authors": [
+        "Tianxiang Lu"
+      ],
+      "url": "https://arxiv.org/abs/2612.04376",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.15521",
+      "title": "DecArena: Evaluating Large-Scale Decentralized Multi-Agent Collaboration",
+      "published": "2026-11-11T14:13:26Z",
+      "updated": "2026-12-06T21:27:29Z",
+      "authors": [
+        "Jiali Cheng",
+        "Oleg Rokhlenko",
+        "Joo-Kyung Kim",
+        "Hadi Amiri",
+        "Xingzhi Guo"
+      ],
+      "url": "https://arxiv.org/abs/2611.15521",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.09954",
+      "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+      "published": "2026-12-06T19:02:56Z",
+      "updated": "2026-12-06T19:02:56Z",
+      "authors": [
+        "Achu Menon",
+        "Rishi Jha",
+        "Ning Yang",
+        "David Lindner"
+      ],
+      "url": "https://arxiv.org/abs/2612.09954",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2607.27937",
+      "title": "From Scoring to Acting: Outcome-Verified Comparative Self-Distillation for LLM Agents",
+      "published": "2026-07-30T09:47:58Z",
+      "updated": "2026-12-06T13:28:12Z",
+      "authors": [
+        "Xu Xia",
+        "Jinghua Piao",
+        "Min Yang",
+        "Jiaju Chen",
+        "Xiaochong Lan",
+        "Yong Li"
+      ],
+      "url": "https://arxiv.org/abs/2607.27937",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.09685",
+      "title": "Evaluating Large Language Model Agent Decisions on Cyberattacks versus Authorized Maintenance",
+      "published": "2026-12-06T12:37:41Z",
+      "updated": "2026-12-06T12:37:41Z",
+      "authors": [
+        "Nikita Logachev"
+      ],
+      "url": "https://arxiv.org/abs/2612.09685",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2602.22953",
+      "title": "General Agent Evaluation",
+      "published": "2026-02-26T12:48:02Z",
+      "updated": "2026-12-06T10:29:03Z",
+      "authors": [
+        "Elron Bandel",
+        "Asaf Yehudai",
+        "Lilach Eden",
+        "Yehoshua Sagron",
+        "Yotam Perlitz",
+        "Elad Venezian",
+        "Natalia Razinkov",
+        "Natan Ergas",
+        "Shlomit Shachor Ifergan",
+        "Segev Shlomov",
+        "Michal Jacovi",
+        "Leshem Choshen",
+        "Liat Ein-Dor",
+        "Yoav Katz",
+        "Michal Shmueli-Scheuer"
+      ],
+      "url": "https://arxiv.org/abs/2602.22953",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.09581",
+      "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+      "published": "2026-12-06T10:02:15Z",
+      "updated": "2026-12-06T10:02:15Z",
+      "authors": [
+        "Shuyang Xie",
+        "Shuxiao Xie",
+        "Feng Zhu",
+        "Wan Xu",
+        "Wangmeng Zuo"
+      ],
+      "url": "https://arxiv.org/abs/2612.09581",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.09567",
+      "title": "Reproducible but Not Robust: An Empirical Study of Open-Source RTL-to-GDS Flows",
+      "published": "2026-12-06T09:45:20Z",
+      "updated": "2026-12-06T09:45:20Z",
+      "authors": [
+        "Christian Pilato"
+      ],
+      "url": "https://arxiv.org/abs/2612.09567",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.03431",
+      "title": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA",
+      "published": "2026-12-02T08:57:55Z",
+      "updated": "2026-12-06T03:05:33Z",
+      "authors": [
+        "Mayur Kubavat",
+        "Milan Kubavat",
+        "Yash Kubavat"
+      ],
+      "url": "https://arxiv.org/abs/2612.03431",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.18697",
+      "title": "HAIG: Human--AI Interpretation Gap in Agent Security",
+      "published": "2026-12-06T00:50:27Z",
+      "updated": "2026-12-06T00:50:27Z",
+      "authors": [
+        "Kazumasa Omote"
+      ],
+      "url": "https://arxiv.org/abs/2612.18697",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.11837",
+      "title": "Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA",
+      "published": "2026-12-05T19:42:29Z",
+      "updated": "2026-12-05T19:42:29Z",
+      "authors": [
+        "Muhammad Waseem",
+        "Anmol Wajid",
+        "Zheying Zhang",
+        "Kalle Kulonen",
+        "Mateen Abbasi",
+        "Viljami Järvinen",
+        "Tommi Mikkonen",
+        "Pekka Abrahamsson"
+      ],
+      "url": "https://arxiv.org/abs/2612.11837",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2606.20529",
+      "title": "LedgerAgent: Tracking Observations and Verifying Actions for Tool-Calling Language Agents",
+      "published": "2026-06-18T17:41:56Z",
+      "updated": "2026-12-05T17:28:04Z",
+      "authors": [
+        "Md Nayem Uddin",
+        "Amir Saeidi",
+        "Gengyu Wang",
+        "Eduardo Blanco",
+        "Chitta Baral"
+      ],
+      "url": "https://arxiv.org/abs/2606.20529",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.09006",
+      "title": "MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration",
+      "published": "2026-12-05T16:12:30Z",
+      "updated": "2026-12-05T16:12:30Z",
+      "authors": [
+        "Liguang Liu",
+        "Daoyuan Li",
+        "Jiawen Kang",
+        "Zuyuan Yang",
+        "Xiaohuan Li",
+        "Shengli Xie"
+      ],
+      "url": "https://arxiv.org/abs/2612.09006",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08860",
+      "title": "Vigil: Automating Symbolic Verification for Mobile GUI Agents",
+      "published": "2026-12-05T13:03:23Z",
+      "updated": "2026-12-05T13:03:23Z",
+      "authors": [
+        "Luca Jiang-Tao Yu",
+        "Daqian Ding",
+        "Zhixiong Niu",
+        "Yiming Qiu",
+        "Chenshu Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.08860",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08834",
+      "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+      "published": "2026-12-05T12:26:30Z",
+      "updated": "2026-12-05T12:26:30Z",
+      "authors": [
+        "Deying Song",
+        "Xueying Ding"
+      ],
+      "url": "https://arxiv.org/abs/2612.08834",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08779",
+      "title": "ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts",
+      "published": "2026-12-05T11:01:54Z",
+      "updated": "2026-12-05T11:01:54Z",
+      "authors": [
+        "Bo Yang",
+        "Jingzhou Zhu",
+        "Yuheng Jin",
+        "Ji Zhang",
+        "Rong Fan",
+        "Fengyuan Xu",
+        "Sheng Zhong"
+      ],
+      "url": "https://arxiv.org/abs/2612.08779",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08735",
+      "title": "When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization",
+      "published": "2026-12-05T09:56:40Z",
+      "updated": "2026-12-05T09:56:40Z",
+      "authors": [
+        "Sukwon Yun",
+        "Xiaojian Chen",
+        "Su-In Lee"
+      ],
+      "url": "https://arxiv.org/abs/2612.08735",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.34400",
+      "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
+      "published": "2026-11-25T14:00:22Z",
+      "updated": "2026-12-05T09:39:08Z",
+      "authors": [
+        "Wei Chen",
+        "Xiaodong Lu",
+        "Weihao Shen",
+        "Gongxun Li",
+        "Xingyu Guo",
+        "Qihang Sun",
+        "Fuwei Zhang",
+        "Zhao Zhang",
+        "Yikun Ban",
+        "Shuang Li",
+        "Deqing Wang",
+        "Fuzhen Zhuang"
+      ],
+      "url": "https://arxiv.org/abs/2611.34400",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2604.16548",
+      "title": "A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle",
+      "published": "2026-04-17T06:28:22Z",
+      "updated": "2026-12-05T09:37:50Z",
+      "authors": [
+        "Zehao Lin",
+        "Xixuan Hao",
+        "Renyu Fu",
+        "Shaobo Cui",
+        "Kai Chen",
+        "Chunyu Li",
+        "Zhiyu Li",
+        "Feiyu Xiong"
+      ],
+      "url": "https://arxiv.org/abs/2604.16548",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08633",
+      "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
+      "published": "2026-12-05T06:54:19Z",
+      "updated": "2026-12-05T06:54:19Z",
+      "authors": [
+        "Sai Hari Krishnan Gopikrishnan"
+      ],
+      "url": "https://arxiv.org/abs/2612.08633",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08592",
+      "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+      "published": "2026-12-05T05:40:41Z",
+      "updated": "2026-12-05T05:40:41Z",
+      "authors": [
+        "Yang Luo",
+        "Wu Xin",
+        "Yahui Zhao",
+        "Zhangti Li",
+        "Jing Fan",
+        "Rui Yang",
+        "Zhonghai Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.08592",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.27977",
+      "title": "LiveUIBench: Evaluating Agent as App Workflows",
+      "published": "2026-10-20T10:20:00Z",
+      "updated": "2026-12-05T01:56:35Z",
+      "authors": [
+        "Tong Zhang",
+        "Yuxuan Cheng",
+        "Ruimin Zhang",
+        "Yun Peng",
+        "Tao Xie"
+      ],
+      "url": "https://arxiv.org/abs/2610.27977",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08363",
+      "title": "Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security",
+      "published": "2026-12-04T22:10:42Z",
+      "updated": "2026-12-04T22:10:42Z",
+      "authors": [
+        "Anna Bertiger",
+        "Beth Bell",
+        "Bobby Filar"
+      ],
+      "url": "https://arxiv.org/abs/2612.08363",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2511.16708",
+      "title": "Do Specialist Agents Help Code Verifiers? An Execution-Grounded Re-Evaluation of Multi-Agent Code Verification",
+      "published": "2025-11-20T03:40:27Z",
+      "updated": "2026-12-04T20:08:00Z",
+      "authors": [
+        "Shreshth Rajan"
+      ],
+      "url": "https://arxiv.org/abs/2511.16708",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08264",
+      "title": "Evaluating language agents on exact restatements of structural optimization benchmarks",
+      "published": "2026-12-04T20:04:03Z",
+      "updated": "2026-12-04T20:04:03Z",
+      "authors": [
+        "Shaoliang Yang",
+        "Jun Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.08264",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.07937",
+      "title": "The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation",
+      "published": "2026-12-04T18:37:36Z",
+      "updated": "2026-12-04T18:37:36Z",
+      "authors": [
+        "Julius Vetter"
+      ],
+      "url": "https://arxiv.org/abs/2612.07937",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2605.22102",
+      "title": "ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling",
+      "published": "2026-05-21T07:38:44Z",
+      "updated": "2026-12-04T18:35:48Z",
+      "authors": [
+        "Woomin Song",
+        "Beomjun Kim",
+        "Daewon Choi",
+        "Sai Muralidhar Jayanthi",
+        "Saket Dingliwal",
+        "Jinwoo Shin",
+        "Aram Galstyan"
+      ],
+      "url": "https://arxiv.org/abs/2605.22102",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.07806",
+      "title": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
+      "published": "2026-12-04T16:55:49Z",
+      "updated": "2026-12-04T16:55:49Z",
+      "authors": [
+        "Felix Härer"
+      ],
+      "url": "https://arxiv.org/abs/2612.07806",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.07780",
+      "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+      "published": "2026-12-04T16:41:37Z",
+      "updated": "2026-12-04T16:41:37Z",
+      "authors": [
+        "Satwik Ram Kodandaram",
+        "Monalika Padma Reddy",
+        "Xiaojun Bi",
+        "Jiawei Zhou",
+        "IV Ramakrishnan",
+        "Vikas Ashok"
+      ],
+      "url": "https://arxiv.org/abs/2612.07780",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2608.21049",
+      "title": "$Z^2$-ACT: End-to-End Verifiable Agentic Intent Control for Open 6G RAN",
+      "published": "2026-08-21T12:44:03Z",
+      "updated": "2026-12-04T16:05:34Z",
+      "authors": [
+        "Sunder Ali Khowaja",
+        "Kapal Dev",
+        "George C. Alexandropoulos"
+      ],
+      "url": "https://arxiv.org/abs/2608.21049",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.11506",
+      "title": "On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents (Extended Version)",
+      "published": "2026-11-08T17:20:48Z",
+      "updated": "2026-12-04T14:36:31Z",
+      "authors": [
+        "Brijesh Dongol"
+      ],
+      "url": "https://arxiv.org/abs/2611.11506",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.07527",
+      "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+      "published": "2026-12-04T14:11:53Z",
+      "updated": "2026-12-04T14:11:53Z",
+      "authors": [
+        "Alejandro de la Fuente Cuesta",
+        "Martín García Ortiz",
+        "Alex Casadevall Bover",
+        "Laia Castro Herrero",
+        "Rupert Kiddle",
+        "Paula Szewach",
+        "Itzá Camacho-de Domingo",
+        "Andreu Casas"
+      ],
+      "url": "https://arxiv.org/abs/2612.07527",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.07455",
+      "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+      "published": "2026-12-04T13:23:52Z",
+      "updated": "2026-12-04T13:23:52Z",
+      "authors": [
+        "Guangyuan Wang",
+        "Wei Deng",
+        "Langlin Wan",
+        "Yinling Zhang",
+        "Shilong Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.07455",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.07105",
+      "title": "UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments",
+      "published": "2026-12-04T08:57:29Z",
+      "updated": "2026-12-04T08:57:29Z",
+      "authors": [
+        "Tien Anh Nguyen",
+        "Mohammed Eunus Ali",
+        "Muhammad Aamir Cheema",
+        "Tanzima Hashem",
+        "Md Rizwan Parvez"
+      ],
+      "url": "https://arxiv.org/abs/2612.07105",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06972",
+      "title": "What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents",
+      "published": "2026-12-04T06:59:55Z",
+      "updated": "2026-12-04T06:59:55Z",
+      "authors": [
+        "Bin Zeng",
+        "Ruoyu Chen",
+        "Xianghao Jiao",
+        "Wei Wang",
+        "Shangquan Sun",
+        "Sanyi Zhang",
+        "Shiming Liu",
+        "Qunli Zhang",
+        "Zhanjie Song",
+        "Xiaochun Cao"
+      ],
+      "url": "https://arxiv.org/abs/2612.06972",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06954",
+      "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
+      "published": "2026-12-04T06:40:01Z",
+      "updated": "2026-12-04T06:40:01Z",
+      "authors": [
+        "Herman Wandabwa",
+        "Arun K Lenin",
+        "Julian Garratt",
+        "Shaila Pervin",
+        "Ruth A. Oliver",
+        "Issac Liu",
+        "Shivam Bansal"
+      ],
+      "url": "https://arxiv.org/abs/2612.06954",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06948",
+      "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+      "published": "2026-12-04T06:32:01Z",
+      "updated": "2026-12-04T06:32:01Z",
+      "authors": [
+        "Antony Samuel",
+        "Vignesh Kumar Kembu",
+        "Antonino Nocera",
+        "Vinod P"
+      ],
+      "url": "https://arxiv.org/abs/2612.06948",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2506.14477",
+      "title": "GUI-Robust: A Comprehensive Dataset for Testing GUI Agent Robustness in Real-World Anomalies",
+      "published": "2025-06-17T12:50:35Z",
+      "updated": "2026-12-04T06:24:42Z",
+      "authors": [
+        "Jingqi Yang",
+        "Zhilong Song",
+        "Jiawei Chen",
+        "Mingli Song",
+        "Sheng Zhou",
+        "Linjun Sun",
+        "Xiaogang Ouyang",
+        "Chun Chen",
+        "Can Wang"
+      ],
+      "url": "https://arxiv.org/abs/2506.14477",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06884",
+      "title": "Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+      "published": "2026-12-04T05:11:31Z",
+      "updated": "2026-12-04T05:11:31Z",
+      "authors": [
+        "Shun Cao"
+      ],
+      "url": "https://arxiv.org/abs/2612.06884",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.02298",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "published": "2026-12-01T17:43:32Z",
+      "updated": "2026-12-04T05:03:51Z",
+      "authors": [
+        "Chenting Xu",
+        "Chuang Peng",
+        "Zilin Guo",
+        "Qiang Lin",
+        "Yichen Liu",
+        "Tiankuo Yao",
+        "Mingqian Li",
+        "Zheng Ma",
+        "Zehuan Wu",
+        "Lewei Lu",
+        "Dan Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.02298",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06726",
+      "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+      "published": "2026-12-04T02:31:21Z",
+      "updated": "2026-12-04T02:31:21Z",
+      "authors": [
+        "Chi Liu",
+        "Xin Chen",
+        "Yuchuan Weng",
+        "Fangbo Tu",
+        "Srinivasan Manoharan"
+      ],
+      "url": "https://arxiv.org/abs/2612.06726",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.36559",
+      "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+      "published": "2026-11-26T18:55:06Z",
+      "updated": "2026-12-03T18:57:11Z",
+      "authors": [
+        "Amine Lbath",
+        "Aurelien Delaitre",
+        "Vadim Okun",
+        "Massih-Reza Amini"
+      ],
+      "url": "https://arxiv.org/abs/2611.36559",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.24892",
+      "title": "On Evaluating User Simulators for Interactive Agents",
+      "published": "2026-11-18T18:34:23Z",
+      "updated": "2026-12-03T18:47:02Z",
+      "authors": [
+        "Hengguang Zhou",
+        "I-Hung Hsu",
+        "Li Chen",
+        "Priyanshi Shrivastava",
+        "Anastasios Angelopoulos",
+        "Wei-Lin Chiang",
+        "Ion Stoica",
+        "Cho-Jui Hsieh"
+      ],
+      "url": "https://arxiv.org/abs/2611.24892",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2602.08009",
+      "title": "Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective",
+      "published": "2026-02-08T15:26:02Z",
+      "updated": "2026-12-03T16:36:42Z",
+      "authors": [
+        "Rui Li",
+        "Zeyu Zhang",
+        "Xiaohe Bo",
+        "Quanyu Dai",
+        "Chaozhuo Li",
+        "Feng Wen",
+        "Xu Chen"
+      ],
+      "url": "https://arxiv.org/abs/2602.08009",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.00729",
+      "title": "AGENTCAP: Capability-Based Runtime Authorization for Secure LLM Agent Execution",
+      "published": "2026-10-31T08:13:11Z",
+      "updated": "2026-12-03T16:16:46Z",
+      "authors": [
+        "Aravinda Kashyap Kabbinamakki Suresh",
+        "Peng Gao"
+      ],
+      "url": "https://arxiv.org/abs/2611.00729",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.37679",
+      "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+      "published": "2026-11-27T16:13:18Z",
+      "updated": "2026-12-03T15:47:51Z",
+      "authors": [
+        "Kaili Wang",
+        "Ben Stoffelen",
+        "Alejandra Lopez de Aberasturi Gomez",
+        "Diederik M. Roijers",
+        "Ludovic Denoyer",
+        "Joyjit Kundu"
+      ],
+      "url": "https://arxiv.org/abs/2611.37679",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2607.29549",
+      "title": "AMTFV: Agentic Mathematical Tool-Flow Verification for LLM Self-Correction",
+      "published": "2026-07-31T15:42:00Z",
+      "updated": "2026-12-03T15:22:40Z",
+      "authors": [
+        "Rui Zou",
+        "Yutao Zhu",
+        "Mengqi Wei",
+        "Ji-Rong Wen"
+      ],
+      "url": "https://arxiv.org/abs/2607.29549",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.05893",
+      "title": "Diagnosing State Validity in Agent-Generated Code",
+      "published": "2026-12-03T15:17:55Z",
+      "updated": "2026-12-03T15:17:55Z",
+      "authors": [
+        "Abhishek Kaushik",
+        "Jordan Feldstein",
+        "Dalila Pîrvu",
+        "Krishnendu Ray",
+        "Leo Tsourides"
+      ],
+      "url": "https://arxiv.org/abs/2612.05893",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2604.11304",
+      "title": "BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows",
+      "published": "2026-04-13T11:02:32Z",
+      "updated": "2026-12-03T14:30:03Z",
+      "authors": [
+        "Elaine Lau",
+        "Markus Dücker",
+        "Ronak Chaudhary",
+        "Hui Wen Goh",
+        "Rosemary Wei",
+        "Vaibhav Kumar",
+        "Saed Qunbar",
+        "Guram Gogia",
+        "Yi Liu",
+        "Scott Millslagle",
+        "Nasim Borazjanizadeh",
+        "Ulyana Tkachenko",
+        "Samuel Eshun Danquah",
+        "Collin Schweiker",
+        "Vijay Karumathil",
+        "Asrith Devalaraju",
+        "Varsha Sandadi",
+        "Haemi Nam",
+        "Punit Arani",
+        "Ray Epps",
+        "Abdullah Arif",
+        "Sahil Bhaiwala",
+        "Curtis Northcutt",
+        "Skyler Wang",
+        "Anish Athalye",
+        "Jonas Mueller",
+        "Francisco Guzmán"
+      ],
+      "url": "https://arxiv.org/abs/2604.11304",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.05659",
+      "title": "Trace-Aligned Diagnostics for Agentic AI Pipelines",
+      "published": "2026-12-03T13:16:42Z",
+      "updated": "2026-12-03T13:16:42Z",
+      "authors": [
+        "Anastasios Koukas",
+        "Laura Maruster",
+        "Shaina Raza",
+        "Christos Emmanouilidis"
+      ],
+      "url": "https://arxiv.org/abs/2612.05659",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.33605",
+      "title": "The Detour Is the Danger: Workflow Security Downgrades in LLM Agent Recovery",
+      "published": "2026-11-25T01:23:57Z",
+      "updated": "2026-12-03T13:03:12Z",
+      "authors": [
+        "Boyang Ma",
+        "Jinku Li",
+        "Hao Wu",
+        "Sheng Gao",
+        "Man Zhou",
+        "Minghui Xu",
+        "Yue Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2611.33605",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.05633",
+      "title": "An Evaluation Framework for Agentic AI in Manufacturing Standard Operation and Maintenance Procedures",
+      "published": "2026-12-03T13:01:39Z",
+      "updated": "2026-12-03T13:01:39Z",
+      "authors": [
+        "Anastasios Koukas",
+        "Shaina Raza",
+        "Laura Maruster",
+        "Christos Emmanouilidis"
+      ],
+      "url": "https://arxiv.org/abs/2612.05633",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.19384",
+      "title": "MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation",
+      "published": "2026-10-14T01:30:03Z",
+      "updated": "2026-12-03T12:57:13Z",
+      "authors": [
+        "Benlei Cui",
+        "Yuke Wang",
+        "Shen Pang",
+        "Xuemei Dong",
+        "Longtao Huang",
+        "Hui Xue",
+        "Yuwen Zhai",
+        "Junjie Li",
+        "Jingqun Tang",
+        "Haiwen Hong"
+      ],
+      "url": "https://arxiv.org/abs/2610.19384",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.05459",
+      "title": "Evaluating Enterprise Agents From the Traces They Leave",
+      "published": "2026-12-03T10:50:43Z",
+      "updated": "2026-12-03T10:50:43Z",
+      "authors": [
+        "Lorenzo Antonelli",
+        "Negar Arabzadeh",
+        "Mert Cemri",
+        "Andrea Ermellino",
+        "Emmanuele Lacavalla",
+        "Leonardo Martini",
+        "Andrea Rossi",
+        "Stella Rubini",
+        "Fabrizio Silvestri",
+        "Gabriele Tolomei",
+        "Fabian Triefenbach",
+        "Shuyi Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.05459",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.08668",
+      "title": "Semantic Behavioral Watermarking: Paraphrase-Robust and Forgery-Resistant Provenance for LLM Agents",
+      "published": "2026-10-06T16:50:42Z",
+      "updated": "2026-12-03T09:59:04Z",
+      "authors": [
+        "Suxin Ji",
+        "Hungtao Wan",
+        "Shaoxuan Chen",
+        "An Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2610.08668",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.03697",
+      "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+      "published": "2026-12-02T12:04:10Z",
+      "updated": "2026-12-03T09:21:37Z",
+      "authors": [
+        "Gurjot Singh",
+        "Shreyas Mahajan",
+        "Ishpuneet Singh",
+        "Maninder Singh"
+      ],
+      "url": "https://arxiv.org/abs/2612.03697",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.05236",
+      "title": "Risk-Aware Decision-Making in LLM Agents: Evaluating Abstention, Verification, and Evidence Freshness",
+      "published": "2026-12-03T08:30:26Z",
+      "updated": "2026-12-03T08:30:26Z",
+      "authors": [
+        "Hamed Razavi"
+      ],
+      "url": "https://arxiv.org/abs/2612.05236",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.05202",
+      "title": "A General-Purpose Policy and Enforcement Layer for Secure Agent Tool Calls",
+      "published": "2026-12-03T08:12:40Z",
+      "updated": "2026-12-03T08:12:40Z",
+      "authors": [
+        "Shincheol Lee",
+        "Chansu Han",
+        "Takeshi Takahashi"
+      ],
+      "url": "https://arxiv.org/abs/2612.05202",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04978",
+      "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+      "published": "2026-12-03T04:48:21Z",
+      "updated": "2026-12-03T04:48:21Z",
+      "authors": [
+        "Simran Kaur",
+        "Evan Becker",
+        "Benjamin Bowman",
+        "Aditya Golatkar",
+        "Alessandro Achille",
+        "Wei Xia",
+        "Stefano Soatto"
+      ],
+      "url": "https://arxiv.org/abs/2612.04978",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06371",
+      "title": "Cryptography for Secure Cooperation among AI Agents",
+      "published": "2026-12-03T03:37:23Z",
+      "updated": "2026-12-03T03:37:23Z",
+      "authors": [
+        "Elette Boyle",
+        "Adam Tauman Kalai",
+        "Yael Tauman Kalai"
+      ],
+      "url": "https://arxiv.org/abs/2612.06371",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.15994",
+      "title": "Toward Evidence-Informed LLM Selection for Generative Agent-Based Models: Evaluating Behavioral Relationships in Epidemiology",
+      "published": "2026-10-11T23:48:02Z",
+      "updated": "2026-12-03T02:27:50Z",
+      "authors": [
+        "Sophia Mao",
+        "Keshav Gandhi",
+        "Alexander Gutfraind"
+      ],
+      "url": "https://arxiv.org/abs/2610.15994",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04803",
+      "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation",
+      "published": "2026-12-03T01:34:56Z",
+      "updated": "2026-12-03T01:34:56Z",
+      "authors": [
+        "You Liu",
+        "Quanchao Lu"
+      ],
+      "url": "https://arxiv.org/abs/2612.04803",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.06370",
+      "title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
+      "published": "2026-12-02T21:55:34Z",
+      "updated": "2026-12-02T21:55:34Z",
+      "authors": [
+        "Alexandra Maxwell",
+        "Robin Rheem",
+        "Mona Wang",
+        "Benjamin Mixon-Baca",
+        "Tianneng Shi",
+        "Jeffrey Knockel",
+        "Ali Aldakheel",
+        "Basel Alomair",
+        "Prateek Mittal",
+        "Dawn Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.06370",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04609",
+      "title": "The Agent Amendments: Repairing exams for trustworthy evaluation",
+      "published": "2026-12-02T20:40:08Z",
+      "updated": "2026-12-02T20:40:08Z",
+      "authors": [
+        "Matthew Hull",
+        "Alex Greenhalgh",
+        "Jonathan Bodea",
+        "Aeree Cho",
+        "ShengYun Peng",
+        "Ali Payani",
+        "Duen Horng Chau"
+      ],
+      "url": "https://arxiv.org/abs/2612.04609",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04598",
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "published": "2026-12-02T20:21:39Z",
+      "updated": "2026-12-02T20:21:39Z",
+      "authors": [
+        "Gardenia Liu",
+        "Yi-Hao Peng",
+        "Kamryn Ohly",
+        "Oliver Johansson",
+        "Hileamlak Yitayew",
+        "Jaden Zhang",
+        "Grace Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.04598",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04274",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "published": "2026-12-02T18:13:56Z",
+      "updated": "2026-12-02T18:13:56Z",
+      "authors": [
+        "Xiaobo Chen",
+        "Genliang Zhu",
+        "Ziyuan Wang",
+        "Chu Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.04274",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04118",
+      "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems",
+      "published": "2026-12-02T16:30:43Z",
+      "updated": "2026-12-02T16:30:43Z",
+      "authors": [
+        "Sergey Zeltyn",
+        "Iftach Shoham",
+        "Dany Moshkovich",
+        "Ido Levy",
+        "Inna Skarbovsky",
+        "Roy Abitbol",
+        "Segev Shlomov"
+      ],
+      "url": "https://arxiv.org/abs/2612.04118",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2603.09192",
+      "title": "Explainable Innovation Engine: Dual-Tree Agent-RAG with Methods-as-Nodes and Verifiable Write-Back",
+      "published": "2026-03-10T05:04:28Z",
+      "updated": "2026-12-02T16:29:24Z",
+      "authors": [
+        "Renwei Meng"
+      ],
+      "url": "https://arxiv.org/abs/2603.09192",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04095",
+      "title": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
+      "published": "2026-12-02T16:17:26Z",
+      "updated": "2026-12-02T16:17:26Z",
+      "authors": [
+        "Shara Bhuiyan",
+        "Dhruv Padam Kumar",
+        "Lalana Kagal",
+        "Karuna P Joshi",
+        "Tim Finin",
+        "Anupam Joshi"
+      ],
+      "url": "https://arxiv.org/abs/2612.04095",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.02779",
+      "title": "GenDB-V: AI-Generated and Formally Verified Database Systems",
+      "published": "2026-11-02T08:56:44Z",
+      "updated": "2026-12-02T16:08:56Z",
+      "authors": [
+        "Jiale Lao",
+        "Immanuel Trummer"
+      ],
+      "url": "https://arxiv.org/abs/2611.02779",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.03971",
+      "title": "Toward Information-Aware and Verifiable Agentic Systems for Software Engineering",
+      "published": "2026-12-02T15:04:33Z",
+      "updated": "2026-12-02T15:04:33Z",
+      "authors": [
+        "Spyridon Alvanakis Apostolou",
+        "Helena Holmström Olsson",
+        "Jan Bosch"
+      ],
+      "url": "https://arxiv.org/abs/2612.03971",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2609.14422",
+      "title": "Safety Signals to Verify NetOps Agents with Action-Level Granularity",
+      "published": "2026-09-13T10:43:37Z",
+      "updated": "2026-12-02T14:25:54Z",
+      "authors": [
+        "Tobias Labarta",
+        "Frederik Pahde",
+        "Novak Boškov",
+        "Maximilian Dreyer",
+        "David Birkenberger",
+        "Manzoor Ahmed Khan",
+        "Sebastian Lapuschkin",
+        "Wojciech Samek"
+      ],
+      "url": "https://arxiv.org/abs/2609.14422",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.35138",
+      "title": "Co-Design Bench: Multimodal Collaborative Coding Evaluation for Agentic Models",
+      "published": "2026-10-26T10:10:21Z",
+      "updated": "2026-12-02T08:45:35Z",
+      "authors": [
+        "Xilin Wei",
+        "Shengyuan Ding",
+        "Xinyu Fang",
+        "Tiancheng Gu",
+        "Yuchi Wang",
+        "Zhixun Li",
+        "Ziyu Liu",
+        "Yuhang Zang",
+        "Weixiang Yu",
+        "Cheng Lu",
+        "Chonggao Sun",
+        "Tong Zhou",
+        "Dahua Lin",
+        "Hang Zhang",
+        "Shuai Bai",
+        "Dayiheng Liu"
+      ],
+      "url": "https://arxiv.org/abs/2610.35138",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.03381",
+      "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+      "published": "2026-12-02T08:19:27Z",
+      "updated": "2026-12-02T08:19:27Z",
+      "authors": [
+        "Suping Sun",
+        "Yelin Chen",
+        "Fanjin Zhang",
+        "Shu Zhao",
+        "Jie Tang",
+        "Juanzi Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.03381",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.01798",
+      "title": "GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation",
+      "published": "2026-12-01T13:35:30Z",
+      "updated": "2026-12-02T08:06:45Z",
+      "authors": [
+        "Yijun Liu",
+        "Zeyue Xue",
+        "Yanwen Ma",
+        "Xiaoxiao Ma",
+        "Junhao Zhuang",
+        "Jiaqi Shi",
+        "Yuming Li",
+        "Zijian Lin",
+        "Shijia Ge",
+        "Xuying Zhang",
+        "Haoran Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.01798",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.03329",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "published": "2026-12-02T07:38:38Z",
+      "updated": "2026-12-02T07:38:38Z",
+      "authors": [
+        "Bohan Lyu",
+        "Hengyu Fu",
+        "Zhifei Li",
+        "Siqiao Huang",
+        "Jiaru Zhang",
+        "Fang Wu",
+        "Wenduo Cheng",
+        "Wenkun He",
+        "Zichen Wang",
+        "Ji Xie",
+        "Shuaike Shen",
+        "Bingda Tang",
+        "Qixin Xu",
+        "Haozhe Jiang",
+        "Zixuan Wang",
+        "Xingyu Dang",
+        "Jingxu Xie",
+        "Zhining Zhang",
+        "Yucheng Yang",
+        "Haixu Wu",
+        "Kazusato Oko",
+        "Gan Luo",
+        "Ruogu Chen",
+        "Ming Liu",
+        "Jayden Teoh",
+        "Kunjun Li",
+        "Zirui Wang",
+        "Zeyun Deng",
+        "Benhao Huang",
+        "Sumanth Varambally",
+        "Salva Rühling Cachay",
+        "Kun Wang",
+        "Hantao Lou",
+        "Yihan Geng",
+        "Hermann Kumbong",
+        "Yichuan Wang",
+        "Wenhao Chai",
+        "Xingyang Li",
+        "Runhan Huang",
+        "Xiangcheng Zhang",
+        "Yanay Rosen",
+        "Xinyue Ai",
+        "Zeyuan Hu",
+        "Evan Trop",
+        "Fan Nie",
+        "Haotian Ye",
+        "Yiran Zhang",
+        "Rushi Qiang",
+        "Yunjia He",
+        "Xinghan Li",
+        "Yuetai Li",
+        "Xinyang Han",
+        "Chengshuai Shi",
+        "Yadi Cao",
+        "Ruqi Zhang",
+        "Ziran Wang",
+        "Chao Beyond Zhou",
+        "Rose Yu",
+        "Serina Chang",
+        "Max Simchowitz",
+        "Louis-Philippe Morency",
+        "Jian Ma",
+        "Yilun Du",
+        "Kannan Ramchandran",
+        "Trevor Darrell",
+        "Pieter Abbeel",
+        "Jason D. Lee",
+        "Jose Blanchet",
+        "Jure Leskovec",
+        "Ravi Netravali",
+        "Tri Dao",
+        "Danqi Chen",
+        "Jiantao Jiao",
+        "Ion Stoica",
+        "Dawn Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.03329",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.03181",
+      "title": "$ρ$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents",
+      "published": "2026-12-02T05:19:08Z",
+      "updated": "2026-12-02T05:19:08Z",
+      "authors": [
+        "Ziwen Wang",
+        "Tingting Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.03181",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.19122",
+      "title": "Agent-Guided Process Verification for Mathematical Self-Correction",
+      "published": "2026-11-14T03:12:46Z",
+      "updated": "2026-12-02T02:09:22Z",
+      "authors": [
+        "Rui Zou",
+        "Mengqi Wei",
+        "Xin Zhao",
+        "Ji-Rong Wen"
+      ],
+      "url": "https://arxiv.org/abs/2611.19122",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.02758",
+      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "published": "2026-12-01T20:55:07Z",
+      "updated": "2026-12-01T20:55:07Z",
+      "authors": [
+        "Samreen Anjum",
+        "Muhammad Saad",
+        "Ibrahim AbuAlhaol",
+        "Gwenael Poitau"
+      ],
+      "url": "https://arxiv.org/abs/2612.02758",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.08154",
+      "title": "Explainable Image and Weather Fusion with a Calibrated Agentic Verifier for Field Plant Disease Diagnosis",
+      "published": "2026-12-01T20:49:25Z",
+      "updated": "2026-12-01T20:49:25Z",
+      "authors": [
+        "P. W. D. M. K. Thushari",
+        "M. A. Fathima Azka",
+        "M. S. Suhail Razeeth",
+        "Thilini Bhagya",
+        "M. M. Mohamed Mufassirin"
+      ],
+      "url": "https://arxiv.org/abs/2612.08154",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.02456",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "published": "2026-12-01T18:59:57Z",
+      "updated": "2026-12-01T18:59:57Z",
+      "authors": [
+        "John Lau",
+        "Ziheng Tan",
+        "Chenyu Lu",
+        "Sing Wing Shu",
+        "Ben Fei",
+        "Qiushi Sun",
+        "Hao Zhu",
+        "Qifeng Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.02456",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.02340",
+      "title": "Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification",
+      "published": "2026-12-01T18:05:39Z",
+      "updated": "2026-12-01T18:05:39Z",
+      "authors": [
+        "Youssef Hamdi Zafan Ibrahim",
+        "Mohammed Khalaf Salama"
+      ],
+      "url": "https://arxiv.org/abs/2612.02340",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.12596",
+      "title": "SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire",
+      "published": "2026-10-08T18:18:19Z",
+      "updated": "2026-12-01T17:53:26Z",
+      "authors": [
+        "Scott C. Lowe",
+        "Sander W. Keemink"
+      ],
+      "url": "https://arxiv.org/abs/2610.12596",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.02313",
+      "title": "When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents",
+      "published": "2026-12-01T17:48:46Z",
+      "updated": "2026-12-01T17:48:46Z",
+      "authors": [
+        "Amin Banayeeanzade",
+        "Mengxuan Hu",
+        "Qingchuan Yang",
+        "Faisal Hamman",
+        "Zhiqi Huang",
+        "Sai Praneeth Karimireddy",
+        "Alfy Samuel"
+      ],
+      "url": "https://arxiv.org/abs/2612.02313",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.08281",
+      "title": "Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks",
+      "published": "2026-11-05T16:46:31Z",
+      "updated": "2026-12-01T17:35:18Z",
+      "authors": [
+        "Zhitao He",
+        "Chi Him Zheng",
+        "Chengru Han",
+        "Yi R Fung"
+      ],
+      "url": "https://arxiv.org/abs/2611.08281",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.01618",
+      "title": "Agents Are Systems, Not Models: Rethinking Agentic Evaluation",
+      "published": "2026-10-01T12:55:07Z",
+      "updated": "2026-12-01T17:21:13Z",
+      "authors": [
+        "Luis Wiedmann",
+        "Leander Girrbach",
+        "Cordelia Schmid",
+        "Zeynep Akata"
+      ],
+      "url": "https://arxiv.org/abs/2610.01618",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.02012",
+      "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+      "published": "2026-12-01T15:16:58Z",
+      "updated": "2026-12-01T15:16:58Z",
+      "authors": [
+        "Kaining Ying",
+        "Lihong Lin",
+        "Haonan Han",
+        "Zhiquan Wu",
+        "Junyan He",
+        "Chen Xin",
+        "Guanglu Wan",
+        "Jie Hu",
+        "Henghui Ding"
+      ],
+      "url": "https://arxiv.org/abs/2612.02012",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.01987",
+      "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+      "published": "2026-12-01T15:04:21Z",
+      "updated": "2026-12-01T15:04:21Z",
+      "authors": [
+        "Francesco Altiero",
+        "Domenico Cotroneo"
+      ],
+      "url": "https://arxiv.org/abs/2612.01987",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.01914",
+      "title": "Evaluating Code Slop in Long-Horizon Coding Agents",
+      "published": "2026-12-01T14:33:01Z",
+      "updated": "2026-12-01T14:33:01Z",
+      "authors": [
+        "Shubham Gandhi",
+        "Shyam Agarwal",
+        "Nachiket Kotalwar",
+        "Atharva Naik"
+      ],
+      "url": "https://arxiv.org/abs/2612.01914",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.01881",
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "published": "2026-12-01T14:19:13Z",
+      "updated": "2026-12-01T14:19:13Z",
+      "authors": [
+        "Dolly Sah",
+        "Tanmay Sah",
+        "Harshul Jain",
+        "Tanya Sah",
+        "Saroj Pradhan"
+      ],
+      "url": "https://arxiv.org/abs/2612.01881",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.01783",
+      "title": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
+      "published": "2026-12-01T13:27:29Z",
+      "updated": "2026-12-01T13:27:29Z",
+      "authors": [
+        "Felix Arnold",
+        "Ryan Amaudruz",
+        "Renzo Andri",
+        "Lukas Cavigelli"
+      ],
+      "url": "https://arxiv.org/abs/2612.01783",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2605.30454",
+      "title": "The Surface You Test Is Not the Surface That Breaks",
+      "published": "2026-05-28T18:26:40Z",
+      "updated": "2026-12-01T12:18:22Z",
+      "authors": [
+        "Syed Nazmus Sakib",
+        "Nafiul Haque",
+        "Shahrear Bin Amin",
+        "Shifat E. Arman"
+      ],
+      "url": "https://arxiv.org/abs/2605.30454",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.04403",
+      "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+      "published": "2026-12-01T12:12:31Z",
+      "updated": "2026-12-01T12:12:31Z",
+      "authors": [
+        "Ana Paula Appel"
+      ],
+      "url": "https://arxiv.org/abs/2612.04403",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.01196",
+      "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+      "published": "2026-12-01T07:42:07Z",
+      "updated": "2026-12-01T07:42:07Z",
+      "authors": [
+        "Jeongmin Lee",
+        "Seung Yun",
+        "Jinxia Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.01196",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.13355",
+      "title": "DEPUTYBENCH: Evaluating Contextual Authorization in Enterprise Agents",
+      "published": "2026-11-09T23:26:40Z",
+      "updated": "2026-12-01T07:40:45Z",
+      "authors": [
+        "Hao Zhao",
+        "Minghao Lin"
+      ],
+      "url": "https://arxiv.org/abs/2611.13355",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.01084",
+      "title": "VeriPower: A Spiral Approach to Agentic Chip Design and Verification",
+      "published": "2026-12-01T06:28:51Z",
+      "updated": "2026-12-01T06:28:51Z",
+      "authors": [
+        "Haocheng Ma",
+        "Guanyuan Chen",
+        "Yier Jin"
+      ],
+      "url": "https://arxiv.org/abs/2612.01084",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.01018",
+      "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
+      "published": "2026-12-01T05:40:31Z",
+      "updated": "2026-12-01T05:40:31Z",
+      "authors": [
+        "Atsushi Teramoto",
+        "Hiroshi Fujita",
+        "Yuka Kiriyama",
+        "Natsuki Yazawa",
+        "Tetsuya Tsukamoto",
+        "Kazuyoshi Imaizumi"
+      ],
+      "url": "https://arxiv.org/abs/2612.01018",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.00978",
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "published": "2026-12-01T05:05:09Z",
+      "updated": "2026-12-01T05:05:09Z",
+      "authors": [
+        "Shan You",
+        "Fei Wang",
+        "Wenhao Li",
+        "Ruixuan Zhang",
+        "Feng Lv",
+        "Qiming Zhang",
+        "Pu Li",
+        "Zheng Zhang",
+        "Zeyu Liu",
+        "Yuwei Zhang",
+        "Kangkang Zhu",
+        "Zhi Tao",
+        "Cong Wan",
+        "Zhisheng Zheng",
+        "Qiao Tang",
+        "Ziyi Zhang",
+        "Qiang Wu",
+        "Xiaoming Wu",
+        "Xuzeng Fan",
+        "Shaopeng Yin",
+        "Bixuan Jin",
+        "Xiu Su",
+        "Tao Huang",
+        "Chen Change Loy",
+        "Dacheng Tao",
+        "Xiaogang Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.00978",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.00909",
+      "title": "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt",
+      "published": "2026-12-01T04:18:28Z",
+      "updated": "2026-12-01T04:18:28Z",
+      "authors": [
+        "Hriday Ampavatina",
+        "Magdalini Eirinaki"
+      ],
+      "url": "https://arxiv.org/abs/2612.00909",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.00864",
+      "title": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters",
+      "published": "2026-12-01T03:50:16Z",
+      "updated": "2026-12-01T03:50:16Z",
+      "authors": [
+        "Wenjun Yang",
+        "Eyhab Al-Masri",
+        "Tianhao Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.00864",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.00802",
+      "title": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+      "published": "2026-12-01T02:55:42Z",
+      "updated": "2026-12-01T02:55:42Z",
+      "authors": [
+        "Bo Shen",
+        "Junjie Zhang",
+        "Peijie Gao",
+        "Yongjie Zeng",
+        "Shixin Hong",
+        "Lifeng Chang",
+        "Dehui Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.00802",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2609.39022",
+      "title": "From Verification Failures to Reusable Guidance for Coding Agents",
+      "published": "2026-09-30T05:27:26Z",
+      "updated": "2026-12-01T01:55:11Z",
+      "authors": [
+        "Yuqing Zhai",
+        "Xiaohong Chen",
+        "Lingming Zhang",
+        "Sriram Vishwanath",
+        "Grigore Rosu"
+      ],
+      "url": "https://arxiv.org/abs/2609.39022",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.31962",
+      "title": "Are Web Agents Still Detectable? Stress-Testing Bot Defenses with Coordinated Evasion",
+      "published": "2026-11-24T05:11:39Z",
+      "updated": "2026-12-01T00:58:05Z",
+      "authors": [
+        "Parsa Nilforushan",
+        "Gemmin Sugiura",
+        "Kourosh Hashemi",
+        "Peiman Zhiani",
+        "Mohammad A. Tayebi"
+      ],
+      "url": "https://arxiv.org/abs/2611.31962",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.00411",
+      "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+      "published": "2026-11-30T21:45:50Z",
+      "updated": "2026-11-30T21:45:50Z",
+      "authors": [
+        "Hantao Lou",
+        "Xinxiong Wu",
+        "Jiayi Zhou",
+        "Yaodong Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.00411",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.02507",
+      "title": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+      "published": "2026-11-30T18:32:10Z",
+      "updated": "2026-11-30T18:32:10Z",
+      "authors": [
+        "Marek Šuppa",
+        "Jaroslav Kopčan"
+      ],
+      "url": "https://arxiv.org/abs/2612.02507",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.41809",
+      "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+      "published": "2026-11-30T18:24:26Z",
+      "updated": "2026-11-30T18:24:26Z",
+      "authors": [
+        "Lee Marom",
+        "Markus J. Buehler"
+      ],
+      "url": "https://arxiv.org/abs/2611.41809",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2612.02506",
+      "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+      "published": "2026-11-30T17:41:48Z",
+      "updated": "2026-11-30T17:41:48Z",
+      "authors": [
+        "Priyatham Kattakinda",
+        "Wenxiao Wang",
+        "Soheil Feizi"
+      ],
+      "url": "https://arxiv.org/abs/2612.02506",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.41714",
+      "title": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
+      "published": "2026-11-30T17:40:50Z",
+      "updated": "2026-11-30T17:40:50Z",
+      "authors": [
+        "Hisham Ali",
+        "Vasileios Mavroeidis",
+        "Nikolaos Pitropakis",
+        "Sana Ullah Jan",
+        "Jawad Ahmad",
+        "Madjid G. Tehrani",
+        "William J Buchanan"
+      ],
+      "url": "https://arxiv.org/abs/2611.41714",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.41691",
+      "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+      "published": "2026-11-30T17:29:27Z",
+      "updated": "2026-11-30T17:29:27Z",
+      "authors": [
+        "Olabode Ajenifujah",
+        "Zhiqiao Dong",
+        "Baris Erol",
+        "Hassan Ghassemi-Armaki",
+        "Alp Ozdemir",
+        "Jorge F. Arinez",
+        "Jeffrey A. Abell",
+        "Chenhui Shao"
+      ],
+      "url": "https://arxiv.org/abs/2611.41691",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.10388",
+      "title": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test",
+      "published": "2026-10-07T16:46:45Z",
+      "updated": "2026-11-30T16:57:03Z",
+      "authors": [
+        "Renhang Liu",
+        "Navonil Majumder",
+        "Tej Deep Pala",
+        "Soujanya Poria"
+      ],
+      "url": "https://arxiv.org/abs/2610.10388",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.41580",
+      "title": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
+      "published": "2026-11-30T16:38:12Z",
+      "updated": "2026-11-30T16:38:12Z",
+      "authors": [
+        "Junhan Shi",
+        "Qiyi Wang",
+        "Zhenning Shi",
+        "Xiongwei Wu",
+        "Ming Ma",
+        "Baoqi Pei",
+        "Yong Jiang",
+        "Qing Li",
+        "Weigao Sun",
+        "Yiran Zhong",
+        "Steven Hoi"
+      ],
+      "url": "https://arxiv.org/abs/2611.41580",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.41444",
+      "title": "Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory",
+      "published": "2026-11-30T15:46:05Z",
+      "updated": "2026-11-30T15:46:05Z",
+      "authors": [
+        "Mengzhuo Chen",
+        "Zhe Liu",
+        "Chunyang Chen",
+        "Junjie Wang",
+        "Yangguang Xue",
+        "Boyu Wu",
+        "Yuekai Huang",
+        "Libin Wu",
+        "Qing Wang"
+      ],
+      "url": "https://arxiv.org/abs/2611.41444",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.41417",
+      "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+      "published": "2026-11-30T15:35:24Z",
+      "updated": "2026-11-30T15:35:24Z",
+      "authors": [
+        "Romain Froger",
+        "Matteo Bettini",
+        "Théophile Laurent",
+        "Kavya Kopparapu",
+        "Grégoire Mialon",
+        "Amine Benhalloum",
+        "Djamé Seddah",
+        "Thomas Scialom"
+      ],
+      "url": "https://arxiv.org/abs/2611.41417",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2610.03089",
+      "title": "Securing Computer-Use Agents Against Branch Steering Attacks",
+      "published": "2026-10-02T10:08:39Z",
+      "updated": "2026-11-30T15:12:43Z",
+      "authors": [
+        "Giulio Zingrillo",
+        "Hanna Foerster",
+        "Ilia Shumailov",
+        "Yiren Zhao",
+        "Robert Mullins"
+      ],
+      "url": "https://arxiv.org/abs/2610.03089",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    },
+    {
+      "arxiv": "2611.40996",
+      "title": "Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline",
+      "published": "2026-11-30T12:05:38Z",
+      "updated": "2026-11-30T12:05:38Z",
+      "authors": [
+        "Anas H. Alzahrani",
+        "Omar F. Alaskar"
+      ],
+      "url": "https://arxiv.org/abs/2611.40996",
+      "discovered": "2026-12-21T10:32:07+00:00"
+    }
+  ]
 }
