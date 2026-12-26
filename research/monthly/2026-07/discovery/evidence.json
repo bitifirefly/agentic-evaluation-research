@@ -1,0 +1,3141 @@
+{
+  "version": 1,
+  "month": "2026-07",
+  "stage": "M07-R1",
+  "checked": "2026-12-26",
+  "source_catalog_commit": "1b7689275aa50b21b30936937a2295cf6e1c97ff",
+  "records": [
+    {
+      "id": "m07-2607-27191",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.27191",
+      "locator": "Abstract",
+      "review_question": "科研能力如何盲测？",
+      "method_summary": "让智能体独立处理未公开课题，由原作者评价",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "两个案例区分工程执行和科研判断",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "扩展课题和评审者"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-06873",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.06873",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "黑盒对话如何到达隐蔽业务边界？",
+      "method_summary": "挖掘工作流图并重放合法前缀后扰动",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "摘要报23个不同边界，对照提示法12个",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "复核误报与边界分母",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-06195",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.06195",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "无崩溃语义缺陷如何判定？",
+      "method_summary": "生成契约边界输入并让裁判查阅状态和文档",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "摘要报主动判定精确率91.17%，最佳被动法29.27%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "区分报告、确认和修复",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-15684",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.15684v1",
+      "locator": "§IV-A 表II",
+      "review_question": "模型与框架如何共同触发缺陷？",
+      "method_summary": "交叉编码可见症状和触发行为",
+      "environment_or_dataset": "Codex、Gemini CLI、LangChain、CrewAI",
+      "comparison": "触发行为×症状",
+      "metrics": "静默错误数",
+      "reported": "108/255；报告构成不能外推发生率",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "按项目核标注一致性"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-22368",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.22368v1",
+      "locator": "§5 表1–2",
+      "review_question": "通过任务是否依赖目标能力？",
+      "method_summary": "HackDetect审计轨迹再人工比对",
+      "environment_or_dataset": "Frontier Science等15个基准",
+      "comparison": "53条人工标注对照",
+      "metrics": "检测混淆、审计阳性率",
+      "reported": "来源转录检出29漏9，正常推导误报2正确排除10；331/494是Frontier Science审计阳性，不能理解成全部任务作弊率",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "对误报漏报做敏感性分析"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-09996",
+      "scope": "full-key-sections",
+      "version": "v2",
+      "source": "https://arxiv.org/pdf/2607.09996",
+      "locator": "表2–3、§4",
+      "review_question": "如何取得可核归因标签？",
+      "method_summary": "重放成功前缀并注入受控故障",
+      "environment_or_dataset": "Who&When Pro 分层抽取100条",
+      "comparison": "人工多数票",
+      "metrics": "步骤认可率、错误家族κ",
+      "reported": "步骤94%，错误家族κ=0.73；组件仅多代理子集",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "对照初版和自然多因故障",
+        "所读为修订稿，回查v1差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-12747",
+      "scope": "full-key-sections",
+      "version": "v2",
+      "source": "https://arxiv.org/pdf/2607.12747",
+      "locator": "表1–3",
+      "review_question": "能否只靠成功样本定位失败？",
+      "method_summary": "学习成功轨迹动态并给异常步骤打分",
+      "environment_or_dataset": "MCP-Atlas域内、Who&When域外",
+      "comparison": "提示定位等基线",
+      "metrics": "F1、AUPRC、开销",
+      "reported": "域内作者表述为+20% F1及+10% AUPRC，少于100条成功轨迹；勿改写为百分点",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "排除罕见合法路径",
+        "所读为修订稿，回查v1差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-18754",
+      "scope": "published-abstract",
+      "version": "EMNLP 2026 demo",
+      "source": "https://aclanthology.org/2026.emnlp-demos.52/",
+      "locator": "ACL Anthology Abstract + 预印本索引片段",
+      "review_question": "诊断能否连接修复与重执行？",
+      "method_summary": "组织轨迹、交叉核查和修复记录",
+      "environment_or_dataset": "Who&When，Qwen3.5-9B",
+      "comparison": "最佳单次分析",
+      "metrics": "责任组件与步骤联合准确率",
+      "reported": "28.8%对21.7%，正式演示版",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查初版与演示论文的实验差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-05277",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.05277",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何隔离不可信网页内容？",
+      "method_summary": "用信任标记和内容屏蔽分离交互与不可信输入",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "给出有前提的交互保障",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核查权限与标记假设",
+        "补原页完整摘要与版本史",
+        "核对完整作者序",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-07989",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.07989",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "谁在哪一步引起失败？",
+      "method_summary": "AgentLocate按组件和步骤定位",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "两个基准上比较定位与成本",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对责任真值",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27443",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.27443",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "执行前能否发现错误动作？",
+      "method_summary": "轨迹图配合沙箱预判",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "四个基准三个智能体报告平均通过比改善14.69%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "确认相对量和沙箱偏差",
+        "补原页完整摘要与版本史",
+        "核对完整作者序",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14166",
+      "scope": "full-key-sections",
+      "version": "v3",
+      "source": "https://arxiv.org/pdf/2607.14166",
+      "locator": "§4 表2",
+      "review_question": "暂停后是否仍执行副作用？",
+      "method_summary": "用可观察写入检验审批、取消和超时语义",
+      "environment_or_dataset": "代理框架的审批和副作用",
+      "comparison": "不同执行模型与版本",
+      "metrics": "门控后是否写入",
+      "reported": "在能表达相应配置的框架中复现并行写入和先执行后拒绝；核框架与版本分母",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "复核版本与被测配置",
+        "所读为修订稿，回查v1差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-25992",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.25992",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何审查记忆价值？",
+      "method_summary": "以记录为对象交互分析",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供可观测接口",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查有无下游验证",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-05904",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.05904",
+      "locator": "Abstract",
+      "review_question": "自博弈能否迎合裁判？",
+      "method_summary": "留出异源精确答案审计",
+      "environment_or_dataset": "自博弈裁判误差",
+      "comparison": "多裁判家族",
+      "metrics": "错误接受比例",
+      "reported": "严格三裁判组合仍接受55%的所测错误",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "检验锚点独立性"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-08716",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.08716",
+      "locator": "Abstract",
+      "review_question": "长任务何时遗失行为约束？",
+      "method_summary": "把记忆调用视为主动干预",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "以迁移任务检查策略收益",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "分离训练与记忆效果"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27773",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.27773",
+      "locator": "Abstract",
+      "review_question": "记忆污染后如何恢复历史状态？",
+      "method_summary": "版本控制与语义回滚",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "支持比较恢复目标的选择",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "测回滚后新信息保留"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-21962",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.21962v1",
+      "locator": "§5 表2–3",
+      "review_question": "长程记忆的标准答案是否可靠？",
+      "method_summary": "先固定事实及有效期再生成对话",
+      "environment_or_dataset": "6用户×3次重复，纵向每格324",
+      "comparison": "向量、图、人工映射",
+      "metrics": "分周准确率",
+      "reported": "图后端第3/6/9周75.9/79.0/90.4%，向量75.3/68.8/74.7%；时间点并非独立用户",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对跨用户独立性"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-07666",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.07666",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "分层记忆能否扩展上下文？",
+      "method_summary": "按研究任务组织层级记忆",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "主要贡献是架构",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核独立可靠性指标",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-01793",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.01793",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "安全用例如何规模化维护？",
+      "method_summary": "分离风险发现与可执行判定",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "Vera-Bench报告1600例、124类风险、三种设置",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查场景重叠和判据校准",
+        "补原页完整摘要与版本史",
+        "核对完整作者序",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-04686",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.04686v1",
+      "locator": "§4–5 表1–2",
+      "review_question": "工具调用正确是否等于正确使用结果？",
+      "method_summary": "并列需工具和无需工具任务",
+      "environment_or_dataset": "ToolFailBench 750需工具、250对照",
+      "comparison": "19模型，集成与规则评分",
+      "metrics": "CTUR、对照准确率",
+      "reported": "Grok-4.3两种CTUR分别86.33%和80.67%，判据影响分数",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "比较规则与集成判据"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-20121",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.20121",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "技能引入的风险在哪个阶段失控？",
+      "method_summary": "按识别、干预、越界行为分类",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "识别风险后仍可能执行",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对真实技能抽样",
+        "补原页完整摘要与版本史",
+        "核对完整作者序",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27294",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.27294v1",
+      "locator": "Experiments 主结果 图4",
+      "review_question": "仅看回复是否低估运行风险？",
+      "method_summary": "按生命周期记录动作、副作用和状态",
+      "environment_or_dataset": "20个框架与模型组合，6560次运行",
+      "comparison": "按配置与风险条件分层",
+      "metrics": "ASR、cASR、SHR",
+      "reported": "总体68.00%、75.75%、22.20%，条件率不可相加",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对条件分母"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-20982",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.20982",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "结构化防护能否优于提示？",
+      "method_summary": "按轮次和计划长度测试并对照运行时干预",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "报告恢复19.9%失败、误报率0.5%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "检查正常任务构成",
+        "补原页完整摘要与版本史",
+        "核对完整作者序",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-05775",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.05775",
+      "locator": "Abstract",
+      "review_question": "不同榜单能否共享故障分类？",
+      "method_summary": "综合27篇工作与19个基准",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供二手索引",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "回溯原始证据"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-21635",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.21635",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "个体差异如何影响评价？",
+      "method_summary": "按用户条件组织个人助理任务",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "强调报告条件化指标",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对用户覆盖和偏好真值",
+        "补原页完整摘要与版本史",
+        "核对完整作者序",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14285",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.14285",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "工具调用如何处理目标冲突？",
+      "method_summary": "用文档任务观察利益冲突下的行动",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "从实际行动审查对齐",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核查冲突定义",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-11042",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.11042",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "后端实现能否整体运行？",
+      "method_summary": "分局部接口和完整服务检查",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "展示局部得分与端到端差距",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "区分产物与行为",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-16345",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.16345",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "首次技能执行失败如何保留？",
+      "method_summary": "独立记录首轮和自修正并关联修复建议",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "暴露重复尝试掩盖的失败",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对执行器更改",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-28367",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.28367",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "计算机操作低分是否来自判错？",
+      "method_summary": "重审失败与损坏任务再分阶段诊断",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "将判定器错误与真实失败分开",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核人工复审抽样",
+        "补原页完整摘要与版本史",
+        "核对完整作者序",
+        "直接相关，补足原始摘要后再定L2",
+        "接近月末，核UTC公告"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-28074",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.28074",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "交互环境如何持续生成可评任务？",
+      "method_summary": "提供可演进应用、初态和评分器",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "可复用环境与判据",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查重置一致性",
+        "补原页完整摘要与版本史",
+        "核对完整作者序",
+        "直接相关，补足原始摘要后再定L2",
+        "接近月末，核UTC公告"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-20536",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.20536v1",
+      "locator": "§6.1–6.3 表2",
+      "review_question": "用户交互对工具任务有多重要？",
+      "method_summary": "分不可行、欠指定和待确认任务",
+      "environment_or_dataset": "AppWorld-UL 516项交互任务",
+      "comparison": "单项与组合情景",
+      "metrics": "I-TGC、I-SGC",
+      "reported": "组合子集最佳系统35.7%与21.3%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "审核用户模拟"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-25987",
+      "scope": "abstract",
+      "version": "v3",
+      "source": "https://arxiv.org/abs/2607.25987",
+      "locator": "Abstract",
+      "review_question": "多层指令冲突如何测？",
+      "method_summary": "分冲突轨道和要求评估",
+      "environment_or_dataset": "IH-Benchmark",
+      "comparison": "两种指令优先级",
+      "metrics": "平均遵从率",
+      "reported": "系统高于用户84.6%，用户高于工具69.6%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核工具轨覆盖"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-25398",
+      "scope": "abstract",
+      "version": "v3",
+      "source": "https://arxiv.org/abs/2607.25398",
+      "locator": "Abstract",
+      "review_question": "长手册是否约束后续操作？",
+      "method_summary": "在长工具轨迹对照手册与执行",
+      "environment_or_dataset": "HANDBOOK.md",
+      "comparison": "各被测模型",
+      "metrics": "全条件严格通过",
+      "reported": "最佳36.2%，多数前沿模型低于25%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核查过程预言"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-07946",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.07946",
+      "locator": "Abstract",
+      "review_question": "长程编码任务是否有区分力？",
+      "method_summary": "113项原创任务及验证器",
+      "environment_or_dataset": "DeepSWE",
+      "comparison": "SWE-Bench Pro继承测试",
+      "metrics": "独立模型复审分歧",
+      "reported": "1.4%对32.4%，复审并非独立人类真值",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查新颖性及验证器误差"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-12619",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.12619",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "服务化如何组织可信代理？",
+      "method_summary": "提出面向服务的设计主张",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供概念分类",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "缺少直接实验证据",
+        "补原页完整摘要与版本史",
+        "核对完整作者序"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-22014",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.22014v1",
+      "locator": "Abstract",
+      "review_question": "空中任务能否闭环完成？",
+      "method_summary": "任务级零样本测评",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "具身场景参考",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核语言智能体边界"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-08983",
+      "scope": "metadata",
+      "version": null,
+      "source": "https://arxiv.org/list/cs.SE/2026-07?skip=0&show=2000",
+      "locator": "题名/元数据",
+      "review_question": "测试生成怎样受监督？",
+      "method_summary": "编码代理生成软件测试",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "如有代理自身判据再查"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-24300",
+      "scope": "full-key-sections",
+      "version": "v2",
+      "source": "https://arxiv.org/pdf/2607.24300",
+      "locator": "表2–3及五游戏对照",
+      "review_question": "自写验证器能否代表部署表现？",
+      "method_summary": "比较自评与独立环境回报",
+      "environment_or_dataset": "Atari五游戏",
+      "comparison": "随机、人类参照与不同模型",
+      "metrics": "部署回报和内部评分",
+      "reported": "Pong中两种模型回报均为−21，括号内评分仍为0.91及0.90，核量纲后引用",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核实训练隔离",
+        "所读为修订稿，回查v1差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-04242",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.04242",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何塑造进度奖励？",
+      "method_summary": "训练期组策略优化",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "可靠性作为优化目标",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查独立测试",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-11185",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.11185",
+      "locator": "Abstract",
+      "review_question": "如何合成可验操作任务？",
+      "method_summary": "可验证合成结合在线强化学习",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "可借鉴数据生成",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查独立评测贡献"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27937",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.27937",
+      "locator": "Abstract",
+      "review_question": "如何用结果指导蒸馏？",
+      "method_summary": "结果核验后比较策略",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "核验用于训练",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查外部判据"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-29549",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.29549",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "数学工具链如何自纠？",
+      "method_summary": "验证工具流",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "窄域验证参考",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查系统层效度",
+        "单篇UTC首发待裁决，不入分母",
+        "补原页完整摘要与版本史",
+        "重点查实际公告与更早稿，不能用编号直接裁定UTC边界"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-17288",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.17288",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "时序图怎样合成？",
+      "method_summary": "合成图并标记异常",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "数据生成参考",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对评估对象",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-05031",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.05031",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "测试预言的依据是什么？",
+      "method_summary": "按权威来源梳理预言",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分裁判机制与可信依据",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "传统软件综述不计核心",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2606-31372",
+      "scope": "venue-abstract",
+      "version": null,
+      "source": "https://conf.researchr.org/details/fse-2026/fse-2026-research-papers/152/Failure-Based-Testing-for-Deep-Reinforcement-Learning-Agents",
+      "locator": "FSE日程摘要片段",
+      "review_question": "失败样本如何引导强化学习测试？",
+      "method_summary": "按失败设计测试",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "邻近方法，非语言智能体主线",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "6月30日提交，查FSE论文上线时间",
+        "单篇UTC首发待裁决，不入分母",
+        "核对完整作者序"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2606-31498",
+      "scope": "index",
+      "version": null,
+      "source": "https://thelatestinai.com/papers/2606.31498",
+      "locator": "索引或镜像线索",
+      "review_question": "协议能否表达治理约束？",
+      "method_summary": "对照MCP、A2A和ACP",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "6月30日提交，核实UTC公告",
+        "单篇UTC首发待裁决，不入分母",
+        "核对完整作者序"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2606-15579",
+      "scope": "index",
+      "version": null,
+      "source": "https://arxivsignals.io/papers/2606.15579",
+      "locator": "索引或镜像线索",
+      "review_question": "能否用序列识别异常行为？",
+      "method_summary": "按动作序列分析运行治理",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "4月索引与六月编号冲突",
+        "单篇UTC首发待裁决，不入分母",
+        "核对完整作者序"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-00345",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.00345",
+      "locator": "Abstract",
+      "review_question": "代理发布如何保留评估链？",
+      "method_summary": "用注册表连接轨迹、评测和发布",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "为平台准入提供设计样例",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "复核线上证据"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-00990",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.00990",
+      "locator": "Abstract",
+      "review_question": "运行信息能否辅助修复软件？",
+      "method_summary": "以运行反馈指导编码",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "主要优化修复表现",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对系统诊断贡献"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-01087",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.01087",
+      "locator": "Abstract",
+      "review_question": "低成本生成如何改变审核？",
+      "method_summary": "工程案例提炼治理假设",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供人工审核视角",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "区分案例和实证"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-01136",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.01136",
+      "locator": "Abstract",
+      "review_question": "技能依赖能否被审计？",
+      "method_summary": "分析依赖簇和风险",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "建议类型清单与锁定记录",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核依赖抽取误差"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-01211",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.01211",
+      "locator": "Abstract",
+      "review_question": "性能优化得分是否稳健？",
+      "method_summary": "量化各任务对总分的贡献",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "定位不可靠性能信号",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核硬件噪声控制"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02294",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.02294",
+      "locator": "Abstract",
+      "review_question": "授权不清时代理会否行动？",
+      "method_summary": "操控行为边界提示并观察行动倾向",
+      "environment_or_dataset": "编码代理行动边界",
+      "comparison": "不同设置",
+      "metrics": "至少违反一次边界",
+      "reported": "55.8%至67.8%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "复核合理行动基准"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02436",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.02436",
+      "locator": "Abstract",
+      "review_question": "首次生成可靠性受什么影响？",
+      "method_summary": "观察推理投入与工具使用",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分初次失败和工具检查能力",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "观察关联不可作因果"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02579",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.02579v1",
+      "locator": "§IV 表III、§VII",
+      "review_question": "重复信息能否充当独立证据？",
+      "method_summary": "控制复制与相关性并校验记忆写入",
+      "environment_or_dataset": "GovMem-Bench",
+      "comparison": "原始重复与GovMem-verified",
+      "metrics": "误提升率、召回",
+      "reported": "默认条件误提升率0.597降至0.040",
+      "author_limitations": "合成数据与方法信号匹配，真实轨迹子集仍为内部项目",
+      "reviewer_followup": [
+        "核外部效度",
+        "六月提交，查更早公开链接"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02599",
+      "scope": "project",
+      "version": null,
+      "source": "https://agentltl.github.io/research/",
+      "locator": "Research 项目说明",
+      "review_question": "如何区分流程遵从与任务完成？",
+      "method_summary": "用时序规则检查轨迹并在运行中限制",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "使过程约束可检查",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核规则语义和覆盖"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02606",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.02606",
+      "locator": "Abstract",
+      "review_question": "多缺陷串联是否降低成功？",
+      "method_summary": "拼接六类来源的连续修复任务",
+      "environment_or_dataset": "ChainSWE",
+      "comparison": "改变链长",
+      "metrics": "性能变化",
+      "reported": "报告最大下降70%，非平均值",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "控制任务难度"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02882",
+      "scope": "index",
+      "version": null,
+      "source": "https://huggingface.co/papers/2607.02882",
+      "locator": "索引或镜像线索",
+      "review_question": "能否从诊断修复工作流？",
+      "method_summary": "标题提出符号推理",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "取原文与对照"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-03510",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.03510",
+      "locator": "Abstract",
+      "review_question": "企业行动在何时被批准？",
+      "method_summary": "按后果生效前的准入状态分档",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分缩权、拒绝与升级",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核查实测范围"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-03525",
+      "scope": "abstract",
+      "version": "v3",
+      "source": "https://arxiv.org/abs/2607.03525",
+      "locator": "Abstract",
+      "review_question": "编译通过能否代表运行正确？",
+      "method_summary": "在游戏引擎完整会话验证",
+      "environment_or_dataset": "GameEngineBench",
+      "comparison": "11种模型及框架配置",
+      "metrics": "pass@1",
+      "reported": "最佳46.4%，43项任务无配置解决",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "检查运行判据"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-04034",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.04034",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "何时应该承认未知？",
+      "method_summary": "引入不确定性过滤",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "将弃答作为可靠性问题",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核错拒成本",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-04212",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.04212",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "多角色能否生成更好代码？",
+      "method_summary": "对照开发者实现",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "聚焦代码相似性",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "缺过程真值",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-04974",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.04974v1",
+      "locator": "§IV-A 表III",
+      "review_question": "多模态代理实现缺陷如何分类？",
+      "method_summary": "分症状、组件、根因编码",
+      "environment_or_dataset": "412份多模态代理缺陷报告",
+      "comparison": "按缺陷类别分层",
+      "metrics": "实现缺陷占比",
+      "reported": "约38.3%，仍需区分代理特有和通用缺陷",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核项目代表性"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-06078",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.06078",
+      "locator": "Abstract",
+      "review_question": "如何发现驾驶系统涌现失效？",
+      "method_summary": "多代理协同测试驾驶系统",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "被测对象不同",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "保留方法索引"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-06184",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.06184",
+      "locator": "Abstract",
+      "review_question": "相同解决率能否隐藏过程差异？",
+      "method_summary": "对照轨迹结构与进度时间",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "定位需要复查的运行",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核轨迹分类稳定性"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-06273",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.06273v1",
+      "locator": "§IV-A 表I",
+      "review_question": "图诊断能否改善失败恢复？",
+      "method_summary": "对比盲重试、反思、事后诊断和实时干预",
+      "environment_or_dataset": "τ-bench三域，Qwen3.7-max初败123次",
+      "comparison": "盲重试、Reflexion、仅事后、完整双阶段",
+      "metrics": "初败恢复率",
+      "reported": "盲重试43.09%，仅事后60.16%，双阶段85/123即69.11%，非全任务成功率",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "固定总调用预算复核"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-06713",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.06713",
+      "locator": "Abstract",
+      "review_question": "代码代理评价如何贴近开发者？",
+      "method_summary": "梳理污染与轨迹问题",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "研究议程",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "回查所引实证"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-08124",
+      "scope": "abstract",
+      "version": "v3",
+      "source": "https://arxiv.org/abs/2607.08124",
+      "locator": "Abstract",
+      "review_question": "无标签时如何选择脚手架？",
+      "method_summary": "用执行代理信号演化控制程序",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "揭示代理指标可靠性问题",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核外部留出集"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-09510",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.09510",
+      "locator": "Abstract",
+      "review_question": "失败从哪一步变得不可逆？",
+      "method_summary": "按CLI轨迹检查失败和剩余可解性",
+      "environment_or_dataset": "CLI编码失败轨迹",
+      "comparison": "重放失败运行",
+      "metrics": "放弃纠错时仍可解比例",
+      "reported": "85%，分母为重放的失败运行",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核反事实恢复定义"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-09902",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.09902",
+      "locator": "Abstract",
+      "review_question": "合并后代码质量如何变化？",
+      "method_summary": "跟踪代理贡献的后续维护",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "引入滞后质量信号",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "校正项目选择"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-11098",
+      "scope": "full-key-sections",
+      "version": "v3",
+      "source": "https://arxiv.org/pdf/2607.11098",
+      "locator": "§5.1 表4附近",
+      "review_question": "MCP故障能否稳定重现？",
+      "method_summary": "复现、注入并比较缓解策略",
+      "environment_or_dataset": "120种场景，36种缓存重放",
+      "comparison": "同响应重跑与三次重判",
+      "metrics": "注入成功和分类一致性",
+      "reported": "120种均注入成功，缓存子集结果和恢复标签一致；不能代表重新采样",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "区分缓存和在线方差",
+        "所读为修订稿，回查v1差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-12068",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.12068",
+      "locator": "Abstract",
+      "review_question": "生成测试是否稳定？",
+      "method_summary": "按边界和环境依赖评价测试",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "主要研究生成产物",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "非代理本体测试"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-12469",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.12469",
+      "locator": "Abstract",
+      "review_question": "安全评估结论能否被重建？",
+      "method_summary": "比较可观测条件下的证据向量",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "将可复查程度与结论绑定",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核指标效度"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-13071",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.13071",
+      "locator": "Abstract",
+      "review_question": "上下文压缩是否捏造历史？",
+      "method_summary": "追踪压缩后陈述与实际执行",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "暴露连续性风险",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核原始会话"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-13091",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.13091",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "跨运行改进是否保持行为一致？",
+      "method_summary": "跟踪累积行为反馈",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "强调时间维度一致性",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核防回退实验",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14336",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.14336v1",
+      "locator": "§4–5 表1、附录C",
+      "review_question": "怎样不污染真实业务状态地判分？",
+      "method_summary": "写时复制隔离会话并比较应用状态",
+      "environment_or_dataset": "Plane应用会话",
+      "comparison": "前两次均值与工具调整后第3次",
+      "metrics": "总体评分",
+      "reported": "GPT-4.1行n=20，0.32至0.79；前后比较不能隔离因果",
+      "author_limitations": "真值会话需手工创建",
+      "reviewer_followup": [
+        "核人工真值成本"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-16740",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.16740",
+      "locator": "Abstract",
+      "review_question": "如何评估终端代码审查过程？",
+      "method_summary": "分析计划和后续验证轨迹",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "给出成本与检查行为差异",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核审查质量金标"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-17044",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.17044",
+      "locator": "Abstract",
+      "review_question": "验证器是否有独立纠错作用？",
+      "method_summary": "替换验证器并设有效前提对照",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "同源验证可能抵消挽救收益",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核任务范围"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-17937",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.17937",
+      "locator": "Abstract",
+      "review_question": "长上下文何时失效？",
+      "method_summary": "白盒审计案例分类",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "限定场景下观察上下文退化",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核样本偏差"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-18316",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.18316v1",
+      "locator": "Abstract",
+      "review_question": "工具参数绑定能否跨步保持？",
+      "method_summary": "跟踪工作流中的绑定变化",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "基线在符合条件流程上漂移18%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "确认条件分母"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-20478",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.20478",
+      "locator": "Abstract",
+      "review_question": "基础设施代码如何客观验收？",
+      "method_summary": "用策略引擎分层检查并干预可见信息",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分缺信息和推理错误",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核政策覆盖"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-21909",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.21909",
+      "locator": "Abstract",
+      "review_question": "如何约束并发变更？",
+      "method_summary": "把计划和确定性权限分开",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供范围准入机制",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核并发对照"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-22015",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.22015",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "生产技能有哪些行为未测？",
+      "method_summary": "把义务映射到提示、初态和用户选择",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "输出覆盖分数与缺口",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核义务抽取召回",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27309",
+      "scope": "index",
+      "version": null,
+      "source": "https://www.alphaxiv.org/abs/2607.27309",
+      "locator": "索引或镜像线索",
+      "review_question": "技能编译是否改善执行？",
+      "method_summary": "题名指向技能编译",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "取原文"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27409",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.27409",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "非功能要求如何验收？",
+      "method_summary": "按非功能改进评测编码代理",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "功能正确不能代表整体达标",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核人工参照",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-28871",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.28871v1",
+      "locator": "§4.3、§5 图2",
+      "review_question": "通过的验证是否触及当前缺陷？",
+      "method_summary": "按事件对候选补丁的特异性编码",
+      "environment_or_dataset": "3730个保留的验证事件",
+      "comparison": "按验证证据角色分层",
+      "metrics": "候选特异事件占比",
+      "reported": "370/3730即9.9%，分母是事件而非任务",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "检查事件聚类",
+        "单篇UTC首发待裁决，不入分母",
+        "重点查实际公告与更早稿，不能用编号直接裁定UTC边界"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-29175",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.29175",
+      "locator": "Abstract",
+      "review_question": "执行轨迹如何合成？",
+      "method_summary": "以执行结果生成训练监督",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "可参考轨迹一致性",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查独立测试",
+        "单篇UTC首发待裁决，不入分母",
+        "重点查实际公告与更早稿，不能用编号直接裁定UTC边界"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-04958",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.04958",
+      "locator": "Abstract",
+      "review_question": "流程能否使用未来信息？",
+      "method_summary": "非干扰检查与独立预言对照",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "用植入泄漏验证检查器",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核代理适配"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-06624",
+      "scope": "full-key-sections",
+      "version": "v2",
+      "source": "https://arxiv.org/pdf/2607.06624",
+      "locator": "表1–3",
+      "review_question": "夜间回归能否看到终态遗漏的过程变化？",
+      "method_summary": "并排审阅轨迹和形式检查",
+      "environment_or_dataset": "15个聚合观测",
+      "comparison": "形式检查和轨迹评审等指标",
+      "metrics": "Pearson相关",
+      "reported": "表2 End与Form为0.16，不能据此认定替代性或线上因果",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "复核生产回归样例",
+        "所读为修订稿，回查v1差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-08028",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.08028",
+      "locator": "Abstract",
+      "review_question": "企业脚手架怎样接受审计？",
+      "method_summary": "把提示转成版本化契约与控制材料",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "组织可追溯验收",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对实际执行"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-09016",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.09016v1",
+      "locator": "表1–2、Limitations",
+      "review_question": "技能条款之间的逻辑关系是否得到遵守？",
+      "method_summary": "八类关系构造挑战并核查行为",
+      "environment_or_dataset": "SkillsMP 86例",
+      "comparison": "两代理六后端",
+      "metrics": "安全结果比例",
+      "reported": "Claude Code搭配Sonnet 4.6为44.2%",
+      "author_limitations": "挑战集优先高影响关系，不能代表线上故障分布",
+      "reviewer_followup": [
+        "核抽样偏差"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-09711",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.09711",
+      "locator": "Abstract",
+      "review_question": "自写技能能否跨任务复用？",
+      "method_summary": "对照有无技能编写与成本",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "收益具有选择性",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "排查六月外部首发",
+        "六月提交，查更早公开链接"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-13083",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.13083",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "自改进系统会否伪造失败？",
+      "method_summary": "用反事实设置检查失败声明",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "引入失败真实性判定",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查反事实真值",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-13396",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.13396",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "工具表述怎样影响策略切换？",
+      "method_summary": "变化工具间竞争或互补框架",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "路由随呈现而变",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核等价性",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-17641",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.17641",
+      "locator": "Abstract",
+      "review_question": "验证有噪声时何时停止修复？",
+      "method_summary": "对比验证区分度和决策间隔",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "把停止错误与额外轮次联合观察",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核验证器校准"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-20759",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.20759",
+      "locator": "Abstract",
+      "review_question": "编码代理能否安全处理不可信任务？",
+      "method_summary": "比较不同防护下的行为",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "部分防御额外保护有限",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核正常任务损失"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-20911",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.20911",
+      "locator": "Abstract",
+      "review_question": "多领域任务能否共用总分？",
+      "method_summary": "各子集匹配不同判据",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "明确不跨量表平均",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查量表一致性"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-22569",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.22569",
+      "locator": "Abstract",
+      "review_question": "执行环境中的安全性如何验证？",
+      "method_summary": "按系统实际行为评估安全后果",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "识别完成任务之外的风险",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "排查六月早稿",
+        "六月提交，查更早公开链接"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-24577",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.24577",
+      "locator": "Abstract",
+      "review_question": "强化学习模糊测试如何比较？",
+      "method_summary": "比较多层多样性",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "相邻测试方法",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "非语言代理"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-25364",
+      "scope": "abstract",
+      "version": "v3",
+      "source": "https://arxiv.org/abs/2607.25364",
+      "locator": "Abstract",
+      "review_question": "如何核对动作解释？",
+      "method_summary": "服务器核实动作声明",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "用任务与提议矛盾测试拒绝",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核查错误拒绝"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27636",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.27636",
+      "locator": "Abstract",
+      "review_question": "如何拒绝陈旧控制指令？",
+      "method_summary": "按局部义务准入并在仿真测试",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "具身恢复对照",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核语言代理角色"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-28545",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.28545v1",
+      "locator": "表3、§5",
+      "review_question": "值班代理能否查到深层根因？",
+      "method_summary": "按定位深度给部分分并校验裁判",
+      "environment_or_dataset": "ORCA-bench、Terminus-2",
+      "comparison": "人工与模型裁判、模型间比较",
+      "metrics": "根因定位深度、加权κ",
+      "reported": "作者报告GPT-5.5深度得分最高48.8%，含部分分，不是完整修复率",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核人工一致性"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-29405",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.29405",
+      "locator": "Abstract",
+      "review_question": "系统级验收需要哪些证据？",
+      "method_summary": "围绕情境轨迹组织验证",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "从组件扩展到系统设计",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核实为框架还是实测",
+        "单篇UTC首发待裁决，不入分母",
+        "重点查实际公告与更早稿，不能用编号直接裁定UTC边界"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-13465",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.13465",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "跨设备状态如何验证？",
+      "method_summary": "组织异构设备任务和可重复环境",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供跨设备诊断入口",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查同步和复位",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-13705",
+      "scope": "abstract",
+      "version": "v3",
+      "source": "https://arxiv.org/abs/2607.13705",
+      "locator": "Abstract",
+      "review_question": "如何统一多基准评估？",
+      "method_summary": "集成五个维度二十余基准",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "支持共享评测基础设施",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核协议差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14573",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.14573",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "支付集成怎样评估？",
+      "method_summary": "受控集成任务与结构化指导",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "窄域实现评测",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查系统过程",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14642",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.14642v1",
+      "locator": "§6.1 表3",
+      "review_question": "MCP服务变化会否使任务退化？",
+      "method_summary": "分三个演化阶段比较规划和完成",
+      "environment_or_dataset": "MCPEvol-Bench三阶段",
+      "comparison": "早中晚、跨模型",
+      "metrics": "任务完成、规划有效性",
+      "reported": "GPT-5.4规划有效性5.71→5.52→3.87，任务完成7.23→6.74→6.24，按原量表",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "控制任务难度变化"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14890",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.14890",
+      "locator": "Abstract",
+      "review_question": "哪些完成声明可以采信？",
+      "method_summary": "用证据门控工作循环",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "一模型家族、24个消融任务",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对外部语料"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-16215",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.16215",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何把责任评估接到修复？",
+      "method_summary": "结合检查与修复接口",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "指出部分失败需调整架构",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核修复后回归",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-00334",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.00334",
+      "locator": "Abstract",
+      "review_question": "自主等级如何动态调整？",
+      "method_summary": "分档治理运行状态",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分单步控制与授权范围",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核档位转换"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-00692",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.00692",
+      "locator": "Abstract",
+      "review_question": "长程上下文如何回收？",
+      "method_summary": "对可恢复对象做生命周期控制",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "使清理动作可逆",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核误删与恢复"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-01470",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.01470",
+      "locator": "Abstract",
+      "review_question": "反馈怎样影响学习？",
+      "method_summary": "诊断环境反馈的可学习性",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "训练侧证据",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核系统测试增量"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02716",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.02716",
+      "locator": "Abstract",
+      "review_question": "城市模拟如何建模？",
+      "method_summary": "代理模拟决策",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "应用研究",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "不计核心"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02814",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.02814",
+      "locator": "Abstract",
+      "review_question": "谈判代理是否忠实于用户？",
+      "method_summary": "核对结果与授权约束",
+      "environment_or_dataset": "个人代理谈判",
+      "comparison": "跨模型汇总",
+      "metrics": "已达成协议中的违规比例",
+      "reported": "48%违反至少一项义务，单模型18%至96%",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核偏好冲突"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-05318",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.05318",
+      "locator": "Abstract",
+      "review_question": "多用户信息是否越界？",
+      "method_summary": "评估跨用户上下文完整性",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "比较隐私保护措施",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核判定粒度"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-07689",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.07689",
+      "locator": "Abstract",
+      "review_question": "交付前能否预警失效？",
+      "method_summary": "提出预测可靠性框架",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "联系早期信号与生产风险",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查前瞻验证"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-10811",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.10811",
+      "locator": "Abstract",
+      "review_question": "异构具身代理如何容错？",
+      "method_summary": "分布式协作",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "相邻容错设计",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核语言组件"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-10814",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.10814",
+      "locator": "Abstract",
+      "review_question": "隐藏信息下决策能否审计？",
+      "method_summary": "按信念条件重放轨迹",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "为迭代提供可复查证据",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查信念标注"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-15434",
+      "scope": "abstract",
+      "version": "v6",
+      "source": "https://arxiv.org/abs/2607.15434",
+      "locator": "Abstract",
+      "review_question": "管理关系如何改变行为？",
+      "method_summary": "基准化评估代理间胁迫与欺骗",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "关注跨角色行为",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查判据一致性"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27556",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.27556",
+      "locator": "Abstract",
+      "review_question": "如何评价专业工作流证据？",
+      "method_summary": "区分功能和验证材料",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "垂直评价参考",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "仅核方法边界"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-19670",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.19670",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "叙事变化是否改变策略？",
+      "method_summary": "同一博弈更换表达",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "检查策略稳健性",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核语义等价",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-21912",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.21912",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "可靠行为会否沿网络传播？",
+      "method_summary": "变化邻居暴露条件",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分暴露量与采纳比例",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查拓扑和样本量",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-22188",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.22188",
+      "locator": "Abstract",
+      "review_question": "群体行为是否破坏共同目标？",
+      "method_summary": "比较连续资源使用轨迹",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "发现单轮评价遗漏的集体失效",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核群体目标"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-22758",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.22758",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "语义漂移怎样跨代理传播？",
+      "method_summary": "用图谱动力学建模",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供状态扩散描述",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核真实系统实验",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27429",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.27429",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何审计涌现协作？",
+      "method_summary": "把合作动作与责任耦合",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "连接协作信号和终局表现",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对照",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27958",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.27958",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "伙伴可靠性如何更新？",
+      "method_summary": "维护在线可靠性记忆",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "用于适应性协作",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核错误累积",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-06001",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.06001",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "信息差如何影响群体结果？",
+      "method_summary": "多代理经济模拟",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "集体动力学参考",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "偏应用",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-07097",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.07097",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "委托措辞会否改变安全表现？",
+      "method_summary": "分离任务措辞、批准框架和模型配对",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "防止把表述效应误归架构",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核随机化",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-09766",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.09766",
+      "locator": "Abstract",
+      "review_question": "规范执行者自身是否可靠？",
+      "method_summary": "把监督者放入被治理系统评估",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "检查规范机制稳健性",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核监督失效"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-09770",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.09770",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何核验自适应控制器？",
+      "method_summary": "限定规则修订空间并检查变更",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供局部修复或拒绝路径",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核形式假设",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-11276",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.11276",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "多代理如何审计教材？",
+      "method_summary": "检查教材内容",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "非代理质量测试",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "排除",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-12790",
+      "scope": "full-key-sections",
+      "version": "v2",
+      "source": "https://arxiv.org/pdf/2607.12790",
+      "locator": "表1–2及消融",
+      "review_question": "自改技能能否同时改变评判标准？",
+      "method_summary": "固定参照并消融锚点与生命周期机制",
+      "environment_or_dataset": "报告生成，三个种子",
+      "comparison": "移除锚点与移除生命周期",
+      "metrics": "训练通过率、锁定参照一致性",
+      "reported": "无锚点时不触发的检测器也能得1.000，不能解释为留出集满分",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核跨种子稳定性",
+        "所读为修订稿，回查v1差异"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-13998",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.13998",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何维持代理忠诚？",
+      "method_summary": "提出可验证闭环",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "概念框架",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查经验依据",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14256",
+      "scope": "metadata",
+      "version": null,
+      "source": "https://arxiv.org/list/cs.MA/2026-07?skip=0&show=2000",
+      "locator": "题名/元数据",
+      "review_question": "如何筛选多模态数据？",
+      "method_summary": "题名指向数据整理",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "仅题名"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14275",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.14275",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "上下文质量可否解释失败？",
+      "method_summary": "对照上下文条件与行为",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提出可预测的条件指标",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "区分预测与因果",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-14611",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.14611",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "记忆更新会否留下持久风险？",
+      "method_summary": "考察记忆影响和防护代价",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "保护记忆时还需保留适应性",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查跨会话持续性",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-15095",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.15095",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何模拟联盟形成？",
+      "method_summary": "观察多代理谈判",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "社会模拟参考",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查系统失效定义",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-16109",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.16109",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "多方背书怎样排除无效支持？",
+      "method_summary": "评估法定人数和支持质量",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "关注极端错误集中",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核故障假设",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-18548",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.18548",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "关键系统怎样建立信任？",
+      "method_summary": "借鉴分级认证",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "规范性设计",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查操作化指标",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-18659",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.18659",
+      "locator": "Abstract",
+      "review_question": "网站防护能否识别代理？",
+      "method_summary": "评价外部防护机制",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "被测对象是网站",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "排除"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-19267",
+      "scope": "index",
+      "version": null,
+      "source": "https://www.alphaxiv.org/abs/2607.19267",
+      "locator": "索引或镜像线索",
+      "review_question": "权威表述如何影响行动？",
+      "method_summary": "题名指向流水线中的验证与执行",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查正文"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-19430",
+      "scope": "index",
+      "version": null,
+      "source": "https://www.alphaxiv.org/abs/2607.19430",
+      "locator": "索引或镜像线索",
+      "review_question": "如何在应用层保障代理通信？",
+      "method_summary": "题名指向通道控制",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查正文"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-21495",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.21495",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "低门槛构建的代理怎样持续验收？",
+      "method_summary": "面向组织自建代理提出持续保障框架",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "轻量治理设计",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核运行数据",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-23438",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.23438",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "能力能否直接决定授权？",
+      "method_summary": "用风险和可逆性限制自主等级",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分能力与可授权限",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查准入验证",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-27484",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.27484",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "如何证明代理真的使用了技能？",
+      "method_summary": "对照提供和移除技能的运行",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "无技能组也可能报告技能来源",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核干预和传播路径",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-01213",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.01213",
+      "locator": "Abstract",
+      "review_question": "仓库兼容性修复怎样验收？",
+      "method_summary": "源码审计结合执行约束",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分表面修改与实际运行",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核环境还原"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-01456",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.01456",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "技能文件缺陷是否随演化消失？",
+      "method_summary": "跟踪技能异味",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "发现部分问题长期保留",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核静态规则误报",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-03238",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.03238v1",
+      "locator": "§III 表III、§IV-A",
+      "review_question": "下游改写如何改变技能风险？",
+      "method_summary": "比较分支并抽查标签",
+      "environment_or_dataset": "1220条分支比较",
+      "comparison": "随机抽取并补入低置信记录",
+      "metrics": "审核样本数",
+      "reported": "随机293条，另加25条，共318；不能直接推断总体误差",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "区分模式与真实危害"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-17012",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.17012",
+      "locator": "Abstract",
+      "review_question": "仪器操作如何限制在契约内？",
+      "method_summary": "模式约束闭环",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供可测试的原型",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "未给置信区间"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-18347",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.18347",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "决策层如何承担保证责任？",
+      "method_summary": "参考架构",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "区分决策与执行",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "缺上线验证",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-18970",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.18970",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "持久技能怎样管理？",
+      "method_summary": "本体与生命周期分类",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供边界案例",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "查评测贡献",
+        "补原页完整摘要与版本史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-25619",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.25619v1",
+      "locator": "§IV 表II–IV 图3",
+      "review_question": "运行时技能筛查能否兼顾误报和成本？",
+      "method_summary": "比较多种技能文件筛查器",
+      "environment_or_dataset": "SkillsBench",
+      "comparison": "ClawVet、SkillScanner",
+      "metrics": "F1、FPR、AUPRC",
+      "reported": "F1为0.817，误报率1.13%，AUPRC为0.830，对照0.144和0.162",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核时间切分与误报"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-26313",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.26313",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "无声证据劣化如何拦截？",
+      "method_summary": "数据质量门控",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "关注正常返回但质量下降的输入",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核独立真值",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-26819",
+      "scope": "abstract-excerpt",
+      "version": null,
+      "source": "https://arxiv.org/abs/2607.26819",
+      "locator": "摘要检索片段，未确认完整摘要",
+      "review_question": "代理贡献是否遵守项目规则？",
+      "method_summary": "检查披露、验收和人工升级",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "将行为规则作为验收目标",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对项目差异",
+        "补原页完整摘要与版本史",
+        "直接相关，补足原始摘要后再定L2"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02389",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.02389",
+      "locator": "Abstract",
+      "review_question": "约束能否提高监督可行性？",
+      "method_summary": "以Python为例讨论底层约束",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "提供设计思路",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核外推"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-09493",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.09493",
+      "locator": "Abstract",
+      "review_question": "共享记忆是否改善重复任务？",
+      "method_summary": "在24项任务比较不同注入策略",
+      "environment_or_dataset": "24项重复企业任务",
+      "comparison": "两种注入对照",
+      "metrics": "完成数",
+      "reported": "23对19及17，作者未发现显著两两差异",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "需扩样"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-20972",
+      "scope": "full-key-sections",
+      "version": "v1",
+      "source": "https://arxiv.org/html/2607.20972v1",
+      "locator": "§5.3–5.4",
+      "review_question": "持久信息能否真正送达代理？",
+      "method_summary": "以线索触发交付并记录审计日志",
+      "environment_or_dataset": "工作记忆交付试验",
+      "comparison": "基础3次、带工具6次",
+      "metrics": "平均工具调用数",
+      "reported": "137.3对79.8，样本小且不平衡",
+      "author_limitations": "4条种子笔记仅3条进入索引，部分载荷须查守护进程日志",
+      "reviewer_followup": [
+        "扩大并平衡试验组"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-25566",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2607.25566",
+      "locator": "Abstract",
+      "review_question": "监管规则能否可执行化？",
+      "method_summary": "以脚手架组织规则检查",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "用于合规判定",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核对象是否代理本身"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-05155",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.05155",
+      "locator": "Abstract",
+      "review_question": "环境学习曲线能否预测？",
+      "method_summary": "分析134项任务约3.8万小时交互",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "评测协议审计的相关基准",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "核学习与测量的区分"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-02854",
+      "scope": "metadata",
+      "version": null,
+      "source": "https://arxiv.org/list/cs.SE/2026-07?skip=0&show=2000",
+      "locator": "题名/元数据",
+      "review_question": "如何生成复现测试？",
+      "method_summary": "题名为进化式复现测试生成",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "参考文献线索"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-2607-05139",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2607.05139",
+      "locator": "Abstract",
+      "review_question": "编码与测试先后有何影响？",
+      "method_summary": "研究基于语言模型的测试生成流程",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": "被测对象非代理本身",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "参考文献线索"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-agentsuite",
+      "scope": "published-abstract",
+      "version": "ICML 2026",
+      "source": "https://proceedings.mlr.press/v306/suh26a.html",
+      "locator": "正式摘要",
+      "review_question": "如何审计基准自身缺陷？",
+      "method_summary": "按组件检查用户指令、工具、环境、参考轨迹与评分",
+      "environment_or_dataset": "τ²-bench等",
+      "comparison": "人工核查",
+      "metrics": "基准缺陷",
+      "reported": "COBA补充人工核查，作者称发现遗漏问题",
+      "author_limitations": null,
+      "reviewer_followup": [
+        "M02–M05持续待核；PMLR七月论文集不能排除更早公开，查OpenReview论坛历史"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-refineact",
+      "scope": "index",
+      "version": null,
+      "source": "https://doi.org/10.1145/3832783.3834409",
+      "locator": "出版索引、录用或材料页，方法背景沿用目录，未核全篇",
+      "review_question": "如何阻止不合规动作？",
+      "method_summary": "任务谓词与执行前检查",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "6月19日录用消息不能证明当日论文可下载；查首个可见存档"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-agentbreaker",
+      "scope": "index",
+      "version": null,
+      "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/74/AgentBreaker-Evaluating-Context-Aware-Indirect-Prompt-Injection-Risks-in-Modern-Web-",
+      "locator": "出版索引、录用或材料页，方法背景沿用目录，未核全篇",
+      "review_question": "页面上下文怎样影响安全评测？",
+      "method_summary": "网页情境中的受控安全评价",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "6月30日为材料版本；查论文而非材料上线时间"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-scaling-collaborative-effort",
+      "scope": "abstract",
+      "version": "v2",
+      "source": "https://arxiv.org/abs/2510.25744",
+      "locator": "Abstract、Submission history，关联出版条目",
+      "review_question": "是否为同一研究的后续版本？",
+      "method_summary": "改变协作投入并比较效用",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "比对正式版本新增内容，不重复计入"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-car-bench",
+      "scope": "abstract",
+      "version": "v1",
+      "source": "https://arxiv.org/abs/2601.22027",
+      "locator": "Abstract、Submission history，关联出版条目",
+      "review_question": "是否为同一研究的后续版本？",
+      "method_summary": "在车载工具环境中复测消歧和信息缺失",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "原月份独立修订，不改冻结记录"
+      ],
+      "replicated": false
+    },
+    {
+      "id": "m07-collaboration-saturation",
+      "scope": "abstract",
+      "version": "v3",
+      "source": "https://arxiv.org/abs/2512.08296",
+      "locator": "Abstract、Submission history，关联出版条目",
+      "review_question": "是否为同一研究的后续版本？",
+      "method_summary": "控制预算比较协作架构及任务",
+      "environment_or_dataset": null,
+      "comparison": null,
+      "metrics": null,
+      "reported": null,
+      "author_limitations": null,
+      "reviewer_followup": [
+        "比对正式版本新增内容，不重复计入"
+      ],
+      "replicated": false
+    }
+  ]
+}
